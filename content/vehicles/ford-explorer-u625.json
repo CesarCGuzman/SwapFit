@@ -151,6 +151,97 @@
   "factory_tires": [
     {
       "trims": [
+        "base",
+        "xlt"
+      ],
+      "years": [2020, 2020],
+      "size": "255/65R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "limited",
+        "platinum",
+        "st"
+      ],
+      "years": [2020, 2020],
+      "size": "255/55R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "base",
+        "xlt"
+      ],
+      "years": [2022, 2022],
+      "size": "255/65R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "limited",
+        "king-ranch",
+        "st",
+        "st-line"
+      ],
+      "years": [2022, 2022],
+      "size": "255/55R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "platinum"
+      ],
+      "years": [2022, 2022],
+      "size": "275/45R21",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "timberline"
+      ],
+      "years": [2022, 2022],
+      "size": "265/65R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "base",
+        "xlt"
+      ],
+      "years": [2024, 2024],
+      "size": "255/65R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "limited",
+        "king-ranch",
+        "st",
+        "st-line"
+      ],
+      "years": [2024, 2024],
+      "size": "255/55R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "platinum"
+      ],
+      "years": [2024, 2024],
+      "size": "275/45R21",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "timberline"
+      ],
+      "years": [2024, 2024],
+      "size": "265/65R18",
+      "load_index": null
+    },
+    {
+      "trims": [
         "active"
       ],
       "years": [2025, 2025],
@@ -181,7 +272,7 @@
   "gaps": [
     "2027 model year details are not checked yet.",
     "Which 2021-2023 Limited models were sold as hybrids is not confirmed.",
-    "Factory tire load ratings, and tire sizes for years other than 2025, are not confirmed."
+    "Factory tire load ratings are not confirmed. Neither are tire sizes for 2021, 2023 and 2026, or optional sizes before 2025."
   ],
   "photo": {
     "file": "/photos/explorer-st-sunset.webp",
@@ -247,7 +338,28 @@
       "title": "Cars.com 2026 explorer trims",
       "checked": "2026-12-28",
       "summary": "Lists the US trims for the year and the engine type fitted to each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-ford-explorer-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Ford Explorer tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-ford-explorer-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Ford Explorer tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-ford-explorer-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Ford Explorer tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
     }
   ],
-  "last_reviewed": "2026-12-28"
+  "last_reviewed": "2026-12-29"
 }

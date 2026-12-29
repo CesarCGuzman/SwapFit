@@ -1,0 +1,61 @@
+{
+  "title": "Eibach front and rear sway bar kit (NB Miata)",
+  "slug": "eibach-anti-roll-kit-nb-miata",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Solid front and rear bars that reduce body roll. The rear bar has three settings; the front is fixed.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005],
+      "engines": [
+        "1-8"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "trims": [
+        "mazdaspeed"
+      ],
+      "note": "Eibach lists the NB as a whole and does not mention the Mazdaspeed. Ask them before buying."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "5530.320",
+  "price": {
+    "usd": 568,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/5530.320",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/5530.320",
+      "type": "manufacturer",
+      "title": "Eibach: sway bar kit product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 1999-2005 Miata NB, how each bar adjusts, and the price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the part number for the 1999-2005 NB.",
+  "last_reviewed": "2026-12-29"
+}

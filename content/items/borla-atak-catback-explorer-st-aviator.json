@@ -1,0 +1,96 @@
+{
+  "title": "Borla ATAK cat-back exhaust (Explorer ST, Aviator)",
+  "slug": "borla-atak-catback-explorer-st-aviator",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A true dual exhaust that Borla describes as aggressive. It does not fit cars with a gasoline particulate filter (GPF).",
+  "fit_type": "direct",
+  "fit_notes": "Find out whether your car has a gasoline particulate filter (GPF) before ordering. If it does, this exhaust does not fit.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "trims": [
+        "st",
+        "platinum"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "Not for cars with a gasoline particulate filter (GPF)."
+    },
+    {
+      "generation": "lincoln-aviator-u611",
+      "years": [2020, 2025],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "Not for cars with a gasoline particulate filter (GPF)."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "king-ranch",
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "Borla does not name this trim, even though it can have the same engine."
+    },
+    {
+      "generation": "lincoln-aviator-u611",
+      "engines": [
+        "3-0-phev"
+      ],
+      "note": "Borla does not mention the plug-in hybrid."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe MACH Force-Xp cat-back exhaust",
+      "item": "afe-catback-explorer-st",
+      "why": "Both replace the same part of the exhaust."
+    },
+    {
+      "name": "Thermal R&D 3-inch cat-back exhaust",
+      "item": "thermal-rd-3in-catback-explorer-st",
+      "why": "Both replace the same part of the exhaust."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "Borla",
+  "part_number": "140821",
+  "price": {
+    "usd": 1799.99,
+    "checked": "2026-12-29",
+    "seller": "Borla"
+  },
+  "product_url": "https://www.borla.com/products/ford-explorer-st-cat-back-exhaust-system-140821",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.borla.com/products/ford-explorer-st-cat-back-exhaust-system-140821",
+      "type": "manufacturer",
+      "title": "Borla: ATAK cat-back product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020-2026 Explorer ST, Explorer Platinum and Lincoln Aviator with the 3.0L engine, and rules out cars with a gasoline particulate filter. Gives the price and pipe size."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names both models, the years and the engine.",
+  "last_reviewed": "2026-12-29"
+}

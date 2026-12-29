@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/* Colors come from the road: tarmac, concrete and lane paint. */
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#e9ebec, #15181b);
+  --panel: light-dark(#f8f9f9, #1e2327);
+  --ink: light-dark(#15191c, #eceff0);
+  --soft: light-dark(#4b555c, #a9b3ba);
+  --line: light-dark(#c3c9cc, #39424a);
+  --paint: #f5b81c;
+  --go: light-dark(#14663f, #6fd3a0);
+  --part: light-dark(#7a4b00, #f5c65a);
+  --stop: light-dark(#a3231b, #ff948a);
+  --unknown: light-dark(#4b555c, #b3bdc4);
+}
+@theme inline {
+  --color-page: var(--page);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-paint: var(--paint);
+  --color-go: var(--go);
+  --color-part: var(--part);
+  --color-stop: var(--stop);
+  --color-unknown: var(--unknown);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-head);
+}
+@layer base {
+  body { background: var(--page); color: var(--ink); font-size: 1.0625rem; line-height: 1.5; }
+  h1, h2, h3 { font-family: var(--font-head); font-weight: 700; line-height: 1; text-wrap: balance; }
+  h2 { font-size: 2rem; }
+  h3 { font-size: 1.5rem; }
+  p, li { text-wrap: pretty; }
+  a { text-underline-offset: 0.2em; }
+  :focus-visible { outline: 3px solid var(--paint); outline-offset: 2px; box-shadow: 0 0 0 2px #15191c; }
+}
+@layer components {
+  .wrap { width: 100%; max-width: 72rem; margin-inline: auto; padding-inline: 1.25rem; }
+  .btn { display: inline-flex; min-height: 3rem; align-items: center; justify-content: center; padding: 0.5rem 1.25rem; background: var(--paint); color: #15191c; font-weight: 600; cursor: pointer; }
+  .btn:hover { background: #ffca3f; }
+  .btn:disabled { background: var(--line); color: var(--soft); cursor: not-allowed; }
+  .field { display: block; width: 100%; min-height: 3rem; margin-top: 0.25rem; padding-inline: 0.75rem; border: 1px solid var(--soft); background: var(--panel); color: var(--ink); }
+  .field:disabled { opacity: 0.55; }
+}

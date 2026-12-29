@@ -1,0 +1,54 @@
+{
+  "title": "Mishimoto oil catch can, PCV side (GR86, BRZ)",
+  "slug": "mishimoto-catch-can-gr86-brz",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Catches oil vapor before it reaches the intake. Needs emptying from time to time.",
+  "fit_type": "direct",
+  "fit_notes": "Mishimoto says to check the can every 1,000 miles until you know how fast it fills. It does not fit right-hand-drive cars.",
+  "fits": [
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2022, 2026]
+    },
+    {
+      "generation": "subaru-brz-zd8",
+      "years": [2022, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMBCC-BRZ-22",
+  "price": {
+    "usd": 269.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/baffled-oil-catch-can-pcv-side-subaru-brz-toyota-gr86-2022.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/baffled-oil-catch-can-pcv-side-subaru-brz-toyota-gr86-2022.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2022 and newer BRZ and GR86, and gives contents, price, difficulty and upkeep. Says it will not fit right-hand-drive cars."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names both cars and the years.",
+  "last_reviewed": "2026-12-29"
+}

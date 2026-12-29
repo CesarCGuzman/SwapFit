@@ -1,0 +1,78 @@
+{
+  "title": "Flyin' Miata Evolver 15 x 8 wheels (NB Miata)",
+  "slug": "evolver-15x8-nb-miata",
+  "section": "wheels-tires",
+  "category": "wheels",
+  "summary": "A five-spoke 15-inch wheel that sits further out than the Kogeki 15 x 8.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Each wheel is rated for 1,213 lb (550 kg). Factory lug nuts work, but your socket must be less than 29 mm wide.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "15-inch tires",
+      "why": "Tires are not included. They must meet the load rating on the sticker in the driver's door."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "front": {
+    "wheel": {
+      "diameter_in": 15,
+      "width_in": 8,
+      "offset_mm": 25,
+      "bolt_pattern": "4x100",
+      "center_bore_mm": 67.1
+    },
+    "tire": {
+      "size": "205/50R15",
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "rear": {
+    "wheel": {
+      "diameter_in": 15,
+      "width_in": 8,
+      "offset_mm": 25,
+      "bolt_pattern": "4x100",
+      "center_bore_mm": 67.1
+    },
+    "tire": {
+      "size": "205/50R15",
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "suspension_height": null,
+  "rubbing": "Flyin' Miata expects 205/50R15 and 225/45R15 to fit most NB cars without changes.",
+  "spacers": "Spacers change the clearance. Flyin' Miata recommends stronger studs if you use them.",
+  "brake_clearance": "Clears the factory brakes and Flyin' Miata's kits for this car. Check any other kit with their printable template.",
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/wheel-15-x-8-na-nb-evolver",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the wheel size, offset, center bore, load rating, and tire and clearance advice."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that has these wheels made for it lists these years and the Mazdaspeed.",
+  "last_reviewed": "2026-12-29"
+}

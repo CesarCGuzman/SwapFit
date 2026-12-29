@@ -1,0 +1,54 @@
+{
+  "title": "Mishimoto silicone induction hose, black (GR86, BRZ)",
+  "slug": "mishimoto-induction-hose-gr86-brz",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A smooth hose that replaces the ribbed rubber one between the airbox and the throttle. Mishimoto says it is safe on the factory tune.",
+  "fit_type": "direct",
+  "fit_notes": "It replaces the factory hose. If you have an aftermarket intake, ask whether the two work together.",
+  "fits": [
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2022, 2026]
+    },
+    {
+      "generation": "subaru-brz-zd8",
+      "years": [2022, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-BRZ-22IHBK",
+  "price": {
+    "usd": 109.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/silicone-induction-hose-black-subaru-brz-toyota-gr86-2022.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/silicone-induction-hose-black-subaru-brz-toyota-gr86-2022.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2022 and newer BRZ and GR86, and gives contents, price and difficulty."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names both cars and the years.",
+  "last_reviewed": "2026-12-29"
+}

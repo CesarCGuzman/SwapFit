@@ -1,0 +1,69 @@
+{
+  "title": "aFe Twisted Steel header with catalytic converter (FR-S, 86, first BRZ)",
+  "slug": "afe-header-fr-s-86-brz",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "Replaces the factory catalytic converter, so emissions law limits who can fit it. Not allowed on California-certified cars.",
+  "fit_type": "direct",
+  "fit_notes": "aFe says it works with the factory exhaust without modification.",
+  "fits": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "years": [2013, 2016]
+    },
+    {
+      "generation": "toyota-86-zn6",
+      "years": [2017, 2019]
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [2013, 2019]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "toyota-86-zn6",
+      "years": [2020, 2020],
+      "note": "aFe lists this part up to 2019."
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [2020, 2020],
+      "note": "aFe lists this part up to 2019."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not for sale or use on California-certified vehicles. Elsewhere, aFe says a converter may be replaced only if it is missing, if an inspection finds it has failed, or if the car is over five years old or 50,000 miles and truly needs one.",
+    "street_legal": "Not legal on California-certified vehicles, according to aFe. Check your state rules before buying."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "48-36005-1HC",
+  "price": {
+    "usd": 1095.35,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-48-36005-1hc-twisted-steel-long-tube-header-304-stainless-steel-w-cat",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-48-36005-1hc-twisted-steel-long-tube-header-304-stainless-steel-w-cat",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2012-2019 Toyota 86, 2013-2016 FR-S and 2013-2019 BRZ with the 2.0L engine. Gives the price and explains when the converter may be replaced."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names all three cars, the years and the engine.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,106 @@
+{
+  "title": "Eibach front sway bar (Civic 2016-2021, Civic Si 2017-2020)",
+  "slug": "eibach-front-sway-bar-civic-civic-si",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A 29 mm front bar for less lean in corners. The front bar is not adjustable.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-10",
+      "years": [2016, 2020],
+      "trims": [
+        "lx-coupe",
+        "lx-p-coupe",
+        "ex-t-coupe",
+        "ex-coupe",
+        "ex-l-coupe",
+        "touring-coupe"
+      ],
+      "note": "Eibach calls this car \"Base\". We read that as the regular versions."
+    },
+    {
+      "generation": "honda-civic-10",
+      "years": [2017, 2021],
+      "trims": [
+        "lx-hatch",
+        "ex-hatch",
+        "ex-l-hatch"
+      ],
+      "note": "Eibach calls this car \"Base\". We read that as the regular versions."
+    },
+    {
+      "generation": "honda-civic-10",
+      "years": [2016, 2021],
+      "trims": [
+        "lx-sedan",
+        "ex-sedan",
+        "ex-t-sedan",
+        "ex-l-sedan",
+        "touring-sedan"
+      ],
+      "note": "Eibach calls this car \"Base\". We read that as the regular versions."
+    },
+    {
+      "generation": "honda-civic-10",
+      "years": [2017, 2020],
+      "trims": [
+        "si"
+      ]
+    },
+    {
+      "generation": "honda-civic-10",
+      "years": [2017, 2021],
+      "trims": [
+        "sport-hatch"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "honda-civic-10",
+      "years": [2017, 2021],
+      "trims": [
+        "sport-sedan",
+        "sport-coupe",
+        "sport-touring-hatch"
+      ],
+      "note": "Eibach does not name this trim."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E40-40-036-01-10",
+  "price": {
+    "usd": 279.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E40-40-036-01-10",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E40-40-036-01-10",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2016-2021 Honda Civic Base Coupe; 2016-2021 Honda Civic Base Hatchback; 2016-2021 Honda Civic Base Sedan; 2017-2021 Honda Civic Si Coupe and 2 more versions."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,104 @@
+{
+  "title": "Eibach rear sway bar end links (FR-S 2013-2016, BRZ 2013-2026, WRX 2015-2025, WRX STI 2015-2021, 86 2017-2020, GR86 2022-2026)",
+  "slug": "eibach-rear-sway-bar-end-links-fr-s-brz-wrx-wrx-sti-86-gr86",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two adjustable links that connect the sway bar to the suspension. They replace the factory ones.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "years": [2013, 2016],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [2013, 2020],
+      "trims": [
+        "premium",
+        "limited"
+      ],
+      "note": "Eibach calls this car \"Base\". We read that as the regular versions."
+    },
+    {
+      "generation": "subaru-wrx-va",
+      "years": [2015, 2021],
+      "trims": [
+        "base",
+        "premium",
+        "limited",
+        "series-white",
+        "sti",
+        "sti-limited",
+        "sti-launch-edition",
+        "sti-hyperblue",
+        "sti-type-ra",
+        "sti-s209",
+        "sti-series-white"
+      ]
+    },
+    {
+      "generation": "toyota-86-zn6",
+      "years": [2017, 2020],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "subaru-brz-zd8",
+      "years": [2022, 2026]
+    },
+    {
+      "generation": "subaru-wrx-vb",
+      "years": [2022, 2025]
+    },
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2022, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "subaru-wrx-vb",
+      "years": [2026, 2026],
+      "note": "Eibach stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "AK41-82-043-01-02",
+  "price": {
+    "usd": 199.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/AK41-82-043-01-02",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/AK41-82-043-01-02",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2013-2017 Scion FR-S Base; 2013-2020 Subaru BRZ Base; 2015-2021 Subaru WRX Sedan; 2015-2021 Subaru WRX STI Sedan and 4 more versions."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

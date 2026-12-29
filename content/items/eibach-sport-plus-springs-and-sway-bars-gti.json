@@ -1,0 +1,77 @@
+{
+  "title": "Eibach Sport-Plus springs and sway bars (GTI, 2015-2021)",
+  "slug": "eibach-sport-plus-springs-and-sway-bars-gti",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the front about 1.7 in and the rear about 1.6 in. Includes front and rear sway bars.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "volkswagen-gti-mk7",
+      "years": [2015, 2021],
+      "note": "Eibach lists the four-door."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach front and rear sway bar kit",
+      "item": "eibach-front-and-rear-sway-bar-kit-gti",
+      "why": "Both replace the same parts, so choose one."
+    },
+    {
+      "name": "Eibach front sway bar",
+      "item": "eibach-front-sway-bar-gti",
+      "why": "Both include a front bar, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Kit lowering springs",
+      "item": "eibach-pro-kit-gti",
+      "why": "Both replace the factory springs, so choose one."
+    },
+    {
+      "name": "Eibach rear sway bar",
+      "item": "eibach-rear-sway-bar-gti",
+      "why": "Both include a rear bar, so choose one."
+    },
+    {
+      "name": "Eibach Sportline lowering springs",
+      "item": "eibach-sportline-gti",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E45-85-041-01-22",
+  "price": {
+    "usd": 965.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E45-85-041-01-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E45-85-041-01-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2015-2021 Volkswagen GTI 4-Door MKVII."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

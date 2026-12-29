@@ -1,5 +1,5 @@
 {
-  "title": "Eibach rear sway bar (GR86, second BRZ)",
+  "title": "Eibach rear sway bar (GR86, BRZ 2022-2026, WRX 2015-2021)",
   "slug": "eibach-rear-anti-roll-bar-gr86-brz",
   "section": "mods",
   "category": "suspension",
@@ -14,6 +14,10 @@
     {
       "generation": "subaru-brz-zd8",
       "years": [2022, 2026]
+    },
+    {
+      "generation": "subaru-wrx-va",
+      "years": [2015, 2021]
     }
   ],
   "does_not_fit": [],

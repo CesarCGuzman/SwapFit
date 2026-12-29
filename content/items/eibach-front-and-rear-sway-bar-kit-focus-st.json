@@ -1,0 +1,65 @@
+{
+  "title": "Eibach front and rear sway bar kit (Focus ST, 2013-2018)",
+  "slug": "eibach-front-and-rear-sway-bar-kit-focus-st",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A 27 mm front bar and 25 mm rear bar for less lean in corners. The front bar is not adjustable. The rear bar has 2 settings.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-focus-st",
+      "years": [2013, 2013]
+    },
+    {
+      "generation": "ford-focus-st",
+      "years": [2014, 2018]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach front sway bar",
+      "item": "eibach-front-sway-bar-focus-st",
+      "why": "Both include a front bar, so choose one."
+    },
+    {
+      "name": "Eibach rear sway bar",
+      "item": "eibach-rear-sway-bar-focus-st",
+      "why": "Both include a rear bar, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "35140.320",
+  "price": {
+    "usd": 568.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/35140.320",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/35140.320",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2013-2013 Ford Focus ST; 2014-2018 Ford Focus ST."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

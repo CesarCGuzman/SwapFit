@@ -1,0 +1,85 @@
+{
+  "title": "Eibach Sport-Plus springs and sway bars (Civic Type R, 2017-2021)",
+  "slug": "eibach-sport-plus-springs-and-sway-bars-civic-type-r",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the car about 1.0 in. Includes front and rear sway bars.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "honda-civic-10",
+      "years": [2017, 2021],
+      "trims": [
+        "type-r",
+        "type-r-limited"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach front and rear sway bar kit",
+      "item": "eibach-front-and-rear-sway-bar-kit-civic-type-r",
+      "why": "Both replace the same parts, so choose one."
+    },
+    {
+      "name": "Eibach front sway bar",
+      "item": "eibach-front-sway-bar-civic-type-r",
+      "why": "Both include a front bar, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Kit lowering springs",
+      "item": "eibach-pro-kit-civic-type-r",
+      "why": "Both replace the factory springs, so choose one."
+    },
+    {
+      "name": "Eibach rear sway bar",
+      "item": "eibach-rear-sway-bar-civic-type-r",
+      "why": "Both include a rear bar, so choose one."
+    },
+    {
+      "name": "Eibach rear sway bar with brace and end links",
+      "item": "eibach-rear-sway-bar-with-brace-and-end-links-civic-type-r",
+      "why": "Both include a rear bar, so choose one."
+    },
+    {
+      "name": "Eibach Sportline lowering springs",
+      "item": "eibach-sportline-civic-type-r",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E45-40-036-03-22",
+  "price": {
+    "usd": 965.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E45-40-036-03-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E45-40-036-03-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2017-2021 Honda Civic Type R."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

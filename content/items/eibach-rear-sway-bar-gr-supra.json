@@ -1,0 +1,67 @@
+{
+  "title": "Eibach rear sway bar (GR Supra, 2020-2026)",
+  "slug": "eibach-rear-sway-bar-gr-supra",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A 23 mm rear bar for less lean in corners. The rear bar has 3 settings.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-gr-supra-j29",
+      "years": [2021, 2024],
+      "engines": [
+        "2-0-turbo"
+      ]
+    },
+    {
+      "generation": "toyota-gr-supra-j29",
+      "years": [2020, 2026],
+      "engines": [
+        "3-0-turbo"
+      ],
+      "note": "Eibach lists the 3.0L automatic only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Control rear sway bar",
+      "item": "afe-rear-sway-bar-supra",
+      "why": "Both include a rear bar, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E40-82-089-01-01",
+  "price": {
+    "usd": 269.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E40-82-089-01-01",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E40-82-089-01-01",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2021-2026 Toyota GR Supra 2.0 T RWD A90 | Automatic; 2020-2026 Toyota GR Supra 3.0L RWD A90 | Automatic."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

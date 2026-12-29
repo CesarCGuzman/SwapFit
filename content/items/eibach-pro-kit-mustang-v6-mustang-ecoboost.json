@@ -1,0 +1,71 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (Mustang V6 2015-2017, Mustang EcoBoost 2015-2023)",
+  "slug": "eibach-pro-kit-mustang-v6-mustang-ecoboost",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the car about 1.0 to 1.2 in, depending on the version. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2017],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "v6"
+      ],
+      "note": "Not for cars with MagneRide."
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2018, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ],
+      "note": "Not for cars with MagneRide."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Sportline lowering springs",
+      "item": "eibach-sportline-mustang-v6-mustang-ecoboost",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "35147.140",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/35147.140",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/35147.140",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2015-2017 Ford Mustang Convertible 3.7L V6 S550; 2015-2017 Ford Mustang Coupe 3.7L V6 S550; 2015-2017 Ford Mustang EcoBoost Convertible S550; 2015-2017 Ford Mustang EcoBoost Coupe S550 and 2 more versions."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

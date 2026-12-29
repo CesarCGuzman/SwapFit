@@ -1,0 +1,61 @@
+{
+  "title": "Eibach front and rear sway bar kit (Golf R, 2015-2019)",
+  "slug": "eibach-front-and-rear-sway-bar-kit-golf-r",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A 28 mm front bar and 25 mm rear bar for less lean in corners. Each bar has 2 settings.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "volkswagen-golf-r-mk7",
+      "years": [2015, 2019]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach front sway bar",
+      "item": "eibach-front-sway-bar-golf-r",
+      "why": "Both include a front bar, so choose one."
+    },
+    {
+      "name": "Eibach rear sway bar",
+      "item": "eibach-rear-sway-bar-golf-r",
+      "why": "Both include a rear bar, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E40-15-021-04-11",
+  "price": {
+    "usd": 598.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E40-15-021-04-11",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E40-15-021-04-11",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2015-2021 Volkswagen Golf R AWD MKVII."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

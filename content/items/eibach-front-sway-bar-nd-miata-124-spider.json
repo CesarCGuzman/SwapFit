@@ -1,0 +1,58 @@
+{
+  "title": "Eibach front sway bar (ND Miata 2016-2026, 124 Spider 2017-2020)",
+  "slug": "eibach-front-sway-bar-nd-miata-124-spider",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A 27 mm front bar for less lean in corners. The front bar has 2 settings.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "fiat-124-spider-2017",
+      "years": [2017, 2020]
+    },
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026]
+    },
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2017, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E40-55-019-01-10",
+  "price": {
+    "usd": 299.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E40-55-019-01-10",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E40-55-019-01-10",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2016-2020 Fiat 124 Spider Base; 2016-2027 Mazda MX-5 Miata ND; 2017-2027 Mazda MX-5 Miata RF ND."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

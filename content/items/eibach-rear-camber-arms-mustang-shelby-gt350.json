@@ -1,0 +1,86 @@
+{
+  "title": "Eibach rear camber arms (Mustang 2015-2023, Shelby GT350 2015-2020)",
+  "slug": "eibach-rear-camber-arms-mustang-shelby-gt350",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Arms that let an alignment shop correct rear camber on a lowered car.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment set after fitting.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2017],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "v6",
+        "gt",
+        "gt-premium",
+        "gt-50-years"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2020],
+      "trims": [
+        "gt350"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2018, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium",
+        "gt-50-years"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2019, 2023],
+      "trims": [
+        "bullitt",
+        "mach-1"
+      ],
+      "note": "Eibach does not name this version."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "5.72370K",
+  "price": {
+    "usd": 608.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/5.72370K",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/5.72370K",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2015-2017 Ford Mustang Convertible 3.7L V6 S550; 2015-2017 Ford Mustang Coupe 3.7L V6 S550; 2015-2017 Ford Mustang EcoBoost Convertible S550; 2015-2017 Ford Mustang EcoBoost Coupe S550 and 7 more versions."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (GTI, 2022-2025)",
+  "slug": "eibach-pro-kit-gti-2022",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the car about 1.1 in.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "volkswagen-gti-mk8",
+      "years": [2022, 2025]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "volkswagen-gti-mk8",
+      "years": [2026, 2026],
+      "note": "Eibach stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-85-051-07-22",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E10-85-051-07-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E10-85-051-07-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2022-2025 Volkswagen GTI FWD MKVIII."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

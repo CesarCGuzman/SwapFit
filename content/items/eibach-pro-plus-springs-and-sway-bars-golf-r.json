@@ -1,0 +1,71 @@
+{
+  "title": "Eibach Pro-Plus springs and sway bars (Golf R, 2015-2019)",
+  "slug": "eibach-pro-plus-springs-and-sway-bars-golf-r",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the front about 0.2 in and the rear about 0.6 in. Includes front and rear sway bars.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "volkswagen-golf-r-mk7",
+      "years": [2015, 2019]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach front and rear sway bar kit",
+      "item": "eibach-front-and-rear-sway-bar-kit-golf-r",
+      "why": "Both replace the same parts, so choose one."
+    },
+    {
+      "name": "Eibach front sway bar",
+      "item": "eibach-front-sway-bar-golf-r",
+      "why": "Both include a front bar, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Kit lowering springs",
+      "item": "eibach-pro-kit-golf-r",
+      "why": "Both replace the factory springs, so choose one."
+    },
+    {
+      "name": "Eibach rear sway bar",
+      "item": "eibach-rear-sway-bar-golf-r",
+      "why": "Both include a rear bar, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E43-15-021-02-22",
+  "price": {
+    "usd": 975.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E43-15-021-02-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E43-15-021-02-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2015-2021 Volkswagen Golf R AWD MKVII."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

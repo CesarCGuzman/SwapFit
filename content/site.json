@@ -1,0 +1,14 @@
+{
+  "name": "ModHaven",
+  "tagline": "Know it fits before you buy it.",
+  "description": "Parts, swaps and setups for your car, with the fitment source shown for every claim.",
+  "request_endpoint": null,
+  "hero": {
+    "file": "/photos/explorer-st-skyline.webp",
+    "alt": "SUV on forged wheels parked on a rooftop at night with a city skyline behind it",
+    "credit": "Site owner",
+    "permission": true,
+    "width": 1920,
+    "height": 1280
+  }
+}

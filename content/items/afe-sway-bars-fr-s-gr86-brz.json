@@ -1,0 +1,78 @@
+{
+  "title": "aFe Control front and rear sway bars (FR-S, BRZ, GR86)",
+  "slug": "afe-sway-bars-fr-s-gr86-brz",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Adjustable bars that reduce body roll, with adjustable end links. One part number for both generations.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "years": [2013, 2016]
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [2013, 2020]
+    },
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2022, 2026]
+    },
+    {
+      "generation": "subaru-brz-zd8",
+      "years": [2022, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "toyota-86-zn6",
+      "note": "aFe names the FR-S, BRZ and GR86 but not the Toyota 86. Ask them before buying."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach front and rear sway bar kit",
+      "item": "eibach-anti-roll-kit-gr86-brz",
+      "why": "Both kits replace the same two bars."
+    },
+    {
+      "name": "Eibach front sway bar (82105.310)",
+      "item": "eibach-front-anti-roll-bar-86-brz",
+      "why": "This kit already includes a front bar."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "440-722001-L",
+  "price": {
+    "usd": 517.75,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-440-722001-l-afe-control-sway-bar-set",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-440-722001-l-afe-control-sway-bar-set",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2013-2026 FR-S, BRZ and GR86 with either engine, and gives the bar sizes, settings and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names these cars, the years and both engines.",
+  "last_reviewed": "2026-12-29"
+}

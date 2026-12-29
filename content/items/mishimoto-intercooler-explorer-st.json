@@ -1,0 +1,74 @@
+{
+  "title": "Mishimoto front-mount intercooler, silver (Explorer ST)",
+  "slug": "mishimoto-intercooler-explorer-st",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger replacement intercooler for the Explorer ST. The plastic shroud around it needs minor trimming.",
+  "fit_type": "needs-modification",
+  "fit_notes": "Mishimoto says the intercooler shroud needs minor trimming.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2024],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2025, 2026],
+      "trims": [
+        "st"
+      ],
+      "note": "Mishimoto lists 2020-2024 only."
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "king-ranch",
+        "platinum",
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "Mishimoto names only the ST, even though this trim can have the same engine."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMINT-EST-20SL",
+  "price": {
+    "usd": 995.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/front-mount-intercooler-kit-ford-explorer-st-2020.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/front-mount-intercooler-kit-ford-explorer-st-2020.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020-2024 Explorer ST, and gives contents, price, difficulty and the trimming note."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names the model, trim and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,74 @@
+{
+  "title": "Mishimoto aluminum radiator (NB Miata, manual)",
+  "slug": "mishimoto-radiator-nb-miata",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A dual-core aluminum radiator for manual cars. Automatics need a separate transmission cooler.",
+  "fit_type": "direct",
+  "fit_notes": "Check your transmission before ordering.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005],
+      "trims": [
+        "base",
+        "ls",
+        "se",
+        "10th-anniversary",
+        "shinsen",
+        "club-sport"
+      ],
+      "note": "Manual cars. An automatic also needs a separate transmission cooler."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2004, 2005],
+      "trims": [
+        "mazdaspeed"
+      ],
+      "note": "The page does not mention the Mazdaspeed, and the matching hose kit does not fit it. Ask before buying."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": [
+    {
+      "name": "Mishimoto silicone radiator hoses",
+      "item": "mishimoto-radiator-hoses-nb-miata",
+      "why": "Mishimoto says the two fit together. Replacing the hoses at the same time is optional."
+    }
+  ],
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRAD-MIA-99",
+  "price": {
+    "usd": 299.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/mishimoto-mazda-miata-1999-2005-performance-aluminum-radiator.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/mishimoto-mazda-miata-1999-2005-performance-aluminum-radiator.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1999-2005 Miata with a manual transmission, and says automatics need a separate transmission cooler. Gives price and difficulty."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names the car, years and transmission.",
+  "last_reviewed": "2026-12-29"
+}

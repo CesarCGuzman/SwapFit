@@ -1,0 +1,67 @@
+{
+  "title": "Mishimoto silicone radiator hoses, black (NB Miata)",
+  "slug": "mishimoto-radiator-hoses-nb-miata",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Silicone replacements for the factory radiator hoses. They do not fit the Mazdaspeed.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005],
+      "trims": [
+        "base",
+        "ls",
+        "se",
+        "10th-anniversary",
+        "shinsen",
+        "club-sport"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2004, 2005],
+      "trims": [
+        "mazdaspeed"
+      ],
+      "note": "Mishimoto says this kit will not fit Mazdaspeed cars."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-MIA-99BK",
+  "price": {
+    "usd": 129.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/silicone-radiator-hose-kit-black-fits-mazda-miata-1999-2005.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/silicone-radiator-hose-kit-black-fits-mazda-miata-1999-2005.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1999-2005 Miata, rules out the Mazdaspeed, and says the kit works with the Mishimoto Miata radiator."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names the car and years, and the version it does not fit.",
+  "last_reviewed": "2026-12-29"
+}

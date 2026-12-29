@@ -3,6 +3,7 @@ import { checkFit, isRelevant } from "@/lib/fitment";
 import { CONFIDENCE_LABEL, carName, isWeak } from "@/lib/labels";
 import type { Generation, Item } from "@/lib/schema";
 import { ConfidenceMark, FitMark } from "./marks";
+import { AddToBuild } from "./my-build";
 import { saveMyCar, useMyCar } from "./my-car";
 import { VersionPicker, validSelection } from "./version-picker";
 
@@ -23,6 +24,7 @@ export function MyFit({ item, cars }: { item: Item; cars: Generation[] }) {
           {fit.status === "some" && <p className="mt-1">Choose your year, trim and engine for a straight answer.</p>}
           {fit.notes.map((n) => <p key={n} className="mt-1">{n}</p>)}
           {fit.status === "not-confirmed" && !fit.notes.length && <p className="mt-1">We have no source for this version. That does not mean it won&apos;t fit; ask the maker first.</p>}
+          {!item.sample && <AddToBuild item={item} g={g} sel={sel} />}
         </div>
         <div className="space-y-3">
           <label className="block">Your car

@@ -1,0 +1,56 @@
+{
+  "title": "aFe Takeda cat-back exhaust (Elantra N, 2022-2026)",
+  "slug": "afe-cat-back-elantra-n",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A 3-inch stainless system with black tips.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "hyundai-elantra-n",
+      "years": [2022, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-37028-B",
+  "price": {
+    "usd": 1666.8,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-37028-b-takeda-3-in-304-stainless-steel-cat-back-exhaust-system-w-black-tip",
+  "power": [
+    {
+      "claim": "Up to +14 hp and +15 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-37028-b-takeda-3-in-304-stainless-steel-cat-back-exhaust-system-w-black-tip"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-37028-b-takeda-3-in-304-stainless-steel-cat-back-exhaust-system-w-black-tip",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2022-2026 Elantra N."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

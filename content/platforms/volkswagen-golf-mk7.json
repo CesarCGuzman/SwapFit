@@ -1,0 +1,15 @@
+{
+  "slug": "volkswagen-golf-mk7",
+  "name": "Volkswagen Golf Mk7",
+  "summary": "The seventh-generation Golf. The GTI drives the front wheels and the Golf R all four, so exhausts and suspension parts can differ.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk7",
+      "type": "reference",
+      "title": "Wikipedia: Volkswagen Golf Mk7",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2015-2021 US cars, the GTI and Golf R, and the end of US Golf R sales in 2019."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

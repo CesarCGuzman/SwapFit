@@ -1,0 +1,128 @@
+{
+  "slug": "volkswagen-golf-r-mk8",
+  "make": "Volkswagen",
+  "model": "Golf R",
+  "vpic_models": [
+    "Golf R"
+  ],
+  "aliases": [],
+  "name": "Golf R Mk8",
+  "code": "Mk8",
+  "platform": "volkswagen-golf-mk8",
+  "years": [2022, 2026],
+  "market": "US",
+  "summary": "The all-wheel-drive Golf with 315 hp when it launched. 2024 was the last year with a manual.",
+  "engines": [
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4 (EA888)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "Golf R",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "anniversary",
+      "name": "20th Anniversary Edition",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2023, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "black",
+      "name": "Black Edition",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2025, 2025]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2022, 2026],
+      "size": "235/35R19",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "anniversary"
+      ],
+      "years": [2023, 2023],
+      "size": "235/35R19",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "black"
+      ],
+      "years": [2025, 2025],
+      "size": "235/35R19",
+      "load_index": 91
+    }
+  ],
+  "gaps": [
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk8",
+      "type": "reference",
+      "title": "Wikipedia: Volkswagen Golf Mk8",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2022 and newer US cars, the GTI and Golf R, and the end of the manual after 2024."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-volkswagen-golf_r-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Volkswagen Golf R tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-volkswagen-golf_r-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Volkswagen Golf R tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-volkswagen-golf_r-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Volkswagen Golf R tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-volkswagen-golf_r-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Volkswagen Golf R tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-volkswagen-golf_r-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 Volkswagen Golf R tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

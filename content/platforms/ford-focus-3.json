@@ -1,0 +1,15 @@
+{
+  "slug": "ford-focus-3",
+  "name": "Ford Focus, third generation",
+  "summary": "The 2012-2018 Focus. We cover the ST and RS. Regular versions have other engines and brakes.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Focus_(third_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Ford Focus (third generation)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2012-2018 Focus, including the ST and RS and their engines."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

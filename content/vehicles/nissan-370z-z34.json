@@ -1,0 +1,306 @@
+{
+  "slug": "nissan-370z-z34",
+  "make": "Nissan",
+  "model": "370Z",
+  "vpic_models": [
+    "370Z"
+  ],
+  "aliases": [],
+  "name": "370Z (Z34)",
+  "code": "Z34",
+  "platform": "nissan-z34",
+  "years": [2009, 2020],
+  "market": "US",
+  "summary": "A rear-wheel-drive two-seater with a 3.7L V6, sold as a coupe and a roadster.",
+  "engines": [
+    {
+      "slug": "3-7-v6",
+      "name": "3.7L V6 (VQ37VHR)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "Coupe (base)",
+      "offered": [
+        {
+          "engine": "3-7-v6",
+          "years": [2009, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "touring",
+      "name": "Touring coupe",
+      "offered": [
+        {
+          "engine": "3-7-v6",
+          "years": [2009, 2018]
+        }
+      ]
+    },
+    {
+      "slug": "sport",
+      "name": "Sport and Sport Touring coupe",
+      "offered": [
+        {
+          "engine": "3-7-v6",
+          "years": [2015, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "nismo",
+      "name": "NISMO",
+      "offered": [
+        {
+          "engine": "3-7-v6",
+          "years": [2009, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "roadster-base",
+      "name": "Roadster",
+      "offered": [
+        {
+          "engine": "3-7-v6",
+          "years": [2010, 2019]
+        }
+      ]
+    },
+    {
+      "slug": "roadster-touring",
+      "name": "Roadster Touring",
+      "offered": [
+        {
+          "engine": "3-7-v6",
+          "years": [2010, 2019]
+        }
+      ]
+    },
+    {
+      "slug": "roadster-sport",
+      "name": "Roadster Touring Sport",
+      "offered": [
+        {
+          "engine": "3-7-v6",
+          "years": [2015, 2019]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "touring"
+      ],
+      "years": [2009, 2018],
+      "size": "225/50R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "touring"
+      ],
+      "years": [2009, 2018],
+      "size": "245/45R18",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2009, 2020],
+      "size": "225/50R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2009, 2020],
+      "size": "245/45R18",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "nismo"
+      ],
+      "years": [2009, 2020],
+      "size": "245/40R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "nismo"
+      ],
+      "years": [2009, 2020],
+      "size": "285/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "roadster-base",
+        "roadster-touring"
+      ],
+      "years": [2010, 2019],
+      "size": "225/50R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "roadster-base",
+        "roadster-touring"
+      ],
+      "years": [2010, 2019],
+      "size": "245/45R18",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "roadster-sport"
+      ],
+      "years": [2015, 2019],
+      "size": "245/40R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "roadster-sport"
+      ],
+      "years": [2015, 2019],
+      "size": "275/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "sport"
+      ],
+      "years": [2015, 2020],
+      "size": "245/40R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "sport"
+      ],
+      "years": [2015, 2020],
+      "size": "275/35R19",
+      "load_index": null,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "Load ratings of the factory tires are not confirmed.",
+    "The 40th Anniversary Edition and the Heritage Edition are not listed.",
+    "Base and Touring cars with the optional Sport package came with larger wheels than the size shown.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_370Z",
+      "type": "reference",
+      "title": "Wikipedia: Nissan 370Z",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2009-2020 370Z, its engine, body styles and NISMO version."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2009-nissan-370z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2009 Nissan 370Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2010-nissan-370z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2010 Nissan 370Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2011-nissan-370z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2011 Nissan 370Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2012-nissan-370z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2012 Nissan 370Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2013-nissan-370z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2013 Nissan 370Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2014-nissan-370z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2014 Nissan 370Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-nissan-370z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Nissan 370Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-nissan-370z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Nissan 370Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-nissan-370z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Nissan 370Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-nissan-370z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Nissan 370Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-nissan-370z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Nissan 370Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-nissan-370z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Nissan 370Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

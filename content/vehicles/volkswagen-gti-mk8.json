@@ -1,0 +1,177 @@
+{
+  "slug": "volkswagen-gti-mk8",
+  "make": "Volkswagen",
+  "model": "Golf GTI",
+  "vpic_models": [
+    "GTI",
+    "Golf GTI"
+  ],
+  "aliases": [
+    "GTI"
+  ],
+  "name": "GTI Mk8",
+  "code": "Mk8",
+  "platform": "volkswagen-golf-mk8",
+  "years": [2022, 2026],
+  "market": "US",
+  "summary": "The front-wheel-drive hot hatch. 2024 was the last year with a manual.",
+  "engines": [
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4 (EA888)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "s",
+      "name": "S",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "se",
+      "name": "SE",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "autobahn",
+      "name": "Autobahn",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "40th-anniversary",
+      "name": "40th Anniversary Edition",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2023, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "380",
+      "name": "380",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2024, 2024]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "autobahn"
+      ],
+      "years": [2022, 2024],
+      "size": "235/35R19",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "s",
+        "se"
+      ],
+      "years": [2022, 2024],
+      "size": "225/40R18",
+      "load_index": 92
+    },
+    {
+      "trims": [
+        "40th-anniversary"
+      ],
+      "years": [2023, 2023],
+      "size": "235/35R19",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "380"
+      ],
+      "years": [2024, 2024],
+      "size": "235/35R19",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "autobahn"
+      ],
+      "years": [2025, 2026],
+      "size": "235/35R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "s",
+        "se"
+      ],
+      "years": [2025, 2026],
+      "size": "225/40R18",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk8",
+      "type": "reference",
+      "title": "Wikipedia: Volkswagen Golf Mk8",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2022 and newer US cars, the GTI and Golf R, and the end of the manual after 2024."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-volkswagen-golf_gti-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Volkswagen GTI tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-volkswagen-golf_gti-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Volkswagen GTI tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-volkswagen-golf_gti-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Volkswagen GTI tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-volkswagen-golf_gti-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Volkswagen GTI tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-volkswagen-golf_gti-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 Volkswagen GTI tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

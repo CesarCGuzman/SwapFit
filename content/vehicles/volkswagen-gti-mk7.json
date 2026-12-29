@@ -1,0 +1,178 @@
+{
+  "slug": "volkswagen-gti-mk7",
+  "make": "Volkswagen",
+  "model": "Golf GTI",
+  "vpic_models": [
+    "GTI",
+    "Golf GTI"
+  ],
+  "aliases": [
+    "GTI"
+  ],
+  "name": "GTI Mk7",
+  "code": "Mk7",
+  "platform": "volkswagen-golf-mk7",
+  "years": [2015, 2021],
+  "market": "US",
+  "summary": "The front-wheel-drive hot hatch. A facelift for 2018 is often called the Mk7.5.",
+  "engines": [
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4 (EA888)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "s",
+      "name": "S",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2015, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "se",
+      "name": "SE",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2015, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "autobahn",
+      "name": "Autobahn",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2015, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "sport",
+      "name": "Sport",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2017, 2017]
+        }
+      ]
+    },
+    {
+      "slug": "rabbit",
+      "name": "Rabbit Edition",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2019, 2019]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "autobahn",
+        "s",
+        "se"
+      ],
+      "years": [2015, 2016],
+      "size": "225/40R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sport"
+      ],
+      "years": [2017, 2017],
+      "size": "225/40R18",
+      "load_index": 92
+    },
+    {
+      "trims": [
+        "autobahn",
+        "s",
+        "se"
+      ],
+      "years": [2017, 2021],
+      "size": "225/40R18",
+      "load_index": 92
+    },
+    {
+      "trims": [
+        "rabbit"
+      ],
+      "years": [2019, 2019],
+      "size": "225/40R18",
+      "load_index": 92
+    }
+  ],
+  "gaps": [
+    "The site does not ask about the 2015-2016 Performance Package, which has bigger front brakes.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk7",
+      "type": "reference",
+      "title": "Wikipedia: Volkswagen Golf Mk7",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2015-2021 US cars, the GTI and Golf R, and the end of US Golf R sales in 2019."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-volkswagen-golf_gti-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Volkswagen GTI tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-volkswagen-golf_gti-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Volkswagen GTI tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-volkswagen-golf_gti-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Volkswagen GTI tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-volkswagen-golf_gti-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Volkswagen GTI tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-volkswagen-golf_gti-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Volkswagen GTI tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-volkswagen-golf_gti-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Volkswagen GTI tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-volkswagen-golf_gti-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Volkswagen GTI tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

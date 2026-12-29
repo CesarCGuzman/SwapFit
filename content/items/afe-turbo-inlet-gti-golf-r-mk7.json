@@ -1,0 +1,61 @@
+{
+  "title": "aFe turbo inlet pipe (GTI and Golf R with an aFe intake, 2015-2021)",
+  "slug": "afe-turbo-inlet-gti-golf-r-mk7",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A smoother pipe between an aFe intake and the turbo.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "volkswagen-gti-mk7",
+      "years": [2015, 2021],
+      "note": "Only with the aFe Stage-2 intake."
+    },
+    {
+      "generation": "volkswagen-golf-r-mk7",
+      "years": [2015, 2019],
+      "note": "Only with the aFe Momentum GT intake."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "A matching aFe intake",
+      "why": "The pipe fits only aFe intakes 54-13050, 50-70036, 51-76403 and 54-76403."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "59-20004",
+  "price": {
+    "usd": 114.7,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-59-20004-afe-power-turbo-inlet-pipe",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-59-20004-afe-power-turbo-inlet-pipe",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the aFe intakes it works with, which are for the 2015-2021 GTI and 2015-2019 Golf R."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

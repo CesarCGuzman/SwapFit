@@ -1,0 +1,97 @@
+{
+  "slug": "ford-focus-st",
+  "make": "Ford",
+  "model": "Focus ST",
+  "vpic_models": [],
+  "aliases": [],
+  "name": "Focus ST",
+  "code": "C346",
+  "platform": "ford-focus-3",
+  "years": [2013, 2018],
+  "market": "US",
+  "summary": "The front-wheel-drive hot hatch with a 2.0L turbo engine and a manual gearbox.",
+  "engines": [
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L EcoBoost I4"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "Focus ST",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2013, 2018]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2013, 2018],
+      "size": "235/40R18",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "Load ratings of the factory tires are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Focus_(third_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Ford Focus (third generation)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2012-2018 Focus, including the ST and RS and their engines."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2013-ford-focus-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2013 Ford Focus tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2014-ford-focus-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2014 Ford Focus tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-ford-focus-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Ford Focus tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-ford-focus-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Ford Focus tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-ford-focus-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Ford Focus tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-ford-focus-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Ford Focus tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

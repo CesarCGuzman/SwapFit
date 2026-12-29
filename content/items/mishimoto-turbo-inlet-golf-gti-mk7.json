@@ -1,0 +1,60 @@
+{
+  "title": "Mishimoto turbo inlet pipe (GTI and Golf R, 2015-2021)",
+  "slug": "mishimoto-turbo-inlet-golf-gti-mk7",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A smoother pipe into the turbo.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "volkswagen-gti-mk7",
+      "years": [2015, 2021]
+    },
+    {
+      "generation": "volkswagen-golf-r-mk7",
+      "years": [2015, 2019]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe turbo inlet pipe",
+      "item": "afe-turbo-inlet-gti-golf-r-mk7",
+      "why": "Both replace the same part, so choose one."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMAI-MK7-TI",
+  "price": {
+    "usd": 161.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/volkswagen/golf-r/p/MMAI-MK7-TI/turbo-inlet-pipe-volkswagen-gti-mqb-mk7-2015.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/volkswagen/golf-r/p/MMAI-MK7-TI/turbo-inlet-pipe-volkswagen-gti-mqb-mk7-2015.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2021 Golf TSI, GTI and R."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

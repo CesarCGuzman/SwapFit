@@ -1,0 +1,15 @@
+{
+  "slug": "hyundai-elantra-cn7",
+  "name": "Hyundai Elantra, seventh generation",
+  "summary": "The Elantra since 2021. We cover the Elantra N. Regular and N Line cars have other engines and brakes.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+      "type": "reference",
+      "title": "Wikipedia: Hyundai Elantra",
+      "checked": "2026-12-29",
+      "summary": "Covers the Elantra N, its 2.0L turbo engine and gearboxes."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "gm-alpha-camaro",
+  "name": "Chevrolet Camaro (Alpha)",
+  "summary": "The 2016-2024 Camaro. The Cadillac ATS and CTS share its GM Alpha chassis, but do not assume parts swap over.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(sixth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Chevrolet Camaro (sixth generation)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2016-2024 Camaro and which engine comes in each version."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

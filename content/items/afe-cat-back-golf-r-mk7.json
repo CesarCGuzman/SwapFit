@@ -1,0 +1,50 @@
+{
+  "title": "aFe Mach Force-Xp cat-back exhaust (Golf R, 2015-2019)",
+  "slug": "afe-cat-back-golf-r-mk7",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless system with black tips.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "volkswagen-golf-r-mk7",
+      "years": [2015, 2019]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-36430-B",
+  "price": {
+    "usd": 2112.3,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-36430-b-mach-force-xp-3-in-to-2-1-2-in-304-stainless-steel-cat-back-exhaust-system",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-36430-b-mach-force-xp-3-in-to-2-1-2-in-304-stainless-steel-cat-back-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2019 Golf R."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

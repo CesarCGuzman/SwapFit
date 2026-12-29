@@ -1,0 +1,62 @@
+{
+  "title": "aFe Track Series carbon fiber intake (Golf R, 2015-2019)",
+  "slug": "afe-carbon-intake-golf-r-mk7",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A carbon fiber intake with an oiled washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "volkswagen-golf-r-mk7",
+      "years": [2015, 2019]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Momentum GT intake",
+      "item": "afe-momentum-intake-golf-r-mk7",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "57-10016R",
+  "price": {
+    "usd": 551.95,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-57-10016r-track-series-carbon-fiber-intake-system-w-pro-5r-filter",
+  "power": [
+    {
+      "claim": "Up to +5 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-57-10016r-track-series-carbon-fiber-intake-system-w-pro-5r-filter"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-57-10016r-track-series-carbon-fiber-intake-system-w-pro-5r-filter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2019 Golf R."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

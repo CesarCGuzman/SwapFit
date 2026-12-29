@@ -1,0 +1,68 @@
+{
+  "title": "aFe Gemini XV cat-back exhaust with cut-out (GTI, 2022-2024)",
+  "slug": "afe-gemini-cat-back-gti-mk8",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless system with a valve that can bypass the muffler for more sound.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "volkswagen-gti-mk8",
+      "years": [2022, 2024]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "volkswagen-gti-mk8",
+      "years": [2025, 2026],
+      "note": "The page stops at 2024."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Mach Force-Xp cat-back exhaust",
+      "item": "afe-cat-back-gti-mk8",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Opening the cut-out on the street can break noise laws."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-36451-B",
+  "price": {
+    "usd": 1515.6,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-36451-b-gemini-xv-3-in-to-2-1-2-304-stainless-steel-cat-back-exhaust-system-w-cut-out-black",
+  "power": [
+    {
+      "claim": "Up to +10 hp and +13 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-36451-b-gemini-xv-3-in-to-2-1-2-304-stainless-steel-cat-back-exhaust-system-w-cut-out-black"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-36451-b-gemini-xv-3-in-to-2-1-2-304-stainless-steel-cat-back-exhaust-system-w-cut-out-black",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2022-2024 GTI."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

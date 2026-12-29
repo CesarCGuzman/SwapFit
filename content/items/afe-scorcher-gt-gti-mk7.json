@@ -1,0 +1,56 @@
+{
+  "title": "aFe Scorcher GT power module (GTI, 2015-2021)",
+  "slug": "afe-scorcher-gt-gti-mk7",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A plug-in box that raises boost without rewriting the factory computer.",
+  "fit_type": "direct",
+  "fit_notes": "aFe advises against using this module with any other tuner or module.",
+  "fits": [
+    {
+      "generation": "volkswagen-gti-mk7",
+      "years": [2015, 2021]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-46405",
+  "price": {
+    "usd": 417.17,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-46405-scorcher-gt-module",
+  "power": [
+    {
+      "claim": "Up to +27 hp and +45 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-77-46405-scorcher-gt-module"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-46405-scorcher-gt-module",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2015-2025 VW cars with the 2.0L turbo, and aFe shows it for the Mk7 GTI."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

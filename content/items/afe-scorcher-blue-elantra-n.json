@@ -1,0 +1,62 @@
+{
+  "title": "aFe Scorcher Blue power module (Elantra N, 2022-2026)",
+  "slug": "afe-scorcher-blue-elantra-n",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A plug-in power module that you control from a phone over Bluetooth.",
+  "fit_type": "direct",
+  "fit_notes": "aFe advises against using this module with any other tuner or module.",
+  "fits": [
+    {
+      "generation": "hyundai-elantra-n",
+      "years": [2022, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Scorcher GT power module",
+      "item": "afe-scorcher-gt-elantra-n",
+      "why": "aFe advises against using this module with any other tuner or module."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-87004",
+  "price": {
+    "usd": 514.3,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-87004-scorcher-blue-bluetooth-power-module",
+  "power": [
+    {
+      "claim": "Up to +60 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-77-87004-scorcher-blue-bluetooth-power-module"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-87004-scorcher-blue-bluetooth-power-module",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2022-2026 Elantra N."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

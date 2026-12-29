@@ -1,0 +1,147 @@
+{
+  "slug": "volkswagen-golf-r-mk7",
+  "make": "Volkswagen",
+  "model": "Golf R",
+  "vpic_models": [
+    "Golf R"
+  ],
+  "aliases": [],
+  "name": "Golf R Mk7",
+  "code": "Mk7",
+  "platform": "volkswagen-golf-mk7",
+  "years": [2015, 2019],
+  "market": "US",
+  "summary": "The all-wheel-drive Golf. US sales ended in 2019.",
+  "engines": [
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4 (EA888)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "Golf R",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2015, 2018]
+        }
+      ]
+    },
+    {
+      "slug": "dcc-nav",
+      "name": "Golf R with DCC and Navigation",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2015, 2017]
+        },
+        {
+          "engine": "2-0-turbo",
+          "years": [2019, 2019]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2015, 2015],
+      "size": "225/40R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "dcc-nav"
+      ],
+      "years": [2015, 2015],
+      "size": "235/35R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2017, 2017],
+      "size": "225/40R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "dcc-nav"
+      ],
+      "years": [2017, 2017],
+      "size": "235/35R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2018, 2018],
+      "size": "235/35R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "dcc-nav"
+      ],
+      "years": [2019, 2019],
+      "size": "235/35R19",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "The list we used shows one tire size for both 2016 versions, which does not match 2015 and 2017, so we leave 2016 blank.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk7",
+      "type": "reference",
+      "title": "Wikipedia: Volkswagen Golf Mk7",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2015-2021 US cars, the GTI and Golf R, and the end of US Golf R sales in 2019."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-volkswagen-golf_r-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Volkswagen Golf R tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-volkswagen-golf_r-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Volkswagen Golf R tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-volkswagen-golf_r-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Volkswagen Golf R tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-volkswagen-golf_r-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Volkswagen Golf R tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-volkswagen-golf_r-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Volkswagen Golf R tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,63 @@
+{
+  "title": "aFe Takeda Stage-2 cold air intake (370Z, 2009-2020)",
+  "slug": "afe-stage-2-intake-370z",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "An open intake with dry washable filters.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "nissan-370z-z34",
+      "years": [2009, 2020]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-550-21 lists this part for the 2009-2016 370Z. Check with aFe for newer cars.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "TR-3009P",
+  "price": {
+    "usd": 359.1,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-tr-3009p-takeda-stage-2-pro-dry-s-cold-air-intake-system",
+  "power": [
+    {
+      "claim": "Up to +9 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-tr-3009p-takeda-stage-2-pro-dry-s-cold-air-intake-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-tr-3009p-takeda-stage-2-pro-dry-s-cold-air-intake-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2009-2020 Nissan 370Z."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-21.pdf",
+      "type": "reference",
+      "title": "California approval D-550-21",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2009-2016 Nissan 370Z."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

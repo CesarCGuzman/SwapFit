@@ -1,0 +1,56 @@
+{
+  "title": "aFe Control rear sway bar (370Z, 2009-2020)",
+  "slug": "afe-rear-sway-bar-370z",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A stiffer rear bar on its own.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "nissan-370z-z34",
+      "years": [2009, 2020]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe front and rear sway bars",
+      "item": "afe-sway-bars-370z",
+      "why": "The set already includes a rear bar."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "440-712001RL",
+  "price": {
+    "usd": 234.65,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-440-712001rl-afe-control-rear-sway-bar",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-440-712001rl-afe-control-rear-sway-bar",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2009-2020 Nissan 370Z."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

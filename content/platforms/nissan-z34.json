@@ -1,0 +1,15 @@
+{
+  "slug": "nissan-z34",
+  "name": "Nissan 370Z (Z34)",
+  "summary": "The 2009-2020 370Z. The 2023 and newer Z grew out of this chassis but has a different, turbocharged engine.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_370Z",
+      "type": "reference",
+      "title": "Wikipedia: Nissan 370Z",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2009-2020 370Z, its engine, body styles and NISMO version."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

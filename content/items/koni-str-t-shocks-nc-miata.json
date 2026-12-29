@@ -1,0 +1,70 @@
+{
+  "title": "Koni STR.T shocks (Miata, 2006-2015)",
+  "slug": "koni-str-t-shocks-nc-miata",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Shocks that replace worn factory ones. They do not adjust. Bump stops are included.",
+  "fit_type": "direct",
+  "fit_notes": "Use them only with factory springs. Get the wheels aligned after you fit it.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Fox coilovers",
+      "item": "fox-coilovers-nc-miata",
+      "why": "Both replace the shocks, so choose one."
+    },
+    {
+      "name": "Koni Sport shocks",
+      "item": "koni-sport-shocks-nc-miata",
+      "why": "Both replace the shocks, so choose one."
+    },
+    {
+      "name": "Koni Special Active shocks",
+      "item": "koni-special-active-shocks-nc-miata",
+      "why": "Both replace the shocks, so choose one."
+    },
+    {
+      "name": "Flyin' Miata springs",
+      "item": "flyin-miata-springs-nc",
+      "why": "These shocks are only for factory springs."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Koni",
+  "part_number": "13-58359",
+  "price": {
+    "usd": 669,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/koni-str-t-shock-and-bump-stop-set-nc",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/koni-str-t-shock-and-bump-stop-set-nc",
+      "type": "retailer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2006-2015 Miata. Says to use them only with factory springs."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only the store's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

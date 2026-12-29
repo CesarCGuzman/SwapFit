@@ -1,0 +1,56 @@
+{
+  "title": "Flyin' Miata clutch and flywheel kit (Miata, 2006-2015)",
+  "slug": "flyin-miata-clutch-flywheel-kit-nc",
+  "section": "mods",
+  "category": "drivetrain",
+  "summary": "A stronger clutch and lighter flywheel in one kit.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc",
+      "note": "Manual cars only. Order the 5-speed or 6-speed version."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Level 1 clutch",
+      "item": "flyin-miata-clutch-6-speed-nc",
+      "why": "The kit already includes a clutch."
+    }
+  ],
+  "difficulty": "shop",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "08-36050",
+  "price": {
+    "usd": 779,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/fm-nc-clutch-flywheel-happy-meal",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/fm-nc-clutch-flywheel-happy-meal",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2006-2015 Miata."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

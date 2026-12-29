@@ -1,0 +1,73 @@
+{
+  "title": "Flyin' Miata Koni GTS Stage 2 coilovers (Miata 2016-2026, Fiat 124)",
+  "slug": "flyin-miata-koni-gts-stage-2-nd",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Koni coilovers and both sway bars in one kit.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheels aligned after you fit it.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd"
+    },
+    {
+      "generation": "fiat-124-spider-2017"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Fox coilovers",
+      "item": "fox-coilovers-nd-miata",
+      "why": "Both replace the shocks, so choose one."
+    },
+    {
+      "name": "Koni GTS coilovers",
+      "item": "koni-gts-coilovers-nd-miata",
+      "why": "The kit already includes these."
+    },
+    {
+      "name": "Front and rear sway bars",
+      "item": "flyin-miata-sway-bars-nd",
+      "why": "The kit already includes these."
+    },
+    {
+      "name": "Fox Stage 2 suspension",
+      "item": "flyin-miata-fox-stage-2-nd",
+      "why": "Both replace the shocks, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "13-16442",
+  "price": {
+    "usd": 2248,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/fm-koni-stage-2-gts-coilover-kit-nd",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/fm-koni-stage-2-gts-coilover-kit-nd",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2026 Miata, the 2017-2026 RF and the 2017-2020 Fiat 124."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,52 @@
+{
+  "title": "AWR heavy-duty front sway bar mounts (Miata, 1990-2005)",
+  "slug": "awr-front-sway-bar-mounts-na-nb",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Stronger front mounts for track cars with large sway bars.",
+  "fit_type": "needs-modification",
+  "fit_notes": "You must drill out spot welds to remove the old mounts. No welding is needed.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na"
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": "hard",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "AWR",
+  "part_number": "13-36600",
+  "price": {
+    "usd": 189,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/na-nb-heavy-duty-sway-bar-mounts",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/na-nb-heavy-duty-sway-bar-mounts",
+      "type": "retailer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 1990-1997 and 1999-2005 Miata, including the 2004-2005 Mazdaspeed. Says you must drill out spot welds."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only the store's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

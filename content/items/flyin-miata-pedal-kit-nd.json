@@ -1,0 +1,54 @@
+{
+  "title": "Flyin' Miata pedal kit (Miata manual 2016-2026, Fiat 124)",
+  "slug": "flyin-miata-pedal-kit-nd",
+  "section": "mods",
+  "category": "interior",
+  "summary": "Metal pedal covers with more grip.",
+  "fit_type": "direct",
+  "fit_notes": "Practice with the new pedals before you drive in traffic.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "note": "Manual cars only."
+    },
+    {
+      "generation": "fiat-124-spider-2017",
+      "note": "Manual cars only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "21-74000 2016+",
+  "price": {
+    "usd": 89.99,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/nd-fm-pedal-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/nd-fm-pedal-kit",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2026 Miata, the 2017-2026 RF and the 2017-2020 Fiat 124. Says it does not work with automatics."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

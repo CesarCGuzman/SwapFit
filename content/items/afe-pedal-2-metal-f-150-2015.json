@@ -1,0 +1,82 @@
+{
+  "title": "aFe Pedal 2 Metal throttle module (2015-2023 F-150)",
+  "slug": "afe-pedal-2-metal-f-150-2015",
+  "section": "mods",
+  "category": "electronics",
+  "summary": "Changes how fast the throttle reacts to your foot. It does not add power.",
+  "fit_type": "direct",
+  "fit_notes": "You change modes with a phone app. Start with a mild mode, because the car reacts faster than you are used to.",
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "engines": [
+        "2-7-ecoboost",
+        "3-5-ecoboost",
+        "5-0-v8"
+      ]
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2023],
+      "engines": [
+        "2-7-ecoboost",
+        "3-5-ecoboost",
+        "5-0-v8"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Sprint Booster",
+      "item": "afe-sprint-booster-f-150",
+      "why": "Both plug into the gas pedal, so choose one."
+    },
+    {
+      "name": "JMS PedalMAX",
+      "item": "jms-pedalmax-f-150",
+      "why": "Both plug into the gas pedal, so choose one."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-20001",
+  "price": {
+    "usd": 281.4,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-20001-pedal-2-metal-throttle-enhancer",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-20001-pedal-2-metal-throttle-enhancer",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Gives the part number and price, and says it plugs into the factory connectors."
+    },
+    {
+      "url": "https://blog.afepower.com/pedal-2-metal-throttle-enhancer-for-various-trucks-suvs/",
+      "type": "manufacturer",
+      "title": "aFe Power: Pedal 2 Metal application list",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2011-2023 F-150 5.0L and 3.5L EcoBoost and the 2015-2023 2.7L EcoBoost."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's list names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

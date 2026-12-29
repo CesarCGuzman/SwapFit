@@ -1,0 +1,66 @@
+{
+  "title": "CravenSpeed shift knob (Miata manual, 1990-2026)",
+  "slug": "cravenspeed-shift-knob-miata",
+  "section": "mods",
+  "category": "interior",
+  "summary": "A weighted shift knob.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "note": "Manual cars only."
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "note": "Manual cars only."
+    },
+    {
+      "generation": "mazda-mx-5-miata-nc",
+      "note": "Manual cars only."
+    },
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "note": "Manual cars only."
+    },
+    {
+      "generation": "fiat-124-spider-2017",
+      "note": "Manual cars only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "CravenSpeed",
+  "part_number": "21-16270",
+  "price": {
+    "usd": 129,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/cravenspeed-fm-shift-knob",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/cravenspeed-fm-shift-knob",
+      "type": "retailer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists every Miata from 1990 to 2026 and the Fiat 124. Says manual cars only."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only the store's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

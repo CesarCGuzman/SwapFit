@@ -1,0 +1,61 @@
+{
+  "title": "Porterfield R4-S pads and stainless lines (Miata, 2016-2026)",
+  "slug": "porterfield-pads-and-lines-nd",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Pads and stainless lines for all four wheels.",
+  "fit_type": "direct",
+  "fit_notes": "The pads are for street and autocross, not hard track use.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "note": "Only cars with the standard brakes, not the Brembo package."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Little Big Brake Kit",
+      "item": "flyin-miata-little-big-brake-kit-nd",
+      "why": "The kit replaces the factory calipers these are made for."
+    },
+    {
+      "name": "Stainless brake lines",
+      "item": "flyin-miata-brake-lines-nd",
+      "why": "This set already includes lines."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Porterfield",
+  "part_number": "14-19026",
+  "price": {
+    "usd": 369,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/pad-line-bleeder-hose-combo-for-nd-with-standard-package",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/pad-line-bleeder-hose-combo-for-nd-with-standard-package",
+      "type": "retailer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2026 Miata and the 2017-2026 RF. The title says standard brakes."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only the store's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,49 @@
+{
+  "title": "SuperPro differential bushing inserts (Miata, 2006-2015)",
+  "slug": "superpro-differential-bushings-nc",
+  "section": "mods",
+  "category": "drivetrain",
+  "summary": "Stiffer inserts that cut differential movement and sharpen shifts.",
+  "fit_type": "direct",
+  "fit_notes": "You will hear more noise from the differential.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "SuperPro",
+  "part_number": "13-98151",
+  "price": {
+    "usd": 68.99,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/polyurethane-differential-bushing-inserts-for-nc",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/polyurethane-differential-bushing-inserts-for-nc",
+      "type": "retailer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2006-2015 Miata."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only the store's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

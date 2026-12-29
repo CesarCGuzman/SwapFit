@@ -1,0 +1,56 @@
+{
+  "title": "Flyin' Miata lightweight flywheel (Miata, 2016-2026)",
+  "slug": "flyin-miata-flywheel-nd",
+  "section": "mods",
+  "category": "drivetrain",
+  "summary": "A lighter flywheel that lets the engine rev faster.",
+  "fit_type": "direct",
+  "fit_notes": "It can rattle a little when you slow down in gear.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2018],
+      "note": "Manual cars only. Order the 2016-2018 version."
+    },
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2019, 2026],
+      "note": "Manual cars only. Order the 2019 and newer version. Flyin' Miata does not recommend the factory clutch with it."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": "shop",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "08-2611X",
+  "price": {
+    "usd": 399,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/var-nd-flywheel",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/var-nd-flywheel",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Sells one version for 2016-2018 and another for 2019 and newer. Says they do not swap."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

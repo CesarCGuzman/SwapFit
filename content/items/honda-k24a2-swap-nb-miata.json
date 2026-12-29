@@ -1,0 +1,124 @@
+{
+  "section": "swaps",
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "trims": [
+        "mazdaspeed"
+      ],
+      "note": "The guide says any 1990-2005 Miata, but never mentions the Mazdaspeed. Ask the kit maker first."
+    }
+  ],
+  "recommended_parts": [
+    {
+      "name": "50-degree VTC cam gear",
+      "why": "The maker recommends it for more midrange power."
+    },
+    {
+      "name": "Aftermarket oil pressure gauge",
+      "why": "The factory gauge works more like a warning light."
+    }
+  ],
+  "conflicts": [
+    {
+      "name": "A/C and power steering delete kits for K-series engines",
+      "why": "They move the alternator into the Miata's steering rack. The maker tested this and says they do not work."
+    }
+  ],
+  "difficulty": "shop",
+  "tools": null,
+  "known_problems": [
+    "The steering rack has to lose its power assist, so steering effort goes up.",
+    "If the back of the transmission sits too low, the driveline can vibrate and the valve cover can touch the hood.",
+    "The guide says to raise the engine fuse from 15A to 20A and the room fuse from 10A to 15A, or one will likely blow on the first drive.",
+    "The wiring steps come from a 1999-2000 car. Other years need their own wiring diagram."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": "The kit has an OBD2 port, which its guide says you need to pass emissions tests in most states. That is not a promise that your state will pass it. Check your state's engine swap rules before you buy.",
+    "street_legal": "The maker's guide for its other Miata kit says its motorsport parts are for racing or off-highway use only. Check your state's rules."
+  },
+  "safety_critical": true,
+  "confidence": "verified",
+  "last_reviewed": "2026-12-29",
+  "oem_part_numbers": [
+    {
+      "number": "14310-RBC-003",
+      "part": "50-degree VTC cam gear",
+      "source_url": "https://cdn.shopify.com/s/files/1/1109/4350/files/K24A2_Miata_Installation_Guide_-_January_2022_revision-compressed.pdf"
+    },
+    {
+      "number": "90011-RDB-000",
+      "part": "flywheel bolts",
+      "source_url": "https://cdn.shopify.com/s/files/1/1109/4350/files/K24A2_Miata_Installation_Guide_-_January_2022_revision-compressed.pdf"
+    },
+    {
+      "number": "90701-PW5-000",
+      "part": "engine dowel pins, if the engine came from a manual car",
+      "source_url": "https://cdn.shopify.com/s/files/1/1109/4350/files/K24A2_Miata_Installation_Guide_-_January_2022_revision-compressed.pdf"
+    }
+  ],
+  "programming": "Runs on a 2002-2004 Acura RSX engine computer with Hondata KPro, not the Miata computer. That is the only setup the kit maker supports.",
+  "title": "Honda K24A2 engine swap (KMiata kit)",
+  "slug": "honda-k24a2-swap-nb-miata",
+  "category": "engine",
+  "summary": "Puts the older 2.4L Acura TSX engine in the Miata on its original transmission. This version replaces the factory front subframe with a tubular one.",
+  "fit_type": "needs-modification",
+  "fit_notes": "You cut a notch in the transmission housing for the starter and cut the hydraulic inlets off the steering rack. The dash has to come out for wiring.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "trims": [
+        "base",
+        "ls",
+        "se",
+        "10th-anniversary",
+        "shinsen",
+        "club-sport"
+      ]
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "KMiata K24A2 swap package",
+      "why": "Tubular subframe, mounts, adapter plate, flywheel, oil pan and wiring adapter made for this swap."
+    },
+    {
+      "name": "K20 Type S oil pump, chain, guide and windage tray",
+      "why": "The original pump and balance shafts sit where the steering rack goes."
+    },
+    {
+      "name": "2002-2004 Acura RSX engine computer with Hondata KPro",
+      "why": "Runs the engine."
+    },
+    {
+      "name": "2002-2004 Acura RSX engine and charging harness, or the KPower harness",
+      "why": "Connects the engine to that computer."
+    },
+    {
+      "name": "Clutch kit for a 1.8L Miata",
+      "why": "Bolts to the kit's flywheel."
+    }
+  ],
+  "donors": [
+    "2004-2008 Acura TSX (K24A2)"
+  ],
+  "sources": [
+    {
+      "url": "https://cdn.shopify.com/s/files/1/1109/4350/files/K24A2_Miata_Installation_Guide_-_January_2022_revision-compressed.pdf",
+      "type": "manufacturer",
+      "title": "KPower: K24A2 Miata installation guide, January 2022",
+      "checked": "2026-12-29",
+      "summary": "The kit maker's own guide. It says the kit goes in any 1990-2005 Miata with either stock manual transmission, and lists which Honda engines fit the mounts and which do not."
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/1109/4350/files/K24Z3_Installation_Guide_-_Oct_2020_revision_2.pdf",
+      "type": "manufacturer",
+      "title": "KMiata: K24Z3 installation guide, October 2020",
+      "checked": "2026-12-29",
+      "summary": "The sister kit's guide. Its warranty page limits the maker's motorsport parts to racing or off-highway use."
+    }
+  ],
+  "confidence_reason": "The kit maker's guide covers it. The guide is from 2022, so confirm what the kit includes today."
+}

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { BuildList } from "@/components/build-list";
 import { HubItems } from "@/components/hub-items";
 import { Sources } from "@/components/sources";
-import { getGeneration, getGenerations, getItemsFor, getPlatform, getSiblings } from "@/lib/data";
+import { getBuildsFor, getGeneration, getGenerations, getItemsFor, getPlatform, getSiblings } from "@/lib/data";
 import { carName, yearRange } from "@/lib/labels";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -26,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function CarPage({ params }: Props) {
   const g = await getGeneration((await params).slug);
   if (!g) notFound();
-  const [items, siblings, platform] = await Promise.all([getItemsFor(g), getSiblings(g), getPlatform(g.platform)]);
+  const [items, siblings, platform, builds] = await Promise.all([getItemsFor(g), getSiblings(g), getPlatform(g.platform), getBuildsFor(g)]);
   return (
     <>
       <div className={g.photo ? "bg-[#15191c] text-white md:grid md:grid-cols-2" : ""}>
@@ -47,6 +48,7 @@ export default async function CarPage({ params }: Props) {
         </div>
       </div>
       <HubItems g={g} items={items} />
+      {builds.length > 0 && <section aria-labelledby="builds" className="wrap mt-14"><h2 id="builds">Builds</h2><BuildList builds={builds} cars={[g]} /></section>}
       <div className="wrap mt-16 grid gap-12 md:grid-cols-2">
         {g.gaps.length > 0 && (
           <section><h2>What we haven&apos;t confirmed</h2>

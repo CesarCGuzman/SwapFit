@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { ConfidenceMark } from "@/components/marks";
 import { MyFit } from "@/components/my-fit";
 import { Sources } from "@/components/sources";
-import { getGenerations, getItem, getItems } from "@/lib/data";
+import { getBuildsWith, getGenerations, getItem, getItems } from "@/lib/data";
 import { fitTable, isRelevant } from "@/lib/fitment";
 import { CONFIDENCE_LABEL, FIT_TYPE_LABEL, SECTION_LABEL, carName, categoryLabel, fitLabel, isWeak, longDate, usd, yearRange } from "@/lib/labels";
 import type { Item } from "@/lib/schema";
@@ -79,7 +79,7 @@ function Parts({ title, list, none }: { title: string; list: Item["required_part
 export default async function PartPage({ params }: Props) {
   const i = await getItem((await params).slug);
   if (!i) notFound();
-  const all = await getGenerations();
+  const [all, builds] = await Promise.all([getGenerations(), getBuildsWith(i)]);
   const relevant = all.filter((g) => isRelevant(i, g));
   const platforms = new Set(relevant.map((g) => g.platform));
   const cars = all.filter((g) => platforms.has(g.platform));
@@ -156,6 +156,12 @@ export default async function PartPage({ params }: Props) {
             </dl>
             {i.section === "mods" && i.product_url && <a href={i.product_url} rel="nofollow noopener" className="btn mt-5">See it on the seller&apos;s site</a>}
           </section>
+          {builds.length > 0 && (
+            <section>
+              <h2>Seen on</h2>
+              <ul className="mt-4 space-y-2">{builds.map((b) => <li key={b.slug}><Link href={`/builds/${b.slug}/`} className="underline">{b.title}</Link></li>)}</ul>
+            </section>
+          )}
           <Sources title="Sources" sources={i.sources} reviewed={i.last_reviewed} />
         </div>
       </div>

@@ -24,7 +24,8 @@ export function compare(item: Item, pages: ReadPage[], cars: Generation[], compl
   }
 
   // Pages about one part can cover different years, so compare with all of them together.
-  for (const g of cars) {
+  // Swap sources often describe the car a part came from, so their years prove nothing about ours.
+  for (const g of item.section === "swaps" ? [] : cars) {
     const ours = configurations(g).filter((c) => judge(item, g, c) === "fits").map((c) => c.year);
     const lines = read.flatMap((p) => p.fits).filter((f) => f.generation === g.slug);
     if (!ours.length || !lines.length) continue;

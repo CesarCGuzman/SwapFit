@@ -1,0 +1,98 @@
+{
+  "section": "swaps",
+  "does_not_fit": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [
+        2003,
+        2005
+      ],
+      "note": "US cars from 2003 on already have these rotors."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [
+        2001,
+        2002
+      ],
+      "note": "Works only if your car has the smaller brakes. If it left the factory with 16-inch wheels and Bilstein shocks, it already has these rotors."
+    }
+  ],
+  "recommended_parts": [
+    {
+      "name": "Adjustable brake proportioning valve",
+      "why": "Lets you set how much braking the rear does."
+    }
+  ],
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": [
+    "Too much rear braking can make the car unstable. Flyin' Miata says to test in a safe, controlled place after any change to brake balance."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "confidence": "verified",
+  "last_reviewed": "2026-12-29",
+  "oem_part_numbers": [],
+  "programming": null,
+  "title": "Miata Sport rear rotors on non-Sport brakes",
+  "slug": "miata-sport-rear-rotors-nb",
+  "category": "brakes",
+  "summary": "Fits the larger rear rotors from the factory Sport brakes to a car without them, using Flyin' Miata brackets. You keep your calipers and pads.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Measure first. The larger rotors are about 11 inches across, and the smaller ones about 10.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [
+        1999,
+        2000
+      ]
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "Flyin' Miata rear big brake brackets for 1994-2002 non-Sport calipers",
+      "why": "Move your calipers out to reach the larger rotor. Hardware is not included."
+    },
+    {
+      "name": "2001-2005 Sport rear rotors",
+      "why": "The larger rotors themselves."
+    }
+  ],
+  "donors": [
+    "2001-2002 Miata with Sport brakes",
+    "2003-2005 Miata"
+  ],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/rear-big-brake-brackets-1994-02-non-sport-calipers",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: rear big brake brackets",
+      "checked": "2026-12-29",
+      "summary": "The bracket maker says they mount 1994-2002 non-Sport calipers on a Sport rotor, with the same pads. Hardware and rotors are separate."
+    },
+    {
+      "url": "https://flyinmiata.com/products/brake-rotors-for-nb-sport-miatas-rear",
+      "type": "retailer",
+      "title": "Flyin' Miata: Sport rear rotors",
+      "checked": "2026-12-29",
+      "summary": "Says which US cars came with the larger rotors and how to tell."
+    },
+    {
+      "url": "https://flyinmiata.com/products/complete-adjustable-brake-proportioning-kit",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: brake proportioning kit",
+      "checked": "2026-12-29",
+      "summary": "Explains brake balance and warns about too much rear braking."
+    }
+  ],
+  "confidence_reason": "The bracket maker says they are made for this. It does not say which wheels clear the larger rotors."
+}

@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto intercooler (Civic 1.5 turbo and Si, 2022-2026)",
+  "title": "Mishimoto intercooler (Civic 1.5 turbo and Si, Integra 1.5, 2022-2026)",
   "slug": "mishimoto-intercooler-civic-2022",
   "section": "mods",
   "category": "intake-intercooler",
@@ -28,6 +28,16 @@
         "si"
       ],
       "note": "The page says 2022 and newer."
+    },
+    {
+      "generation": "acura-integra-5",
+      "years": [2023, 2026],
+      "trims": [
+        "base",
+        "a-spec",
+        "a-spec-technology"
+      ],
+      "note": "Mishimoto has the car in its fitment list, but the text names only the Civic."
     }
   ],
   "does_not_fit": [],
@@ -65,7 +75,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2022 and newer EX, EX-L, Si, Sport Touring and Touring."
+      "summary": "Names the 2022 and newer EX, EX-L, Si, Sport Touring and Touring. Its car list also names the 2023-2026 Integra 1.5L turbo."
     }
   ],
   "confidence": "verified",

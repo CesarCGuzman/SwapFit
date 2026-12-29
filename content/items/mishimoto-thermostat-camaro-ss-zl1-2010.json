@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto racing thermostat (Camaro SS and ZL1, 2010-2015)",
+  "title": "Mishimoto racing thermostat (Camaro SS and ZL1 2010-2015, Corvette 2009-2013)",
   "slug": "mishimoto-thermostat-camaro-ss-zl1-2010",
   "section": "mods",
   "category": "cooling",
@@ -20,6 +20,10 @@
       "trims": [
         "zl1"
       ]
+    },
+    {
+      "generation": "chevrolet-corvette-c6",
+      "years": [2009, 2013]
     }
   ],
   "does_not_fit": [],
@@ -51,7 +55,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2010-2015 Camaro SS and ZL1."
+      "summary": "Names the 2010-2015 Camaro SS and ZL1. Its car list also names the 2009-2013 Corvette."
     }
   ],
   "confidence": "verified",

@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto aluminum radiator (370Z manual, 2009-2020)",
+  "title": "Mishimoto aluminum radiator (370Z and Infiniti G37, manual)",
   "slug": "mishimoto-radiator-370z",
   "section": "mods",
   "category": "cooling",
@@ -10,6 +10,11 @@
     {
       "generation": "nissan-370z-z34",
       "years": [2009, 2020],
+      "note": "For manual cars. An automatic also needs a separate transmission cooler."
+    },
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2009, 2013],
       "note": "For manual cars. An automatic also needs a separate transmission cooler."
     }
   ],
@@ -42,7 +47,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2009-2020 370Z and says it is for manual cars."
+      "summary": "Names the 2009-2020 370Z and says it is for manual cars. Its car list also names the Infiniti G37."
     }
   ],
   "confidence": "verified",

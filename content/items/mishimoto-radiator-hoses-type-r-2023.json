@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto silicone radiator hoses (Civic Type R, 2023-2026)",
+  "title": "Mishimoto silicone radiator hoses (Civic Type R 2023-2026, Integra Type S)",
   "slug": "mishimoto-radiator-hoses-type-r-2023",
   "section": "mods",
   "category": "cooling",
@@ -13,6 +13,14 @@
       "engines": [
         "2-0-turbo"
       ]
+    },
+    {
+      "generation": "acura-integra-5",
+      "years": [2024, 2026],
+      "trims": [
+        "type-s"
+      ],
+      "note": "Mishimoto has the car in its fitment list, but the text names only the Civic."
     }
   ],
   "does_not_fit": [],
@@ -44,7 +52,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Lists the 2023-2026 Civic Type R."
+      "summary": "Lists the 2023-2026 Civic Type R. Its car list also names the 2024-2026 Integra Type S."
     }
   ],
   "confidence": "verified",

@@ -16,7 +16,13 @@
     }
   ],
   "does_not_fit": [],
-  "unconfirmed": [],
+  "unconfirmed": [
+    {
+      "generation": "subaru-wrx-vb",
+      "years": [2022, 2025],
+      "note": "The car list includes these years, but the title stops at 2021. Ask Mishimoto first."
+    }
+  ],
   "required_parts": null,
   "recommended_parts": null,
   "conflicts": null,

@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto auxiliary radiator (M3 2015-2018, M4 2015-2020)",
+  "title": "Mishimoto auxiliary radiator (M3 2015-2018, M4 2015-2020, M2 Competition and CS)",
   "slug": "mishimoto-aux-radiator-m3-m4-f8x",
   "section": "mods",
   "category": "cooling",
@@ -14,6 +14,20 @@
     {
       "generation": "bmw-m4-f82",
       "years": [2015, 2020]
+    },
+    {
+      "generation": "bmw-m2-f87",
+      "years": [2019, 2021],
+      "trims": [
+        "competition"
+      ]
+    },
+    {
+      "generation": "bmw-m2-f87",
+      "years": [2020, 2020],
+      "trims": [
+        "cs"
+      ]
     }
   ],
   "does_not_fit": [],
@@ -45,7 +59,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2015-2020 M3 and M4."
+      "summary": "Names the 2015-2020 M3 and M4. Its car list also names the M2 Competition and M2 CS."
     }
   ],
   "confidence": "verified",

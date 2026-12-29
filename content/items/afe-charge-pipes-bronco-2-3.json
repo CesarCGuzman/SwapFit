@@ -1,5 +1,5 @@
 {
-  "title": "aFe BladeRunner hot and cold charge pipes (Bronco 2.3L, 2021-2024)",
+  "title": "aFe BladeRunner hot and cold charge pipes (Bronco 2.3L, 2021-2024, Ranger 2024)",
   "slug": "afe-charge-pipes-bronco-2-3",
   "section": "mods",
   "category": "intake-intercooler",
@@ -13,10 +13,26 @@
       "engines": [
         "2-3-ecoboost"
       ]
+    },
+    {
+      "generation": "ford-ranger-2024",
+      "years": [2024, 2024],
+      "engines": [
+        "2-3-ecoboost"
+      ]
     }
   ],
   "does_not_fit": [],
-  "unconfirmed": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-ranger-2024",
+      "years": [2025, 2026],
+      "engines": [
+        "2-3-ecoboost"
+      ],
+      "note": "The page stops at 2024."
+    }
+  ],
   "required_parts": null,
   "recommended_parts": null,
   "conflicts": null,
@@ -44,7 +60,7 @@
       "type": "manufacturer",
       "title": "aFe Power: product page",
       "checked": "2026-12-29",
-      "summary": "Lists the 2021-2024 Bronco 2.3L."
+      "summary": "Lists the 2021-2024 Bronco 2.3L. Also lists the 2024 Ranger 2.3L."
     }
   ],
   "confidence": "verified",

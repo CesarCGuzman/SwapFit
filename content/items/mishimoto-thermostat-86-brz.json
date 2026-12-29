@@ -21,6 +21,16 @@
     {
       "generation": "scion-fr-s-zn6",
       "note": "The page title leaves out the FR-S, though its install video names it. Ask before buying."
+    },
+    {
+      "generation": "subaru-brz-zd8",
+      "years": [2022, 2026],
+      "note": "The car list includes these years, but the title stops at 2021. Ask Mishimoto first."
+    },
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2022, 2026],
+      "note": "The car list includes these years, but the title stops at 2021. Ask Mishimoto first."
     }
   ],
   "required_parts": null,

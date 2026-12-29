@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto racing thermostat (370Z, 2009-2020)",
+  "title": "Mishimoto racing thermostat (370Z and Infiniti G37)",
   "slug": "mishimoto-thermostat-370z",
   "section": "mods",
   "category": "cooling",
@@ -10,6 +10,10 @@
     {
       "generation": "nissan-370z-z34",
       "years": [2009, 2020]
+    },
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2008, 2013]
     }
   ],
   "does_not_fit": [],
@@ -41,7 +45,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 370Z and links a 2009-2020 install video."
+      "summary": "Names the 370Z and links a 2009-2020 install video. Its car list also names the Infiniti G37."
     }
   ],
   "confidence": "verified",

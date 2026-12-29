@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto 160-degree racing thermostat (Corvette C7, 2014-2019)",
+  "title": "Mishimoto 160-degree racing thermostat (Corvette C7, Camaro V8 2016-2024)",
   "slug": "mishimoto-thermostat-160-corvette-c7",
   "section": "mods",
   "category": "cooling",
@@ -19,6 +19,27 @@
       "years": [2015, 2019],
       "trims": [
         "z06"
+      ]
+    },
+    {
+      "generation": "chevrolet-camaro-gen-6",
+      "years": [2016, 2024],
+      "trims": [
+        "ss"
+      ]
+    },
+    {
+      "generation": "chevrolet-camaro-gen-6",
+      "years": [2017, 2024],
+      "trims": [
+        "zl1"
+      ]
+    },
+    {
+      "generation": "chevrolet-camaro-gen-6",
+      "years": [2020, 2024],
+      "trims": [
+        "lt1"
       ]
     }
   ],
@@ -65,7 +86,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the C7 Corvette in its web address or related parts, and lists the housing it needs."
+      "summary": "Names the C7 Corvette in its web address or related parts, and lists the housing it needs. Its car list also names the Camaro SS, LT1 and ZL1."
     }
   ],
   "confidence": "verified",

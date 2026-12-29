@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto intercooler heat exchanger (M3 and M4 manual, 2021-2026)",
+  "title": "Mishimoto intercooler heat exchanger (M3 and M4 2021-2026, M2 2023-2026, manual)",
   "slug": "mishimoto-heat-exchanger-m3-m4-g8x-manual",
   "section": "mods",
   "category": "cooling",
@@ -15,6 +15,11 @@
     {
       "generation": "bmw-m4-g82",
       "years": [2021, 2026],
+      "note": "Only for manual cars."
+    },
+    {
+      "generation": "bmw-m2-g87",
+      "years": [2023, 2026],
       "note": "Only for manual cars."
     }
   ],
@@ -47,7 +52,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2021 and newer M3 and M4 with the manual."
+      "summary": "Names the 2021 and newer M3 and M4 with the manual. Its car list also names the M2 from 2023."
     }
   ],
   "confidence": "verified",

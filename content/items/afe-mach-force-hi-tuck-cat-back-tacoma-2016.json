@@ -9,7 +9,10 @@
   "fits": [
     {
       "generation": "toyota-tacoma-3",
-      "years": [2016, 2023]
+      "years": [
+        2016,
+        2023
+      ]
     }
   ],
   "does_not_fit": [],
@@ -49,17 +52,17 @@
     "checked": "2026-12-29",
     "seller": "aFe Power"
   },
-  "product_url": "https://afepower.com/afe-power-mach-force-xp-3-cat-back-409-stainless-steel-cat-back-exhaust-system",
+  "product_url": "https://afepower.com/mach-force-xp-2-1-2-cat-back-stainless-steel-cat-back-exhaust-system",
   "power": [
     {
       "claim": "Up to +9 hp and +10 lb-ft",
       "basis": "manufacturer-claim",
-      "source_url": "https://afepower.com/afe-power-mach-force-xp-3-cat-back-409-stainless-steel-cat-back-exhaust-system"
+      "source_url": "https://afepower.com/mach-force-xp-2-1-2-cat-back-stainless-steel-cat-back-exhaust-system"
     }
   ],
   "sources": [
     {
-      "url": "https://afepower.com/afe-power-mach-force-xp-3-cat-back-409-stainless-steel-cat-back-exhaust-system",
+      "url": "https://afepower.com/mach-force-xp-2-1-2-cat-back-stainless-steel-cat-back-exhaust-system",
       "type": "manufacturer",
       "title": "aFe Power: product page",
       "checked": "2026-12-29",

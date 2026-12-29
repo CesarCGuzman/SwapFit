@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto silicone coolant hoses (Civic 1.5 turbo, 2022-2026)",
+  "title": "Mishimoto silicone coolant hoses (Civic and Integra 1.5 turbo, 2022-2026)",
   "slug": "mishimoto-radiator-hoses-civic-2022",
   "section": "mods",
   "category": "cooling",
@@ -9,7 +9,10 @@
   "fits": [
     {
       "generation": "honda-civic-11",
-      "years": [2022, 2024],
+      "years": [
+        2022,
+        2024
+      ],
       "trims": [
         "ex-sedan",
         "touring-sedan",
@@ -20,19 +23,33 @@
         "1-5-turbo"
       ],
       "note": "The page says 2022 and newer."
+    },
+    {
+      "generation": "acura-integra-5",
+      "years": [
+        2023,
+        2026
+      ],
+      "trims": [
+        "base",
+        "a-spec",
+        "a-spec-technology"
+      ],
+      "note": "Mishimoto has the car in its fitment list, but the text names only the Civic."
+    },
+    {
+      "generation": "honda-civic-11",
+      "years": [
+        2022,
+        2026
+      ],
+      "trims": [
+        "si"
+      ]
     }
   ],
   "does_not_fit": [],
-  "unconfirmed": [
-    {
-      "generation": "honda-civic-11",
-      "years": [2022, 2026],
-      "trims": [
-        "si"
-      ],
-      "note": "The page names the 1.5L turbo Civic but not the Si."
-    }
-  ],
+  "unconfirmed": [],
   "required_parts": null,
   "recommended_parts": null,
   "conflicts": null,
@@ -60,7 +77,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2022 and newer Civic 1.5T."
+      "summary": "Names the 2022 and newer Civic 1.5T. Its car list also names the 2023-2026 Integra 1.5L turbo. It also names the 2022-2026 Si."
     }
   ],
   "confidence": "verified",

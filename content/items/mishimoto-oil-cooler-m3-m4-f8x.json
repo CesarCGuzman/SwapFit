@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto oil cooler (M3 2015-2018, M4 2015-2020)",
+  "title": "Mishimoto oil cooler (M3 2015-2018, M4 2015-2020, M2 Competition 2019-2020)",
   "slug": "mishimoto-oil-cooler-m3-m4-f8x",
   "section": "mods",
   "category": "cooling",
@@ -14,10 +14,34 @@
     {
       "generation": "bmw-m4-f82",
       "years": [2015, 2020]
+    },
+    {
+      "generation": "bmw-m2-f87",
+      "years": [2019, 2020],
+      "trims": [
+        "competition"
+      ]
     }
   ],
   "does_not_fit": [],
-  "unconfirmed": [],
+  "unconfirmed": [
+    {
+      "generation": "bmw-m2-f87",
+      "years": [2020, 2020],
+      "trims": [
+        "cs"
+      ],
+      "note": "The page names only the M2 Competition."
+    },
+    {
+      "generation": "bmw-m2-f87",
+      "years": [2021, 2021],
+      "trims": [
+        "competition"
+      ],
+      "note": "The car list stops at 2020."
+    }
+  ],
   "required_parts": null,
   "recommended_parts": null,
   "conflicts": null,
@@ -45,7 +69,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2015-2020 M3 and M4."
+      "summary": "Names the 2015-2020 M3 and M4. Its car list also names the 2019-2020 M2 Competition."
     }
   ],
   "confidence": "verified",

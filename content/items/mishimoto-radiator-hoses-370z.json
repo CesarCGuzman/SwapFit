@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto silicone radiator hoses (370Z)",
+  "title": "Mishimoto silicone radiator hoses (370Z and Infiniti G37)",
   "slug": "mishimoto-radiator-hoses-370z",
   "section": "mods",
   "category": "cooling",
@@ -11,6 +11,10 @@
       "generation": "nissan-370z-z34",
       "years": [2009, 2020],
       "note": "The page names the 370Z without years."
+    },
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2008, 2013]
     }
   ],
   "does_not_fit": [],
@@ -42,7 +46,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the Nissan 370Z."
+      "summary": "Names the Nissan 370Z. Its car list also names the Infiniti G37."
     }
   ],
   "confidence": "verified",

@@ -1,0 +1,81 @@
+{
+  "title": "aFe BladeRunner charge pipes, black (Explorer ST, built before 09/21)",
+  "slug": "afe-charge-pipes-explorer-st-early",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Aluminum pipes that replace the factory ones between the turbos, intercooler and engine. Which kit you need depends on your build date.",
+  "fit_type": "direct",
+  "fit_notes": "Only fits cars built before 09/21 that have the factory bypass valve on the hot-side pipe. The build date is on the sticker in the driver's door.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2021],
+      "trims": [
+        "st"
+      ],
+      "note": "Built before 09/21, with the factory bypass valve on the hot-side pipe."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2022, 2022],
+      "trims": [
+        "st"
+      ],
+      "note": "aFe lists 2020-2021. The build date decides, so check yours."
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "king-ranch",
+        "platinum",
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "aFe names only the ST, even though this trim can have the same engine."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe BladeRunner charge pipes (built 09/21 or later)",
+      "item": "afe-charge-pipes-explorer-st-late",
+      "why": "Both kits replace the same pipes. Your build date decides which one fits."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-20654-B",
+  "price": {
+    "usd": 703.92,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-20654-b-bladerunner-aluminum-hot-and-cold-charge-pipe-kit-black",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-20654-b-bladerunner-aluminum-hot-and-cold-charge-pipe-kit-black",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020-2021 Explorer ST with the 3.0L engine, and gives the price, the build-date rule and the California restriction."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names the model, trim, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,88 @@
+{
+  "title": "Steeda lowering springs (Explorer)",
+  "slug": "steeda-lowering-springs-explorer",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the car about 1 to 1.1 in at both ends. Made for every trim from the base model to the ST.",
+  "fit_type": "direct",
+  "fit_notes": "Steeda says the drop can vary with trim and options.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2025],
+      "trims": [
+        "base",
+        "xlt",
+        "limited",
+        "st",
+        "platinum",
+        "king-ranch",
+        "timberline",
+        "st-line"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2026, 2026],
+      "note": "The page title says 2026, but its fitment list stops at 2025."
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2025, 2026],
+      "trims": [
+        "active",
+        "tremor"
+      ],
+      "note": "Steeda does not name this trim."
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "engines": [
+        "3-3-hybrid"
+      ],
+      "note": "Steeda does not mention the hybrid."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Kit lowering springs",
+      "item": "eibach-pro-kit-explorer-st",
+      "why": "Both replace the same springs."
+    }
+  ],
+  "difficulty": "hard",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-8203",
+  "price": {
+    "usd": 367.96,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-8203-explorer-lowering-springs",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-8203-explorer-lowering-springs",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Says the springs suit every trim from base to ST, with rear-wheel or all-wheel drive, for 2020-2025. Gives the drop, price and difficulty. The title also says 2026."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "Steeda makes these springs and lists the years and trims.",
+  "last_reviewed": "2026-12-29"
+}

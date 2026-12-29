@@ -1,0 +1,62 @@
+{
+  "title": "EBC Yellowstuff rear brake pads (Explorer ST)",
+  "slug": "ebc-yellowstuff-rear-pads-explorer-st",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Rear pads that the store describes for fast street driving and towing.",
+  "fit_type": "direct",
+  "fit_notes": "If your car has a brake package, ask the seller which rotor size these are for. The page does not say.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2025],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2026, 2026],
+      "trims": [
+        "st"
+      ],
+      "note": "The page says 2020 and newer, but its fitment list stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC",
+  "part_number": "DP43120R",
+  "price": {
+    "usd": 195.31,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-dp43120r-explorer-st-yellowstuff-rear-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-dp43120r-explorer-st-yellowstuff-rear-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2025 Explorer ST and gives the price and difficulty."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found an EBC page for it.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,62 @@
+{
+  "title": "EBC Greenstuff front brake pads (Explorer ST)",
+  "slug": "ebc-greenstuff-front-pads-explorer-st",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Front pads that the store describes as low-dust and easy on rotors.",
+  "fit_type": "direct",
+  "fit_notes": "If your car has a brake package, ask the seller which rotor size these are for. The page does not say.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2023],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2024, 2026],
+      "trims": [
+        "st"
+      ],
+      "note": "The page text says 2020-2026, but its fitment list stops at 2023."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC",
+  "part_number": "DP63118",
+  "price": {
+    "usd": 165.68,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-dp63118-explorer-front-greenstuff-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-dp63118-explorer-front-greenstuff-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The text says 2020-2026 Explorer ST, but the fitment list stops at 2023. Gives the price."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found an EBC page for it.",
+  "last_reviewed": "2026-12-29"
+}

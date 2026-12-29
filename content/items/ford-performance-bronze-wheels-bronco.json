@@ -1,0 +1,101 @@
+{
+  "title": "Ford Performance Sinister Bronze wheels, 17 x 8.5 (Bronco, 2021-2024)",
+  "slug": "ford-performance-bronze-wheels-bronco",
+  "section": "wheels-tires",
+  "category": "wheels",
+  "summary": "A set of five wheels with tire pressure sensors.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2021, 2024],
+      "engines": [
+        "2-3-ecoboost",
+        "2-7-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2022, 2026],
+      "trims": [
+        "raptor"
+      ],
+      "note": "The page says it does not fit the Raptor."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2025, 2026],
+      "engines": [
+        "2-3-ecoboost",
+        "2-7-ecoboost"
+      ],
+      "note": "The page stops at 2024."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "17-inch tires",
+      "why": "Tires are not included. They must meet the load rating on the sticker in the driver's door."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "front": {
+    "wheel": {
+      "diameter_in": 17,
+      "width_in": 8.5,
+      "offset_mm": 30,
+      "bolt_pattern": null,
+      "center_bore_mm": null
+    },
+    "tire": {
+      "size": null,
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "rear": {
+    "wheel": {
+      "diameter_in": 17,
+      "width_in": 8.5,
+      "offset_mm": 30,
+      "bolt_pattern": null,
+      "center_bore_mm": null
+    },
+    "tire": {
+      "size": null,
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "suspension_height": null,
+  "rubbing": null,
+  "spacers": null,
+  "brake_clearance": null,
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ford-performance-m-1007k-p1785brn-bronco-17x8-5-5pc-wheel-kit-sinister-bronze",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Gives the size and offset and says they do not fit the Raptor."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

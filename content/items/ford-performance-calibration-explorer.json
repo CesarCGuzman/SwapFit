@@ -60,8 +60,8 @@
   "known_problems": null,
   "concerns": {
     "warranty": "The store says it has a 3-year, 36,000-mile warranty when a Ford dealer or certified technician installs it.",
-    "emissions": "California approval D-431-4 lists 2020-2021 cars only. For a newer car, ask Ford Performance for proof before relying on it.",
-    "street_legal": "The store says it is legal in all 50 states, but the California document names 2020-2021 cars only."
+    "emissions": "California approval D-431-21 lists it for the 2020-2024 Explorer 3.0L.",
+    "street_legal": "The store says it is legal in all 50 states, and the California document agrees for 2020-2024."
   },
   "safety_critical": false,
   "brand": "Ford Performance",
@@ -82,11 +82,11 @@
       "summary": "Names the 2020-2024 ST, Platinum and King Ranch with the 3.0L. Gives the California approval number, warranty terms, fuel and price."
     },
     {
-      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-431-4.pdf",
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-431-21.pdf",
       "type": "reference",
-      "title": "California Air Resources Board: approval D-431-4",
+      "title": "California approval D-431-21",
       "checked": "2026-12-29",
-      "summary": "The state approval lists M-9603-EX30 for the 2020-2021 Explorer 3.0L only."
+      "summary": "Lists M-9603-EX30 for the 2020-2024 Explorer 3.0L."
     }
   ],
   "confidence": "unverified",

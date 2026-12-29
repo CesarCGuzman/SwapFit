@@ -1,0 +1,71 @@
+{
+  "title": "Brembo PRIME ceramic rear brake pads (Fiesta ST, 2014-2019)",
+  "slug": "brembo-ceramic-rear-pads-fiesta-st",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Quiet, low-dust replacement pads.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-fiesta-st",
+      "years": [2014, 2019]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "EBC Redstuff rear brake pads",
+      "item": "ebc-redstuff-rear-pads-fiesta-st",
+      "why": "Both are the same set of pads, so choose one."
+    },
+    {
+      "name": "EBC Yellowstuff rear brake pads",
+      "item": "ebc-yellowstuff-rear-pads-fiesta-st",
+      "why": "Both are the same set of pads, so choose one."
+    },
+    {
+      "name": "EBC Bluestuff rear brake pads",
+      "item": "ebc-bluestuff-rear-pads-fiesta-st",
+      "why": "Both are the same set of pads, so choose one."
+    },
+    {
+      "name": "EBC Ultimax2 rear brake pads",
+      "item": "ebc-ultimax-rear-pads-fiesta-st",
+      "why": "Both are the same set of pads, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Brembo",
+  "part_number": "P24047N",
+  "price": {
+    "usd": 74.31,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/brembo-p24047n-focus-fiesta-st-prime-ceramic-rear-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/brembo-p24047n-focus-fiesta-st-prime-ceramic-rear-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2014-2019 Fiesta ST and the 2000-2007 Focus."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -267,12 +267,73 @@
       "years": [2025, 2025],
       "size": "P275/45R21",
       "load_index": null
+    },
+    {
+      "trims": [
+        "active"
+      ],
+      "years": [2026, 2026],
+      "size": "P255/65R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "active",
+        "st-line",
+        "platinum"
+      ],
+      "years": [2026, 2026],
+      "size": "P255/55R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "st",
+        "st-line",
+        "platinum"
+      ],
+      "years": [2026, 2026],
+      "size": "P275/45R21",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "tremor"
+      ],
+      "years": [2026, 2026],
+      "size": "P265/65R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "st"
+      ],
+      "years": [2024, 2024],
+      "size": "P275/45R21",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "st"
+      ],
+      "years": [2022, 2022],
+      "size": "P275/45R21",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "xlt"
+      ],
+      "years": [2022, 2022],
+      "size": "P255/55R20",
+      "load_index": null
     }
   ],
   "gaps": [
     "2027 model year details are not checked yet.",
     "Which 2021-2023 Limited models were sold as hybrids is not confirmed.",
-    "Factory tire load ratings are not confirmed. Neither are tire sizes for 2021, 2023 and 2026, or optional sizes before 2025."
+    "Factory tire load ratings are not confirmed. Neither are tire sizes for 2021 and 2023.",
+    "On the 2020-2024 ST, the Street Pack and High-Performance Pack add larger brakes and 21-inch wheels. The site does not ask about them, so check that a smaller wheel clears your brakes."
   ],
   "photo": {
     "file": "/photos/explorer-st-sunset.webp",
@@ -359,6 +420,20 @@
       "title": "iSeeCars: 2024 Ford Explorer tire sizes",
       "checked": "2026-12-29",
       "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/order-guides/2024_Ford_Explorer_Order_Guide.pdf",
+      "type": "oem",
+      "title": "Ford: 2024 Explorer order guide",
+      "checked": "2026-12-29",
+      "summary": "Lists the engines, standard tires, and the tires and brakes in the option packs."
+    },
+    {
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/order-guides/2026_Ford_Explorer_Order_Guide.pdf",
+      "type": "oem",
+      "title": "Ford: 2026 Explorer order guide",
+      "checked": "2026-12-29",
+      "summary": "Lists the engines, standard tires, and the tires and brakes in the option packs."
     }
   ],
   "last_reviewed": "2026-12-29"

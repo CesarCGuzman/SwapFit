@@ -1,0 +1,66 @@
+{
+  "title": "Ford Performance calibration (Bronco 2.7L, 2021-2026)",
+  "slug": "ford-performance-calibration-bronco-2-7",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A tune with more power and quicker shifts. It can also correct the speedometer for larger tires.",
+  "fit_type": "direct",
+  "fit_notes": "Premium fuel is required. It handles tires up to 37x12.5R17.",
+  "fits": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2021, 2026],
+      "engines": [
+        "2-7-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-431-18 lists it for the 2021-2025 Bronco 2.7L. The store says 2026 is not approved yet.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Ford Performance",
+  "part_number": "M-9603-B27",
+  "price": {
+    "usd": 740.31,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ford-performance-m-9603-b27-bronco-27l-calibration",
+  "power": [
+    {
+      "claim": "Peak power of 355 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.steeda.com/ford-performance-m-9603-b27-bronco-27l-calibration"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ford-performance-m-9603-b27-bronco-27l-calibration",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2026 Bronco 2.7L. Gives peak power, tire size limits and fuel."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-431-18.pdf",
+      "type": "reference",
+      "title": "California approval D-431-18",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2021-2025 Bronco 2.7L."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

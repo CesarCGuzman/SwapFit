@@ -1,0 +1,68 @@
+{
+  "title": "K&N AirCharger cold air intake (Bronco 2.3L, 2021-2022)",
+  "slug": "kn-intake-bronco-2-3",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "An open intake with a washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2021, 2022],
+      "engines": [
+        "2-3-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2023, 2026],
+      "engines": [
+        "2-3-ecoboost"
+      ],
+      "note": "The fitment list stops at 2022."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Momentum GT cold air intake",
+      "item": "afe-momentum-intake-bronco-2-3-early",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "The store says K&N has no California approval for it.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "K&N",
+  "part_number": "63-2620",
+  "price": {
+    "usd": 472.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/kn-63-2620-bronco-i4-aircharger-cold-air-intake",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/kn-63-2620-bronco-i4-aircharger-cold-air-intake",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2022 Bronco 2.3L. The title says 2021-2023. Says it is not approved for California."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

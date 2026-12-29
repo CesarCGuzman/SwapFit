@@ -1,0 +1,71 @@
+{
+  "title": "DBA Street Series coated front rotor (Fiesta ST, 2014-2019)",
+  "slug": "dba-street-front-rotor-fiesta-st",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "A plain 278 mm rotor with a rust-resistant coating. The price is for one.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-fiesta-st",
+      "years": [2014, 2019]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "EBC RK plain front rotors, pair",
+      "item": "ebc-rk-front-rotors-fiesta-st",
+      "why": "Both replace the same rotors, so choose one."
+    },
+    {
+      "name": "EBC USR slotted front rotors, pair",
+      "item": "ebc-usr-front-rotors-fiesta-st",
+      "why": "Both replace the same rotors, so choose one."
+    },
+    {
+      "name": "EBC GD Sport slotted and dimpled front rotors, pair",
+      "item": "ebc-gd-front-rotors-fiesta-st",
+      "why": "Both replace the same rotors, so choose one."
+    },
+    {
+      "name": "EBC BSD slotted front rotors, pair",
+      "item": "ebc-bsd-front-rotors-fiesta-st",
+      "why": "Both replace the same rotors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "DBA",
+  "part_number": "DBA2163E",
+  "price": {
+    "usd": 102.65,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/dba-dba2163e-fiesta-st-front-street-series-en-shield-brake-rotor-278-mm",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/dba-dba2163e-fiesta-st-front-street-series-en-shield-brake-rotor-278-mm",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2013-2019 Fiesta ST and the 278 mm size."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

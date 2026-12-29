@@ -1,0 +1,79 @@
+{
+  "title": "Eibach front and rear sway bar kit (M3 2015-2018, M4 2015-2020)",
+  "slug": "eibach-front-and-rear-sway-bar-kit-m3-m4",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A 29 mm front bar and 26 mm rear bar for less lean in corners. Neither bar is adjustable.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "bmw-m3-f80",
+      "years": [2015, 2018],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "bmw-m4-f82",
+      "years": [2015, 2020],
+      "trims": [
+        "coupe",
+        "convertible"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "bmw-m3-f80",
+      "years": [2018, 2018],
+      "trims": [
+        "cs"
+      ],
+      "note": "Eibach does not name the CS."
+    },
+    {
+      "generation": "bmw-m4-f82",
+      "years": [2016, 2020],
+      "trims": [
+        "cs",
+        "gts"
+      ],
+      "note": "Eibach does not name the CS or GTS."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E40-20-031-03-11",
+  "price": {
+    "usd": 612.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E40-20-031-03-11",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E40-20-031-03-11",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2015-2020 BMW M3 Sedan F80; 2015-2020 BMW M3 Sedan F80 | Competition Package; 2015-2020 BMW M4 Convertible F83; 2015-2020 BMW M4 Coupe F82."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,5 +1,5 @@
 {
-  "title": "Eibach rear sway bar (Civic Type R, 2017-2026)",
+  "title": "Eibach rear sway bar (Civic Type R 2017-2026, Integra Type S 2024-2026)",
   "slug": "eibach-rear-sway-bar-civic-type-r",
   "section": "mods",
   "category": "suspension",
@@ -21,6 +21,13 @@
       "trims": [
         "type-r"
       ]
+    },
+    {
+      "generation": "acura-integra-5",
+      "years": [2024, 2026],
+      "trims": [
+        "type-s"
+      ]
     }
   ],
   "does_not_fit": [],
@@ -29,7 +36,7 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach rear sway bar with brace and end links",
+      "name": "Eibach rear sway bar with brace and end links (Civic Type R, 2017-2021)",
       "item": "eibach-rear-sway-bar-with-brace-and-end-links-civic-type-r",
       "why": "Both include a rear bar, so choose one."
     }
@@ -58,7 +65,7 @@
       "type": "manufacturer",
       "title": "Eibach: product page",
       "checked": "2026-12-29",
-      "summary": "Lists 2017-2021 Honda Civic Type R; 2022-2027 Honda Civic Type R FWD FL5."
+      "summary": "Lists 2017-2021 Honda Civic Type R; 2022-2027 Honda Civic Type R FWD FL5. Also lists the Integra Type S, 2024-2026."
     }
   ],
   "confidence": "verified",

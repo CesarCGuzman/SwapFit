@@ -19,27 +19,27 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach front and rear sway bar kit",
+      "name": "Eibach front and rear sway bar kit (GTI, 2015-2021)",
       "item": "eibach-front-and-rear-sway-bar-kit-gti",
       "why": "Both replace the same parts, so choose one."
     },
     {
-      "name": "Eibach front sway bar",
+      "name": "Eibach front sway bar (GTI, 2015-2021)",
       "item": "eibach-front-sway-bar-gti",
       "why": "Both include a front bar, so choose one."
     },
     {
-      "name": "Eibach Pro-Kit lowering springs",
+      "name": "Eibach Pro-Kit lowering springs (GTI, 2015-2021)",
       "item": "eibach-pro-kit-gti",
       "why": "Both replace the factory springs, so choose one."
     },
     {
-      "name": "Eibach rear sway bar",
+      "name": "Eibach rear sway bar (GTI, 2015-2025)",
       "item": "eibach-rear-sway-bar-gti",
       "why": "Both include a rear bar, so choose one."
     },
     {
-      "name": "Eibach Sportline lowering springs",
+      "name": "Eibach Sportline lowering springs (GTI, 2015-2021)",
       "item": "eibach-sportline-gti",
       "why": "Both replace the factory springs, so choose one."
     }

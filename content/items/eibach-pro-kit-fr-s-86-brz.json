@@ -70,7 +70,7 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach Sportline springs",
+      "name": "Eibach Sportline lowering springs (FR-S, 86, first BRZ)",
       "item": "eibach-sportline-fr-s-86-brz",
       "why": "Both replace the same springs."
     }

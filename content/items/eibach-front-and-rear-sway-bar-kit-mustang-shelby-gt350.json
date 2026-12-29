@@ -58,19 +58,19 @@
         "bullitt",
         "mach-1"
       ],
-      "note": "Eibach does not name this version."
+      "note": "Eibach does not name the Bullitt or Mach 1."
     }
   ],
   "required_parts": null,
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach front sway bar",
+      "name": "Eibach front sway bar (Mustang 2015-2026, Shelby GT350 2015-2020)",
       "item": "eibach-front-sway-bar-mustang-shelby-gt350",
       "why": "Both include a front bar, so choose one."
     },
     {
-      "name": "Eibach rear sway bar",
+      "name": "Eibach rear sway bar (Mustang 2015-2026, Shelby GT350 2015-2020)",
       "item": "eibach-rear-sway-bar-mustang-shelby-gt350",
       "why": "Both include a rear bar, so choose one."
     }

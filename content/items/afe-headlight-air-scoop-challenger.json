@@ -1,0 +1,75 @@
+{
+  "title": "aFe Super Stock air scoop with filter (Challenger, 2015-2023)",
+  "slug": "afe-headlight-air-scoop-challenger",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A scoop with a filter that snaps into the Hellcat-style factory air box.",
+  "fit_type": "direct",
+  "fit_notes": "It does not fit cars with the illuminated Air Catcher headlight.",
+  "fits": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "engines": [
+        "6-2-supercharged"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "trims": [
+        "scat-pack"
+      ],
+      "engines": [
+        "6-4-hemi"
+      ],
+      "note": "aFe says it does not fit the R/T Scat Pack."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "engines": [
+        "3-6-v6",
+        "5-7-hemi"
+      ],
+      "note": "The page lists this engine, but describes fitting it to the Hellcat air box. Ask aFe first."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "55-10001R",
+  "price": {
+    "usd": 165.57,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-55-10001r-super-stock-induction-system-w-pro-5r-filter-media",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-55-10001r-super-stock-induction-system-w-pro-5r-filter-media",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2023 Challenger with all four engines, and says it does not fit Scat Pack cars or illuminated Air Catcher headlights."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

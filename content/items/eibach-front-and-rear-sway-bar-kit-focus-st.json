@@ -22,12 +22,12 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach front sway bar",
+      "name": "Eibach front sway bar (Focus ST, 2013-2018)",
       "item": "eibach-front-sway-bar-focus-st",
       "why": "Both include a front bar, so choose one."
     },
     {
-      "name": "Eibach rear sway bar",
+      "name": "Eibach rear sway bar (Focus ST, 2013-2018)",
       "item": "eibach-rear-sway-bar-focus-st",
       "why": "Both include a rear bar, so choose one."
     }

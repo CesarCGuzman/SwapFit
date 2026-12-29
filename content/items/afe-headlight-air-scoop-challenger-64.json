@@ -1,0 +1,57 @@
+{
+  "title": "aFe Dynamic Air Scoop (Challenger 6.4L, 2019-2023)",
+  "slug": "afe-headlight-air-scoop-challenger-64",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A scoop behind the headlight that feeds the air box.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2019, 2023],
+      "trims": [
+        "scat-pack"
+      ],
+      "engines": [
+        "6-4-hemi"
+      ],
+      "note": "Only for the R/T Scat Pack or cars with the illuminated Air Catcher headlight."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "50-70009S",
+  "price": {
+    "usd": 48.6,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-50-70009s-momentum-gt-dynamic-air-scoop",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-50-70009s-momentum-gt-dynamic-air-scoop",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2019-2023 Challenger 6.4L and says which headlights it needs."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

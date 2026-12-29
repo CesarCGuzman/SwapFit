@@ -1,0 +1,205 @@
+{
+  "slug": "infiniti-q60-v37",
+  "make": "Infiniti",
+  "model": "Q60",
+  "vpic_models": [
+    "Q60"
+  ],
+  "aliases": [],
+  "name": "Q60 (V37)",
+  "code": "V37",
+  "platform": "infiniti-v37",
+  "years": [2017, 2022],
+  "market": "US",
+  "summary": "The two-door version of the Q50. Red Sport cars have the stronger version of the V6.",
+  "engines": [
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4 (M274)"
+    },
+    {
+      "slug": "3-0-twin-turbo",
+      "name": "3.0L twin-turbo V6 (VR30DDTT)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "2.0t",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2017, 2017]
+        }
+      ]
+    },
+    {
+      "slug": "premium",
+      "name": "Premium",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2017, 2017]
+        },
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2017, 2017]
+        }
+      ]
+    },
+    {
+      "slug": "pure",
+      "name": "Pure",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2018, 2018]
+        },
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2019, 2022]
+        }
+      ]
+    },
+    {
+      "slug": "luxe",
+      "name": "Luxe",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2018, 2018]
+        },
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2018, 2022]
+        }
+      ]
+    },
+    {
+      "slug": "sport",
+      "name": "Sport",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2017, 2018]
+        }
+      ]
+    },
+    {
+      "slug": "red-sport-400",
+      "name": "Red Sport 400",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2017, 2022]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base",
+        "premium",
+        "red-sport-400"
+      ],
+      "years": [2017, 2017],
+      "size": "255/40R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sport"
+      ],
+      "years": [2017, 2018],
+      "size": "255/40R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "luxe",
+        "pure"
+      ],
+      "years": [2018, 2021],
+      "size": "255/40R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "red-sport-400"
+      ],
+      "years": [2018, 2021],
+      "size": "255/35R20",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "red-sport-400"
+      ],
+      "years": [2018, 2021],
+      "size": "275/30R20",
+      "load_index": null,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "The list we used gives an unlikely front tire size for the 2022 Red Sport, so we leave 2022 blank.",
+    "All-wheel-drive Red Sport cars came with 255/35R20 tires all round.",
+    "The site does not ask whether your car has all-wheel drive. Springs and exhausts can differ.",
+    "Load ratings of the factory tires are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Infiniti_Q60",
+      "type": "reference",
+      "title": "Wikipedia: Infiniti Q60",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2017-2022 Q60 coupe and its engines."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-infiniti-q60-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Infiniti Q60 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-infiniti-q60-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Infiniti Q60 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-infiniti-q60-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Infiniti Q60 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-infiniti-q60-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Infiniti Q60 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-infiniti-q60-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Infiniti Q60 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-infiniti-q60-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Infiniti Q60 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

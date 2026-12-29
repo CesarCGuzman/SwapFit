@@ -27,7 +27,7 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach Sportline lowering springs",
+      "name": "Eibach Sportline lowering springs (Civic Si, 2017-2020)",
       "item": "eibach-sportline-civic-si",
       "why": "Both replace the factory springs, so choose one."
     }

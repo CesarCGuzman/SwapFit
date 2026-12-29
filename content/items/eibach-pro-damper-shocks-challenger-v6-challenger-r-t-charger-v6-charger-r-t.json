@@ -1,0 +1,97 @@
+{
+  "title": "Eibach Pro-Damper shocks, set of four (Challenger V6, Challenger R/T, Charger V6, Charger R/T 2015-2023)",
+  "slug": "eibach-pro-damper-shocks-challenger-v6-challenger-r-t-charger-v6-charger-r-t",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Four performance shocks that replace the factory ones.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "trims": [
+        "sxt",
+        "gt"
+      ],
+      "note": "Eibach does not mention all-wheel drive. If your car has it, ask first."
+    },
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "trims": [
+        "rt"
+      ]
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "trims": [
+        "se",
+        "sxt",
+        "gt"
+      ],
+      "note": "For rear-wheel drive only."
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "trims": [
+        "rt"
+      ],
+      "note": "For rear-wheel drive cars without self-leveling suspension."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2017, 2018],
+      "trims": [
+        "ta"
+      ],
+      "note": "Eibach does not name the T/A."
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2017, 2018],
+      "trims": [
+        "daytona"
+      ],
+      "note": "Eibach does not name the Daytona."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "28110.840",
+  "price": {
+    "usd": 699.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/28110.840",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/28110.840",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2015-2024 Dodge Challenger 3.6L V6; 2015-2024 Dodge Challenger R/T; 2015-2024 Dodge Charger 3.6L V6 RWD; 2015-2024 Dodge Charger R/T RWD | Excludes Self Leveling."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

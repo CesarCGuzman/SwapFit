@@ -22,22 +22,22 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach front and rear sway bar kit",
+      "name": "Eibach front and rear sway bar kit (Mustang 2015-2026, Shelby GT350 2015-2020)",
       "item": "eibach-front-and-rear-sway-bar-kit-mustang-shelby-gt350",
       "why": "Both replace the same parts, so choose one."
     },
     {
-      "name": "Eibach front sway bar",
+      "name": "Eibach front sway bar (Mustang 2015-2026, Shelby GT350 2015-2020)",
       "item": "eibach-front-sway-bar-mustang-shelby-gt350",
       "why": "Both include a front bar, so choose one."
     },
     {
-      "name": "Eibach Pro-Kit lowering springs",
+      "name": "Eibach Pro-Kit lowering springs (Shelby GT350, 2015-2020)",
       "item": "eibach-pro-kit-shelby-gt350",
       "why": "Both replace the factory springs, so choose one."
     },
     {
-      "name": "Eibach rear sway bar",
+      "name": "Eibach rear sway bar (Mustang 2015-2026, Shelby GT350 2015-2020)",
       "item": "eibach-rear-sway-bar-mustang-shelby-gt350",
       "why": "Both include a rear bar, so choose one."
     }

@@ -18,12 +18,12 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach front sway bar",
+      "name": "Eibach front sway bar (NC Miata, 2006-2015)",
       "item": "eibach-front-sway-bar-nc-miata",
       "why": "Both include a front bar, so choose one."
     },
     {
-      "name": "Eibach rear sway bar",
+      "name": "Eibach rear sway bar (NC Miata, 2006-2015)",
       "item": "eibach-rear-sway-bar-nc-miata",
       "why": "Both include a rear bar, so choose one."
     }

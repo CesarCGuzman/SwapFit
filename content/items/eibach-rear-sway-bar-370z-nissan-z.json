@@ -37,12 +37,12 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "aFe Control front and rear sway bars",
+      "name": "aFe Control front and rear sway bars (370Z, 2009-2020)",
       "item": "afe-sway-bars-370z",
       "why": "Both include a rear bar, so choose one."
     },
     {
-      "name": "aFe Control rear sway bar",
+      "name": "aFe Control rear sway bar (370Z, 2009-2020)",
       "item": "afe-rear-sway-bar-370z",
       "why": "Both include a rear bar, so choose one."
     }

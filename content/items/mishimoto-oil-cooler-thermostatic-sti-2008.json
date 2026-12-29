@@ -1,0 +1,61 @@
+{
+  "title": "Mishimoto oil cooler with thermostat (STI, 2008-2014)",
+  "slug": "mishimoto-oil-cooler-thermostatic-sti-2008",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Extra engine oil cooling. The thermostat keeps it closed until the oil is warm.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2008, 2014],
+      "trims": [
+        "sti",
+        "sti-limited",
+        "sti-special-edition"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto oil cooler without thermostat",
+      "item": "mishimoto-oil-cooler-sti-2008",
+      "why": "Both go in the same place, so choose one."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMOC-STI-08TBK",
+  "price": {
+    "usd": 610.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/subaru/p/MMOC-STI-08TBK/oil-cooler-kit-black-thermostatic-fits-subaru-wrx-sti-2008-2014.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/subaru/p/MMOC-STI-08TBK/oil-cooler-kit-black-thermostatic-fits-subaru-wrx-sti-2008-2014.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2008-2014 Subaru STI."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

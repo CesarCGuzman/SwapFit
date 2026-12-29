@@ -24,7 +24,7 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach front sway bar",
+      "name": "Eibach front sway bar (WRX, 2015-2021)",
       "item": "eibach-front-sway-bar-wrx",
       "why": "Both include a front bar, so choose one."
     }

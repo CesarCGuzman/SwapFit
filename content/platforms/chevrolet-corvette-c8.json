@@ -1,0 +1,15 @@
+{
+  "slug": "chevrolet-corvette-c8",
+  "name": "Chevrolet Corvette (C8)",
+  "summary": "The first Corvette with the engine behind the seats. Do not assume C7 parts fit.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)",
+      "type": "reference",
+      "title": "Wikipedia: Chevrolet Corvette (C8)",
+      "checked": "2026-12-29",
+      "summary": "Covers the Corvette since 2020, its engines, versions and yearly changes."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

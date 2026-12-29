@@ -22,22 +22,22 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach front and rear sway bar kit",
+      "name": "Eibach front and rear sway bar kit (ND Miata 2016-2026, 124 Spider 2017-2020)",
       "item": "eibach-front-and-rear-sway-bar-kit-nd-miata-124-spider",
       "why": "Both replace the same parts, so choose one."
     },
     {
-      "name": "Eibach front sway bar",
+      "name": "Eibach front sway bar (ND Miata 2016-2026, 124 Spider 2017-2020)",
       "item": "eibach-front-sway-bar-nd-miata-124-spider",
       "why": "Both include a front bar, so choose one."
     },
     {
-      "name": "Eibach Pro-Kit lowering springs",
+      "name": "Eibach Pro-Kit lowering springs (ND Miata 2016-2026, 124 Spider 2017-2020)",
       "item": "eibach-pro-kit-nd-miata-124-spider",
       "why": "Both replace the factory springs, so choose one."
     },
     {
-      "name": "Eibach rear sway bar",
+      "name": "Eibach rear sway bar (ND Miata 2016-2026, 124 Spider 2017-2020)",
       "item": "eibach-rear-sway-bar-nd-miata-124-spider",
       "why": "Both include a rear bar, so choose one."
     }

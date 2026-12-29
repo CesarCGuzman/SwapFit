@@ -48,12 +48,12 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach Pro-Spacer, 15 mm",
+      "name": "Eibach Pro-Spacer wheel spacers, 15 mm pair (Explorer)",
       "item": "eibach-pro-spacer-15mm-explorer",
       "why": "Do not stack spacers on the same wheel."
     },
     {
-      "name": "Eibach Pro-Spacer, 20 mm",
+      "name": "Eibach Pro-Spacer wheel spacers, 20 mm pair (Explorer)",
       "item": "eibach-pro-spacer-20mm-explorer",
       "why": "Do not stack spacers on the same wheel."
     }

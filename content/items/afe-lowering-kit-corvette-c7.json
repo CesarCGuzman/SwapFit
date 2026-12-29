@@ -1,0 +1,50 @@
+{
+  "title": "aFe Control lowering kit (Corvette C7, 2014-2019)",
+  "slug": "afe-lowering-kit-corvette-c7",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Longer adjusters for the factory leaf springs. Lowers the car by up to 1.25 inches.",
+  "fit_type": "direct",
+  "fit_notes": "Changes ride height or handling, so have the wheels aligned afterward.",
+  "fits": [
+    {
+      "generation": "chevrolet-corvette-c7",
+      "years": [2014, 2019]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "410-401001-A",
+  "price": {
+    "usd": 239.4,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-410-401001-a-afe-control-pfadt-series-lowering-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-410-401001-a-afe-control-pfadt-series-lowering-kit",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2005-2019 Corvette and says up to 1.25 inches."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Mishimoto silicone throttle body hose (WRX, 2008-2014)",
+  "slug": "mishimoto-throttle-body-hose-wrx-2008",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Replaces the factory hose between the intercooler and the throttle body.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2008, 2014],
+      "trims": [
+        "base",
+        "premium",
+        "limited"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-SUB-ITBBK",
+  "price": {
+    "usd": 76.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/subaru/p/MMHOSE-SUB-ITBBK/silicone-throttle-body-hose-black-fits-subaru-wrx-2008-2014.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/subaru/p/MMHOSE-SUB-ITBBK/silicone-throttle-body-hose-black-fits-subaru-wrx-2008-2014.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2008-2014 WRX."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

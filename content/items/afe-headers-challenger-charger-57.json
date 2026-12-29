@@ -1,0 +1,66 @@
+{
+  "title": "aFe Twisted Steel short tube headers (Challenger and Charger 5.7L, 2015-2023)",
+  "slug": "afe-headers-challenger-charger-57",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "Stainless headers that keep the factory catalytic converters.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "engines": [
+        "5-7-hemi"
+      ]
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "engines": [
+        "5-7-hemi"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "48-32021",
+  "price": {
+    "usd": 1044.05,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-48-32021-twisted-steel-304-stainless-steel-headers",
+  "power": [
+    {
+      "claim": "Up to +9 hp and +10 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-48-32021-twisted-steel-304-stainless-steel-headers"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-48-32021-twisted-steel-304-stainless-steel-headers",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2009-2023 Challenger and Charger with the 5.7L engine."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

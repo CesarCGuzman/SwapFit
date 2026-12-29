@@ -1,5 +1,5 @@
 {
-  "title": "Eibach rear sway bar end links (FR-S 2013-2016, BRZ 2013-2026, WRX 2015-2025, WRX STI 2015-2021, 86 2017-2020, GR86 2022-2026)",
+  "title": "Eibach rear sway bar end links (FR-S 2013-2016, BRZ 2013-2026, WRX 2015-2025, WRX STI 2015-2021, 86 2017-2020, GR86 2022-2026, WRX, WRX STI 2008-2014)",
   "slug": "eibach-rear-sway-bar-end-links-fr-s-brz-wrx-wrx-sti-86-gr86",
   "section": "mods",
   "category": "suspension",
@@ -58,6 +58,25 @@
     {
       "generation": "toyota-gr86-zn8",
       "years": [2022, 2026]
+    },
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2008, 2014],
+      "trims": [
+        "base",
+        "premium",
+        "limited"
+      ]
+    },
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2008, 2014],
+      "trims": [
+        "sti",
+        "sti-limited",
+        "sti-special-edition"
+      ],
+      "note": "Eibach lists the hatchback for all these years, but the sedan only for 2011-2012."
     }
   ],
   "does_not_fit": [],
@@ -95,7 +114,7 @@
       "type": "manufacturer",
       "title": "Eibach: product page",
       "checked": "2026-12-29",
-      "summary": "Lists 2013-2017 Scion FR-S Base; 2013-2020 Subaru BRZ Base; 2015-2021 Subaru WRX Sedan; 2015-2021 Subaru WRX STI Sedan and 4 more versions."
+      "summary": "Lists 2013-2017 Scion FR-S Base; 2013-2020 Subaru BRZ Base; 2015-2021 Subaru WRX Sedan; 2015-2021 Subaru WRX STI Sedan and 4 more versions. Also lists the WRX, WRX STI 2008-2014."
     }
   ],
   "confidence": "verified",

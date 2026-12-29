@@ -18,7 +18,7 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach front and rear sway bar kit",
+      "name": "Eibach front and rear sway bar kit (NB Miata)",
       "item": "eibach-anti-roll-kit-nb-miata",
       "why": "Both include a front bar, so choose one."
     }

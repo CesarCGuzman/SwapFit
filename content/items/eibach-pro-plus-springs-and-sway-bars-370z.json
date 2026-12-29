@@ -41,32 +41,32 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "aFe Control front and rear sway bars",
+      "name": "aFe Control front and rear sway bars (370Z, 2009-2020)",
       "item": "afe-sway-bars-370z",
       "why": "Both replace the same parts, so choose one."
     },
     {
-      "name": "Eibach front and rear sway bar kit",
+      "name": "Eibach front and rear sway bar kit (370Z 2009-2020, Nissan Z 2023-2026)",
       "item": "eibach-front-and-rear-sway-bar-kit-370z-nissan-z",
       "why": "Both replace the same parts, so choose one."
     },
     {
-      "name": "aFe Control rear sway bar",
+      "name": "aFe Control rear sway bar (370Z, 2009-2020)",
       "item": "afe-rear-sway-bar-370z",
       "why": "Both include a rear bar, so choose one."
     },
     {
-      "name": "Eibach front sway bar",
+      "name": "Eibach front sway bar (370Z 2009-2020, Nissan Z 2023-2026)",
       "item": "eibach-front-sway-bar-370z-nissan-z",
       "why": "Both include a front bar, so choose one."
     },
     {
-      "name": "Eibach Pro-Kit lowering springs",
+      "name": "Eibach Pro-Kit lowering springs (370Z, 2009-2020)",
       "item": "eibach-pro-kit-370z",
       "why": "Both replace the factory springs, so choose one."
     },
     {
-      "name": "Eibach rear sway bar",
+      "name": "Eibach rear sway bar (370Z 2009-2020, Nissan Z 2023-2026)",
       "item": "eibach-rear-sway-bar-370z-nissan-z",
       "why": "Both include a rear bar, so choose one."
     }

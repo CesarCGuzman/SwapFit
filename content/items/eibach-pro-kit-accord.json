@@ -1,0 +1,66 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (Accord, 2018-2022)",
+  "slug": "eibach-pro-kit-accord",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the car about 0.6 to 0.8 in, depending on the version. Made to work with the factory shocks.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "honda-accord-10",
+      "years": [2018, 2022],
+      "engines": [
+        "1-5-turbo",
+        "2-0-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Eibach rear camber arms, part 5.67476K",
+      "item": "eibach-rear-camber-arms-civic",
+      "why": "Eibach says you need them to set the wheels straight after lowering."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Sportline lowering springs (Accord, 2018-2022)",
+      "item": "eibach-sportline-accord",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-40-038-01-22",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E10-40-038-01-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E10-40-038-01-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2018-2022 Honda Accord Sedan 1.5L Turbo; 2018-2022 Honda Accord Sedan 2.0L Turbo; 2018-2022 Honda Accord Touring 2.0L Turbo."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

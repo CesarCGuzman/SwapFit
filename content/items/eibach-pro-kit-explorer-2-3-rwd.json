@@ -30,7 +30,7 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Steeda lowering springs",
+      "name": "Steeda lowering springs (Explorer)",
       "item": "steeda-lowering-springs-explorer",
       "why": "Both replace the same springs."
     }

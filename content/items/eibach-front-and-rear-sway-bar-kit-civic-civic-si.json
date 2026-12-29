@@ -67,19 +67,19 @@
         "sport-coupe",
         "sport-touring-hatch"
       ],
-      "note": "Eibach does not name this trim."
+      "note": "Eibach does not name the Sport sedan, Sport coupe or Sport Touring hatchback."
     }
   ],
   "required_parts": null,
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach front sway bar",
+      "name": "Eibach front sway bar (Civic 2016-2021, Civic Si 2017-2020)",
       "item": "eibach-front-sway-bar-civic-civic-si",
       "why": "Both include a front bar, so choose one."
     },
     {
-      "name": "Eibach rear sway bar",
+      "name": "Eibach rear sway bar (Civic 2016-2026, Civic Si 2017-2026)",
       "item": "eibach-rear-sway-bar-civic-civic-si",
       "why": "Both include a rear bar, so choose one."
     }

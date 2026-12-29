@@ -19,12 +19,12 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach front sway bar",
+      "name": "Eibach front sway bar (GTI, 2015-2021)",
       "item": "eibach-front-sway-bar-gti",
       "why": "Both include a front bar, so choose one."
     },
     {
-      "name": "Eibach rear sway bar",
+      "name": "Eibach rear sway bar (GTI, 2015-2025)",
       "item": "eibach-rear-sway-bar-gti",
       "why": "Both include a rear bar, so choose one."
     }

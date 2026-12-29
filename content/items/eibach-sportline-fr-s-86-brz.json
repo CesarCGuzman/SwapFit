@@ -70,7 +70,7 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach Pro-Kit springs",
+      "name": "Eibach Pro-Kit lowering springs (FR-S, 86, first BRZ)",
       "item": "eibach-pro-kit-fr-s-86-brz",
       "why": "Both replace the same springs."
     }

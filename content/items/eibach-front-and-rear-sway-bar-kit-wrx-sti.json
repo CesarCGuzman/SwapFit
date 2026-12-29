@@ -27,7 +27,7 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach front sway bar",
+      "name": "Eibach front sway bar (WRX STI, 2015-2021)",
       "item": "eibach-front-sway-bar-wrx-sti",
       "why": "Both include a front bar, so choose one."
     }

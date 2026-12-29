@@ -22,17 +22,17 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach front sway bar",
+      "name": "Eibach front sway bar (Civic Type R, 2017-2021)",
       "item": "eibach-front-sway-bar-civic-type-r",
       "why": "Both include a front bar, so choose one."
     },
     {
-      "name": "Eibach rear sway bar",
+      "name": "Eibach rear sway bar (Civic Type R, 2017-2026)",
       "item": "eibach-rear-sway-bar-civic-type-r",
       "why": "Both include a rear bar, so choose one."
     },
     {
-      "name": "Eibach rear sway bar with brace and end links",
+      "name": "Eibach rear sway bar with brace and end links (Civic Type R, 2017-2021)",
       "item": "eibach-rear-sway-bar-with-brace-and-end-links-civic-type-r",
       "why": "Both include a rear bar, so choose one."
     }

@@ -1,0 +1,15 @@
+{
+  "slug": "subaru-wrx-gr-gv",
+  "name": "Subaru WRX and STI (2008-2014)",
+  "summary": "Based on the third Impreza. The STI is wider than the WRX until 2010, and has its own gearbox and brakes.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_Impreza_WRX",
+      "type": "reference",
+      "title": "Wikipedia: Subaru WRX",
+      "checked": "2026-12-29",
+      "summary": "Covers every WRX and STI generation, its chassis codes and engines."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

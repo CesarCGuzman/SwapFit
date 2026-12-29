@@ -1,0 +1,61 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (Integra, 2023-2026)",
+  "slug": "eibach-pro-kit-integra",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the front about 1.3 in and the rear about 1 in. Made to work with the factory shocks.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "acura-integra-5",
+      "years": [2023, 2026],
+      "trims": [
+        "base",
+        "a-spec",
+        "a-spec-technology"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Eibach rear camber arms, part 5.67476K",
+      "item": "eibach-rear-camber-arms-civic",
+      "why": "Eibach says you need them to set the wheels straight after lowering."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-201-006-01-22",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E10-201-006-01-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E10-201-006-01-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2023-2026 Acura Integra Hatchback FWD."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

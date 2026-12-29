@@ -1,0 +1,56 @@
+{
+  "title": "aFe Control heavy duty end links (Corvette C7, 2014-2019)",
+  "slug": "afe-end-links-corvette-c7",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Stronger links between the sway bars and the suspension.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "chevrolet-corvette-c7",
+      "years": [2014, 2019]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe front and rear sway bars",
+      "item": "afe-sway-bars-corvette-c7",
+      "why": "The bars already come with end links."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "440-401002-A",
+  "price": {
+    "usd": 260.3,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-440-401002-a-afe-control-pfadt-series-heavy-duty-street-end-links",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-440-401002-a-afe-control-pfadt-series-heavy-duty-street-end-links",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 1997-2019 Corvette."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

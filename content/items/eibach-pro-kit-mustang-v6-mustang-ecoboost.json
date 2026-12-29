@@ -33,7 +33,7 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach Sportline lowering springs",
+      "name": "Eibach Sportline lowering springs (Mustang V6 2015-2017, Mustang EcoBoost 2015-2023)",
       "item": "eibach-sportline-mustang-v6-mustang-ecoboost",
       "why": "Both replace the factory springs, so choose one."
     }

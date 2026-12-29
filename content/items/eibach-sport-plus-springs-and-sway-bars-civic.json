@@ -60,34 +60,34 @@
         "sport-coupe",
         "sport-touring-hatch"
       ],
-      "note": "Eibach does not name this trim."
+      "note": "Eibach does not name the Sport sedan, Sport coupe or Sport Touring hatchback."
     }
   ],
   "required_parts": null,
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach front and rear sway bar kit",
+      "name": "Eibach front and rear sway bar kit (Civic 2016-2021, Civic Si 2017-2020)",
       "item": "eibach-front-and-rear-sway-bar-kit-civic-civic-si",
       "why": "Both replace the same parts, so choose one."
     },
     {
-      "name": "Eibach front sway bar",
+      "name": "Eibach front sway bar (Civic 2016-2021, Civic Si 2017-2020)",
       "item": "eibach-front-sway-bar-civic-civic-si",
       "why": "Both include a front bar, so choose one."
     },
     {
-      "name": "Eibach Pro-Kit lowering springs",
+      "name": "Eibach Pro-Kit lowering springs (Civic, 2016-2021)",
       "item": "eibach-pro-kit-civic",
       "why": "Both replace the factory springs, so choose one."
     },
     {
-      "name": "Eibach rear sway bar",
+      "name": "Eibach rear sway bar (Civic 2016-2026, Civic Si 2017-2026)",
       "item": "eibach-rear-sway-bar-civic-civic-si",
       "why": "Both include a rear bar, so choose one."
     },
     {
-      "name": "Eibach Sportline lowering springs",
+      "name": "Eibach Sportline lowering springs (Civic, 2016-2021)",
       "item": "eibach-sportline-civic",
       "why": "Both replace the factory springs, so choose one."
     }

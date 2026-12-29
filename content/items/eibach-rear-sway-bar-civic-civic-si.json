@@ -1,5 +1,5 @@
 {
-  "title": "Eibach rear sway bar (Civic 2016-2026, Civic Si 2017-2026)",
+  "title": "Eibach rear sway bar (Civic 2016-2026, Civic Si 2017-2026, Accord 2018-2022, Integra 2023-2026)",
   "slug": "eibach-rear-sway-bar-civic-civic-si",
   "section": "mods",
   "category": "suspension",
@@ -76,6 +76,23 @@
         "sport-hatch",
         "si"
       ]
+    },
+    {
+      "generation": "honda-accord-10",
+      "years": [2018, 2022],
+      "engines": [
+        "1-5-turbo",
+        "2-0-turbo"
+      ]
+    },
+    {
+      "generation": "acura-integra-5",
+      "years": [2023, 2026],
+      "trims": [
+        "base",
+        "a-spec",
+        "a-spec-technology"
+      ]
     }
   ],
   "does_not_fit": [],
@@ -88,7 +105,7 @@
         "sport-coupe",
         "sport-touring-hatch"
       ],
-      "note": "Eibach does not name this trim."
+      "note": "Eibach does not name the Sport sedan, Sport coupe or Sport Touring hatchback."
     },
     {
       "generation": "honda-civic-11",
@@ -127,7 +144,7 @@
       "type": "manufacturer",
       "title": "Eibach: product page",
       "checked": "2026-12-29",
-      "summary": "Lists 2016-2021 Honda Civic Base Coupe; 2016-2021 Honda Civic Base Hatchback; 2016-2021 Honda Civic Base Sedan; 2017-2021 Honda Civic Si Coupe and 7 more versions."
+      "summary": "Lists 2016-2021 Honda Civic Base Coupe; 2016-2021 Honda Civic Base Hatchback; 2016-2021 Honda Civic Base Sedan; 2017-2021 Honda Civic Si Coupe and 7 more versions. Also lists the Accord 2018-2022, Integra 2023-2026."
     }
   ],
   "confidence": "verified",

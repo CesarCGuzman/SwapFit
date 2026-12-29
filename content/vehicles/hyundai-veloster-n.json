@@ -1,0 +1,94 @@
+{
+  "slug": "hyundai-veloster-n",
+  "make": "Hyundai",
+  "model": "Veloster N",
+  "vpic_models": [
+    "Veloster N"
+  ],
+  "aliases": [],
+  "name": "Veloster N",
+  "code": "JS",
+  "platform": "hyundai-veloster-js",
+  "years": [2019, 2022],
+  "market": "US",
+  "summary": "A front-wheel-drive hatchback with a 2.0L turbo engine. The Performance Package became standard later on.",
+  "engines": [
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "Veloster N",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2019, 2022]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2019, 2020],
+      "size": "225/40R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2021, 2022],
+      "size": "235/35R19",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "2019 and 2020 cars with the Performance Package came with 19-inch wheels, not the size shown.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyundai_Veloster",
+      "type": "reference",
+      "title": "Wikipedia: Hyundai Veloster",
+      "checked": "2026-12-29",
+      "summary": "Covers the second generation, the Veloster N, its engine and gearboxes."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-hyundai-veloster_n-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Hyundai Veloster N tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-hyundai-veloster_n-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Hyundai Veloster N tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-hyundai-veloster_n-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Hyundai Veloster N tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-hyundai-veloster_n-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Hyundai Veloster N tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

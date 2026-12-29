@@ -1,0 +1,15 @@
+{
+  "slug": "bmw-f80-f82",
+  "name": "BMW M3 and M4 (F80, F82, F83)",
+  "summary": "The M3 sedan, M4 coupe and M4 convertible share their engine and most chassis parts. Lowering springs differ by body.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M4",
+      "type": "reference",
+      "title": "Wikipedia: BMW M4",
+      "checked": "2026-12-29",
+      "summary": "Covers the F82 coupe, the F83 convertible, the S55 engine and the special versions."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

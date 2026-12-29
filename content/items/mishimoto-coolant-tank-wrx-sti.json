@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto aluminum coolant overflow tank (WRX 2015-2021, STI 2015-2016)",
+  "title": "Mishimoto aluminum coolant overflow tank (WRX 2008-2021, STI 2008-2016)",
   "slug": "mishimoto-coolant-tank-wrx-sti",
   "section": "mods",
   "category": "cooling",
@@ -19,6 +19,24 @@
       "years": [2015, 2016],
       "engines": [
         "2-5-turbo"
+      ]
+    },
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2008, 2014],
+      "trims": [
+        "base",
+        "premium",
+        "limited"
+      ]
+    },
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2008, 2014],
+      "trims": [
+        "sti",
+        "sti-limited",
+        "sti-special-edition"
       ]
     }
   ],

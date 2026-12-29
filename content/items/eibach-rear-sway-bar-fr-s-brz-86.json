@@ -37,12 +37,12 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "aFe Control front and rear sway bars",
+      "name": "aFe Control front and rear sway bars (FR-S, BRZ, GR86)",
       "item": "afe-sway-bars-fr-s-gr86-brz",
       "why": "Both include a rear bar, so choose one."
     },
     {
-      "name": "Eibach front and rear sway bar kit",
+      "name": "Eibach front and rear sway bar kit (FR-S, 86, first BRZ)",
       "item": "eibach-anti-roll-kit-fr-s-86-brz",
       "why": "Both include a rear bar, so choose one."
     }

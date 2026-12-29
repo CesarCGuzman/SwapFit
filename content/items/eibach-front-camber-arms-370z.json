@@ -1,5 +1,5 @@
 {
-  "title": "Eibach front camber arms (370Z, 2009-2020)",
+  "title": "Eibach front camber arms (370Z 2009-2020, Q50 2016-2024, Q60 2017-2022)",
   "slug": "eibach-front-camber-arms-370z",
   "section": "mods",
   "category": "suspension",
@@ -25,10 +25,53 @@
         "sport",
         "nismo"
       ]
+    },
+    {
+      "generation": "infiniti-q50-v37",
+      "years": [2016, 2024],
+      "trims": [
+        "base",
+        "premium",
+        "sport",
+        "pure",
+        "luxe",
+        "signature",
+        "edition-30",
+        "sensory"
+      ],
+      "engines": [
+        "3-0-twin-turbo"
+      ],
+      "note": "For rear-wheel drive only."
+    },
+    {
+      "generation": "infiniti-q60-v37",
+      "years": [2017, 2022],
+      "trims": [
+        "base",
+        "premium",
+        "pure",
+        "luxe",
+        "sport",
+        "red-sport-400"
+      ],
+      "engines": [
+        "3-0-twin-turbo"
+      ],
+      "note": "For rear-wheel drive only."
     }
   ],
   "does_not_fit": [],
-  "unconfirmed": [],
+  "unconfirmed": [
+    {
+      "generation": "infiniti-q50-v37",
+      "years": [2016, 2024],
+      "trims": [
+        "red-sport-400"
+      ],
+      "note": "Eibach does not name the Q50 Red Sport."
+    }
+  ],
   "required_parts": null,
   "recommended_parts": null,
   "conflicts": null,
@@ -56,7 +99,7 @@
       "type": "manufacturer",
       "title": "Eibach: product page",
       "checked": "2026-12-29",
-      "summary": "Lists 2010-2020 Nissan 370Z Convertible; 2009-2020 Nissan 370Z Coupe; 2009-2020 Nissan 370Z Nismo."
+      "summary": "Lists 2010-2020 Nissan 370Z Convertible; 2009-2020 Nissan 370Z Coupe; 2009-2020 Nissan 370Z Nismo. Also lists the Q50 2016-2024, Q60 2017-2022."
     }
   ],
   "confidence": "verified",

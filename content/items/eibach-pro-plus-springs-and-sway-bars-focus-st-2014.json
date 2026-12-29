@@ -18,22 +18,22 @@
   "recommended_parts": null,
   "conflicts": [
     {
-      "name": "Eibach front and rear sway bar kit",
+      "name": "Eibach front and rear sway bar kit (Focus ST, 2013-2018)",
       "item": "eibach-front-and-rear-sway-bar-kit-focus-st",
       "why": "Both replace the same parts, so choose one."
     },
     {
-      "name": "Eibach front sway bar",
+      "name": "Eibach front sway bar (Focus ST, 2013-2018)",
       "item": "eibach-front-sway-bar-focus-st",
       "why": "Both include a front bar, so choose one."
     },
     {
-      "name": "Eibach Pro-Kit lowering springs",
+      "name": "Eibach Pro-Kit lowering springs (Focus ST, 2014-2018)",
       "item": "eibach-pro-kit-focus-st-2014",
       "why": "Both replace the factory springs, so choose one."
     },
     {
-      "name": "Eibach rear sway bar",
+      "name": "Eibach rear sway bar (Focus ST, 2013-2018)",
       "item": "eibach-rear-sway-bar-focus-st",
       "why": "Both include a rear bar, so choose one."
     }

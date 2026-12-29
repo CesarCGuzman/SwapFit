@@ -1,0 +1,62 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (M3, 2015-2018)",
+  "slug": "eibach-pro-kit-m3",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the car about 0.5 to 1.0 in, depending on the version. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "bmw-m3-f80",
+      "years": [2015, 2018],
+      "trims": [
+        "base"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "bmw-m3-f80",
+      "years": [2018, 2018],
+      "trims": [
+        "cs"
+      ],
+      "note": "Eibach does not name the CS."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-20-036-01-22",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E10-20-036-01-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E10-20-036-01-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2015-2020 BMW M3 Sedan F80; 2015-2020 BMW M3 Sedan F80 | Competition Package."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Eibach front camber bolts (WRX, WRX STI 2008-2014)",
+  "slug": "eibach-front-camber-bolts-wrx-wrx-sti",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Bolts that let an alignment shop adjust front camber by up to 1.75 degrees either way.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment set after fitting.",
+  "fits": [
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2008, 2014],
+      "trims": [
+        "base",
+        "premium",
+        "limited"
+      ]
+    },
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2008, 2014],
+      "trims": [
+        "sti",
+        "sti-limited",
+        "sti-special-edition"
+      ],
+      "note": "Eibach lists the hatchback for all these years, but the sedan only for 2011-2012."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "5.81260K",
+  "price": {
+    "usd": 29.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/5.81260K",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/5.81260K",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2008-2014 Subaru Impreza WRX; 2008-2014 Subaru Impreza WRX STI Wagon."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

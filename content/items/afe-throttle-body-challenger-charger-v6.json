@@ -1,0 +1,66 @@
+{
+  "title": "aFe 80 mm throttle body (Challenger and Charger 3.6L, 2015-2023)",
+  "slug": "afe-throttle-body-challenger-charger-v6",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger throttle body. aFe says no tuning is needed.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "engines": [
+        "3-6-v6"
+      ]
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "engines": [
+        "3-6-v6"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-39105",
+  "price": {
+    "usd": 394.25,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-39105-afe-power-80mm-throttle-body",
+  "power": [
+    {
+      "claim": "Up to +13 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-46-39105-afe-power-80mm-throttle-body"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-39105-afe-power-80mm-throttle-body",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2011-2023 Challenger and Charger with the 3.6L V6."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

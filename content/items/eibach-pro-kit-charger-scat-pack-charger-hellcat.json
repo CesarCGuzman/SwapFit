@@ -1,0 +1,72 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (Charger Scat Pack, Charger Hellcat 2015-2023)",
+  "slug": "eibach-pro-kit-charger-scat-pack-charger-hellcat",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the front about 0.7 in and the rear about 0.9 in. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "trims": [
+        "scat-pack",
+        "srt-hellcat"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2018],
+      "trims": [
+        "srt-392",
+        "daytona-392"
+      ],
+      "note": "Eibach does not name the SRT 392 or Daytona 392."
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2021, 2023],
+      "trims": [
+        "srt-hellcat-redeye"
+      ],
+      "note": "Eibach does not name the Redeye."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-27-008-02-22",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E10-27-008-02-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E10-27-008-02-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2015-2024 Dodge Charger Scat Pack; 2015-2024 Dodge Charger SRT Hellcat."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

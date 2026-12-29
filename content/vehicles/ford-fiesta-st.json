@@ -1,0 +1,119 @@
+{
+  "slug": "ford-fiesta-st",
+  "make": "Ford",
+  "model": "Fiesta ST",
+  "vpic_models": [],
+  "aliases": [],
+  "name": "Fiesta ST",
+  "code": "B299",
+  "platform": "ford-fiesta-6",
+  "years": [2014, 2019],
+  "market": "US",
+  "summary": "A small front-wheel-drive hot hatch with a turbo engine and a manual gearbox.",
+  "engines": [
+    {
+      "slug": "1-6-ecoboost",
+      "name": "1.6L EcoBoost I4"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "Fiesta ST",
+      "offered": [
+        {
+          "engine": "1-6-ecoboost",
+          "years": [2014, 2019]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2014, 2015],
+      "size": "205/40R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2016, 2016],
+      "size": "205/40R17",
+      "load_index": 84
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2017, 2017],
+      "size": "205/40R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2018, 2019],
+      "size": "205/40R17",
+      "load_index": 84
+    }
+  ],
+  "gaps": [],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Fiesta_(sixth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Ford Fiesta (sixth generation)",
+      "checked": "2026-12-29",
+      "summary": "Covers this Fiesta, its North American years and the arrival of the ST for 2014."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2014-ford-fiesta-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2014 Ford Fiesta tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-ford-fiesta-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Ford Fiesta tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-ford-fiesta-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Ford Fiesta tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-ford-fiesta-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Ford Fiesta tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-ford-fiesta-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Ford Fiesta tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-ford-fiesta-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Ford Fiesta tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto radiator stays (WRX and STI, 2015-2021)",
+  "title": "Mishimoto radiator stays (WRX and STI, 2008-2021)",
   "slug": "mishimoto-radiator-stays-wrx-sti",
   "section": "mods",
   "category": "cooling",
@@ -8,18 +8,26 @@
   "fit_notes": null,
   "fits": [
     {
-      "generation": "subaru-wrx-va",
-      "years": [2015, 2021],
-      "engines": [
-        "2-0-turbo"
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2008, 2014],
+      "trims": [
+        "base",
+        "premium",
+        "limited"
+      ]
+    },
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2008, 2014],
+      "trims": [
+        "sti",
+        "sti-limited",
+        "sti-special-edition"
       ]
     },
     {
       "generation": "subaru-wrx-va",
-      "years": [2015, 2021],
-      "engines": [
-        "2-5-turbo"
-      ]
+      "years": [2015, 2021]
     }
   ],
   "does_not_fit": [],
@@ -37,21 +45,21 @@
   },
   "safety_critical": false,
   "brand": "Mishimoto",
-  "part_number": "MMRS-WRX-15B",
+  "part_number": "MMRS-STI-08B",
   "price": {
-    "usd": 40.95,
+    "usd": 30.95,
     "checked": "2026-12-29",
     "seller": "Mishimoto"
   },
-  "product_url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMRS-WRX-15B/aluminum-radiator-stay-set-black-fits-subaru-wrx-sti-2015-2021.html",
+  "product_url": "https://www.mishimoto.com/fits/subaru/p/MMRS-STI-08B/aluminum-radiator-stay-set-black-fits-subaru-wrx-sti-2008-2021.html",
   "power": [],
   "sources": [
     {
-      "url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMRS-WRX-15B/aluminum-radiator-stay-set-black-fits-subaru-wrx-sti-2015-2021.html",
+      "url": "https://www.mishimoto.com/fits/subaru/p/MMRS-STI-08B/aluminum-radiator-stay-set-black-fits-subaru-wrx-sti-2008-2021.html",
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Lists the 2015-2021 WRX and STI, with the factory or Mishimoto radiator."
+      "summary": "Names the 2008-2021 WRX and STI and says it fits factory and Mishimoto radiators."
     }
   ],
   "confidence": "verified",

@@ -1,0 +1,79 @@
+{
+  "title": "aFe Momentum GT cold air intake (Challenger and Charger 3.6L, 2015-2023)",
+  "slug": "afe-momentum-intake-challenger-charger-v6",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A sealed-box intake with an oiled washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "engines": [
+        "3-6-v6"
+      ]
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "engines": [
+        "3-6-v6"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Stage-2 intake",
+      "item": "afe-stage-2-intake-challenger-charger-v6",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-550-50 lists it for the 2011-2019 cars. Check with aFe for other years.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "54-72201",
+  "price": {
+    "usd": 405.9,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-54-72201-momentum-gt-pro-5r-cold-air-intake-system",
+  "power": [
+    {
+      "claim": "Up to +18 hp and +22 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-54-72201-momentum-gt-pro-5r-cold-air-intake-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-54-72201-momentum-gt-pro-5r-cold-air-intake-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2011-2023 Challenger and Charger with the 3.6L V6."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-50.pdf",
+      "type": "reference",
+      "title": "California approval D-550-50",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2011-2019 Challenger and Charger 3.6L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

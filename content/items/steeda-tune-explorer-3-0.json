@@ -1,0 +1,95 @@
+{
+  "title": "Steeda custom tune (Explorer 3.0L)",
+  "slug": "steeda-tune-explorer-3-0",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A custom engine and transmission tune for the 3.0L Explorer. Steeda says it is for off-road use only.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2025],
+      "trims": [
+        "st",
+        "platinum",
+        "king-ranch"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ]
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2026, 2026],
+      "trims": [
+        "st",
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Compatible tuning device and credits",
+      "why": "The tune does not include the device or the HP Tuners credits."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Ford Performance calibration",
+      "item": "ford-performance-calibration-explorer",
+      "why": "Both change how the engine is tuned. Never combine them."
+    },
+    {
+      "name": "Whipple Stage 1 package",
+      "item": "whipple-stage-1-explorer-st",
+      "why": "Both change how the engine is tuned. Never combine them."
+    },
+    {
+      "name": "aFe Scorcher Blue module, 2020-2024",
+      "item": "afe-scorcher-blue-explorer-st-2020-2024",
+      "why": "Both change how the engine is tuned. Never combine them."
+    },
+    {
+      "name": "aFe Scorcher Blue module, 2025-2026",
+      "item": "afe-scorcher-blue-explorer-st-2025-2026",
+      "why": "Both change how the engine is tuned. Never combine them."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "Not approved for California or states that follow its rules.",
+    "street_legal": "Steeda says it is for off-road use only. Using it on public roads may break the law."
+  },
+  "safety_critical": false,
+  "brand": "Steeda",
+  "part_number": "TUNE-EXP20",
+  "price": {
+    "usd": 199.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-tune-exp20-certified-explorer-custom-tune",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-tune-exp20-certified-explorer-custom-tune",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2026 3.0L Explorer and its trims. Gives the price, the parts it works with and the legal limits."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that writes the tune lists the engine, trims and years.",
+  "last_reviewed": "2026-12-29"
+}

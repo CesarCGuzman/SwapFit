@@ -1,0 +1,69 @@
+{
+  "title": "aFe Takeda Torque Booster intake tube (FR-S, 86, first BRZ)",
+  "slug": "afe-torque-booster-tube-fr-s-86-brz",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A smoother intake tube for the 2.0L cars. aFe claims 5% more airflow, not a power figure.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "years": [2013, 2016]
+    },
+    {
+      "generation": "toyota-86-zn6",
+      "years": [2017, 2020]
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [2013, 2020]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Takeda Momentum cold air intake",
+      "item": "afe-takeda-intake-fr-s-86-brz",
+      "why": "Both replace the intake tube."
+    },
+    {
+      "name": "Mishimoto air intake with airbox",
+      "item": "mishimoto-intake-fr-s-brz",
+      "why": "Both replace the intake tube."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "TT-2016B",
+  "price": {
+    "usd": 75.85,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-tt-2016b-takeda-torque-booster-tube",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-tt-2016b-takeda-torque-booster-tube",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2013-2016 FR-S, 2017-2020 Toyota 86 and 2013-2020 BRZ. Gives the airflow claim, price and the California restriction."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names all three cars and the years.",
+  "last_reviewed": "2026-12-29"
+}

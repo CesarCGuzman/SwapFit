@@ -1,0 +1,67 @@
+{
+  "title": "Flyin' Miata rear brake rotors, pair (NB Miata, Sport brakes)",
+  "slug": "flyin-miata-sport-rear-rotors-nb",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Coated replacement rear rotors for cars with the larger brakes. Plain or slotted.",
+  "fit_type": "direct",
+  "fit_notes": "For cars with rear rotors of roughly 11 inches.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2004, 2005]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2000],
+      "note": "These cars have smaller rear rotors."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2001, 2002],
+      "note": "2001-2002 cars came with either size. Measure your rotors first."
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2003, 2003],
+      "note": "One Flyin' Miata page says all 2003 US cars have Sport brakes, and another says only some do. Measure your rotors first."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": null,
+  "price": {
+    "usd": 139,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/brake-rotors-for-nb-sport-miatas-rear",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/brake-rotors-for-nb-sport-miatas-rear",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names 2001-2002 cars with Sport brakes and all 2003-2005 US cars. Gives the rotor size and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells them lists these years.",
+  "last_reviewed": "2026-12-29"
+}

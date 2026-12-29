@@ -1,0 +1,80 @@
+{
+  "title": "EBC GD Sport rear brake rotors (Explorer ST)",
+  "slug": "ebc-gd-sport-rear-rotors-explorer-st",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Slotted and dimpled rear rotors, 350 mm across.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2024],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "king-ranch",
+        "platinum",
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "The store names only the ST, even though this trim can have the same engine."
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2025, 2026],
+      "trims": [
+        "st"
+      ],
+      "note": "The store lists 2020-2024 only."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda slotted rotors",
+      "item": "steeda-slotted-rotors-explorer-st",
+      "why": "Both replace the same rotors."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC Brakes",
+  "part_number": "GD7881",
+  "price": {
+    "usd": 653.49,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-gd7881-explorer-st-gd-sport-rear-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-gd7881-explorer-st-gd-sport-rear-rotors",
+      "type": "retailer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020-2024 Explorer ST. Gives the rotor size, price and difficulty."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

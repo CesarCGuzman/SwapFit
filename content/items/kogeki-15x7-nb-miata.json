@@ -3,9 +3,9 @@
   "slug": "kogeki-15x7-nb-miata",
   "section": "wheels-tires",
   "category": "wheels",
-  "summary": "A light 15-inch wheel suited to narrower tires.",
+  "summary": "A 15-inch wheel for narrower tires.",
   "fit_type": "needs-extra-parts",
-  "fit_notes": "Each wheel is rated for 1,213 lb (550 kg). Factory lug nuts work, but many 21 mm impact sockets are too wide.",
+  "fit_notes": "Factory lug nuts work, but many 21 mm impact sockets are too wide.",
   "fits": [
     {
       "generation": "mazda-mx-5-miata-nb",
@@ -60,16 +60,16 @@
     }
   },
   "suspension_height": null,
-  "rubbing": "195/50R15 fits without trouble. 205/50R15 may need the fender edges rolled slightly.",
-  "spacers": "Spacers change the clearance. Flyin' Miata recommends stronger studs if you use them.",
-  "brake_clearance": "Made to clear the factory brakes and Flyin' Miata's own kits. Check any other kit with their printable template.",
+  "rubbing": "195/50R15 fits with no changes. 205/50R15 may need the fender edges rolled a little.",
+  "spacers": null,
+  "brake_clearance": "Made to clear the factory brakes and Flyin' Miata's own kits.",
   "sources": [
     {
       "url": "https://flyinmiata.com/products/kogeki-15-x-7-flow-formed-wheels-for-na-nb",
       "type": "manufacturer",
       "title": "Flyin' Miata: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the wheel size, offset, center bore, load rating, and tire and clearance advice."
+      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the wheel size, offset, center bore, and tire and clearance advice."
     }
   ],
   "confidence": "verified",

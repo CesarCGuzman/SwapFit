@@ -1,0 +1,115 @@
+{
+  "title": "aFe 65 mm throttle body (Explorer, Aviator, Police Interceptor)",
+  "slug": "afe-throttle-body-explorer-aviator",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger throttle body that plugs into the factory wiring. aFe says it needs no tune.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2023],
+      "engines": [
+        "2-3-ecoboost"
+      ]
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "trims": [
+        "st"
+      ]
+    },
+    {
+      "generation": "lincoln-aviator-u611",
+      "years": [2020, 2025],
+      "engines": [
+        "3-0-ecoboost"
+      ]
+    },
+    {
+      "generation": "lincoln-aviator-u611",
+      "years": [2020, 2023],
+      "engines": [
+        "3-0-phev"
+      ]
+    },
+    {
+      "generation": "ford-police-interceptor-utility-2020",
+      "years": [2020, 2025],
+      "engines": [
+        "3-0-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2024, 2026],
+      "engines": [
+        "2-3-ecoboost"
+      ],
+      "note": "aFe lists this engine up to 2023."
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "king-ranch",
+        "platinum",
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "aFe names only the ST, even though this trim can have the same engine."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-39115",
+  "price": {
+    "usd": 423.7,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-39115-afe-power-65mm-throttle-body",
+  "power": [
+    {
+      "claim": "Up to +8 hp and +12 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-46-39115-afe-power-65mm-throttle-body"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-39115-afe-power-65mm-throttle-body",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the Explorer with the 2.3L and 3.0L engines. Gives the claimed gain, price and the California restriction."
+    },
+    {
+      "url": "https://blog.afepower.com/afe-power-73mm-throttle-body-for-ford-expedition-f-150-raptor-transit-17-26-v6-3-5l-tt-ecoboost/",
+      "type": "manufacturer",
+      "title": "aFe Power: 65 mm throttle body article",
+      "checked": "2026-12-29",
+      "summary": "Lists the years and engines for the Explorer, Explorer ST, Aviator, Aviator hybrid and Police Interceptor Utility."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names each model, the years and the engine.",
+  "last_reviewed": "2026-12-29"
+}

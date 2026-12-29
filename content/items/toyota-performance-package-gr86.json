@@ -1,0 +1,96 @@
+{
+  "title": "Toyota Performance Package, Brembo brakes and Sachs shocks (GR86)",
+  "slug": "toyota-performance-package-gr86",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Larger Brembo brakes and Sachs shocks from Toyota. A dealer can add them to a car with 18-inch wheels.",
+  "fit_type": "direct",
+  "fit_notes": "A dealer can add it to an earlier car only if it has 18-inch wheels. Check first whether yours already has the package.",
+  "fits": [
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2022, 2024],
+      "trims": [
+        "premium"
+      ],
+      "note": "Toyota requires 18-inch wheels."
+    },
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2026, 2026],
+      "trims": [
+        "base",
+        "premium"
+      ],
+      "note": "Sold as an option on new cars."
+    },
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2023, 2023],
+      "trims": [
+        "10th-anniversary"
+      ],
+      "note": "Toyota requires 18-inch wheels."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2022, 2024],
+      "trims": [
+        "base"
+      ],
+      "note": "This car comes with 17-inch wheels. Toyota says the package needs 18-inch wheels, so ask a dealer."
+    },
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2025, 2025],
+      "note": "We have no Toyota page that names this year."
+    },
+    {
+      "generation": "toyota-gr86-zn8",
+      "trims": [
+        "trueno",
+        "yuzu"
+      ],
+      "note": "This car comes with the package as standard."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Toyota",
+  "part_number": null,
+  "price": null,
+  "product_url": "https://pressroom.toyota.com/2024-gr86-trueno-edition-throwback-spirit-modern-performance/",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://pressroom.toyota.com/2024-gr86-trueno-edition-throwback-spirit-modern-performance/",
+      "type": "oem",
+      "title": "Toyota: 2024 GR86 announcement",
+      "checked": "2026-12-29",
+      "summary": "Describes the parts and rotor sizes. Says dealers can add the package to any GR86 back to 2022 that has 18-inch wheels, and that it is standard on the Trueno Edition."
+    },
+    {
+      "url": "https://pressroom.toyota.com/toyota-brightens-the-city-streets-with-new-gr86-yuzu-edition/",
+      "type": "oem",
+      "title": "Toyota: 2026 GR86 Yuzu Edition announcement",
+      "checked": "2026-12-29",
+      "summary": "Says the package is available on the 2026 GR86 and GR86 Premium, and is standard on the Yuzu Edition."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "Toyota itself says which cars can have it added.",
+  "last_reviewed": "2026-12-29"
+}

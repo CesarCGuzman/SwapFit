@@ -9,7 +9,7 @@
   "fits": [
     {
       "generation": "mazda-mx-5-miata-nb",
-      "years": [2003, 2005]
+      "years": [2004, 2005]
     }
   ],
   "does_not_fit": [],
@@ -18,6 +18,11 @@
       "generation": "mazda-mx-5-miata-nb",
       "years": [2001, 2002],
       "note": "2001-2002 cars came with either size. Measure your front rotors first."
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2003, 2003],
+      "note": "One Flyin' Miata page says all 2003 US cars have Sport brakes, and another says only some do. Measure your front rotors first."
     }
   ],
   "required_parts": null,
@@ -60,6 +65,13 @@
       "title": "Flyin' Miata: product page",
       "checked": "2026-12-29",
       "summary": "Names 2001-2002 cars with Sport brakes and all 2003-2005 US cars, including the Mazdaspeed. Gives the rotor size and contents."
+    },
+    {
+      "url": "https://flyinmiata.com/products/flyin-miata-big-brake-kit-for-na-nb",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: Stage 3 brake kit page",
+      "checked": "2026-12-29",
+      "summary": "Says some 2002 and 2003 cars have standard brakes, and that all 2004-2005 cars have the larger rear rotors."
     }
   ],
   "confidence": "verified",

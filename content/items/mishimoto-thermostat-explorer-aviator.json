@@ -1,0 +1,90 @@
+{
+  "title": "Mishimoto racing thermostat (Explorer, Aviator)",
+  "slug": "mishimoto-thermostat-explorer-aviator",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Opens at 160°F instead of 190°F, so the engine runs cooler.",
+  "fit_type": "direct",
+  "fit_notes": "The product page is titled for the Mustang. Mishimoto lists the same part number for these cars.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "engines": [
+        "2-3-ecoboost",
+        "3-0-ecoboost"
+      ]
+    },
+    {
+      "generation": "lincoln-aviator-u611",
+      "years": [2020, 2025],
+      "engines": [
+        "3-0-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "engines": [
+        "3-3-hybrid"
+      ],
+      "note": "Mishimoto does not mention the hybrid."
+    },
+    {
+      "generation": "lincoln-aviator-u611",
+      "engines": [
+        "3-0-phev"
+      ],
+      "note": "Mishimoto does not mention the plug-in hybrid."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMTS-MUS8-11",
+  "price": {
+    "usd": 68.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/ford-mustang-v6-v8-thermostat-2011.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/ford-mustang-v6-v8-thermostat-2011.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Gives the opening temperatures, price and difficulty. The page itself names only the Mustang."
+    },
+    {
+      "url": "https://www.mishimoto.com/fits/ford/explorer/2020-2026",
+      "type": "manufacturer",
+      "title": "Mishimoto: parts for the 2020-2026 Ford Explorer",
+      "checked": "2026-12-29",
+      "summary": "Lists this part number for the four-cylinder and V6 Explorer."
+    },
+    {
+      "url": "https://www.mishimoto.com/fits/lincoln/aviator/2020-2025",
+      "type": "manufacturer",
+      "title": "Mishimoto: parts for the 2020-2025 Lincoln Aviator",
+      "checked": "2026-12-29",
+      "summary": "Lists this part number for the V6 Aviator."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "Mishimoto's own car pages list this exact part number for both models.",
+  "last_reviewed": "2026-12-29"
+}

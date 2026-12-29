@@ -1,0 +1,68 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (Explorer 2.3L, rear-wheel drive)",
+  "slug": "eibach-pro-kit-explorer-2-3-rwd",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowering springs for the four-cylinder Explorer with rear-wheel drive. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Eibach lists these for rear-wheel drive only. If yours has all-wheel drive, do not assume they fit. Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "engines": [
+        "2-3-ecoboost"
+      ],
+      "note": "Rear-wheel drive only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "st"
+      ],
+      "note": "Eibach sells a different part number for the ST."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda lowering springs",
+      "item": "steeda-lowering-springs-explorer",
+      "why": "Both replace the same springs."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-35-051-02-22",
+  "price": {
+    "usd": 395,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E10-35-051-02-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E10-35-051-02-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2027 Explorer 2.3L with rear-wheel drive, says to use factory shocks, and gives the price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the part number for this engine and drive type.",
+  "last_reviewed": "2026-12-29"
+}

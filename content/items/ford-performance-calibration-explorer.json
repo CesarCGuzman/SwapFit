@@ -1,0 +1,88 @@
+{
+  "title": "Ford Performance calibration (Explorer 3.0L)",
+  "slug": "ford-performance-calibration-explorer",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A tune with quicker throttle and shifts for the 3.0L Explorer. Legal in all 50 states, according to the store.",
+  "fit_type": "direct",
+  "fit_notes": "Premium fuel is required.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2024],
+      "trims": [
+        "st",
+        "platinum",
+        "king-ranch"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2025, 2026],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "The store lists 2020-2024 only."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda custom tune",
+      "item": "steeda-tune-explorer-3-0",
+      "why": "Both change how the engine is tuned. Never combine them."
+    },
+    {
+      "name": "Whipple Stage 1 package",
+      "item": "whipple-stage-1-explorer-st",
+      "why": "Both change how the engine is tuned. Never combine them."
+    },
+    {
+      "name": "aFe Scorcher Blue module, 2020-2024",
+      "item": "afe-scorcher-blue-explorer-st-2020-2024",
+      "why": "Both change how the engine is tuned. Never combine them."
+    },
+    {
+      "name": "aFe Scorcher Blue module, 2025-2026",
+      "item": "afe-scorcher-blue-explorer-st-2025-2026",
+      "why": "Both change how the engine is tuned. Never combine them."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": "The store says it has a 3-year, 36,000-mile warranty when a Ford dealer or certified technician installs it.",
+    "emissions": "The store says it is covered by California approval D-431-4.",
+    "street_legal": "The store says it is legal in all 50 states."
+  },
+  "safety_critical": false,
+  "brand": "Ford Performance",
+  "part_number": "M-9603-EX30",
+  "price": {
+    "usd": 740.31,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ford-performance-m-9603-ex30-explorer-st-calibration",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ford-performance-m-9603-ex30-explorer-st-calibration",
+      "type": "retailer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020-2024 ST, Platinum and King Ranch with the 3.0L. Gives the California approval number, warranty terms, fuel and price."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,60 @@
+{
+  "title": "aFe throttle body spacer (GR86, second BRZ)",
+  "slug": "afe-throttle-body-spacer-gr86-brz",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A spacer that goes behind the throttle body. The claimed gain is small.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2022, 2026]
+    },
+    {
+      "generation": "subaru-brz-zd8",
+      "years": [2022, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-38013",
+  "price": {
+    "usd": 128.57,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-38013-silver-bullet-throttle-body-spacer-orange",
+  "power": [
+    {
+      "claim": "Up to +2 hp and +2 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-46-38013-silver-bullet-throttle-body-spacer-orange"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-38013-silver-bullet-throttle-body-spacer-orange",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the cars, years and engine. Gives the claimed gain and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names both cars, the years and the engine.",
+  "last_reviewed": "2026-12-29"
+}

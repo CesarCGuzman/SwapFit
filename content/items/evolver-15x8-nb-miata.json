@@ -3,7 +3,7 @@
   "slug": "evolver-15x8-nb-miata",
   "section": "wheels-tires",
   "category": "wheels",
-  "summary": "A five-spoke 15-inch wheel that sits further out than the Kogeki 15 x 8.",
+  "summary": "A five-spoke 15-inch wheel between the narrow and wide versions.",
   "fit_type": "needs-extra-parts",
   "fit_notes": "Each wheel is rated for 1,213 lb (550 kg). Factory lug nuts work, but your socket must be less than 29 mm wide.",
   "fits": [
@@ -60,16 +60,16 @@
     }
   },
   "suspension_height": null,
-  "rubbing": "Flyin' Miata expects 205/50R15 and 225/45R15 to fit most NB cars without changes.",
-  "spacers": "Spacers change the clearance. Flyin' Miata recommends stronger studs if you use them.",
-  "brake_clearance": "Clears the factory brakes and Flyin' Miata's kits for this car. Check any other kit with their printable template.",
+  "rubbing": "205/50R15 or 225/45R15 should fit without changes in most cases.",
+  "spacers": null,
+  "brake_clearance": "Clears the factory brakes and all of Flyin' Miata's kits for this car.",
   "sources": [
     {
       "url": "https://flyinmiata.com/products/wheel-15-x-8-na-nb-evolver",
       "type": "manufacturer",
       "title": "Flyin' Miata: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the wheel size, offset, center bore, load rating, and tire and clearance advice."
+      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the wheel size, offset, center bore, and tire and clearance advice."
     }
   ],
   "confidence": "verified",

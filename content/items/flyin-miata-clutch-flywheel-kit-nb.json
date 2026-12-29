@@ -1,0 +1,55 @@
+{
+  "title": "Flyin' Miata clutch and lightweight flywheel kit (NB Miata)",
+  "slug": "flyin-miata-clutch-flywheel-kit-nb",
+  "section": "mods",
+  "category": "drivetrain",
+  "summary": "A stronger clutch with a lighter flywheel. Choose one of two clutch strengths.",
+  "fit_type": "direct",
+  "fit_notes": "For manual cars. Level 1 is rated for 318 lb-ft at the crank and Level 2 for 353 lb-ft, with a heavier pedal.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005],
+      "note": "Manual cars only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata Level 1 clutch",
+      "item": "flyin-miata-clutch-level-1-nb",
+      "why": "This kit already includes a clutch."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": [
+    "The light flywheel can make a harmless noise when you lift off the throttle."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": null,
+  "price": null,
+  "product_url": "https://flyinmiata.com/products/fm-na-nb-clutch-flywheel-happy-meal",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/fm-na-nb-clutch-flywheel-happy-meal",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the torque rating of each clutch and explains the noise and gasket advice."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years and the Mazdaspeed.",
+  "last_reviewed": "2026-12-29"
+}

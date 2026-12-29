@@ -1,7 +1,7 @@
 name: Preview site
 on:
   push:
-    branches: [main]
+    branches: [main, main-dhxs44] # the second is the working branch, so progress shows before a merge
   workflow_dispatch:
 
 permissions:

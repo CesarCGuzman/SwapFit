@@ -20,6 +20,7 @@ export function ItemList({ list }: { list: Listed[] }) {
           <div>
             <h3><Link href={`/parts/${i.slug}/`} className="hover:underline">{i.title}</Link></h3>
             <p className="mt-1 text-soft">{categoryLabel(i.category)}{i.sample && " (sample data)"}</p>
+            {i.section === "swaps" && <p className="mt-1">From: {i.donors.join(", ")}</p>}
             <p className="mt-2 max-w-prose">{i.summary}</p>
           </div>
           <div className="space-y-1.5">

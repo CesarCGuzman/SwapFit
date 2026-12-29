@@ -1,5 +1,5 @@
-import { SAFETY_CATEGORIES, type Generation, type Item, type Platform } from "./schema";
-import { configurations, matches, targetsGeneration, isRelevant } from "./fitment";
+import { SAFETY_CATEGORIES, type Build, type Generation, type Item, type Platform } from "./schema";
+import { configurations, judge, matches, targetsGeneration, isRelevant } from "./fitment";
 
 /** Honesty and safety rules. Returns plain-language problems; empty means OK. */
 
@@ -61,6 +61,10 @@ export function checkItem(item: Item, today = new Date().toISOString().slice(0, 
         p.push(`power claim "${w.claim}" comes from the manufacturer, so it is not an independent test`);
     }
   }
+  if (item.section === "swaps" && item.category === "engine") {
+    if (!item.concerns.emissions) p.push("is an engine swap, so it must say something about emissions rules");
+    if (!item.safety_critical) p.push("is an engine swap, so it must be marked safety_critical");
+  }
   if (item.section === "swaps")
     for (const n of item.oem_part_numbers)
       if (!urls.has(n.source_url)) p.push(`part number ${n.number} does not point to a listed source`);
@@ -83,7 +87,24 @@ export function checkGeneration(g: Generation): string[] {
   return p;
 }
 
-export type Content = { platforms: Platform[]; generations: Generation[]; items: Item[] };
+export function checkBuild(b: Build, c: Content, today = new Date().toISOString().slice(0, 10)): string[] {
+  const p: string[] = [];
+  if (b.told_us > today || b.last_reviewed > today) p.push("has a date in the future");
+  const g = c.generations.find((x) => x.slug === b.generation);
+  if (!g) return [...p, `points to unknown car "${b.generation}"`];
+  const cfg = configurations(g).find((x) => x.year === b.year && x.trim === b.trim && x.engine === b.engine);
+  if (!cfg) p.push("is a year, trim and engine that were never sold together");
+  for (const part of b.parts) {
+    if (!part.item) continue;
+    const item = c.items.find((i) => i.slug === part.item);
+    if (!item) p.push(`links to unknown item "${part.item}"`);
+    // One of the two is wrong, and a person has to find out which.
+    else if (cfg && judge(item, g, cfg) === "does-not-fit") p.push(`has "${part.item}" installed, but we say it does not fit this car`);
+  }
+  return p;
+}
+
+export type Content = { platforms: Platform[]; generations: Generation[]; items: Item[]; builds: Build[] };
 export type Problem = { where: string; message: string };
 
 /** Everything, including links between files. */
@@ -104,6 +125,7 @@ export function checkContent(c: Content, today?: string): Problem[] {
     add(g.slug, checkGeneration(g));
     if (!platforms.has(g.platform)) add(g.slug, [`points to unknown platform "${g.platform}"`]);
   }
+  for (const b of c.builds) add(b.slug, checkBuild(b, c, today));
   for (const item of c.items) {
     add(item.slug, checkItem(item, today));
     for (const t of [...item.fits, ...item.does_not_fit, ...item.unconfirmed]) {

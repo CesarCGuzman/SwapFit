@@ -1,0 +1,54 @@
+{
+  "slug": "2024-explorer-st",
+  "title": "Explorer ST on 20-inch forged wheels",
+  "generation": "ford-explorer-u625",
+  "year": 2024,
+  "trim": "st",
+  "engine": "3-0-ecoboost",
+  "owner": "Site owner",
+  "permission": true,
+  "summary": "A 2024 Explorer ST with a 3-inch cat-back exhaust, forged 20-inch wheels and all-season performance tires.",
+  "parts": [
+    {
+      "name": "Thermal R&D 3-inch cat-back exhaust",
+      "category": "exhaust",
+      "item": "thermal-rd-3in-catback-explorer-st"
+    },
+    {
+      "name": "KRNC forged wheels",
+      "category": "wheels",
+      "details": [
+        { "label": "Size", "value": "20 x 10.5 in" },
+        { "label": "Offset", "value": null }
+      ]
+    },
+    {
+      "name": "Continental DWS06+ tires",
+      "category": "tires",
+      "details": [
+        { "label": "Size", "value": null },
+        { "label": "Load rating", "value": null }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "file": "/photos/explorer-st-skyline.webp",
+      "alt": "2024 Explorer ST parked on a rooftop at night with a city skyline behind it",
+      "credit": "Site owner",
+      "permission": true,
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "file": "/photos/explorer-st-sunset.webp",
+      "alt": "Gray 2024 Explorer ST on forged wheels, parked on worn tarmac at sunset",
+      "credit": "Site owner",
+      "permission": true,
+      "width": 1333,
+      "height": 2000
+    }
+  ],
+  "told_us": "2026-12-28",
+  "last_reviewed": "2026-12-29"
+}

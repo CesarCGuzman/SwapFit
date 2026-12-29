@@ -87,7 +87,8 @@
     }
   ],
   "gaps": [
-    "Model years after 2025 are not checked yet."
+    "Model years after 2025 are not checked yet.",
+    "Factory tire sizes are only checked for 2022."
   ],
   "photo": null,
   "sources": [
@@ -146,7 +147,49 @@
       "title": "Cars.com 2025 aviator trims",
       "checked": "2026-12-28",
       "summary": "Lists the US trims for the year and the engine type fitted to each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-lincoln-aviator-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Lincoln Aviator tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
     }
   ],
-  "last_reviewed": "2026-12-28"
+  "last_reviewed": "2026-12-29",
+  "factory_tires": [
+    {
+      "trims": [
+        "standard"
+      ],
+      "years": [2022, 2022],
+      "size": "255/60R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "reserve",
+        "grand-touring"
+      ],
+      "years": [2022, 2022],
+      "size": "255/55R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "black-label-grand-touring"
+      ],
+      "years": [2022, 2022],
+      "size": "275/45R21",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "black-label"
+      ],
+      "years": [2022, 2022],
+      "size": "275/40R22",
+      "load_index": 107
+    }
+  ]
 }

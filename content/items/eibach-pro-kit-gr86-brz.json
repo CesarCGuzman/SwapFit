@@ -1,0 +1,61 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (GR86, BRZ)",
+  "slug": "eibach-pro-kit-gr86-brz",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the second-generation cars about 1.2 in at the front and 1.0 in at the rear. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Order for the generation you have. These are for the 2022 and newer cars only.",
+  "fits": [
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2022, 2026]
+    },
+    {
+      "generation": "subaru-brz-zd8",
+      "years": [2022, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-82-097-01-22",
+  "price": {
+    "usd": 395,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://www.eibach.com/product/E10-82-097-01-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.eibach.com/product/E10-82-097-01-22",
+      "type": "manufacturer",
+      "title": "Eibach: Pro-Kit product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2022-2027 GR86 and BRZ with the 2.4L engine, the price, and use with factory shocks."
+    },
+    {
+      "url": "https://eibach.com/product-releases/2022-2023-toyota-gr86-subaru-brz",
+      "type": "manufacturer",
+      "title": "Eibach: GR86 and BRZ release page",
+      "checked": "2026-12-29",
+      "summary": "Gives the drop for the springs and the bar diameters for the sway bar kits, by car."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the part number for both cars.",
+  "last_reviewed": "2026-12-29"
+}

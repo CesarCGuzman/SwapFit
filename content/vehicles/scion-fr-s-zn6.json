@@ -1,0 +1,159 @@
+{
+  "slug": "scion-fr-s-zn6",
+  "make": "Scion",
+  "model": "FR-S",
+  "vpic_models": [
+    "FR-S"
+  ],
+  "aliases": [
+    "FRS"
+  ],
+  "name": "First generation",
+  "code": "ZN6",
+  "platform": "toyota-subaru-zn6",
+  "years": [2013, 2016],
+  "market": "US",
+  "summary": "Rear-drive coupe with a 2.0L flat-four. Renamed the Toyota 86 for 2017, and closely related to the Subaru BRZ.",
+  "engines": [
+    {
+      "slug": "2-0",
+      "name": "2.0L flat-four (FA20)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "Base",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2013, 2016]
+        }
+      ]
+    },
+    {
+      "slug": "10-series",
+      "name": "10 Series",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2013, 2013]
+        }
+      ]
+    },
+    {
+      "slug": "monogram",
+      "name": "Monogram",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2014, 2014]
+        }
+      ]
+    },
+    {
+      "slug": "release-series-1",
+      "name": "Release Series 1.0",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2015, 2015]
+        }
+      ]
+    },
+    {
+      "slug": "release-series-2",
+      "name": "Release Series 2.0",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2016, 2016]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2013, 2016],
+      "size": "215/45R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "10-series"
+      ],
+      "years": [2013, 2013],
+      "size": "215/45R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "monogram"
+      ],
+      "years": [2014, 2014],
+      "size": "215/45R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "release-series-1"
+      ],
+      "years": [2015, 2015],
+      "size": "215/45R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "release-series-2"
+      ],
+      "years": [2016, 2016],
+      "size": "215/45R17",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "The factory tire load index is not confirmed for this car."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "type": "reference",
+      "title": "Wikipedia: Toyota 86",
+      "checked": "2026-12-29",
+      "summary": "Covers both generations sold as the Scion FR-S, Toyota 86, Toyota GR86 and Subaru BRZ, with chassis codes, engines and model years."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2013-scion-fr__s-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2013 Scion FR-S tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2014-scion-fr__s-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2014 Scion FR-S tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-scion-fr__s-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Scion FR-S tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-scion-fr__s-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Scion FR-S tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

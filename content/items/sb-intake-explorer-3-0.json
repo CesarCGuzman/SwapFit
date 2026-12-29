@@ -1,5 +1,5 @@
 {
-  "title": "S&B cold air intake (Explorer 3.0L, 2020-2026)",
+  "title": "S&B cold air intake (Explorer and Aviator 3.0L, 2020-2026)",
   "slug": "sb-intake-explorer-3-0",
   "section": "mods",
   "category": "intake-intercooler",
@@ -26,6 +26,14 @@
       "engines": [
         "3-0-ecoboost"
       ]
+    },
+    {
+      "generation": "lincoln-aviator-u611",
+      "years": [2020, 2025],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "The page names the Aviator without years."
     }
   ],
   "does_not_fit": [],
@@ -76,7 +84,7 @@
       "type": "retailer",
       "title": "Steeda product page",
       "checked": "2026-12-29",
-      "summary": "Lists the 2020-2026 ST and King Ranch 3.0L. Says it has no California approval."
+      "summary": "Lists the 2020-2026 ST and King Ranch 3.0L. Says it has no California approval. Also names the Aviator, without years."
     }
   ],
   "confidence": "unverified",

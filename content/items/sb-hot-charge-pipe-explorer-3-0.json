@@ -1,5 +1,5 @@
 {
-  "title": "S&B hot side intercooler pipe (Explorer 3.0L, 2020-2024)",
+  "title": "S&B hot side intercooler pipe (Explorer and Aviator 3.0L, 2020-2024)",
   "slug": "sb-hot-charge-pipe-explorer-3-0",
   "section": "mods",
   "category": "intake-intercooler",
@@ -14,6 +14,13 @@
         "st",
         "platinum"
       ],
+      "engines": [
+        "3-0-ecoboost"
+      ]
+    },
+    {
+      "generation": "lincoln-aviator-u611",
+      "years": [2020, 2024],
       "engines": [
         "3-0-ecoboost"
       ]
@@ -54,7 +61,7 @@
       "type": "retailer",
       "title": "Steeda product page",
       "checked": "2026-12-29",
-      "summary": "Lists the 2020-2024 ST and Platinum 3.0L. Says it is not approved for California."
+      "summary": "Lists the 2020-2024 Explorer ST and Platinum 3.0L and the 2020-2024 Aviator 3.0L. Says it is not approved for California."
     }
   ],
   "confidence": "unverified",

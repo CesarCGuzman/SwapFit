@@ -1,5 +1,5 @@
 {
-  "title": "aFe BladeRunner charge pipes, black (Explorer ST, built before 09/21)",
+  "title": "aFe BladeRunner charge pipes, black (Explorer ST and Aviator, built before 09/21)",
   "slug": "afe-charge-pipes-explorer-st-early",
   "section": "mods",
   "category": "intake-intercooler",
@@ -14,6 +14,14 @@
         "st"
       ],
       "note": "Built before 09/21, with the factory bypass valve on the hot-side pipe."
+    },
+    {
+      "generation": "lincoln-aviator-u611",
+      "years": [2020, 2021],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "Built before 09/21."
     }
   ],
   "does_not_fit": [],
@@ -73,6 +81,13 @@
       "title": "aFe Power: product page",
       "checked": "2026-12-29",
       "summary": "Names the 2020-2021 Explorer ST with the 3.0L engine, and gives the price, the build-date rule and the California restriction."
+    },
+    {
+      "url": "https://blog.afepower.com/explorer-st-hot-and-cold-charge-pipes/",
+      "type": "manufacturer",
+      "title": "aFe Power: Explorer ST charge pipes article",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2023 Explorer and Aviator with the 3.0L twin turbo, and gives the build date for each part number."
     }
   ],
   "confidence": "verified",

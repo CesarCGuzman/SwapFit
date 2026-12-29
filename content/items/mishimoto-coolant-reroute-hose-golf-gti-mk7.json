@@ -1,0 +1,59 @@
+{
+  "title": "Mishimoto coolant re-route hose (GTI and Golf R, 2015-2021)",
+  "slug": "mishimoto-coolant-reroute-hose-golf-gti-mk7",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Moves a coolant hose under the intake for a tidier engine bay.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "volkswagen-gti-mk7",
+      "years": [2015, 2021]
+    },
+    {
+      "generation": "volkswagen-golf-r-mk7",
+      "years": [2015, 2019]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "audi-s3-8v",
+      "note": "Mishimoto names the A3, not the S3."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-MK7-15RRBK",
+  "price": {
+    "usd": 33.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/silicone-intake-coolant-re-route-hose-kit-mk7-golf-2015.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/silicone-intake-coolant-re-route-hose-kit-mk7-golf-2015.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2021 GTI and Golf R, and the Audi A3."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,5 +1,5 @@
 {
-  "title": "Flyin' Miata Stage 1 big brake kit, front (Miata, 2016-2026)",
+  "title": "Flyin' Miata Stage 1 big brake kit, front (Miata 2016-2026, Fiat 124)",
   "slug": "flyin-miata-stage-1-big-brake-kit-nd",
   "section": "mods",
   "category": "brakes",
@@ -10,6 +10,10 @@
     {
       "generation": "mazda-mx-5-miata-nd",
       "years": [2016, 2026]
+    },
+    {
+      "generation": "fiat-124-spider-2017",
+      "years": [2017, 2020]
     }
   ],
   "does_not_fit": [],
@@ -57,7 +61,7 @@
       "type": "manufacturer",
       "title": "Flyin' Miata: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2016-2026 Miata and RF. Lists the contents, wheel clearance and price."
+      "summary": "Names the 2016-2026 Miata and Fiat 124, RF and Fiat 124. Lists the contents, wheel clearance and price."
     }
   ],
   "confidence": "verified",

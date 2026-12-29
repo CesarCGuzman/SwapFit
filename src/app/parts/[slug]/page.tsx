@@ -5,7 +5,7 @@ import { ConfidenceMark } from "@/components/marks";
 import { MyFit } from "@/components/my-fit";
 import { Sources } from "@/components/sources";
 import { getBuildsWith, getGenerations, getItem, getItems } from "@/lib/data";
-import { fitTable, isRelevant } from "@/lib/fitment";
+import { carsFor, fitTable } from "@/lib/fitment";
 import { CONFIDENCE_LABEL, FIT_TYPE_LABEL, SECTION_LABEL, carName, categoryLabel, fitLabel, isWeak, longDate, usd, yearRange } from "@/lib/labels";
 import type { Item } from "@/lib/schema";
 import { tireLoadWarnings } from "@/lib/tires";
@@ -17,7 +17,7 @@ export async function generateStaticParams() { return (await getItems()).map((i)
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const i = await getItem((await params).slug);
   if (!i) return {};
-  const cars = (await getGenerations()).filter((g) => isRelevant(i, g)).map((g) => `${g.make} ${g.model}`);
+  const cars = [...new Set(carsFor(i, await getGenerations()).map((g) => `${g.make} ${g.model}`))];
   return {
     title: i.universal ? i.title : `${i.title} fitment for ${cars.join(" and ")}`,
     description: i.summary,
@@ -80,7 +80,7 @@ export default async function PartPage({ params }: Props) {
   const i = await getItem((await params).slug);
   if (!i) notFound();
   const [all, builds] = await Promise.all([getGenerations(), getBuildsWith(i)]);
-  const relevant = all.filter((g) => isRelevant(i, g));
+  const relevant = carsFor(i, all);
   const platforms = new Set(relevant.map((g) => g.platform));
   const cars = all.filter((g) => platforms.has(g.platform));
   const loadWarnings = [...new Set(relevant.flatMap((g) => tireLoadWarnings(i, g)))];

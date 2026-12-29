@@ -1,0 +1,68 @@
+{
+  "title": "aFe 85 mm throttle body (Mustang GT, 2018-2025)",
+  "slug": "afe-throttle-body-mustang-gt",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger throttle body that costs less than the billet version.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2018, 2023],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2025],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe 85 mm billet throttle body",
+      "item": "afe-throttle-body-billet-s550-gt",
+      "why": "Both replace the throttle body, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-39108",
+  "price": {
+    "usd": 418.0,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-39108-afe-power-85mm-throttle-body",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-39108-afe-power-85mm-throttle-body",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2018-2025 Mustang GT. Says no tuning is needed and that it is not approved for California."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

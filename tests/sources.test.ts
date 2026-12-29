@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { parseRobots, robotsAllow } from "../scripts/lib/fetch-page";
+import { crawlDelay, parseRobots, robotsAllow } from "../scripts/lib/fetch-page";
 import { makeDraft } from "../src/lib/draft";
 import { loadContent } from "../src/lib/load";
 import { htmlToText, pageFacts, yearSpans } from "../src/lib/page-facts";
@@ -37,6 +37,11 @@ describe("reading a product page", () => {
     expect(pageFacts("<p>2017-2020 Toyota 86</p>", cars).fits).toHaveLength(1);
   });
   it("drops scripts and reads entities", () => expect(htmlToText("<script>x</script><p>A &amp; B&#39;s</p>")).toBe("A & B's"));
+  it("waits as long as a site asks", () => {
+    expect(crawlDelay("User-agent: x\nCrawl-delay: 9\n\nUser-agent: *\nDisallow: /a\nCrawl-delay: 5")).toBe(5000);
+    expect(crawlDelay("User-agent: x\nCrawl-delay: 9")).toBe(0);
+    expect(crawlDelay("User-agent: *\nCrawl-delay: 9999")).toBe(30_000);
+  });
   it("obeys robots.txt", () => {
     const r = parseRobots("User-agent: other\nDisallow: /\n\nUser-agent: *\nDisallow: /cart\nDisallow: /*.pdf$\nAllow: /cart/help");
     expect(["/", "/cart/x", "/cart/help", "/a.pdf", "/a.pdf?x"].map((p) => robotsAllow(r, p))).toEqual([true, false, true, false, true]);

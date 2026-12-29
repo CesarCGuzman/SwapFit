@@ -1,5 +1,5 @@
 {
-  "title": "Porterfield R4-S rear brake pads (Miata, 2006-2026)",
+  "title": "Porterfield R4-S rear brake pads (Miata 2006-2026, Fiat 124)",
   "slug": "porterfield-r4s-rear-pads-nc-nd",
   "section": "mods",
   "category": "brakes",
@@ -14,6 +14,10 @@
     {
       "generation": "mazda-mx-5-miata-nd",
       "years": [2016, 2026]
+    },
+    {
+      "generation": "fiat-124-spider-2017",
+      "years": [2017, 2020]
     }
   ],
   "does_not_fit": [],
@@ -45,7 +49,7 @@
       "type": "manufacturer",
       "title": "Flyin' Miata: product page",
       "checked": "2026-12-29",
-      "summary": "Says these fit all 2006-2015 and 2016-2026 Miatas. Gives the price and what the pads are good for."
+      "summary": "Says these fit all 2006-2015 and 2016-2026 Miatas. Gives the price and what the pads are good for. Names the Fiat 124 too."
     }
   ],
   "confidence": "verified",

@@ -21,6 +21,16 @@
       "engines": [
         "3-0-ecoboost"
       ]
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "v6",
+        "gt",
+        "gt-premium",
+        "gt-50-years"
+      ]
     }
   ],
   "does_not_fit": [],

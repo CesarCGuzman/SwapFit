@@ -1,0 +1,54 @@
+{
+  "title": "Mishimoto intercooler (Mustang EcoBoost, 2015-2023)",
+  "slug": "mishimoto-intercooler-s550-ecoboost",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger intercooler that keeps the engine cooler under hard use.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMINT-MUS4-15BK",
+  "price": {
+    "usd": 695.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/performance-intercooler-black-fits-ford-mustang-ecoboost-2015-2023.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/performance-intercooler-black-fits-ford-mustang-ecoboost-2015-2023.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2023 Mustang EcoBoost. Gives the price and install difficulty."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

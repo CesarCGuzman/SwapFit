@@ -1,5 +1,5 @@
 {
-  "title": "aFe Control sway bar set (Miata, 2016-2025)",
+  "title": "aFe Control sway bar set (Miata 2016-2025, Fiat 124)",
   "slug": "afe-sway-bars-nd-miata",
   "section": "mods",
   "category": "suspension",
@@ -10,6 +10,10 @@
     {
       "generation": "mazda-mx-5-miata-nd",
       "years": [2016, 2025]
+    },
+    {
+      "generation": "fiat-124-spider-2017",
+      "years": [2017, 2020]
     }
   ],
   "does_not_fit": [],
@@ -58,7 +62,7 @@
       "type": "manufacturer",
       "title": "aFe Power: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2016-2025 Miata with the 2.0L engine. Gives the bar sizes, settings and price."
+      "summary": "Names the 2016-2025 Miata and 2017-2020 Fiat 124. Gives the bar sizes, settings and price."
     }
   ],
   "confidence": "verified",

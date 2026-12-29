@@ -12,7 +12,13 @@
       "years": [2016, 2026]
     }
   ],
-  "does_not_fit": [],
+  "does_not_fit": [
+    {
+      "generation": "fiat-124-spider-2017",
+      "years": [2017, 2020],
+      "note": "Flyin' Miata says it is too short for this car."
+    }
+  ],
   "unconfirmed": [
     {
       "generation": "mazda-mx-5-miata-nc",

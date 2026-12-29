@@ -63,6 +63,12 @@ export function isRelevant(item: FitFields, g: Generation): boolean {
   return item.universal || configurations(g).some((c) => judge(item, g, c) === "fits");
 }
 
+/** Cars this item fits, in the order the listing names them, so the main car comes first. */
+export function carsFor(item: FitFields, cars: Generation[]): Generation[] {
+  const at = (g: Generation) => item.fits.findIndex((t) => targetsGeneration(t, g));
+  return cars.filter((g) => isRelevant(item, g)).sort((a, b) => at(a) - at(b));
+}
+
 export type FitRow = { trim: string; engine: string; spans: { verdict: Verdict; years: [number, number] }[] };
 
 /** One row per trim and engine we have something to say about, with years joined. */

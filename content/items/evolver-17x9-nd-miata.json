@@ -39,6 +39,11 @@
         "mazdaspeed"
       ],
       "note": "The page lists the 1999-2005 Miata but leaves out the Mazdaspeed. Ask Flyin' Miata first."
+    },
+    {
+      "generation": "fiat-124-spider-2017",
+      "years": [2017, 2020],
+      "note": "The page lists the 2016-2026 Miata but leaves out the Fiat. Ask Flyin' Miata first."
     }
   ],
   "required_parts": [

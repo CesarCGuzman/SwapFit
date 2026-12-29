@@ -1,0 +1,22 @@
+{
+  "slug": "ford-s550-s650",
+  "name": "Ford S550 and S650",
+  "summary": "The rear-wheel-drive Mustang chassis since 2015. The S650 (2024 and later) keeps much of the S550 suspension, but do not assume parts swap over.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(sixth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Ford Mustang (sixth generation)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2015-2023 Mustang (code S550), its engines, the V6 ending in 2017, and the Shelby, Bullitt and Mach 1 years."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(seventh_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Ford Mustang (seventh generation)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2024 and later Mustang (code S650), its engines, the Dark Horse and the GTD."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

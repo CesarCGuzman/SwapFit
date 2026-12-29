@@ -1,0 +1,87 @@
+{
+  "title": "Steeda Pro Active front struts (Mustang, 2015-2025)",
+  "slug": "steeda-pro-active-struts-mustang",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "The front pair from the Pro Active set.",
+  "fit_type": "direct",
+  "fit_notes": "Steeda says not to use these with springs that lower the car more than 1 inch.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "v6",
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium",
+        "gt-50-years",
+        "bullitt"
+      ],
+      "note": "Not for cars with MagneRide shocks."
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2025],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium"
+      ],
+      "note": "Not for cars with MagneRide shocks."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Control lowering springs (GT)",
+      "item": "afe-springs-mustang-gt",
+      "why": "They lower the car 1.5 inches in front. Steeda says its shocks are for drops of 1 inch or less."
+    },
+    {
+      "name": "aFe Control lowering springs (EcoBoost and V6)",
+      "item": "afe-springs-mustang-ecoboost-v6",
+      "why": "They lower the car more than 1 inch. Steeda says its shocks are for drops of 1 inch or less."
+    },
+    {
+      "name": "Steeda Pro Active shock and strut set",
+      "item": "steeda-pro-active-set-mustang",
+      "why": "The set already includes them."
+    }
+  ],
+  "difficulty": "hard",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-8424",
+  "price": {
+    "usd": 429.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-8424-s550-front-strut",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-8424-s550-front-strut",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2025 Mustang V6, EcoBoost, GT and Bullitt. Says they are for drops of 1 inch or less."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

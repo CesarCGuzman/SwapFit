@@ -1,0 +1,55 @@
+{
+  "title": "aFe drop-in air filters (Mustang GT and Dark Horse, 2024-2026)",
+  "slug": "afe-panel-filters-s650-gt",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A pair of washable filters for the factory air boxes.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "dark-horse"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says this part does not need a California approval number.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "10-10407RM",
+  "price": {
+    "usd": 122.4,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-10-10407rm-magnum-flow-pro-5-r-air-filter",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-10-10407rm-magnum-flow-pro-5-r-air-filter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2024-2026 Mustang GT and Dark Horse. Says the filters are sold as a pair."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

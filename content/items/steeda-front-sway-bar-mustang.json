@@ -1,0 +1,72 @@
+{
+  "title": "Steeda 38 mm front sway bar (Mustang, 2015-2026)",
+  "slug": "steeda-front-sway-bar-mustang",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A very stiff front bar with four settings.",
+  "fit_type": "direct",
+  "fit_notes": "With MagneRide shocks, do not use the softest setting. The bar would touch the ride height sensor.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "v6",
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium",
+        "gt-50-years",
+        "bullitt",
+        "gt350",
+        "gt350r",
+        "gt500"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "hard",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-1038",
+  "price": {
+    "usd": 351.96,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-1038-s550-massive-front-sway-bar",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-1038-s550-massive-front-sway-bar",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2026 Mustang V6, EcoBoost, GT, Bullitt, Shelby GT350 and Shelby GT500. Gives the bar size, settings and a warning for cars with MagneRide shocks."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

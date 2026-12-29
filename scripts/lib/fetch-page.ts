@@ -6,13 +6,14 @@ export type Page =
   | { kind: "blocked"; why: string };
 
 const AGENT = "source-checker/1.0";
-const PAUSE_MS = 2000;
+const PAUSE_MS = Number(process.env.PAUSE_MS) || 2000;
 const last = new Map<string, number>();
+const slower = new Map<string, number>();
 const robots = new Map<string, string[]>();
 
 async function get(url: string) {
   const host = new URL(url).host;
-  const wait = (last.get(host) ?? 0) + PAUSE_MS - Date.now();
+  const wait = (last.get(host) ?? 0) + Math.max(PAUSE_MS, slower.get(host) ?? 0) - Date.now();
   if (wait > 0) await new Promise((r) => setTimeout(r, wait));
   try {
     return await fetch(url, { headers: { "user-agent": AGENT }, signal: AbortSignal.timeout(30_000) });
@@ -37,6 +38,18 @@ export function parseRobots(txt: string): string[] {
   }
   return rules;
 }
+/** How long the site asks robots to wait between pages, up to 30 seconds. */
+export function crawlDelay(txt: string): number {
+  let applies = false, inAgents = false, ms = 0;
+  for (const raw of txt.split(/\r?\n/)) {
+    const m = /^\s*(user-agent|crawl-delay|allow|disallow)\s*:\s*([^#]*)/i.exec(raw);
+    if (!m) continue;
+    if (m[1].toLowerCase() === "user-agent") { applies = (inAgents && applies) || m[2].trim() === "*"; inAgents = true; continue; }
+    inAgents = false;
+    if (applies && m[1].toLowerCase() === "crawl-delay") ms = Math.max(ms, Number(m[2]) * 1000 || 0);
+  }
+  return Math.min(ms, 30_000);
+}
 export function robotsAllow(rules: string[], path: string): boolean {
   let best = { length: -1, allow: true };
   for (const r of rules) {
@@ -52,7 +65,9 @@ export async function fetchPage(url: string): Promise<Page> {
   try {
     if (!robots.has(u.origin)) {
       const r = await get(`${u.origin}/robots.txt`);
-      robots.set(u.origin, r.ok ? parseRobots(await r.text()) : []);
+      const txt = r.ok ? await r.text() : "";
+      robots.set(u.origin, parseRobots(txt));
+      slower.set(u.host, crawlDelay(txt));
     }
     if (!robotsAllow(robots.get(u.origin)!, u.pathname + u.search)) return { kind: "blocked", why: "the site asks robots not to read this page" };
     const r = await get(url);

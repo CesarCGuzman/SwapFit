@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto aluminum transmission pan (Explorer, Aviator)",
+  "title": "Mishimoto aluminum transmission pan (Explorer, Aviator, Mustang)",
   "slug": "mishimoto-transmission-pan-explorer-aviator",
   "section": "mods",
   "category": "drivetrain",
@@ -21,6 +21,28 @@
       "engines": [
         "3-0-ecoboost"
       ]
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2018, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium"
+      ],
+      "note": "Ten-speed automatic only."
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium"
+      ],
+      "note": "Ten-speed automatic only."
     }
   ],
   "does_not_fit": [],
@@ -75,6 +97,13 @@
       "title": "Mishimoto: parts for the 2020-2025 Lincoln Aviator",
       "checked": "2026-12-29",
       "summary": "Lists this part number for the Aviator."
+    },
+    {
+      "url": "https://www.mishimoto.com/fits/ford/mustang/2024-2026",
+      "type": "manufacturer",
+      "title": "Mishimoto: parts for the 2024-2026 Mustang",
+      "checked": "2026-12-29",
+      "summary": "Lists this pan for the Mustang. The product page says it fits the 10R60 and 10R80 automatics."
     }
   ],
   "confidence": "verified",

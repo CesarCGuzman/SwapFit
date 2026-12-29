@@ -1,0 +1,79 @@
+{
+  "title": "Steeda clutch assist spring (Mustang, 2015-2023)",
+  "slug": "steeda-clutch-spring-s550",
+  "section": "mods",
+  "category": "drivetrain",
+  "summary": "A lighter spring that makes the clutch pedal easier to judge.",
+  "fit_type": "direct",
+  "fit_notes": "It may not work with the Ford Performance no-lift shift tune.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "v6",
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium",
+        "gt-50-years",
+        "bullitt",
+        "mach-1"
+      ],
+      "note": "Manual only."
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2018],
+      "trims": [
+        "gt350",
+        "gt350r"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2019, 2020],
+      "trims": [
+        "gt350",
+        "gt350r"
+      ],
+      "note": "Steeda says it does not fit the 2019-2020 GT350."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-7022",
+  "price": {
+    "usd": 15.98,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-7022-s550-clutch-spring",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-7022-s550-clutch-spring",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2023 Mustang V6, EcoBoost, GT, Bullitt, Mach 1 and Shelby GT350. Says it does not fit the 2019-2020 GT350."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

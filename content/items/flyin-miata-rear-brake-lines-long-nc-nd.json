@@ -1,5 +1,5 @@
 {
-  "title": "Flyin' Miata extended rear brake lines (Miata, 2006-2026)",
+  "title": "Flyin' Miata extended rear brake lines (Miata 2006-2026, Fiat 124)",
   "slug": "flyin-miata-rear-brake-lines-long-nc-nd",
   "section": "mods",
   "category": "brakes",
@@ -14,6 +14,10 @@
     {
       "generation": "mazda-mx-5-miata-nd",
       "years": [2016, 2026]
+    },
+    {
+      "generation": "fiat-124-spider-2017",
+      "years": [2017, 2020]
     }
   ],
   "does_not_fit": [],
@@ -56,7 +60,7 @@
       "type": "manufacturer",
       "title": "Flyin' Miata: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2006-2015 and 2016-2026 Miata, with either roof. Says the lines are DOT legal and need the factory calipers."
+      "summary": "Names the 2006-2015 and 2016-2026 Miata and Fiat 124, with either roof. Says the lines are DOT legal and need the factory calipers."
     }
   ],
   "confidence": "verified",

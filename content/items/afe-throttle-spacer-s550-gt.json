@@ -1,0 +1,68 @@
+{
+  "title": "aFe throttle body spacer (Mustang GT, 2015-2023)",
+  "slug": "afe-throttle-spacer-s550-gt",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A spacer between the throttle body and the engine.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "gt-50-years"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-550-43 names the 2016-2019 Mustang 5.0L only, though aFe sells it for 2011-2023 cars.",
+    "street_legal": "In California, the approval covers only the years it names."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-33020",
+  "price": {
+    "usd": 128.57,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-33020-silver-bullet-throttle-body-spacer",
+  "power": [
+    {
+      "claim": "Up to +14 hp and +15 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-46-33020-silver-bullet-throttle-body-spacer"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-33020-silver-bullet-throttle-body-spacer",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2023 Mustang GT. Covers 2011-2023 cars and gives California approval D-550-43."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-43.pdf",
+      "type": "reference",
+      "title": "California approval D-550-43",
+      "checked": "2026-12-29",
+      "summary": "Lists part 46-33020 for the 2016-2019 Mustang with the 5.0L engine."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

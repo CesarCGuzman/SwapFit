@@ -1,0 +1,55 @@
+{
+  "title": "Mishimoto race axle-back exhaust (Mustang GT, 2015-2017)",
+  "slug": "mishimoto-axle-back-s550-gt",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A louder rear section that you cut and clamp in place.",
+  "fit_type": "needs-modification",
+  "fit_notes": "The factory pipes must be cut.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2017],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "gt-50-years"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMEXH-MUS8-15ARP",
+  "price": {
+    "usd": 543.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/race-axle-back-exhaust-fits-ford-mustang-gt-2015-2017.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/race-axle-back-exhaust-fits-ford-mustang-gt-2015-2017.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2017 Mustang GT. Says it is a cut and clamp design."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

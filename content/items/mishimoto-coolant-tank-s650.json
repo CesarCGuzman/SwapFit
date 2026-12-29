@@ -1,0 +1,56 @@
+{
+  "title": "Mishimoto aluminum coolant tank (Mustang, 2024-2026)",
+  "slug": "mishimoto-coolant-tank-s650",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Replaces the plastic coolant tank, which can turn yellow and crack.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRT-MUS-24P",
+  "price": {
+    "usd": 227.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/aluminum-coolant-expansion-tank-ford-mustang-gt-ecoboost-2024-polished.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/aluminum-coolant-expansion-tank-ford-mustang-gt-ecoboost-2024-polished.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2024-2026 Mustang EcoBoost and GT. Gives the price and install difficulty."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

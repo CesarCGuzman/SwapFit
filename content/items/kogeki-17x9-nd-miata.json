@@ -1,5 +1,5 @@
 {
-  "title": "Kogeki 17 x 9 wheels (Miata, 2016-2026)",
+  "title": "Kogeki 17 x 9 wheels (Miata 2016-2026, Fiat 124)",
   "slug": "kogeki-17x9-nd-miata",
   "section": "wheels-tires",
   "category": "wheels",
@@ -20,6 +20,10 @@
       "generation": "mazda-mx-5-miata-nb",
       "years": [1999, 2005],
       "note": "Needs a 10 mm spacer and springs 2.5 inches wide or smaller."
+    },
+    {
+      "generation": "fiat-124-spider-2017",
+      "years": [2017, 2020]
     }
   ],
   "does_not_fit": [],
@@ -85,7 +89,7 @@
       "type": "manufacturer",
       "title": "Flyin' Miata: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2016-2026 Miata and RF, and older cars with spacers. Gives the size, offset, load rating, and tire and clearance advice."
+      "summary": "Names the 2016-2026 Miata and Fiat 124, RF and Fiat 124, and older cars with spacers. Gives the size, offset, load rating, and tire and clearance advice."
     }
   ],
   "confidence": "verified",

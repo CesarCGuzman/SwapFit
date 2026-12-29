@@ -1,0 +1,69 @@
+{
+  "title": "Steeda hood strut kit (Mustang, 2015-2023)",
+  "slug": "steeda-hood-struts-s550",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "Gas struts that hold the hood up in place of the prop rod.",
+  "fit_type": "direct",
+  "fit_notes": "Not for aftermarket hoods, because of their weight.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "v6",
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium",
+        "gt-50-years",
+        "bullitt"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-mustang-s550",
+      "trims": [
+        "gt350",
+        "gt350r",
+        "gt500"
+      ],
+      "note": "Steeda says the hood is different on these cars."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Steeda",
+  "part_number": "555-0687",
+  "price": {
+    "usd": 139.96,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-0687-s550-hood-strut-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-0687-s550-hood-strut-kit",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2023 Mustang V6, EcoBoost, GT and Bullitt. Says it does not fit the GT350, GT500 or aftermarket hoods."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

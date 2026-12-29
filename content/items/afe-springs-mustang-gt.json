@@ -1,0 +1,74 @@
+{
+  "title": "aFe Control lowering springs (Mustang GT, 2015-2026)",
+  "slug": "afe-springs-mustang-gt",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lower the car 1.5 inches in front and 1.25 inches in the rear.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "gt-50-years"
+      ],
+      "note": "Not for cars with MagneRide shocks."
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "Not for cars with MagneRide shocks."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "trims": [
+        "gt350",
+        "gt350r"
+      ],
+      "note": "The text mentions the GT350, but the fitment line does not. Many of those cars have MagneRide."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "410-301001-N",
+  "price": {
+    "usd": 357.2,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-410-301001-n-afe-control-lowering-springs",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-410-301001-n-afe-control-lowering-springs",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2026 Mustang GT. Gives the drop and says it does not fit MagneRide cars."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

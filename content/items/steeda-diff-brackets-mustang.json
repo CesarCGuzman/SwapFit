@@ -1,0 +1,65 @@
+{
+  "title": "Steeda differential support brackets (Mustang, 2015-2023)",
+  "slug": "steeda-diff-brackets-mustang",
+  "section": "mods",
+  "category": "drivetrain",
+  "summary": "Braces that hold the rear differential still under hard launches.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "v6",
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium",
+        "gt-50-years",
+        "bullitt",
+        "mach-1"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s650",
+      "note": "The title says 2015-2026, but the fitment list stops at 2023."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-4050",
+  "price": {
+    "usd": 199.96,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-4050-s550-differential-support-brackets",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-4050-s550-differential-support-brackets",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2023 Mustang V6, EcoBoost, GT, Bullitt and Mach 1. The title also says 2024-2026, but the fitment list stops at 2023."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

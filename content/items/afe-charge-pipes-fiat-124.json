@@ -1,0 +1,62 @@
+{
+  "title": "aFe BladeRunner charge pipes (Fiat 124)",
+  "slug": "afe-charge-pipes-fiat-124",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Aluminum pipes that replace the factory ones between the turbo and the engine.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "fiat-124-spider-2017",
+      "years": [2017, 2020]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe BladeRunner intercooler with pipes",
+      "item": "afe-intercooler-fiat-124",
+      "why": "That kit already includes these pipes."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-20354-B",
+  "price": {
+    "usd": 537.42,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-20354-b-bladerunner-hot-and-cold-side-intercooler-tubes",
+  "power": [
+    {
+      "claim": "Up to +11 hp and +14 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-46-20354-b-bladerunner-hot-and-cold-side-intercooler-tubes"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-20354-b-bladerunner-hot-and-cold-side-intercooler-tubes",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2017-2020 Fiat 124 with the 1.4L turbo. Gives the claimed gain, price and California restriction."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

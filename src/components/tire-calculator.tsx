@@ -75,7 +75,7 @@ export function TireCalculator({ cars }: { cars: Generation[] }) {
                 setNow({ ...now, size: f.size, load: f.load_index?.toString() ?? "" });
               }}>
                 <option value="" disabled>Choose one to fill in</option>
-                {factory.map((f, i) => <option key={i} value={i}>{f.size}, {yearRange(f.years)} {f.trims.map((t) => car.trims.find((x) => x.slug === t)!.name).join(", ")}</option>)}
+                {factory.map((f, i) => <option key={i} value={i}>{f.size}{f.axle ? ` ${f.axle}` : ""}, {yearRange(f.years)} {f.trims.map((t) => car.trims.find((x) => x.slug === t)!.name).join(", ")}</option>)}
               </select>
             </label>
           ) : <p className="text-soft">We have not confirmed the factory tire size for this version. It is on the sticker in the driver&apos;s door.</p>}

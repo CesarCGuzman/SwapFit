@@ -1,0 +1,61 @@
+{
+  "title": "aFe MACH Force-Xp axle-back exhaust (Mustang GT, 2015-2017)",
+  "slug": "afe-axle-back-s550-gt",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A lower-cost steel rear section with black tips.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2017],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "gt-50-years"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe MACH Force-Xp 3-inch cat-back exhaust",
+      "item": "afe-cat-back-s550-v6-gt",
+      "why": "A cat-back system replaces the same rear section."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says this part does not need a California approval number.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-43105-B",
+  "price": {
+    "usd": 675.0,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-43105-b-mach-force-xp-2-1-2-409-stainless-steel-axle-back-exhaust-system",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-43105-b-mach-force-xp-2-1-2-409-stainless-steel-axle-back-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2017 Mustang GT. Gives the pipe size and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

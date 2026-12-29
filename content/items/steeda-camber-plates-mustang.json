@@ -1,0 +1,76 @@
+{
+  "title": "Steeda camber plates for coilovers (Mustang, 2015-2026)",
+  "slug": "steeda-camber-plates-mustang",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Upper mounts that let you correct the front alignment on a lowered car.",
+  "fit_type": "direct",
+  "fit_notes": "For cars with coilovers. Steeda names its own, KW V3 and Viking.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "v6",
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium",
+        "gt-50-years",
+        "bullitt",
+        "mach-1",
+        "gt350",
+        "gt350r",
+        "gt500"
+      ],
+      "note": "Only with coilovers."
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium",
+        "dark-horse"
+      ],
+      "note": "Only with coilovers."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "shop",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-8174",
+  "price": {
+    "usd": 488.71,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-8174-s550-coilover-camber-plate-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-8174-s550-coilover-camber-plate-kit",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2026 Mustang V6, EcoBoost, GT, Bullitt, Mach 1, Shelby GT350, Shelby GT500 and Dark Horse. Says they adjust camber but not caster, and names the coilovers they work with."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,71 @@
+{
+  "title": "aFe Super Stock intake (Mustang EcoBoost, 2015-2023)",
+  "slug": "afe-super-stock-s550-ecoboost",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger filter and tube that reuse part of the factory intake.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Momentum GT intake (2015-2017)",
+      "item": "afe-intake-s550-ecoboost-2015",
+      "why": "Both replace the intake, so choose one."
+    },
+    {
+      "name": "aFe Momentum GT intake (2018-2023)",
+      "item": "afe-intake-s550-ecoboost-2018",
+      "why": "Both replace the intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "55-10006R",
+  "price": {
+    "usd": 193.32,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-55-10006r-super-stock-induction-system-w-pro-5r-filter-media",
+  "power": [
+    {
+      "claim": "Up to +22 hp and +21 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-55-10006r-super-stock-induction-system-w-pro-5r-filter-media"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-55-10006r-super-stock-induction-system-w-pro-5r-filter-media",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2023 Mustang EcoBoost. Gives the claimed gain, price and California restriction."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

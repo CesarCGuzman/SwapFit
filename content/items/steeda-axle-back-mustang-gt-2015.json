@@ -1,0 +1,56 @@
+{
+  "title": "Steeda axle-back exhaust (Mustang GT, 2015-2017)",
+  "slug": "steeda-axle-back-mustang-gt-2015",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A louder stainless rear section for the V8.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2017],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "gt-50-years"
+      ],
+      "note": "Steeda describes it for the fastback. Ask about the convertible."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "Steeda",
+  "part_number": "555-3613",
+  "price": {
+    "usd": 759.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-3613-s550-axle-back",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-3613-s550-axle-back",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2017 Mustang GT. Describes the material and sound."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

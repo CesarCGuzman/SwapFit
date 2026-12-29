@@ -2,7 +2,7 @@ import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:f
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { checkFit, fitTable, isRelevant } from "../src/lib/fitment";
+import { carsFor, checkFit, fitTable, isRelevant } from "../src/lib/fitment";
 import { fitLabel } from "../src/lib/labels";
 import { loadContent } from "../src/lib/load";
 import { modelChoices, otherYears } from "../src/lib/picker";
@@ -78,6 +78,10 @@ describe("fitment", () => {
     const bar = item("eibach-front-anti-roll-bar-86-brz");
     expect([isRelevant(bar, first), isRelevant(bar, second)]).toEqual([true, true]);
     expect(checkFit(bar, first, { trim: "ts" }).status).toBe("not-confirmed");
+  });
+  it("puts the car a part was made for first", () => {
+    const wheel = item("kogeki-17x8-nd-miata");
+    expect(carsFor(wheel, content.generations).map((g) => g.code)).toEqual(["ND", "NA", "NB", null]);
   });
 });
 

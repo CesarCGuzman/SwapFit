@@ -24,7 +24,17 @@
     "flyin-miata-stage-1-turbo-na-1996-1997 | emissions | The product page gives California approval number D-602-3, which we do not mention.": "2026-12-29",
     "kogeki-15x7-nb-miata | years | Mazda MX-5 Miata: we say 1990-1997. The sources say 1990-1993, counting only years we cover.": "2026-12-29",
     "kogeki-15x8-nb-miata | years | Mazda MX-5 Miata: we say 1990-1997. The sources say 1990-1993, counting only years we cover.": "2026-12-29",
-    "kogeki-15x9-nb-miata | years | Mazda MX-5 Miata: we say 1990-1997. The sources say 1990-1993, counting only years we cover.": "2026-12-29"
+    "kogeki-15x9-nb-miata | years | Mazda MX-5 Miata: we say 1990-1997. The sources say 1990-1993, counting only years we cover.": "2026-12-29",
+    "afe-throttle-body-billet-s550-gt | emissions | The product page gives California approval number D-550-54, which we do not mention.": "2026-12-29",
+    "mishimoto-catch-can-s550-gt-2015 | years | Ford Mustang: we say 2015-2017. The sources say 2015-2023, counting only years we cover.": "2026-12-29",
+    "mishimoto-catch-can-s550-gt-2018 | years | Ford Mustang: we say 2018-2023. The sources say 2015-2023, counting only years we cover.": "2026-12-29",
+    "mishimoto-induction-hose-s550-gt | years | Ford Mustang: we say 2015-2017. The sources say 2015-2023, counting only years we cover.": "2026-12-29",
+    "mishimoto-oil-cooler-s550-ecoboost | years | Ford Mustang: we say 2015-2017. The sources say 2015-2023, counting only years we cover.": "2026-12-29",
+    "mishimoto-oil-cooler-s550-gt-2015 | years | Ford Mustang: we say 2015-2017. The sources say 2015-2023, counting only years we cover.": "2026-12-29",
+    "mishimoto-trans-cooler-s550 | years | Ford Mustang: we say 2015-2017. The sources say 2015-2023, counting only years we cover.": "2026-12-29",
+    "mishimoto-transmission-pan-explorer-aviator | years | Ford Mustang: we say 2018-2023. The sources say 2015-2023, counting only years we cover.": "2026-12-29",
+    "steeda-blow-off-adapter-mustang-ecoboost | years | Ford Mustang: we say 2024-2025. The sources say 2024-2026, counting only years we cover.": "2026-12-29",
+    "steeda-open-intake-mustang-gt | years | Ford Mustang: we say 2015-2022. The sources say 2015-2023, counting only years we cover.": "2026-12-29"
   },
   "files": {
     "https://eibach.com/storage/instructions/D3175.pdf": "7145714a6de0df3f",
@@ -39,6 +49,10 @@
     "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-431-4.pdf": "a6f6e4228dd9799a",
     "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759-3.pdf": "c17498a0bdff46ed",
     "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-231-72.pdf": "9b9fe0b4f23c8726",
-    "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-231-73.pdf": "cc0a0b30f12169da"
+    "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-231-73.pdf": "cc0a0b30f12169da",
+    "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-31.pdf": "f54a0f485edf2959",
+    "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-59.pdf": "11baa972536ccf52",
+    "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-43.pdf": "c5b43c95c08acc97",
+    "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759-1.pdf": "220506bcf2720f62"
   }
 }

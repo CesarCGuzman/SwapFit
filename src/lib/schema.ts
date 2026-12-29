@@ -171,6 +171,8 @@ export const GenerationSchema = z.strictObject({
     years,
     size: text,
     load_index: z.number().int().nullable(),
+    /** Only when the front and rear sizes differ. */
+    axle: z.enum(["front", "rear"]).optional(),
   })).default([]),
   gaps: z.array(text).default([]),
   photo: PhotoSchema.nullable(),

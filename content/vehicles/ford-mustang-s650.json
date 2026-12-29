@@ -1,0 +1,229 @@
+{
+  "slug": "ford-mustang-s650",
+  "make": "Ford",
+  "model": "Mustang",
+  "vpic_models": [
+    "Mustang"
+  ],
+  "aliases": [
+    "Mustang",
+    "Dark Horse"
+  ],
+  "name": "Seventh generation (S650)",
+  "code": "S650",
+  "platform": "ford-s550-s650",
+  "years": [2024, 2026],
+  "market": "US",
+  "summary": "The current Mustang, with new body panels and engines on a chassis carried over from 2015-2023.",
+  "engines": [
+    {
+      "slug": "2-3-ecoboost",
+      "name": "2.3L EcoBoost I4 turbo"
+    },
+    {
+      "slug": "5-0",
+      "name": "5.0L V8 (Coyote)"
+    },
+    {
+      "slug": "5-2-supercharged",
+      "name": "5.2L supercharged V8 (Predator)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "ecoboost",
+      "name": "EcoBoost",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "ecoboost-premium",
+      "name": "EcoBoost Premium",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "gt",
+      "name": "GT",
+      "offered": [
+        {
+          "engine": "5-0",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "gt-premium",
+      "name": "GT Premium",
+      "offered": [
+        {
+          "engine": "5-0",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "dark-horse",
+      "name": "Dark Horse",
+      "offered": [
+        {
+          "engine": "5-0",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "dark-horse-sc",
+      "name": "Dark Horse SC",
+      "offered": [
+        {
+          "engine": "5-2-supercharged",
+          "years": [2026, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "dark-horse"
+      ],
+      "years": [2024, 2025],
+      "size": "255/40R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ],
+      "years": [2024, 2025],
+      "size": "235/50R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "gt"
+      ],
+      "years": [2024, 2025],
+      "size": "255/45R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "gt-premium"
+      ],
+      "years": [2024, 2025],
+      "size": "255/40R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "dark-horse"
+      ],
+      "years": [2024, 2026],
+      "size": "275/40R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "dark-horse"
+      ],
+      "years": [2026, 2026],
+      "size": "255/40R19",
+      "load_index": 96,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "dark-horse-sc"
+      ],
+      "years": [2026, 2026],
+      "size": "305/30R20",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "dark-horse-sc"
+      ],
+      "years": [2026, 2026],
+      "size": "315/30R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ],
+      "years": [2026, 2026],
+      "size": "235/50R18",
+      "load_index": 97
+    },
+    {
+      "trims": [
+        "gt"
+      ],
+      "years": [2026, 2026],
+      "size": "255/45R18",
+      "load_index": 99
+    },
+    {
+      "trims": [
+        "gt-premium"
+      ],
+      "years": [2026, 2026],
+      "size": "255/40R19",
+      "load_index": 96
+    }
+  ],
+  "gaps": [
+    "The optional Performance Pack has different tires, brakes and springs. The site does not ask about it yet, so read the notes on brake and wheel parts.",
+    "The site does not ask whether your car is a fastback or a convertible. Parts that differ say so in a note.",
+    "The Mustang GTD is a very different car and is not covered here.",
+    "Factory tire load ratings are confirmed only for some 2026 cars."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(seventh_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Ford Mustang (seventh generation)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2024 and later Mustang (code S650), its engines, the Dark Horse and the GTD."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

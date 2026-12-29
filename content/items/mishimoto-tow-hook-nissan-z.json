@@ -1,0 +1,61 @@
+{
+  "title": "Mishimoto front tow hook (Nissan Z, 2023-2026)",
+  "slug": "mishimoto-tow-hook-nissan-z",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "A fold-down tow ring for track days.",
+  "fit_type": "direct",
+  "fit_notes": "It comes in several colors.",
+  "fits": [
+    {
+      "generation": "nissan-z-rz34",
+      "years": [2023, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe front tow hook",
+      "item": "afe-front-tow-hook-nissan-z",
+      "why": "Both use the same mount, so choose one."
+    },
+    {
+      "name": "Mishimoto license plate relocation kit",
+      "item": "mishimoto-plate-kit-nissan-z",
+      "why": "Both use the same mount, so choose one."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMTH-Z-23P",
+  "price": {
+    "usd": 86.5,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/racing-tow-hook-polished-front-fits-nissan-z-2023.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/racing-tow-hook-polished-front-fits-nissan-z-2023.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2023 and newer Nissan Z."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

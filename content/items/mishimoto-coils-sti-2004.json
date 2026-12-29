@@ -1,0 +1,71 @@
+{
+  "title": "Mishimoto ignition coils, set of 4 (WRX STI, 2004-2010)",
+  "slug": "mishimoto-coils-sti-2004",
+  "section": "mods",
+  "category": "electronics",
+  "summary": "New ignition coils made to match the factory parts.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "subaru-wrx-gd-gg",
+      "years": [2004, 2007],
+      "trims": [
+        "sti"
+      ]
+    },
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2008, 2010],
+      "trims": [
+        "sti",
+        "sti-special-edition"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "subaru-wrx-gd-gg",
+      "years": [2004, 2007],
+      "trims": [
+        "wrx-sedan",
+        "wrx-wagon"
+      ],
+      "note": "The title says WRX and STI, but the text names only the STI."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMIG-WRX-0404",
+  "price": {
+    "usd": 205.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/ignition-coil-set-of-4-subaru-wrx-sti-2004-2010.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/ignition-coil-set-of-4-subaru-wrx-sti-2004-2010.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "The text names the 2004-2010 WRX STI."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

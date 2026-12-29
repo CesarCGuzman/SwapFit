@@ -1,9 +1,9 @@
 {
-  "title": "Mishimoto silicone hose kit (350Z, 2007-2009)",
+  "title": "Mishimoto coolant hoses (350Z, 2007-2009)",
   "slug": "mishimoto-hoses-350z-2007",
   "section": "mods",
   "category": "cooling",
-  "summary": "Silicone hoses that replace the factory rubber ones.",
+  "summary": "Silicone hoses in place of the factory rubber.",
   "fit_type": "direct",
   "fit_notes": null,
   "fits": [
@@ -33,11 +33,11 @@
     "checked": "2026-12-29",
     "seller": "Mishimoto"
   },
-  "product_url": "https://www.mishimoto.com/fits/nissan/p/MMHOSE-Z33-HRBK/silicone-hose-kit-black-fits-nissan-350z-2007-2009.html",
+  "product_url": "https://www.mishimoto.com/silicone-hose-kit-black-fits-nissan-350z-2007-2009.html",
   "power": [],
   "sources": [
     {
-      "url": "https://www.mishimoto.com/fits/nissan/p/MMHOSE-Z33-HRBK/silicone-hose-kit-black-fits-nissan-350z-2007-2009.html",
+      "url": "https://www.mishimoto.com/silicone-hose-kit-black-fits-nissan-350z-2007-2009.html",
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
@@ -45,6 +45,6 @@
     }
   ],
   "confidence": "verified",
-  "confidence_reason": "The maker lists the car and years.",
+  "confidence_reason": "The maker names the car and years.",
   "last_reviewed": "2026-12-29"
 }

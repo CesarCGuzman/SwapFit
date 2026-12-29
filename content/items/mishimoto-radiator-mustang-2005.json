@@ -1,0 +1,54 @@
+{
+  "title": "Mishimoto aluminum radiator (Mustang, 2005-2014)",
+  "slug": "mishimoto-radiator-mustang-2005",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A larger metal radiator in the factory spot.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s197",
+      "engines": [
+        "3-7-v6",
+        "4-6-v8",
+        "5-0-v8"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRAD-MUS-05",
+  "price": {
+    "usd": 549.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/ford-mustang-aluminum-radiator-performance-05.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/ford-mustang-aluminum-radiator-performance-05.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2005-2014 Mustang 3.7L, 4.6L and 5.0L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Mishimoto intercooler pipe kit (Focus ST, 2013-2018)",
+  "slug": "mishimoto-intercooler-pipes-focus-st",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Both larger intercooler pipes in one kit.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-focus-st",
+      "years": [2013, 2018]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe charge pipes",
+      "item": "afe-charge-pipes-focus-st",
+      "why": "Both replace the same pipes, so choose one."
+    },
+    {
+      "name": "Mishimoto cold-side intercooler pipe",
+      "item": "mishimoto-cold-side-pipe-focus-st",
+      "why": "The kit already includes this pipe."
+    },
+    {
+      "name": "Mishimoto hot-side intercooler pipe",
+      "item": "mishimoto-hot-side-pipe-focus-st",
+      "why": "The kit already includes this pipe."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMICP-FOST-13KWBK",
+  "price": {
+    "usd": 405.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/intercooler-pipe-kit-black-fits-ford-focus-st-2013-2018.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/intercooler-pipe-kit-black-fits-ford-focus-st-2013-2018.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2013-2018 Focus ST."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

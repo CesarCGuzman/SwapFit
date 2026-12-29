@@ -1,0 +1,71 @@
+{
+  "title": "Borne Off-Road rear shock skid plates (Bronco, 2021-2026)",
+  "slug": "borne-rear-shock-skid-plates-bronco",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "Steel plates that protect the lower rear shock mounts.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2021, 2026],
+      "trims": [
+        "base",
+        "big-bend",
+        "black-diamond",
+        "outer-banks",
+        "badlands",
+        "wildtrak",
+        "first-edition",
+        "everglades",
+        "heritage",
+        "heritage-limited",
+        "stroppe"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-6",
+      "trims": [
+        "raptor"
+      ],
+      "note": "The page does not name the Raptor, which has its own suspension."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Borne Off-Road",
+  "part_number": "BNSD-BR-21RSBK",
+  "price": {
+    "usd": 84.5,
+    "checked": "2026-12-29",
+    "seller": "Borne Off-Road"
+  },
+  "product_url": "https://www.mishimoto.com/borne-off-road-rear-shock-skid-plates-ford-bronco-2021.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/borne-off-road-rear-shock-skid-plates-ford-bronco-2021.html",
+      "type": "manufacturer",
+      "title": "Borne Off-Road: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021 and newer Bronco."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

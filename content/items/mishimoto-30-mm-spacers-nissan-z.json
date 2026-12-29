@@ -1,0 +1,66 @@
+{
+  "title": "Mishimoto 30 mm wheel spacers, pair (Nissan Z, 2023-2026)",
+  "slug": "mishimoto-30-mm-spacers-nissan-z",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two bolt-on spacers that push each wheel out 30 mm.",
+  "fit_type": "direct",
+  "fit_notes": "The factory studs may need trimming so they do not touch the wheel. Tighten the spacer nuts to the torque in the maker's instructions.",
+  "fits": [
+    {
+      "generation": "nissan-z-rz34",
+      "years": [2023, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto 15 mm wheel spacers, pair",
+      "item": "mishimoto-15-mm-spacers-nissan-z",
+      "why": "Never stack two spacers on one wheel."
+    },
+    {
+      "name": "Mishimoto 20 mm wheel spacers, pair",
+      "item": "mishimoto-20-mm-spacers-nissan-z",
+      "why": "Never stack two spacers on one wheel."
+    },
+    {
+      "name": "Mishimoto 25 mm wheel spacers, pair",
+      "item": "mishimoto-25-mm-spacers-nissan-z",
+      "why": "Never stack two spacers on one wheel."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Mishimoto",
+  "part_number": "MMWS-007-300BK",
+  "price": {
+    "usd": 175.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/mishimoto-5x114-3-wheel-spacers-nissan-z-2023-30mm.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/mishimoto-5x114-3-wheel-spacers-nissan-z-2023-30mm.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2023 and newer Nissan Z. Says the factory studs may need trimming."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -3,14 +3,13 @@
   "slug": "mishimoto-radiator-350z-2007",
   "section": "mods",
   "category": "cooling",
-  "summary": "A thicker aluminum radiator.",
+  "summary": "A larger metal radiator in the factory spot.",
   "fit_type": "direct",
   "fit_notes": null,
   "fits": [
     {
       "generation": "nissan-350z-z33",
-      "years": [2007, 2009],
-      "note": "For manual cars. Mishimoto says automatics also need a separate transmission cooler."
+      "years": [2007, 2009]
     }
   ],
   "does_not_fit": [],
@@ -34,11 +33,11 @@
     "checked": "2026-12-29",
     "seller": "Mishimoto"
   },
-  "product_url": "https://www.mishimoto.com/fits/nissan/p/MMRAD-350Z-07/07-09-nissan-350z-aluminum-radiator.html",
+  "product_url": "https://www.mishimoto.com/07-09-nissan-350z-aluminum-radiator.html",
   "power": [],
   "sources": [
     {
-      "url": "https://www.mishimoto.com/fits/nissan/p/MMRAD-350Z-07/07-09-nissan-350z-aluminum-radiator.html",
+      "url": "https://www.mishimoto.com/07-09-nissan-350z-aluminum-radiator.html",
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
@@ -46,6 +45,6 @@
     }
   ],
   "confidence": "verified",
-  "confidence_reason": "The maker lists the car and years.",
+  "confidence_reason": "The maker names the car and years.",
   "last_reviewed": "2026-12-29"
 }

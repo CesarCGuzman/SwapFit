@@ -1,0 +1,54 @@
+{
+  "title": "Mishimoto oil catch can (Camaro SS manual, 2010-2015)",
+  "slug": "mishimoto-catch-can-camaro-ss-2010-manual",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A can that catches oil mist before it reaches the intake.",
+  "fit_type": "direct",
+  "fit_notes": "2010 and 2011 cars also need GM bushing 22762586. Empty the can regularly.",
+  "fits": [
+    {
+      "generation": "chevrolet-camaro-gen-5",
+      "years": [2010, 2015],
+      "trims": [
+        "ss"
+      ],
+      "note": "Manual cars only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMBCC-CSS-10PBE",
+  "price": {
+    "usd": 225.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/chevrolet-camaro-ss-baffled-oil-catch-can-2010-2015.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/chevrolet-camaro-ss-baffled-oil-catch-can-2010-2015.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2010-2015 Camaro SS with a manual. Says 2010 and 2011 cars also need GM part 22762586."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

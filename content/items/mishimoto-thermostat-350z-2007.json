@@ -1,9 +1,9 @@
 {
-  "title": "Mishimoto racing thermostat (350Z, 2007-2009)",
+  "title": "Mishimoto thermostat (350Z, 2007-2009)",
   "slug": "mishimoto-thermostat-350z-2007",
   "section": "mods",
   "category": "cooling",
-  "summary": "Opens at a lower temperature than the factory one.",
+  "summary": "It opens at a lower temperature than the factory part.",
   "fit_type": "direct",
   "fit_notes": null,
   "fits": [
@@ -33,18 +33,18 @@
     "checked": "2026-12-29",
     "seller": "Mishimoto"
   },
-  "product_url": "https://www.mishimoto.com/fits/nissan/p/MMTS-350Z-07/nissan-350z-racing-thermostat-07-09.html",
+  "product_url": "https://www.mishimoto.com/nissan-350z-racing-thermostat-07-09.html",
   "power": [],
   "sources": [
     {
-      "url": "https://www.mishimoto.com/fits/nissan/p/MMTS-350Z-07/nissan-350z-racing-thermostat-07-09.html",
+      "url": "https://www.mishimoto.com/nissan-350z-racing-thermostat-07-09.html",
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Mishimoto files it under the 2007-2009 350Z."
+      "summary": "The title names the 2007-2009 350Z."
     }
   ],
   "confidence": "verified",
-  "confidence_reason": "The maker lists the car and years.",
+  "confidence_reason": "The maker names the car and years.",
   "last_reviewed": "2026-12-29"
 }

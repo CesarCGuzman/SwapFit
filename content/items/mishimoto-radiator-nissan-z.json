@@ -1,0 +1,63 @@
+{
+  "title": "Mishimoto aluminum radiator (Nissan Z, 2023-2026)",
+  "slug": "mishimoto-radiator-nissan-z",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A larger metal radiator in the factory spot.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "nissan-z-rz34",
+      "years": [2023, 2026],
+      "trims": [
+        "sport",
+        "performance",
+        "proto-spec"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "nissan-z-rz34",
+      "trims": [
+        "nismo"
+      ],
+      "note": "Mishimoto says it does not fit the Nismo."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRAD-Z-23",
+  "price": {
+    "usd": 685.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/performance-aluminum-radiator-nissan-z-2023.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/performance-aluminum-radiator-nissan-z-2023.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2023 and newer Nissan Z. Says it does not fit the Nismo."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

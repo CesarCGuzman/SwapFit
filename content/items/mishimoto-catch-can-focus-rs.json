@@ -1,0 +1,50 @@
+{
+  "title": "Mishimoto oil catch can (Focus RS, 2016-2018)",
+  "slug": "mishimoto-catch-can-focus-rs",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A can that catches oil mist before it reaches the intake.",
+  "fit_type": "direct",
+  "fit_notes": "Check the can every 500 miles at first, and empty it regularly.",
+  "fits": [
+    {
+      "generation": "ford-focus-rs",
+      "years": [2016, 2018]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMBCC-RS-16PBE2",
+  "price": {
+    "usd": 249.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/ford-focus-rs-baffled-oil-catch-can-2016.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/ford-focus-rs-baffled-oil-catch-can-2016.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2018 Focus RS."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

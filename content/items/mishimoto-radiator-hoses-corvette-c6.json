@@ -1,0 +1,65 @@
+{
+  "title": "Mishimoto radiator hoses (Corvette, 2009-2013)",
+  "slug": "mishimoto-radiator-hoses-corvette-c6",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Silicone hoses in place of the factory rubber.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "chevrolet-corvette-c6",
+      "years": [2009, 2013],
+      "trims": [
+        "base",
+        "grand-sport",
+        "z06",
+        "427-convertible"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "chevrolet-corvette-c6",
+      "years": [2009, 2013],
+      "trims": [
+        "zr1"
+      ],
+      "note": "Mishimoto does not name the ZR1."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-VET-09BK",
+  "price": {
+    "usd": 165.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/silicone-radiator-hose-kit-black-fits-chevrolet-c-6-corvette-z06-2009-2014.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/silicone-radiator-hose-kit-black-fits-chevrolet-c-6-corvette-z06-2009-2014.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2009-2013 Corvette and Z06."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

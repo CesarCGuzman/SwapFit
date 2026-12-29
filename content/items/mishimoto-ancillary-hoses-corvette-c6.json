@@ -1,0 +1,54 @@
+{
+  "title": "Mishimoto extra coolant hoses (Corvette, 2005-2008)",
+  "slug": "mishimoto-ancillary-hoses-corvette-c6",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Silicone hoses in place of the factory rubber.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "chevrolet-corvette-c6",
+      "years": [2005, 2008],
+      "trims": [
+        "base",
+        "z06"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-VET-05ANCBL",
+  "price": {
+    "usd": 285.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/silicone-ancillary-hose-kit-blue-fits-chevrolet-c6-corvette-z06-2009-2014.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/silicone-ancillary-hose-kit-blue-fits-chevrolet-c6-corvette-z06-2009-2014.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "The title and text name the 2005-2008 Corvette and Z06. The web address says 2009-2014."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

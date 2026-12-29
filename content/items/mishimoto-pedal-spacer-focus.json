@@ -1,0 +1,54 @@
+{
+  "title": "Mishimoto gas pedal spacer (Focus RS and ST, 2013-2018)",
+  "slug": "mishimoto-pedal-spacer-focus",
+  "section": "mods",
+  "category": "interior",
+  "summary": "Raises the gas pedal closer to the brake for easier heel-and-toe downshifts.",
+  "fit_type": "direct",
+  "fit_notes": "Mishimoto says it is only for spirited driving. Practice with the new pedal position before you drive in traffic.",
+  "fits": [
+    {
+      "generation": "ford-focus-rs",
+      "years": [2016, 2018]
+    },
+    {
+      "generation": "ford-focus-st",
+      "years": [2013, 2018]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Mishimoto",
+  "part_number": "MMGP-RS-16BK",
+  "price": {
+    "usd": 99.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/ford-focus-rs-pedal-spacer-2016.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/ford-focus-rs-pedal-spacer-2016.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2018 Focus RS and the 2013-2018 Focus ST."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

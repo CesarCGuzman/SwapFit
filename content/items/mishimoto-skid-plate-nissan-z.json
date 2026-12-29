@@ -1,0 +1,63 @@
+{
+  "title": "Mishimoto skid plate (Nissan Z, 2023-2026)",
+  "slug": "mishimoto-skid-plate-nissan-z",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "A 3 mm aluminum plate that protects the underside of the engine.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "nissan-z-rz34",
+      "years": [2023, 2026],
+      "trims": [
+        "sport",
+        "performance",
+        "proto-spec"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "nissan-z-rz34",
+      "trims": [
+        "nismo"
+      ],
+      "note": "Mishimoto says it does not fit the Nismo bumper."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMSD-Z-23",
+  "price": {
+    "usd": 446.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/mishimoto-skid-plate-nissan-z-2023.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/mishimoto-skid-plate-nissan-z-2023.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2023 and newer Nissan Z. Says it does not fit the Nismo bumper."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

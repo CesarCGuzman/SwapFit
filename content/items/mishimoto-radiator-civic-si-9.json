@@ -1,0 +1,53 @@
+{
+  "title": "Mishimoto aluminum radiator (Civic Si, 2012-2015)",
+  "slug": "mishimoto-radiator-civic-si-9",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A larger metal radiator in the factory spot.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-9",
+      "years": [2012, 2015],
+      "trims": [
+        "si"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRAD-CIV-12SI",
+  "price": {
+    "usd": 399.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/performance-aluminum-radiator-honda-civic-si-2012-2015.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/performance-aluminum-radiator-honda-civic-si-2012-2015.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2012-2015 Civic Si."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

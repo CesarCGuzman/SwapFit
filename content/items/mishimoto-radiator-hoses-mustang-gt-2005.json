@@ -1,0 +1,53 @@
+{
+  "title": "Mishimoto radiator hoses (Mustang GT, 2005-2006)",
+  "slug": "mishimoto-radiator-hoses-mustang-gt-2005",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Silicone hoses in place of the factory rubber.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2005, 2006],
+      "trims": [
+        "gt"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-MUS-05BL",
+  "price": {
+    "usd": 182.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/silicone-radiator-hose-kit-blue-fits-ford-mustang-v8-2005-2006.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/silicone-radiator-hose-kit-blue-fits-ford-mustang-v8-2005-2006.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2005-2006 Mustang V8."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

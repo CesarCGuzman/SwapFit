@@ -1,0 +1,54 @@
+{
+  "title": "Mishimoto 15 mm wheel spacers, pair (Civic Type R, 2017-2021)",
+  "slug": "mishimoto-15-mm-spacers-type-r-2017",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two bolt-on spacers that push each wheel out 15 mm.",
+  "fit_type": "direct",
+  "fit_notes": "Check that the wheel studs do not touch the back of the wheel. Tighten the spacer nuts to the torque in the maker's instructions.",
+  "fits": [
+    {
+      "generation": "honda-civic-10",
+      "years": [2017, 2021],
+      "trims": [
+        "type-r",
+        "type-r-limited"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Mishimoto",
+  "part_number": "MMWS-013-150BK",
+  "price": {
+    "usd": 152.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/mishimoto-5-120-wheel-spacers-fits-honda-civic-type-r-2017-2021-15mm.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/mishimoto-5-120-wheel-spacers-fits-honda-civic-type-r-2017-2021-15mm.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2017-2021 Civic Type R."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

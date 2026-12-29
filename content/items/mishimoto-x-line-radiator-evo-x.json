@@ -1,0 +1,55 @@
+{
+  "title": "Mishimoto X-Line radiator (Lancer Evolution X, 2008-2015)",
+  "slug": "mishimoto-x-line-radiator-evo-x",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A thicker radiator for track use.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mitsubishi-lancer-evolution-x"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto aluminum radiator",
+      "item": "mishimoto-radiator-evo-x",
+      "why": "Both replace the radiator, so choose one."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRAD-EVO-10X",
+  "price": {
+    "usd": 475.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/mitsubishi-lancer-evolution-10-performance-aluminum-radiator-08-triple.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/mitsubishi-lancer-evolution-10-performance-aluminum-radiator-08-triple.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2008-2015 Lancer Evolution X."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

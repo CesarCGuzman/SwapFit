@@ -1,0 +1,55 @@
+{
+  "title": "Mishimoto oil catch can system (WRX, 2008-2014)",
+  "slug": "mishimoto-catch-can-wrx-2008",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Two cans that catch oil mist before it reaches the intake.",
+  "fit_type": "direct",
+  "fit_notes": "Empty the cans regularly.",
+  "fits": [
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2008, 2014],
+      "trims": [
+        "base",
+        "premium",
+        "limited"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMBCC-WRX-08SBE",
+  "price": {
+    "usd": 469.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/subaru-wrx-baffled-oil-catch-can-kit-08-14.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/subaru-wrx-baffled-oil-catch-can-kit-08-14.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2008-2014 WRX."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

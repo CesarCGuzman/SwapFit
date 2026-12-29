@@ -1,0 +1,60 @@
+{
+  "title": "Mishimoto ignition coils, set of 6 (Mustang 3.7L, 2011-2016)",
+  "slug": "mishimoto-coils-mustang-v6-2011",
+  "section": "mods",
+  "category": "electronics",
+  "summary": "New ignition coils made to match the factory parts.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2011, 2014],
+      "engines": [
+        "3-7-v6"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2016],
+      "engines": [
+        "3-7"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMIG-MUS6-1106",
+  "price": {
+    "usd": 204.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/ignition-coil-set-of-6-ford-mustang-3-7l-2011-2016.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/ignition-coil-set-of-6-ford-mustang-3-7l-2011-2016.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2011-2016 Mustang 3.7L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

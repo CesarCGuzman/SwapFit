@@ -1,17 +1,18 @@
 {
-  "title": "Mishimoto secondary race radiator (Civic Type R, 2017-2021)",
+  "title": "Mishimoto second radiator (Civic Type R, 2017-2021)",
   "slug": "mishimoto-secondary-radiator-type-r-2017",
   "section": "mods",
   "category": "cooling",
-  "summary": "A second radiator for cars that see long track sessions.",
+  "summary": "An extra radiator for track use.",
   "fit_type": "direct",
   "fit_notes": null,
   "fits": [
     {
       "generation": "honda-civic-10",
       "years": [2017, 2021],
-      "engines": [
-        "2-0-turbo"
+      "trims": [
+        "type-r",
+        "type-r-limited"
       ]
     }
   ],
@@ -36,18 +37,18 @@
     "checked": "2026-12-29",
     "seller": "Mishimoto"
   },
-  "product_url": "https://www.mishimoto.com/fits/honda/civic/p/MMRAD-CTR-17S/civic-type-r-secondary-race-radiator-2017.html",
+  "product_url": "https://www.mishimoto.com/civic-type-r-secondary-race-radiator-2017.html",
   "power": [],
   "sources": [
     {
-      "url": "https://www.mishimoto.com/fits/honda/civic/p/MMRAD-CTR-17S/civic-type-r-secondary-race-radiator-2017.html",
+      "url": "https://www.mishimoto.com/civic-type-r-secondary-race-radiator-2017.html",
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Lists the 2017-2021 Civic Type R."
+      "summary": "Names the 2017-2021 Civic Type R."
     }
   ],
   "confidence": "verified",
-  "confidence_reason": "The maker lists the car and years.",
+  "confidence_reason": "The maker names the car and years.",
   "last_reviewed": "2026-12-29"
 }

@@ -1,0 +1,57 @@
+{
+  "title": "Mishimoto ignition coils, set of 4 (WRX and STI 2.5L, 2011-2021)",
+  "slug": "mishimoto-coils-wrx-sti-2011",
+  "section": "mods",
+  "category": "electronics",
+  "summary": "New ignition coils made to match the factory parts.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2011, 2014]
+    },
+    {
+      "generation": "subaru-wrx-va",
+      "years": [2015, 2021],
+      "engines": [
+        "2-5-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMIG-STI-1104",
+  "price": {
+    "usd": 214.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/ignition-coil-set-of-4-fits-subaru-wrx-sti-2-5l-2011-2021.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/ignition-coil-set-of-4-fits-subaru-wrx-sti-2-5l-2011-2021.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2011-2021 WRX and STI 2.5L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

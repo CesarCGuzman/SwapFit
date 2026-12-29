@@ -26,7 +26,7 @@ If these overlap, `does_not_fit` wins, then `unconfirmed`, then `fits`.
 ## Rules
 
 - `null` means "not confirmed". Use it instead of guessing. An empty list `[]` means "we checked, there are none".
-- Open every source yourself. Write the summary in your own words.
+- Open every source yourself. If a site blocks Claude, use [Copy a page for Claude](copy-a-page-for-claude.md). Write the summary in your own words.
 - `verified` needs an `oem` or `manufacturer` source. A store listing is `retailer`.
 - `owner-confirmed` needs two owner sources with different `owner` labels and `"installed": true`. `reported` needs one.
 - If a source disagrees, give it `"stance": "disputes"` and set the confidence to `disputed`.

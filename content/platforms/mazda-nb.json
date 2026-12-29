@@ -1,0 +1,15 @@
+{
+  "slug": "mazda-nb",
+  "name": "Mazda NB",
+  "summary": "Second-generation MX-5 Miata chassis. No other US model shares it.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(NB)",
+      "type": "reference",
+      "title": "Wikipedia: Mazda MX-5 (NB)",
+      "checked": "2026-12-28",
+      "summary": "Covers the second-generation MX-5 (code NB) and the 2004-2005 Mazdaspeed version."
+    }
+  ],
+  "last_reviewed": "2026-12-28"
+}

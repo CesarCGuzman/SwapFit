@@ -1,0 +1,81 @@
+{
+  "title": "Thermal R&D 3-inch cat-back exhaust",
+  "slug": "thermal-rd-3in-catback-explorer-st",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "Stainless 3-inch exhaust for the Explorer ST. There are two versions, for cars with and without a gasoline particulate filter (GPF), so check which one yours has first.",
+  "fit_type": "direct",
+  "fit_notes": "Order the version that matches your car. The retailer says the under-hood sticker shows whether it has a GPF.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "trims": [
+        "st"
+      ],
+      "note": "Choose the GPF or non-GPF version to match your car."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "king-ranch",
+        "platinum",
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "The manufacturer page we checked names only the ST, even though this trim has the same engine."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "Thermal R&D",
+  "part_number": null,
+  "price": {
+    "usd": 1699.99,
+    "checked": "2026-12-28",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/thermal-r-d-b917-c917-explorer-st-3in-cat-back-exhaust-system-w-front-pipes",
+  "sources": [
+    {
+      "url": "https://thermalrd.com/",
+      "type": "manufacturer",
+      "title": "Thermal R&D home page",
+      "checked": "2026-12-28",
+      "summary": "Advertises its 3-inch cat-back for the 2020-2027 Explorer ST. The detailed product page could not be opened."
+    },
+    {
+      "url": "https://www.steeda.com/thermal-r-d-b917-c917-explorer-st-3in-cat-back-exhaust-system-w-front-pipes",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-28",
+      "summary": "Lists ST fitment, 304 stainless construction, price, and separate GPF and non-GPF versions. The part number on the page (B9-C917) does not match the one in its own web address (B917-C917), so we leave the number blank."
+    },
+    {
+      "url": null,
+      "type": "owner",
+      "title": "Owner report: 2024 Explorer ST",
+      "checked": "2026-12-28",
+      "summary": "The owner of a 2024 Explorer ST reports having this 3-inch cat-back installed.",
+      "owner": "site-owner",
+      "installed": true
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists it for the Explorer ST, and one 2024 ST owner has it installed.",
+  "last_reviewed": "2026-12-28"
+}

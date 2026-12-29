@@ -1,0 +1,253 @@
+{
+  "slug": "ford-explorer-u625",
+  "make": "Ford",
+  "model": "Explorer",
+  "vpic_models": [
+    "Explorer"
+  ],
+  "aliases": [
+    "Explorer ST",
+    "Explorer Timberline",
+    "U625"
+  ],
+  "name": "Sixth generation",
+  "code": "U625",
+  "platform": "ford-cd6",
+  "years": [2020, 2026],
+  "market": "US",
+  "summary": "Three-row SUV that returned to a rear-drive-based layout for 2020. The ST uses a twin-turbo 3.0L V6; most other trims use a 2.3L turbo four.",
+  "engines": [
+    {
+      "slug": "2-3-ecoboost",
+      "name": "2.3L EcoBoost I4 turbo"
+    },
+    {
+      "slug": "3-0-ecoboost",
+      "name": "3.0L EcoBoost V6 twin-turbo"
+    },
+    {
+      "slug": "3-3-hybrid",
+      "name": "3.3L V6 hybrid"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "Base",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2020, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "xlt",
+      "name": "XLT",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2020, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "st-line",
+      "name": "ST-Line",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "limited",
+      "name": "Limited",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2020, 2024]
+        },
+        {
+          "engine": "3-3-hybrid",
+          "years": [2020, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "timberline",
+      "name": "Timberline",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2021, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "st",
+      "name": "ST",
+      "offered": [
+        {
+          "engine": "3-0-ecoboost",
+          "years": [2020, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "king-ranch",
+      "name": "King Ranch",
+      "offered": [
+        {
+          "engine": "3-0-ecoboost",
+          "years": [2021, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "platinum",
+      "name": "Platinum",
+      "offered": [
+        {
+          "engine": "3-0-ecoboost",
+          "years": [2020, 2025]
+        },
+        {
+          "engine": "3-3-hybrid",
+          "years": [2021, 2023]
+        },
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2025, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "active",
+      "name": "Active",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2025, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "tremor",
+      "name": "Tremor",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2026, 2026]
+        },
+        {
+          "engine": "3-0-ecoboost",
+          "years": [2026, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "active"
+      ],
+      "years": [2025, 2025],
+      "size": "P255/65R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "st-line",
+        "platinum",
+        "active"
+      ],
+      "years": [2025, 2025],
+      "size": "P255/55R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "st",
+        "st-line",
+        "platinum"
+      ],
+      "years": [2025, 2025],
+      "size": "P275/45R21",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "2027 model year details are not checked yet.",
+    "Which 2021-2023 Limited models were sold as hybrids is not confirmed.",
+    "Factory tire load ratings, and tire sizes for years other than 2025, are not confirmed."
+  ],
+  "photo": {
+    "file": "/photos/explorer-st-sunset.webp",
+    "alt": "Gray 2024 Ford Explorer ST on aftermarket wheels, parked on worn tarmac at sunset",
+    "credit": "Site owner",
+    "permission": true,
+    "width": 1333,
+    "height": 2000
+  },
+  "sources": [
+    {
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Ford-Explorer-Technical-Specs.pdf",
+      "type": "oem",
+      "title": "Ford: 2025 Explorer technical specifications",
+      "checked": "2026-12-28",
+      "summary": "Ford's own sheet for 2025: trims, engines per trim, wheel and tire sizes."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Explorer",
+      "type": "reference",
+      "title": "Wikipedia: Ford Explorer",
+      "checked": "2026-12-28",
+      "summary": "Describes the sixth generation (U625), its engines and trim changes by year, and the Police Interceptor Utility derived from it."
+    },
+    {
+      "url": "https://www.cars.com/research/ford-explorer-2020/",
+      "type": "reference",
+      "title": "Cars.com 2020 explorer trims",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year and the engine type fitted to each."
+    },
+    {
+      "url": "https://www.cars.com/research/ford-explorer-2021/",
+      "type": "reference",
+      "title": "Cars.com 2021 explorer trims",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year and the engine type fitted to each."
+    },
+    {
+      "url": "https://www.cars.com/research/ford-explorer-2022/",
+      "type": "reference",
+      "title": "Cars.com 2022 explorer trims",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year and the engine type fitted to each."
+    },
+    {
+      "url": "https://www.cars.com/research/ford-explorer-2023/",
+      "type": "reference",
+      "title": "Cars.com 2023 explorer trims",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year and the engine type fitted to each."
+    },
+    {
+      "url": "https://www.cars.com/research/ford-explorer-2024/",
+      "type": "reference",
+      "title": "Cars.com 2024 explorer trims",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year and the engine type fitted to each."
+    },
+    {
+      "url": "https://www.cars.com/research/ford-explorer-2026/",
+      "type": "reference",
+      "title": "Cars.com 2026 explorer trims",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year and the engine type fitted to each."
+    }
+  ],
+  "last_reviewed": "2026-12-28"
+}

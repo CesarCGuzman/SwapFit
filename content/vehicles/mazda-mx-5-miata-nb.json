@@ -1,0 +1,166 @@
+{
+  "slug": "mazda-mx-5-miata-nb",
+  "make": "Mazda",
+  "model": "MX-5 Miata",
+  "vpic_models": [
+    "MX-5"
+  ],
+  "aliases": [
+    "Miata",
+    "NB Miata",
+    "Mazdaspeed Miata",
+    "MSM"
+  ],
+  "name": "Second generation (NB)",
+  "code": "NB",
+  "platform": "mazda-nb",
+  "years": [1999, 2005],
+  "market": "US",
+  "summary": "Lightweight rear-drive roadster with a 1.8L four. The 2004-2005 Mazdaspeed is turbocharged and does not always take the same parts as other NBs.",
+  "engines": [
+    {
+      "slug": "1-8",
+      "name": "1.8L I4"
+    },
+    {
+      "slug": "1-8-turbo",
+      "name": "1.8L I4 turbo (Mazdaspeed)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "Base",
+      "offered": [
+        {
+          "engine": "1-8",
+          "years": [1999, 2005]
+        }
+      ]
+    },
+    {
+      "slug": "ls",
+      "name": "LS",
+      "offered": [
+        {
+          "engine": "1-8",
+          "years": [2000, 2005]
+        }
+      ]
+    },
+    {
+      "slug": "se",
+      "name": "Special Edition / SE",
+      "offered": [
+        {
+          "engine": "1-8",
+          "years": [2000, 2003]
+        }
+      ]
+    },
+    {
+      "slug": "10th-anniversary",
+      "name": "10th Anniversary",
+      "offered": [
+        {
+          "engine": "1-8",
+          "years": [1999, 1999]
+        }
+      ]
+    },
+    {
+      "slug": "shinsen",
+      "name": "Shinsen",
+      "offered": [
+        {
+          "engine": "1-8",
+          "years": [2003, 2003]
+        }
+      ]
+    },
+    {
+      "slug": "club-sport",
+      "name": "Club Sport",
+      "offered": [
+        {
+          "engine": "1-8",
+          "years": [2003, 2003]
+        }
+      ]
+    },
+    {
+      "slug": "mazdaspeed",
+      "name": "Mazdaspeed",
+      "offered": [
+        {
+          "engine": "1-8-turbo",
+          "years": [2004, 2005]
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "1999-2000 and 2001-2005 engines differ, but the US engine codes by year still need a Mazda source.",
+    "Factory tire sizes and load ratings are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(NB)",
+      "type": "reference",
+      "title": "Wikipedia: Mazda MX-5 (NB)",
+      "checked": "2026-12-28",
+      "summary": "Covers the second-generation MX-5 (code NB) and the 2004-2005 Mazdaspeed version."
+    },
+    {
+      "url": "https://www.kbb.com/mazda/mx-5-miata/1999/specs",
+      "type": "reference",
+      "title": "Kelley Blue Book: 1999 MX-5 Miata specs",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year with engine size and horsepower."
+    },
+    {
+      "url": "https://www.kbb.com/mazda/mx-5-miata/2000/specs",
+      "type": "reference",
+      "title": "Kelley Blue Book: 2000 MX-5 Miata specs",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year with engine size and horsepower."
+    },
+    {
+      "url": "https://www.kbb.com/mazda/mx-5-miata/2001/specs",
+      "type": "reference",
+      "title": "Kelley Blue Book: 2001 MX-5 Miata specs",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year with engine size and horsepower."
+    },
+    {
+      "url": "https://www.kbb.com/mazda/mx-5-miata/2002/specs",
+      "type": "reference",
+      "title": "Kelley Blue Book: 2002 MX-5 Miata specs",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year with engine size and horsepower."
+    },
+    {
+      "url": "https://www.kbb.com/mazda/mx-5-miata/2003/specs",
+      "type": "reference",
+      "title": "Kelley Blue Book: 2003 MX-5 Miata specs",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year with engine size and horsepower."
+    },
+    {
+      "url": "https://www.kbb.com/mazda/mx-5-miata/2004/specs",
+      "type": "reference",
+      "title": "Kelley Blue Book: 2004 MX-5 Miata specs",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year with engine size and horsepower."
+    },
+    {
+      "url": "https://www.kbb.com/mazda/mx-5-miata/2005/specs",
+      "type": "reference",
+      "title": "Kelley Blue Book: 2005 MX-5 Miata specs",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year with engine size and horsepower."
+    }
+  ],
+  "last_reviewed": "2026-12-28"
+}

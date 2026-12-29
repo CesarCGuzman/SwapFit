@@ -1,0 +1,77 @@
+{
+  "title": "Mishimoto thermostatic oil cooler kit",
+  "slug": "mishimoto-oil-cooler-nb-miata",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Bolt-on engine oil cooler with brackets, lines and a thermostatic plate. You have to cut the plastic undertray to fit it.",
+  "fit_type": "needs-modification",
+  "fit_notes": "The product page says the plastic undertray (Mazda part NA01-56-111F) must be cut. A Mishimoto article says no cutting is needed, so plan for cutting.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "engines": [
+        "1-8"
+      ]
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "trims": [
+        "mazdaspeed"
+      ],
+      "note": "Mishimoto does not mention the turbocharged Mazdaspeed. Ask them before buying."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": [
+    {
+      "name": "Mesh screen for the cooler",
+      "why": "Mishimoto suggests it to protect the core from road debris."
+    },
+    {
+      "name": "One quart of clean oil",
+      "why": "Mishimoto recommends flushing the cooler before you install it."
+    }
+  ],
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": [
+    "Mishimoto measured a 1-2 psi drop in oil pressure compared with stock.",
+    "Mishimoto recommends keeping the factory oil cooler in place."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMOC-MIA-99TBK",
+  "price": {
+    "usd": 508.95,
+    "checked": "2026-12-28",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/mazda-miata-oil-cooler-kit-99-05.html",
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/mazda-miata-oil-cooler-kit-99-05.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: oil cooler kit product page",
+      "checked": "2026-12-28",
+      "summary": "States a direct fit for the 1999-2005 NB with the 1.8L BP engine, lists the contents and price, and says the undertray must be cut."
+    },
+    {
+      "url": "https://www.mishimoto.com/engineering/2015/12/mazda-miata-nb-oil-cooler-rd-part-4-on-road-testing",
+      "type": "manufacturer",
+      "title": "Mishimoto: on-road test",
+      "checked": "2026-12-28",
+      "summary": "Reports about a 10°F lower peak oil temperature on a 65 mph cruise, and advises keeping the stock cooler."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists it for the 1999-2005 NB with the 1.8L engine.",
+  "last_reviewed": "2026-12-28"
+}

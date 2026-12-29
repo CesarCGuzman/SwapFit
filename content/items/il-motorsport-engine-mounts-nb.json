@@ -1,0 +1,50 @@
+{
+  "title": "IL Motorsport competition engine mounts (NB Miata)",
+  "slug": "il-motorsport-engine-mounts-nb",
+  "section": "mods",
+  "category": "drivetrain",
+  "summary": "Stiffer rubber mounts that keep the engine from moving. Expect more noise and vibration.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "IL Motorsport",
+  "part_number": "04-70160",
+  "price": {
+    "usd": 139,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/mazda-competition-motor-mount-1",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/mazda-competition-motor-mount-1",
+      "type": "retailer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Says the rubber is 40% stiffer than factory, warns of extra noise, and gives the price."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "A Miata specialist lists these years and the Mazdaspeed, but we have no page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Flyin' Miata complete intake package (Mazdaspeed Miata)",
+  "slug": "flyin-miata-intake-mazdaspeed",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Replaces the intake, bypass valve and inlet pipe. Works with the factory engine computer.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2004, 2005],
+      "trims": [
+        "mazdaspeed"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005],
+      "trims": [
+        "base",
+        "ls",
+        "se",
+        "10th-anniversary",
+        "shinsen",
+        "club-sport"
+      ],
+      "note": "Made for the Mazdaspeed only."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "Not approved for California.",
+    "street_legal": "Not legal in California, according to Flyin' Miata."
+  },
+  "safety_critical": false,
+  "brand": "Flyin' Miata",
+  "part_number": "05-29120",
+  "price": {
+    "usd": 1029,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/mazdaspeed-complete-intake",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/mazdaspeed-complete-intake",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2004-2005 Mazdaspeed, says it is safe with the factory computer, and gives the price and the California restriction."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that makes it lists the 2004-2005 Mazdaspeed only.",
+  "last_reviewed": "2026-12-29"
+}

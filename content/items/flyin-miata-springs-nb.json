@@ -31,6 +31,11 @@
       "name": "Kogeki 15 x 9 wheels",
       "item": "kogeki-15x9-nb-miata",
       "why": "Flyin' Miata says those wheels do not fit with these springs."
+    },
+    {
+      "name": "Evolver 15 x 9 wheels",
+      "item": "evolver-15x9-nb-miata",
+      "why": "Flyin' Miata says those wheels do not fit with these springs."
     }
   ],
   "difficulty": null,

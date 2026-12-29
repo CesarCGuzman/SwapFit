@@ -1,0 +1,81 @@
+{
+  "title": "Flyin' Miata exhaust and midpipe (Mazdaspeed Miata)",
+  "slug": "flyin-miata-exhaust-mazdaspeed",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A 2.5-inch exhaust that is a little deeper and louder than factory.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2004, 2005],
+      "trims": [
+        "mazdaspeed"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005],
+      "trims": [
+        "base",
+        "ls",
+        "se",
+        "10th-anniversary",
+        "shinsen",
+        "club-sport"
+      ],
+      "note": "Made for the Mazdaspeed only."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": [
+    {
+      "name": "Flyin' Miata downpipe",
+      "item": "flyin-miata-downpipe-mazdaspeed",
+      "why": "The two were designed to work together."
+    }
+  ],
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": [
+    "It does not seal perfectly against the factory downpipe. Use the factory donut gasket there."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Flyin' Miata says it is legal in all states. Local noise limits can still apply."
+  },
+  "safety_critical": false,
+  "brand": "Flyin' Miata",
+  "part_number": "06-58305",
+  "price": {
+    "usd": 779,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/mazdaspeed-exhaust-and-midpipe",
+  "power": [
+    {
+      "claim": "+23 hp and +26 lb-ft together with Flyin' Miata's downpipe",
+      "basis": "manufacturer-claim",
+      "source_url": "https://flyinmiata.com/products/mazdaspeed-exhaust-and-midpipe"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/mazdaspeed-exhaust-and-midpipe",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the Mazdaspeed only. Gives the price, dyno gain with the downpipe, and says it is legal in all states."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that makes it lists the 2004-2005 Mazdaspeed only.",
+  "last_reviewed": "2026-12-29"
+}

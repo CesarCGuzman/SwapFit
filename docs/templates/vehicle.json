@@ -1,0 +1,52 @@
+{
+  "slug": "",
+  "make": "",
+  "model": "",
+  "vpic_models": [
+    ""
+  ],
+  "aliases": [],
+  "name": "",
+  "code": null,
+  "platform": "",
+  "years": [
+    2000,
+    2005
+  ],
+  "market": "US",
+  "summary": "",
+  "engines": [
+    {
+      "slug": "",
+      "name": ""
+    }
+  ],
+  "trims": [
+    {
+      "slug": "",
+      "name": "",
+      "offered": [
+        {
+          "engine": "",
+          "years": [
+            2000,
+            2005
+          ]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [],
+  "gaps": [],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://",
+      "type": "reference",
+      "title": "",
+      "checked": "YYYY-MM-DD",
+      "summary": ""
+    }
+  ],
+  "last_reviewed": "YYYY-MM-DD"
+}

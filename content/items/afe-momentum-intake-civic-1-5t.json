@@ -1,0 +1,89 @@
+{
+  "title": "aFe Takeda Momentum cold air intake (Civic 1.5 turbo, 2016-2021)",
+  "slug": "afe-momentum-intake-civic-1-5t",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A sealed-box intake with an oiled washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-10",
+      "years": [2016, 2021],
+      "trims": [
+        "ex-sedan",
+        "ex-t-sedan",
+        "ex-l-sedan",
+        "touring-sedan",
+        "ex-t-coupe",
+        "ex-coupe",
+        "ex-l-coupe",
+        "touring-coupe",
+        "lx-hatch",
+        "ex-hatch",
+        "ex-l-hatch",
+        "sport-hatch",
+        "sport-touring-hatch"
+      ],
+      "engines": [
+        "1-5-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "honda-civic-10",
+      "years": [2017, 2020],
+      "trims": [
+        "si"
+      ],
+      "note": "The page names the 1.5L turbo Civic but not the Si, which has its own part."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto air intake",
+      "item": "mishimoto-intake-civic-1-5t",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "TM-1024B-R",
+  "price": {
+    "usd": 338.4,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-tm-1024b-r-takeda-stage-2-pro-5r-cold-air-intake-system",
+  "power": [
+    {
+      "claim": "Up to +13 hp and +13 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-tm-1024b-r-takeda-stage-2-pro-5r-cold-air-intake-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-tm-1024b-r-takeda-stage-2-pro-5r-cold-air-intake-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2021 Civic 1.5L turbo."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

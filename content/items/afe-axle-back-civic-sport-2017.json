@@ -1,0 +1,61 @@
+{
+  "title": "aFe Takeda axle-back exhaust (Civic Sport hatchback, 2017-2021)",
+  "slug": "afe-axle-back-civic-sport-2017",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless rear section with black tips.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-10",
+      "years": [2017, 2021],
+      "trims": [
+        "sport-hatch"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "honda-civic-10",
+      "trims": [
+        "sport-touring-hatch"
+      ],
+      "note": "The page names only the Sport."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-36625-B",
+  "price": {
+    "usd": 795.6,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-36625-b-takeda-2-1-2-304-stainless-steel-axle-back-exhaust-system",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-36625-b-takeda-2-1-2-304-stainless-steel-axle-back-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2017-2021 Civic Sport 1.5L turbo. Only the hatchback Sport has that engine."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

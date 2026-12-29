@@ -1,0 +1,15 @@
+{
+  "slug": "honda-civic-11",
+  "name": "Honda Civic, eleventh generation",
+  "summary": "The Civic since 2022. The Si and Type R use different engines, brakes or suspension parts.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_(eleventh_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Honda Civic (eleventh generation)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2022 and later Civic, its body styles and engines, and the Si and Type R."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

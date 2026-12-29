@@ -1,0 +1,51 @@
+{
+  "title": "Mishimoto oil cooler kit (GR Corolla, 2023-2026)",
+  "slug": "mishimoto-oil-cooler-gr-corolla",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Keeps engine oil cooler on track days. A thermostat lets the oil warm up first.",
+  "fit_type": "needs-modification",
+  "fit_notes": "The radiator shroud needs a small change. The instructions show how.",
+  "fits": [
+    {
+      "generation": "toyota-gr-corolla",
+      "years": [2023, 2026],
+      "note": "The page says 2023 and newer."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMOC-GRC-23TBK",
+  "price": {
+    "usd": 733.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/toyota/gr-corolla/p/MMOC-GRC-23TBK/oil-cooler-kit-toyota-gr-corolla-2023-thermostatic-black-cooler.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/toyota/gr-corolla/p/MMOC-GRC-23TBK/oil-cooler-kit-toyota-gr-corolla-2023-thermostatic-black-cooler.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2023 and newer GR Corolla. Says the radiator shroud needs a small change."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

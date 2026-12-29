@@ -1,0 +1,66 @@
+{
+  "title": "Mishimoto air intake (Civic Type R, 2017-2021)",
+  "slug": "mishimoto-intake-type-r-2017",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger intake and filter. Mishimoto says no tune is needed.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-10",
+      "years": [2017, 2021],
+      "engines": [
+        "2-0-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-759-25 lists it for the 2017-2021 Type R.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMAI-CTR-17",
+  "price": {
+    "usd": 489.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/honda/civic/p/MMAI-CTR-17/honda-civic-type-r-performance-air-intake-2017.html",
+  "power": [
+    {
+      "claim": "Up to +16.7 hp and +20.1 lb-ft at the wheels",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.mishimoto.com/fits/honda/civic/p/MMAI-CTR-17/honda-civic-type-r-performance-air-intake-2017.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/honda/civic/p/MMAI-CTR-17/honda-civic-type-r-performance-air-intake-2017.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2017-2021 Civic Type R."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759-25.pdf",
+      "type": "reference",
+      "title": "California approval D-759-25",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2017-2021 Type R."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,468 @@
+{
+  "slug": "honda-civic-10",
+  "make": "Honda",
+  "model": "Civic",
+  "vpic_models": [
+    "Civic",
+    "Civic Si",
+    "Civic Type R"
+  ],
+  "aliases": [
+    "Civic Si",
+    "Civic Type R"
+  ],
+  "name": "Tenth generation",
+  "code": "FC, FK",
+  "platform": "honda-civic-10",
+  "years": [2016, 2021],
+  "market": "US",
+  "summary": "Sold as a sedan, coupe and hatchback, plus the sporty Si and the 306 hp Type R (FK8). Pick your trim, because the engine depends on it.",
+  "engines": [
+    {
+      "slug": "2-0",
+      "name": "2.0L I4"
+    },
+    {
+      "slug": "1-5-turbo",
+      "name": "1.5L turbo I4"
+    },
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4 (Type R)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "lx-sedan",
+      "name": "LX sedan",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2016, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "ex-sedan",
+      "name": "EX sedan",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2016, 2018]
+        },
+        {
+          "engine": "1-5-turbo",
+          "years": [2019, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "ex-t-sedan",
+      "name": "EX-T sedan",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2016, 2018]
+        }
+      ]
+    },
+    {
+      "slug": "ex-l-sedan",
+      "name": "EX-L sedan",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2016, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "touring-sedan",
+      "name": "Touring sedan",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2016, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "sport-sedan",
+      "name": "Sport sedan",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2019, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "lx-coupe",
+      "name": "LX coupe",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2016, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "lx-p-coupe",
+      "name": "LX-P coupe",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2016, 2018]
+        }
+      ]
+    },
+    {
+      "slug": "ex-t-coupe",
+      "name": "EX-T coupe",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2016, 2018]
+        }
+      ]
+    },
+    {
+      "slug": "ex-coupe",
+      "name": "EX coupe",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2019, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "ex-l-coupe",
+      "name": "EX-L coupe",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2016, 2018]
+        }
+      ]
+    },
+    {
+      "slug": "touring-coupe",
+      "name": "Touring coupe",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2016, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "sport-coupe",
+      "name": "Sport coupe",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2019, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "lx-hatch",
+      "name": "LX hatchback",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2017, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "ex-hatch",
+      "name": "EX hatchback",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2017, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "ex-l-hatch",
+      "name": "EX-L hatchback",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2017, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "sport-hatch",
+      "name": "Sport hatchback",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2017, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "sport-touring-hatch",
+      "name": "Sport Touring hatchback",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2017, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "si",
+      "name": "Si (coupe and sedan)",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2017, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "type-r",
+      "name": "Type R",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2017, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "type-r-limited",
+      "name": "Type R Limited Edition",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2021, 2021]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "ex-l-coupe",
+        "ex-t-coupe",
+        "ex-t-sedan",
+        "touring-sedan"
+      ],
+      "years": [2016, 2018],
+      "size": "215/50R17",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "ex-sedan",
+        "lx-p-coupe"
+      ],
+      "years": [2016, 2018],
+      "size": "215/55R16",
+      "load_index": 93
+    },
+    {
+      "trims": [
+        "touring-coupe"
+      ],
+      "years": [2016, 2019],
+      "size": "215/50R17",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "lx-coupe"
+      ],
+      "years": [2016, 2020],
+      "size": "215/55R16",
+      "load_index": 93
+    },
+    {
+      "trims": [
+        "ex-l-sedan"
+      ],
+      "years": [2016, 2021],
+      "size": "215/50R17",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "lx-sedan"
+      ],
+      "years": [2016, 2021],
+      "size": "215/55R16",
+      "load_index": 93
+    },
+    {
+      "trims": [
+        "si"
+      ],
+      "years": [2017, 2019],
+      "size": "235/40R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "ex-l-hatch"
+      ],
+      "years": [2017, 2020],
+      "size": "215/50R17",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "ex-hatch"
+      ],
+      "years": [2017, 2021],
+      "size": "215/50R17",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "lx-hatch"
+      ],
+      "years": [2017, 2021],
+      "size": "215/55R16",
+      "load_index": 93
+    },
+    {
+      "trims": [
+        "sport-hatch",
+        "sport-touring-hatch"
+      ],
+      "years": [2017, 2021],
+      "size": "235/40R18",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "type-r"
+      ],
+      "years": [2017, 2021],
+      "size": "245/30R20",
+      "load_index": 90
+    },
+    {
+      "trims": [
+        "ex-coupe"
+      ],
+      "years": [2019, 2020],
+      "size": "215/50R17",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "ex-sedan"
+      ],
+      "years": [2019, 2021],
+      "size": "215/50R17",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "sport-sedan",
+        "touring-sedan"
+      ],
+      "years": [2019, 2021],
+      "size": "235/45R18",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "si"
+      ],
+      "years": [2020, 2020],
+      "size": "235/40R18",
+      "load_index": 95
+    },
+    {
+      "trims": [
+        "sport-coupe",
+        "touring-coupe"
+      ],
+      "years": [2020, 2020],
+      "size": "235/40R18",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "type-r-limited"
+      ],
+      "years": [2021, 2021],
+      "size": "245/30R20",
+      "load_index": 90
+    }
+  ],
+  "gaps": [
+    "Sources disagree on the 2019 Sport coupe tire size, so we leave it blank.",
+    "The Si came with all-season or summer tires that have different load ratings, so we leave that rating blank where both were sold.",
+    "Special versions such as the SE are not listed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_(tenth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Honda Civic (tenth generation)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2016-2021 Civic, its body styles and engines, and the Si and Type R."
+    },
+    {
+      "url": "https://vpic.nhtsa.dot.gov/decoder/",
+      "type": "reference",
+      "title": "NHTSA VIN decoder",
+      "checked": "2026-12-29",
+      "summary": "The US government decoder. We used it to match each Civic trim and body style to its engine."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

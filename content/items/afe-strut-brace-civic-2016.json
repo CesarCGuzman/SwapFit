@@ -1,0 +1,77 @@
+{
+  "title": "aFe Control front strut brace (Civic 1.5 turbo, 2016-2021)",
+  "slug": "afe-strut-brace-civic-2016",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A brace that ties the front suspension towers together.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-10",
+      "years": [2016, 2021],
+      "trims": [
+        "ex-sedan",
+        "ex-t-sedan",
+        "ex-l-sedan",
+        "touring-sedan",
+        "ex-t-coupe",
+        "ex-coupe",
+        "ex-l-coupe",
+        "touring-coupe",
+        "lx-hatch",
+        "ex-hatch",
+        "ex-l-hatch",
+        "sport-hatch",
+        "sport-touring-hatch"
+      ],
+      "engines": [
+        "1-5-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "honda-civic-10",
+      "years": [2017, 2020],
+      "trims": [
+        "si"
+      ],
+      "note": "The page names the 1.5L turbo Civic but not the Si."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "450-701001-G",
+  "price": {
+    "usd": 298.3,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-450-701001-g-afe-control-front-strut-brace",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-450-701001-g-afe-control-front-strut-brace",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2021 Civic 1.5L turbo."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Corsa closed box cold air intake (Mustang GT, 2018-2023)",
+  "slug": "corsa-closed-box-intake-mustang-gt-2018",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A sealed intake with an oiled filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2018, 2023],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda closed intake",
+      "item": "steeda-closed-intake-mustang-gt",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Corsa",
+  "part_number": "419850",
+  "price": {
+    "usd": 435.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/corsa-419850-corsa-mustang-gt-closed-box-cold-air-intake-plastic-elbow-oiled-filter",
+  "power": [
+    {
+      "claim": "+20 hp and +11 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.steeda.com/corsa-419850-corsa-mustang-gt-closed-box-cold-air-intake-plastic-elbow-oiled-filter"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/corsa-419850-corsa-mustang-gt-closed-box-cold-air-intake-plastic-elbow-oiled-filter",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2018-2023 Mustang GT and claims up to 20 hp."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

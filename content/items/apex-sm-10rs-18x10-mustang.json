@@ -1,0 +1,102 @@
+{
+  "title": "Apex SM-10RS wheels, 18 x 10 (Mustang, 2015-2023)",
+  "slug": "apex-sm-10rs-18x10-mustang",
+  "section": "wheels-tires",
+  "category": "wheels",
+  "summary": "A light forged wheel for track use. It weighs 18.7 lb.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Check brake clearance first if your car has the Performance Pack. The store does not give a tire size.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "v6",
+        "gt",
+        "gt-premium"
+      ],
+      "note": "Check brake clearance first if your car has the Performance Pack."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "trims": [
+        "gt350",
+        "gt350r",
+        "gt500",
+        "mach-1",
+        "bullitt"
+      ],
+      "note": "The store lists every Mustang, but this version has larger brakes. Ask Apex first."
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "note": "The text says 2005-2026, but the fitment list stops at 2023."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "18-inch tires for a 10-inch wide wheel",
+      "why": "The new tires must meet the load rating on the sticker in the driver's door."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "front": {
+    "wheel": {
+      "diameter_in": 18,
+      "width_in": 10,
+      "offset_mm": 40,
+      "bolt_pattern": "5x114.3",
+      "center_bore_mm": 70.5
+    },
+    "tire": {
+      "size": null,
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "rear": {
+    "wheel": {
+      "diameter_in": 18,
+      "width_in": 10,
+      "offset_mm": 40,
+      "bolt_pattern": "5x114.3",
+      "center_bore_mm": 70.5
+    },
+    "tire": {
+      "size": null,
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "suspension_height": null,
+  "rubbing": null,
+  "spacers": null,
+  "brake_clearance": null,
+  "sources": [
+    {
+      "url": "https://www.steeda.com/apex-sm10rs1810et40-51143-705-nsbk-mustang-wheel",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Gives the size, offset and weight, and lists every 2005-2023 Mustang."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have no Apex page and no owner who installed it.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,168 @@
+{
+  "slug": "toyota-gr-corolla",
+  "make": "Toyota",
+  "model": "GR Corolla",
+  "vpic_models": [
+    "GR Corolla"
+  ],
+  "aliases": [],
+  "name": "First generation",
+  "code": null,
+  "platform": "toyota-gr-corolla",
+  "years": [2023, 2026],
+  "market": "US",
+  "summary": "An all-wheel-drive hatchback with a three-cylinder turbo engine. An automatic joined the manual for 2025.",
+  "engines": [
+    {
+      "slug": "1-6-turbo",
+      "name": "1.6L turbo I3"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "core",
+      "name": "Core",
+      "offered": [
+        {
+          "engine": "1-6-turbo",
+          "years": [2023, 2025]
+        }
+      ]
+    },
+    {
+      "slug": "circuit",
+      "name": "Circuit Edition",
+      "offered": [
+        {
+          "engine": "1-6-turbo",
+          "years": [2023, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "morizo",
+      "name": "Morizo Edition",
+      "offered": [
+        {
+          "engine": "1-6-turbo",
+          "years": [2023, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "premium",
+      "name": "Premium",
+      "offered": [
+        {
+          "engine": "1-6-turbo",
+          "years": [2024, 2025]
+        }
+      ]
+    },
+    {
+      "slug": "premium-plus",
+      "name": "Premium Plus",
+      "offered": [
+        {
+          "engine": "1-6-turbo",
+          "years": [2025, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "base",
+      "name": "GR Corolla (base)",
+      "offered": [
+        {
+          "engine": "1-6-turbo",
+          "years": [2026, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "morizo"
+      ],
+      "years": [2023, 2023],
+      "size": "245/40R18",
+      "load_index": 97
+    },
+    {
+      "trims": [
+        "circuit"
+      ],
+      "years": [2023, 2024],
+      "size": "235/40R18",
+      "load_index": 95
+    },
+    {
+      "trims": [
+        "core"
+      ],
+      "years": [2023, 2025],
+      "size": "235/40R18",
+      "load_index": 95
+    },
+    {
+      "trims": [
+        "premium"
+      ],
+      "years": [2024, 2025],
+      "size": "235/40R18",
+      "load_index": 95
+    },
+    {
+      "trims": [
+        "premium-plus"
+      ],
+      "years": [2025, 2026],
+      "size": "235/40R18",
+      "load_index": 95
+    }
+  ],
+  "gaps": [
+    "The list we used shows two different tire sizes for the 2026 base car, so we leave it blank.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_GR_Corolla",
+      "type": "reference",
+      "title": "Wikipedia: Toyota GR Corolla",
+      "checked": "2026-12-29",
+      "summary": "Covers the GR Corolla, its three-cylinder turbo engine, all-wheel drive and editions."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-toyota-gr_corolla-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Toyota GR Corolla tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-toyota-gr_corolla-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Toyota GR Corolla tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-toyota-gr_corolla-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Toyota GR Corolla tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-toyota-gr_corolla-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 Toyota GR Corolla tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

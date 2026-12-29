@@ -1,0 +1,74 @@
+{
+  "title": "Mishimoto intercooler (Civic 1.5 turbo and Si, 2022-2026)",
+  "slug": "mishimoto-intercooler-civic-2022",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger intercooler that keeps the factory pipes.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-11",
+      "years": [2022, 2024],
+      "trims": [
+        "ex-sedan",
+        "touring-sedan",
+        "ex-l-hatch",
+        "sport-touring-hatch"
+      ],
+      "engines": [
+        "1-5-turbo"
+      ],
+      "note": "The page says 2022 and newer."
+    },
+    {
+      "generation": "honda-civic-11",
+      "years": [2022, 2026],
+      "trims": [
+        "si"
+      ],
+      "note": "The page says 2022 and newer."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMINT-CIV-22BK",
+  "price": {
+    "usd": 749.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/honda/civic/p/MMINT-CIV-22BK/performance-intercooler-black-fits-honda-civic-si-2022.html",
+  "power": [
+    {
+      "claim": "Up to +7.2 hp and +8.6 lb-ft with the factory pipes",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.mishimoto.com/fits/honda/civic/p/MMINT-CIV-22BK/performance-intercooler-black-fits-honda-civic-si-2022.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/honda/civic/p/MMINT-CIV-22BK/performance-intercooler-black-fits-honda-civic-si-2022.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2022 and newer EX, EX-L, Si, Sport Touring and Touring."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

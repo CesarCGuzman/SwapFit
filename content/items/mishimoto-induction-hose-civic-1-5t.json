@@ -1,0 +1,77 @@
+{
+  "title": "Mishimoto silicone induction hose (Civic 1.5 turbo, 2016-2021)",
+  "slug": "mishimoto-induction-hose-civic-1-5t",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A reinforced intake hose that replaces the factory rubber one.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-10",
+      "years": [2016, 2021],
+      "trims": [
+        "ex-sedan",
+        "ex-t-sedan",
+        "ex-l-sedan",
+        "touring-sedan",
+        "ex-t-coupe",
+        "ex-coupe",
+        "ex-l-coupe",
+        "touring-coupe",
+        "lx-hatch",
+        "ex-hatch",
+        "ex-l-hatch",
+        "sport-hatch",
+        "sport-touring-hatch"
+      ],
+      "engines": [
+        "1-5-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "honda-civic-10",
+      "years": [2017, 2020],
+      "trims": [
+        "si"
+      ],
+      "note": "The page names the 1.5L turbo Civic but not the Si."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-CIV-16IHBK",
+  "price": {
+    "usd": 61.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/honda/civic/p/MMHOSE-CIV-16IHBK/silicone-induction-hose-black-fits-honda-civic-1-5t-2016-2021.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/honda/civic/p/MMHOSE-CIV-16IHBK/silicone-induction-hose-black-fits-honda-civic-1-5t-2016-2021.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2021 Civic 1.5L turbo."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

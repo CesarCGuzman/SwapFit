@@ -1,0 +1,72 @@
+{
+  "title": "Mishimoto air intake (Civic 1.5 turbo and Si, 2022-2026)",
+  "slug": "mishimoto-intake-civic-2022",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger intake and filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-11",
+      "years": [2022, 2024],
+      "trims": [
+        "ex-sedan",
+        "touring-sedan",
+        "ex-l-hatch",
+        "sport-touring-hatch"
+      ],
+      "engines": [
+        "1-5-turbo"
+      ]
+    },
+    {
+      "generation": "honda-civic-11",
+      "years": [2022, 2026],
+      "trims": [
+        "si"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMAI-CIV-22BK",
+  "price": {
+    "usd": 355.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/honda/civic/p/MMAI-CIV-22BK/performance-intake-honda-civic-1-5t-2022-black.html",
+  "power": [
+    {
+      "claim": "Up to +4.9 hp and +4.7 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.mishimoto.com/fits/honda/civic/p/MMAI-CIV-22BK/performance-intake-honda-civic-1-5t-2022-black.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/honda/civic/p/MMAI-CIV-22BK/performance-intake-honda-civic-1-5t-2022-black.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2022-2026 Civic 1.5T by trim, including the Si."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

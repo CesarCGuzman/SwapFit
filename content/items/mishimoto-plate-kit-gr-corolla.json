@@ -1,0 +1,62 @@
+{
+  "title": "Mishimoto license plate relocation kit (GR Corolla, 2023-2024)",
+  "slug": "mishimoto-plate-kit-gr-corolla",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "Moves the front plate off the center of the bumper, using the tow hook point.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-gr-corolla",
+      "years": [2023, 2024]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "toyota-gr-corolla",
+      "years": [2025, 2026],
+      "note": "The page lists 2023-2024 in its fitment, though the title says 2023 and newer."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto tow hook",
+      "item": "mishimoto-tow-hook-gr-corolla",
+      "why": "Both use the front tow hook point."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Some states set where the front plate must sit."
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMLP-GRC-23",
+  "price": {
+    "usd": 83.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/toyota/gr-corolla/p/MMLP-GRC-23/license-plate-relocation-kit-toyota-gr-corolla-2023.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/toyota/gr-corolla/p/MMLP-GRC-23/license-plate-relocation-kit-toyota-gr-corolla-2023.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2023-2024 GR Corolla and says the parking sensors still work."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Mishimoto silicone coolant hoses (Civic 1.5 turbo, 2022-2026)",
+  "slug": "mishimoto-radiator-hoses-civic-2022",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Reinforced hoses that replace the factory rubber ones.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-11",
+      "years": [2022, 2024],
+      "trims": [
+        "ex-sedan",
+        "touring-sedan",
+        "ex-l-hatch",
+        "sport-touring-hatch"
+      ],
+      "engines": [
+        "1-5-turbo"
+      ],
+      "note": "The page says 2022 and newer."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "honda-civic-11",
+      "years": [2022, 2026],
+      "trims": [
+        "si"
+      ],
+      "note": "The page names the 1.5L turbo Civic but not the Si."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-CIV-22BK",
+  "price": {
+    "usd": 129.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/honda/civic/p/MMHOSE-CIV-22BK/honda-civic-1-5t-silicone-coolant-hose-kit-honda-civic-1-5t-2022-black.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/honda/civic/p/MMHOSE-CIV-22BK/honda-civic-1-5t-silicone-coolant-hose-kit-honda-civic-1-5t-2022-black.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2022 and newer Civic 1.5T."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

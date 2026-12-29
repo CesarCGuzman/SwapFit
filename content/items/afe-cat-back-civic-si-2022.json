@@ -1,0 +1,53 @@
+{
+  "title": "aFe Takeda cat-back exhaust (Civic Si, 2022-2026)",
+  "slug": "afe-cat-back-civic-si-2022",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless system that widens from 2.5 to 3 inches.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-11",
+      "years": [2022, 2026],
+      "trims": [
+        "si"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-36630-B",
+  "price": {
+    "usd": 1378.8,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-36630-b-takeda-2-1-2-in-to-3-in-304-stainless-steel-cat-back-exhaust-system-w-black-tip",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-36630-b-takeda-2-1-2-in-to-3-in-304-stainless-steel-cat-back-exhaust-system-w-black-tip",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2022-2026 Civic Si."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "honda-civic-11",
+  "make": "Honda",
+  "model": "Civic",
+  "vpic_models": [
+    "Civic",
+    "Civic Si",
+    "Civic Type R"
+  ],
+  "aliases": [
+    "Civic Si",
+    "Civic Type R"
+  ],
+  "name": "Eleventh generation",
+  "code": "FE, FL",
+  "platform": "honda-civic-11",
+  "years": [2022, 2026],
+  "market": "US",
+  "summary": "Sold as a sedan and hatchback, plus the Si sedan and the Type R (FL5). Hybrids replaced the regular 1.5L turbo cars for 2025.",
+  "engines": [
+    {
+      "slug": "2-0",
+      "name": "2.0L I4"
+    },
+    {
+      "slug": "1-5-turbo",
+      "name": "1.5L turbo I4"
+    },
+    {
+      "slug": "2-0-hybrid",
+      "name": "2.0L hybrid"
+    },
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4 (Type R)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "lx-sedan",
+      "name": "LX sedan",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "sport-sedan",
+      "name": "Sport sedan",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "ex-sedan",
+      "name": "EX sedan",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2022, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "touring-sedan",
+      "name": "Touring sedan",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2022, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "hybrid-sedan",
+      "name": "Sport Hybrid and Sport Touring Hybrid sedan",
+      "offered": [
+        {
+          "engine": "2-0-hybrid",
+          "years": [2025, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "lx-hatch",
+      "name": "LX hatchback",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2022, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "sport-hatch",
+      "name": "Sport hatchback",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "ex-l-hatch",
+      "name": "EX-L hatchback",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2022, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "sport-touring-hatch",
+      "name": "Sport Touring hatchback",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2022, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "hybrid-hatch",
+      "name": "Sport Hybrid and Sport Touring Hybrid hatchback",
+      "offered": [
+        {
+          "engine": "2-0-hybrid",
+          "years": [2025, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "si",
+      "name": "Si sedan",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "type-r",
+      "name": "Type R",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2023, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "si"
+      ],
+      "years": [2022, 2022],
+      "size": "235/40R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "ex-l-hatch",
+        "ex-sedan"
+      ],
+      "years": [2022, 2024],
+      "size": "215/50R17",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "lx-hatch"
+      ],
+      "years": [2022, 2024],
+      "size": "215/55R16",
+      "load_index": 93
+    },
+    {
+      "trims": [
+        "sport-touring-hatch",
+        "touring-sedan"
+      ],
+      "years": [2022, 2024],
+      "size": "235/40R18",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "lx-sedan"
+      ],
+      "years": [2022, 2026],
+      "size": "215/55R16",
+      "load_index": 93
+    },
+    {
+      "trims": [
+        "sport-hatch",
+        "sport-sedan"
+      ],
+      "years": [2022, 2026],
+      "size": "235/40R18",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "si"
+      ],
+      "years": [2023, 2024],
+      "size": "235/40R18",
+      "load_index": 91
+    },
+    {
+      "trims": [
+        "type-r"
+      ],
+      "years": [2023, 2026],
+      "size": "265/30R19",
+      "load_index": 93
+    },
+    {
+      "trims": [
+        "si"
+      ],
+      "years": [2025, 2025],
+      "size": "235/40R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "si"
+      ],
+      "years": [2026, 2026],
+      "size": "235/40R18",
+      "load_index": 91
+    }
+  ],
+  "gaps": [
+    "Hybrid tire sizes are not confirmed.",
+    "The Si came with all-season or summer tires that have different load ratings, so we leave that rating blank where both were sold."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_(eleventh_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Honda Civic (eleventh generation)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2022 and later Civic, its body styles and engines, and the Si and Type R."
+    },
+    {
+      "url": "https://vpic.nhtsa.dot.gov/decoder/",
+      "type": "reference",
+      "title": "NHTSA VIN decoder",
+      "checked": "2026-12-29",
+      "summary": "The US government decoder. We used it to match each Civic trim and body style to its engine."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

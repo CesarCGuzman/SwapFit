@@ -1,0 +1,77 @@
+{
+  "title": "aFe 73 mm throttle body (F-150 3.5L EcoBoost and Raptor, 2017-2026)",
+  "slug": "afe-throttle-body-f-150-3-5-2017",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A wider throttle body for more air into the engine.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2017, 2020],
+      "engines": [
+        "3-5-ecoboost",
+        "3-5-ecoboost-ho"
+      ]
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2026],
+      "engines": [
+        "3-5-ecoboost",
+        "3-5-ecoboost-ho"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2026],
+      "engines": [
+        "3-5-powerboost"
+      ],
+      "note": "aFe names the EcoBoost and not the hybrid."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-39116",
+  "price": {
+    "usd": 423.7,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-39116-afe-power-73mm-throttle-body",
+  "power": [
+    {
+      "claim": "+16 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-46-39116-afe-power-73mm-throttle-body"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-39116-afe-power-73mm-throttle-body",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2017-2026 F-150 and Raptor 3.5L EcoBoost. Says no tune is needed."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

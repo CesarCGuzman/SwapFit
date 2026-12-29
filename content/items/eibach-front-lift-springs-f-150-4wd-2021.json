@@ -1,11 +1,11 @@
 {
-  "title": "Eibach Pro-Lift front springs (F-150 SuperCrew four-wheel drive, 2021-2026)",
+  "title": "Eibach Pro-Lift front springs (F-150 SuperCrew four-wheel drive, 2015-2026)",
   "slug": "eibach-front-lift-springs-f-150-4wd-2021",
   "section": "mods",
   "category": "suspension",
   "summary": "Two taller front springs. Raises the front about 3 in.",
   "fit_type": "needs-extra-parts",
-  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fit_notes": "On a 2015-2020 truck, it raises the front about 2.7 in. Those trucks use front shock E60-35-037-08-10. Get the wheel alignment checked after fitting.",
   "fits": [
     {
       "generation": "ford-f-150-14",
@@ -44,6 +44,23 @@
         "3-5-powerboost"
       ],
       "note": "Eibach lists the SuperCrew cab with four-wheel drive only. Not for trucks with the CCD electronic suspension."
+    },
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "engines": [
+        "3-5-ecoboost",
+        "5-0-v8"
+      ],
+      "note": "Eibach lists the SuperCrew cab with four-wheel drive only."
     }
   ],
   "does_not_fit": [],
@@ -87,7 +104,7 @@
       "type": "manufacturer",
       "title": "Eibach: product page",
       "checked": "2026-12-29",
-      "summary": "Lists the 2021-2027 F-150 SuperCrew 5.0L with four-wheel drive, and the other engines for 2024."
+      "summary": "Lists the 2021-2027 F-150 SuperCrew 5.0L with four-wheel drive, and the other engines for 2024. Also lists the 2015-2020 F-150 SuperCrew 3.5L EcoBoost and 5.0L with four-wheel drive."
     }
   ],
   "confidence": "verified",

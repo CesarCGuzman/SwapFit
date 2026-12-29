@@ -1,0 +1,83 @@
+{
+  "title": "Eibach Pro-Lift raising springs (Bronco Sport 1.5L, 2021-2026)",
+  "slug": "eibach-pro-lift-bronco-sport-1-5",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Four taller springs. Raises the front about 1.7 in and the rear about 2 in. They work with the factory shocks.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2023],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2026],
+      "trims": [
+        "big-bend",
+        "outer-banks"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2023, 2026],
+      "trims": [
+        "heritage"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2024, 2025],
+      "trims": [
+        "free-wheeling"
+      ],
+      "note": "Eibach does not name this version."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "Eibach front camber bolts",
+      "why": "Eibach says you need them when you raise the car.",
+      "item": "eibach-front-camber-bolts-maverick"
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E30-35-053-01-22",
+  "price": {
+    "usd": 399.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E30-35-053-01-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E30-35-053-01-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2027 Bronco Sport 1.5L Base, Big Bend, Outer Banks and Heritage."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

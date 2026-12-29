@@ -1,0 +1,58 @@
+{
+  "title": "5 Star custom tunes by email (Explorer 3.5L V6, 2011-2019)",
+  "slug": "five-star-tunes-explorer-3-5-2011",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "Tune files for an SCT or Bully Dog tuner that you already own.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u502",
+      "years": [2011, 2019],
+      "engines": [
+        "3-5-v6"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "SCT or Bully Dog tuner",
+      "why": "The tunes come by email and need a device to load them."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "The store says it cannot be sold in California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "5 Star Tuning",
+  "part_number": "5STDerive(2011-2019 Explorer 3.5L)",
+  "price": {
+    "usd": 300.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/5-star-tuning-5stderive-2011-2019-explorer-3-5l-explorer-3-5l-n-a-email-tunes-for-sct-bully-dog-tuners",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/5-star-tuning-5stderive-2011-2019-explorer-3-5l-explorer-3-5l-n-a-email-tunes-for-sct-bully-dog-tuners",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2011-2019 Explorer with the non-turbo 3.5L. Cannot be sold in California."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

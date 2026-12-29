@@ -1,0 +1,124 @@
+{
+  "title": "Rough Country assembled front struts, 1.5 in lift (Bronco Sport, 2021-2026)",
+  "slug": "rough-country-loaded-struts-bronco-sport",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two front struts with the springs already fitted.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2023],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2026],
+      "trims": [
+        "big-bend"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2026],
+      "trims": [
+        "outer-banks"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2023, 2026],
+      "trims": [
+        "heritage"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2026],
+      "trims": [
+        "badlands"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2024, 2025],
+      "trims": [
+        "free-wheeling"
+      ],
+      "note": "The store does not name this version."
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "trims": [
+        "first-edition",
+        "heritage-limited"
+      ],
+      "note": "The store does not name this version."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Lift raising springs",
+      "item": "eibach-pro-lift-bronco-sport-1-5",
+      "why": "Both change the ride height the same way, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Lift raising springs",
+      "item": "eibach-pro-lift-bronco-sport-badlands",
+      "why": "Both change the ride height the same way, so choose one."
+    },
+    {
+      "name": "Ford Performance Badlands suspension kit",
+      "item": "ford-performance-badlands-lift-bronco-sport",
+      "why": "Both change the ride height the same way, so choose one."
+    },
+    {
+      "name": "H&R raising springs",
+      "item": "hr-raising-springs-bronco-sport",
+      "why": "Both change the ride height the same way, so choose one."
+    },
+    {
+      "name": "ReadyLift 1.5 in SST lift kit",
+      "item": "readylift-1-5-in-lift-bronco-sport",
+      "why": "Both change the ride height the same way, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Rough Country",
+  "part_number": "501120",
+  "price": {
+    "usd": 332.96,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/rough-country-501120-bronco-sport-4wd-loaded-strut-pair-1-5in-lift",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/rough-country-501120-bronco-sport-4wd-loaded-strut-pair-1-5in-lift",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2026 Bronco Sport Badlands, Base, Big Bend, Heritage and Outer Banks."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

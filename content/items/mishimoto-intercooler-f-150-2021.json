@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto intercooler (F-150 EcoBoost, 2021-2026)",
+  "title": "Mishimoto intercooler (F-150 EcoBoost, 2015-2026)",
   "slug": "mishimoto-intercooler-f-150-2021",
   "section": "mods",
   "category": "intake-intercooler",
@@ -10,6 +10,15 @@
     {
       "generation": "ford-f-150-14",
       "years": [2021, 2026],
+      "engines": [
+        "2-7-ecoboost",
+        "3-5-ecoboost",
+        "3-5-ecoboost-ho"
+      ]
+    },
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
       "engines": [
         "2-7-ecoboost",
         "3-5-ecoboost",
@@ -36,7 +45,7 @@
   "known_problems": null,
   "concerns": {
     "warranty": null,
-    "emissions": "California approval D-759-6 lists it for 2015-2018 trucks only. We found no approval for 2021 and newer trucks.",
+    "emissions": "California approval D-759-6 lists it for 2015-2018 trucks only. We found no approval for newer trucks.",
     "street_legal": null
   },
   "safety_critical": false,
@@ -55,7 +64,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2015-2026 F-150 EcoBoost and gives California approval D-759-6."
+      "summary": "Names the 2015-2026 F-150 EcoBoost and gives California approval D-759-6. The 2015-2020 trucks are included."
     },
     {
       "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759-6.pdf",

@@ -1,0 +1,72 @@
+{
+  "title": "RIVAL 4x4 aluminum catalytic converter skid plate (Bronco Sport and Maverick)",
+  "slug": "rival-catalytic-converter-skid-plate-bronco-sport-maverick",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "A metal plate that protects the transmission and catalytic converter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2025]
+    },
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2025],
+      "engines": [
+        "2-0-ecoboost"
+      ],
+      "note": "Not for the Tremor."
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-maverick",
+      "engines": [
+        "2-5-hybrid"
+      ],
+      "note": "The store says it does not fit the hybrid."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2026, 2026],
+      "note": "The fitment list stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "RIVAL 4x4",
+  "part_number": "2333.1893.1.6",
+  "price": {
+    "usd": 249.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/rival-4x4-2333-1893-1-6-maverick-bronco-sport-aluminum-catalytic-converter-skid-plate",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/rival-4x4-2333-1893-1-6-maverick-bronco-sport-aluminum-catalytic-converter-skid-plate",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the Bronco Sport and the 2022 and newer Maverick. Says it does not fit the Maverick Tremor or hybrid."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Eibach Pro-Lift HD rear springs, 1,000 lb (4Runner V6, 2010-2024)",
+  "slug": "eibach-rear-hd-springs-1000-4runner-2010",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Stiffer rear springs for extra weight. The rear sits about 1.5 in higher with 1,000 lb on board. It works with KDSS.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Made for a truck that always carries about 1,000 lb. Without a load, the rear sits too high and rides badly.",
+  "fits": [
+    {
+      "generation": "toyota-4runner-5",
+      "years": [2010, 2024],
+      "engines": [
+        "4-0-v6"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "toyota-4runner-5",
+      "years": [2010, 2010],
+      "trims": [
+        "sr5"
+      ],
+      "engines": [
+        "2-7-i4"
+      ],
+      "note": "Eibach lists only a stock-height spring for the 2.7L."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "Eibach Pro-Truck Sport rear shocks",
+      "why": "Eibach says these springs work only with its Pro-Truck shocks.",
+      "item": "eibach-rear-shock-4runner-2010"
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Lift rear springs",
+      "item": "eibach-rear-lift-springs-4runner-2010",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Lift HD rear springs, 500 lb",
+      "item": "eibach-rear-hd-springs-500-4runner-2010",
+      "why": "Both replace the same suspension parts, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E30-82-071-07-02",
+  "price": {
+    "usd": 295.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E30-82-071-07-02",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E30-82-071-07-02",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2010-2024 4Runner with two- and four-wheel drive."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

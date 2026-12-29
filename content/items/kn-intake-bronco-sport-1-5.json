@@ -1,0 +1,59 @@
+{
+  "title": "K&N cold air intake (Bronco Sport 1.5L, 2021-2024)",
+  "slug": "kn-intake-bronco-sport-1-5",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger washable filter with a metal tube.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2024],
+      "engines": [
+        "1-5-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Momentum GT cold air intake",
+      "item": "afe-momentum-intake-bronco-sport-1-5",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "K&N",
+  "part_number": "77-2615KC",
+  "price": {
+    "usd": 419.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/kn-77-2615kc-bronco-sport-1-5l-high-flow-cold-air-intake-aluminum-tube",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/kn-77-2615kc-bronco-sport-1-5l-high-flow-cold-air-intake-aluminum-tube",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021-2024 Bronco Sport 1.5L."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

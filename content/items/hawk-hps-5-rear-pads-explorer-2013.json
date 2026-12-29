@@ -1,0 +1,62 @@
+{
+  "title": "Hawk HPS 5.0 rear brake pads (Explorer heavy-duty brakes, 2013-2016)",
+  "slug": "hawk-hps-5-rear-pads-explorer-2013",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Street pads with stronger bite than factory pads.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u502",
+      "years": [2013, 2016],
+      "note": "Only cars with the heavy-duty brakes, 352 mm in front."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "EBC Greenstuff rear brake pads",
+      "item": "ebc-greenstuff-rear-pads-explorer-2-0",
+      "why": "Both replace the same brake pads, so choose one."
+    },
+    {
+      "name": "EBC Extra Duty rear brake pads",
+      "item": "ebc-extra-duty-rear-pads-explorer-3-5t",
+      "why": "Both replace the same brake pads, so choose one."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Hawk",
+  "part_number": "HB827B.653",
+  "price": {
+    "usd": 95.39,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/hawk-hb827b653-explorer-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/hawk-hb827b653-explorer-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2013-2016 Explorer with heavy-duty 352 mm front brakes."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

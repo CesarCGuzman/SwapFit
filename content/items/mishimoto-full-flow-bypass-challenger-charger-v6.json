@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto full-flow bypass for the transmission cooler (Challenger and Charger 3.6L, 2015-2023)",
+  "title": "Mishimoto full-flow bypass for the transmission cooler (Challenger, Charger and Ram 1500 3.6L)",
   "slug": "mishimoto-full-flow-bypass-challenger-charger-v6",
   "section": "mods",
   "category": "cooling",
@@ -22,10 +22,26 @@
         "3-6-v6"
       ],
       "note": "Only for cars with the 8-speed automatic."
+    },
+    {
+      "generation": "ram-1500-dt",
+      "years": [2019, 2023],
+      "engines": [
+        "3-6-v6"
+      ]
     }
   ],
   "does_not_fit": [],
-  "unconfirmed": [],
+  "unconfirmed": [
+    {
+      "generation": "ram-1500-dt",
+      "years": [2024, 2024],
+      "engines": [
+        "3-6-v6"
+      ],
+      "note": "The list stops at 2023."
+    }
+  ],
   "required_parts": null,
   "recommended_parts": null,
   "conflicts": [
@@ -59,7 +75,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2012-2023 Charger and Challenger 3.6L and says it fits the 8-speed automatic only."
+      "summary": "Names the 2012-2023 Charger and Challenger 3.6L and says it fits the 8-speed automatic only. Its list of Ram parts names the 2012-2023 Ram 1500 3.6L."
     }
   ],
   "confidence": "verified",

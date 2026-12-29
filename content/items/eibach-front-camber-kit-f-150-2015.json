@@ -1,0 +1,71 @@
+{
+  "title": "Eibach front camber and caster kit (F-150, 2015-2020)",
+  "slug": "eibach-front-camber-kit-f-150-2015",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Brackets that let an alignment shop adjust front camber by 1 degree and caster by 1.5 degrees either way.",
+  "fit_type": "direct",
+  "fit_notes": "An alignment shop needs to set the wheels afterward.",
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "engines": [
+        "2-7-ecoboost",
+        "3-5-ecoboost",
+        "5-0-v8"
+      ],
+      "note": "Eibach lists the SuperCrew cab for four-wheel drive and the 5.0L."
+    },
+    {
+      "generation": "ford-f-150-13",
+      "years": [2017, 2020],
+      "trims": [
+        "raptor"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "5.86250K",
+  "price": {
+    "usd": 102.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/5.86250K",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/5.86250K",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2020 F-150, with the Raptor."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

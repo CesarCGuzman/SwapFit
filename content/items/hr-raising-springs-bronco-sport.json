@@ -1,0 +1,109 @@
+{
+  "title": "H&R raising springs (Bronco Sport, 2021-2024)",
+  "slug": "hr-raising-springs-bronco-sport",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Springs that raise the car up to 1.2 in.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2023],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2024],
+      "trims": [
+        "big-bend"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2024],
+      "trims": [
+        "outer-banks"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2023, 2024],
+      "trims": [
+        "heritage"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2024, 2024],
+      "trims": [
+        "free-wheeling"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-bronco-sport",
+      "trims": [
+        "badlands",
+        "first-edition"
+      ],
+      "note": "The store says they do not fit."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-sport",
+      "trims": [
+        "heritage-limited"
+      ],
+      "note": "The store does not name this version."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Lift raising springs",
+      "item": "eibach-pro-lift-bronco-sport-1-5",
+      "why": "Both change the ride height the same way, so choose one."
+    },
+    {
+      "name": "Ford Performance Badlands suspension kit",
+      "item": "ford-performance-badlands-lift-bronco-sport",
+      "why": "Both change the ride height the same way, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "H&R",
+  "part_number": "51680",
+  "price": {
+    "usd": 424.15,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/hr-51680-bronco-sport-raising-springs",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/hr-51680-bronco-sport-raising-springs",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2024 Bronco Sport. Says they do not fit the Badlands or First Edition."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

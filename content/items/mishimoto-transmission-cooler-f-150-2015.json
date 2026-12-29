@@ -1,0 +1,67 @@
+{
+  "title": "Mishimoto transmission cooler (F-150, 2015-2017)",
+  "slug": "mishimoto-transmission-cooler-f-150-2015",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A larger cooler for the transmission fluid, for towing and heat.",
+  "fit_type": "direct",
+  "fit_notes": "Trucks without a factory transmission cooler may need extra hoses. The guide lists them.",
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2017],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2017, 2017],
+      "trims": [
+        "raptor"
+      ],
+      "note": "Mishimoto does not name the Raptor."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMTC-F150-15SL",
+  "price": {
+    "usd": 398.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/ford-f150-transmission-cooler-2015-2017.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/ford-f150-transmission-cooler-2015-2017.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names all 2015-2017 F-150 trucks."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the truck and years.",
+  "last_reviewed": "2026-12-29"
+}

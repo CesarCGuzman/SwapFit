@@ -1,0 +1,68 @@
+{
+  "title": "Borne Off-Road fuel tank skid plate (F-150 SuperCab, 2015-2020)",
+  "slug": "borne-tank-skid-plate-f-150-supercab-2015",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "A metal plate that protects the fuel tank.",
+  "fit_type": "direct",
+  "fit_notes": "Measure your fuel tank first. Trucks without the FX4 package may need Ford straps ML3Z-9054-D and GL3Z-9054-D.",
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "note": "Only the SuperCab with the 26-gallon tank."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2017, 2020],
+      "trims": [
+        "raptor"
+      ],
+      "note": "Mishimoto sells other plates for the Raptor."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Borne Off-Road",
+  "part_number": "BNSD-F35T-17F12",
+  "price": {
+    "usd": 399.95,
+    "checked": "2026-12-29",
+    "seller": "Borne Off-Road"
+  },
+  "product_url": "https://www.mishimoto.com/borne-off-road-fuel-tank-skid-plate-kit-ford-f-150-2015-f1t.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/borne-off-road-fuel-tank-skid-plate-kit-ford-f-150-2015-f1t.html",
+      "type": "manufacturer",
+      "title": "Borne Off-Road: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015 and newer F-150 SuperCab with the 26-gallon tank."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the truck and years.",
+  "last_reviewed": "2026-12-29"
+}

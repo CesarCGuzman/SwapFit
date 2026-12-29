@@ -1,0 +1,78 @@
+{
+  "title": "aFe Rapid Induction cold air intake (Explorer 3.5L V6, 2011-2017)",
+  "slug": "afe-rapid-induction-intake-explorer-3-5",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A high-flow filter in a sealed box that draws cooler air.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u502",
+      "years": [2011, 2017],
+      "engines": [
+        "3-5-v6"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-explorer-u502",
+      "engines": [
+        "2-0-ecoboost",
+        "2-3-ecoboost",
+        "3-5-ecoboost"
+      ],
+      "note": "aFe says it does not fit EcoBoost engines."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u502",
+      "years": [2018, 2019],
+      "engines": [
+        "3-5-v6"
+      ],
+      "note": "aFe stops at 2017."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "54-12842",
+  "price": {
+    "usd": 304.2,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-54-12842-rapid-induction-pro-5r-cold-air-intake-system",
+  "power": [
+    {
+      "claim": "+17 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-54-12842-rapid-induction-pro-5r-cold-air-intake-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-54-12842-rapid-induction-pro-5r-cold-air-intake-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2011-2017 Explorer 3.5L V6. Says it does not fit EcoBoost engines."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

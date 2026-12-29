@@ -1,5 +1,5 @@
 {
-  "title": "aFe Rapid Induction cold air intake (F-150 2.7L EcoBoost, 2021-2026)",
+  "title": "aFe Rapid Induction cold air intake (F-150 2.7L EcoBoost, 2015-2026)",
   "slug": "afe-rapid-induction-intake-f-150-2-7-2021",
   "section": "mods",
   "category": "intake-intercooler",
@@ -10,6 +10,13 @@
     {
       "generation": "ford-f-150-14",
       "years": [2021, 2026],
+      "engines": [
+        "2-7-ecoboost"
+      ]
+    },
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
       "engines": [
         "2-7-ecoboost"
       ]
@@ -50,7 +57,7 @@
       "type": "manufacturer",
       "title": "aFe Power: product page",
       "checked": "2026-12-29",
-      "summary": "Lists the 2015-2026 F-150 2.7L."
+      "summary": "Lists the 2015-2026 F-150 2.7L. The 2015-2020 trucks are included."
     },
     {
       "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-28.pdf",

@@ -1,0 +1,50 @@
+{
+  "title": "aFe Vulcan axle-back exhaust (Bronco Sport, 2021-2026)",
+  "slug": "afe-vulcan-axle-back-bronco-sport",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "Stainless steel rear muffler section with black tips.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-33141-B",
+  "price": {
+    "usd": 647.1,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-33141-b-vulcan-series-2-1-2-304-stainless-steel-axle-back-exhaust-system",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-33141-b-vulcan-series-2-1-2-304-stainless-steel-axle-back-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2026 Bronco Sport 1.5L and 2.0L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

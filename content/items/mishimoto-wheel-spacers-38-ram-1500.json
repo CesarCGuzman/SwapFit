@@ -1,0 +1,50 @@
+{
+  "title": "Mishimoto wheel spacers, 1.5 in (Ram 1500, 2019-2024)",
+  "slug": "mishimoto-wheel-spacers-38-ram-1500",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Move each wheel outward 1.5 in.",
+  "fit_type": "direct",
+  "fit_notes": "They move the wheels outward, so check for rubbing.",
+  "fits": [
+    {
+      "generation": "ram-1500-dt",
+      "years": [2019, 2024]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Mishimoto",
+  "part_number": "MMWS-035",
+  "price": {
+    "usd": 223.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/wheel-spacers-black-6x139-7-1-50in-dodge-ram-1500-2019.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/wheel-spacers-black-6x139-7-1-50in-dodge-ram-1500-2019.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2019 and newer Ram 1500 with 6x139.7 wheels."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the truck and years.",
+  "last_reviewed": "2026-12-29"
+}

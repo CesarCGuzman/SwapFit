@@ -1,5 +1,5 @@
 {
-  "title": "Eibach front camber bolts (Maverick, 2022-2026)",
+  "title": "Eibach front camber bolts (Maverick and Bronco Sport)",
   "slug": "eibach-front-camber-bolts-maverick",
   "section": "mods",
   "category": "suspension",
@@ -15,6 +15,36 @@
         "xlt",
         "lariat"
       ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2023],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2026],
+      "trims": [
+        "big-bend",
+        "outer-banks"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2023, 2026],
+      "trims": [
+        "heritage"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2026],
+      "trims": [
+        "badlands"
+      ],
+      "note": "Not with the Sasquatch package."
     }
   ],
   "does_not_fit": [],
@@ -26,6 +56,22 @@
         "lobo"
       ],
       "note": "Eibach does not name the Lobo."
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2024, 2025],
+      "trims": [
+        "free-wheeling"
+      ],
+      "note": "Eibach does not name this version."
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "trims": [
+        "first-edition",
+        "heritage-limited"
+      ],
+      "note": "Eibach names only the Badlands with this engine."
     }
   ],
   "required_parts": null,
@@ -55,7 +101,7 @@
       "type": "manufacturer",
       "title": "Eibach: product page",
       "checked": "2026-12-29",
-      "summary": "Lists the 2022-2027 Maverick 2.0L and hybrid. Says they are advised for lowering and needed for a lift."
+      "summary": "Lists the 2022-2027 Maverick 2.0L and hybrid. Says they are advised for lowering and needed for a lift. Also lists the Bronco Sport."
     }
   ],
   "confidence": "verified",

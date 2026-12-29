@@ -1,0 +1,69 @@
+{
+  "title": "Mishimoto silicone radiator hoses (F-150 5.0L, 2018-2024)",
+  "slug": "mishimoto-coolant-hoses-f-150-5-0-2018",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Silicone hoses that resist heat and age better than rubber.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2018, 2020],
+      "engines": [
+        "5-0-v8"
+      ]
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2024],
+      "engines": [
+        "5-0-v8"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2025, 2026],
+      "engines": [
+        "5-0-v8"
+      ],
+      "note": "The title stops at 2024."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-F50-18BK",
+  "price": {
+    "usd": 258.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/silicone-radiator-hose-kit-black-fits-ford-f-150-5-0l-v8-2018-2024.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/silicone-radiator-hose-kit-black-fits-ford-f-150-5-0l-v8-2018-2024.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2018-2024 F-150 5.0L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the truck and years.",
+  "last_reviewed": "2026-12-29"
+}

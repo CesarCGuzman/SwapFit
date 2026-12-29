@@ -1,0 +1,65 @@
+{
+  "title": "aFe Rapid Induction cold air intake (Explorer 3.5L EcoBoost, 2013-2019)",
+  "slug": "afe-rapid-induction-intake-explorer-sport",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A high-flow filter in a sealed box that draws cooler air.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u502",
+      "years": [2013, 2019],
+      "engines": [
+        "3-5-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Rapid Induction cold air intake, approved version",
+      "item": "afe-rapid-induction-intake-explorer-sport-12622",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "54-13025R",
+  "price": {
+    "usd": 318.6,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-54-13025r-rapid-induction-pro-5r-cold-air-intake-system",
+  "power": [
+    {
+      "claim": "+7 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-54-13025r-rapid-induction-pro-5r-cold-air-intake-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-54-13025r-rapid-induction-pro-5r-cold-air-intake-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2013-2019 Explorer 3.5L twin-turbo."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto silicone coolant hoses (F-150 2.7L EcoBoost, 2021-2022)",
+  "title": "Mishimoto silicone coolant hoses (F-150 2.7L EcoBoost, 2018-2022)",
   "slug": "mishimoto-coolant-hoses-f-150-2-7-2021",
   "section": "mods",
   "category": "cooling",
@@ -10,6 +10,13 @@
     {
       "generation": "ford-f-150-14",
       "years": [2021, 2022],
+      "engines": [
+        "2-7-ecoboost"
+      ]
+    },
+    {
+      "generation": "ford-f-150-13",
+      "years": [2018, 2020],
       "engines": [
         "2-7-ecoboost"
       ]
@@ -53,7 +60,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2.7L EcoBoost. Its list of trucks runs from 2018 to 2022."
+      "summary": "Names the 2.7L EcoBoost. Its list of trucks runs from 2018 to 2022. The 2018-2020 trucks are included."
     }
   ],
   "confidence": "verified",

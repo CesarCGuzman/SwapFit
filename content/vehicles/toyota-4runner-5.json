@@ -1,0 +1,280 @@
+{
+  "slug": "toyota-4runner-5",
+  "make": "Toyota",
+  "model": "4Runner",
+  "vpic_models": [
+    "4Runner"
+  ],
+  "aliases": [],
+  "name": "Fifth generation (N280)",
+  "code": "N280",
+  "platform": "toyota-n280",
+  "years": [2010, 2024],
+  "market": "US",
+  "summary": "A body-on-frame SUV sold from 2010 to 2024 with a 4.0L V6. It was refreshed for 2014.",
+  "engines": [
+    {
+      "slug": "4-0-v6",
+      "name": "4.0L V6"
+    },
+    {
+      "slug": "2-7-i4",
+      "name": "2.7L I4"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "sr5",
+      "name": "SR5 and SR5 Premium",
+      "offered": [
+        {
+          "engine": "4-0-v6",
+          "years": [2010, 2024]
+        },
+        {
+          "engine": "2-7-i4",
+          "years": [2010, 2010]
+        }
+      ]
+    },
+    {
+      "slug": "trail",
+      "name": "Trail and Trail Premium",
+      "offered": [
+        {
+          "engine": "4-0-v6",
+          "years": [2010, 2016]
+        }
+      ]
+    },
+    {
+      "slug": "trd-off-road",
+      "name": "TRD Off-Road and Off-Road Premium",
+      "offered": [
+        {
+          "engine": "4-0-v6",
+          "years": [2017, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "trd-sport",
+      "name": "TRD Sport",
+      "offered": [
+        {
+          "engine": "4-0-v6",
+          "years": [2022, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "trd-pro",
+      "name": "TRD Pro",
+      "offered": [
+        {
+          "engine": "4-0-v6",
+          "years": [2015, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "limited",
+      "name": "Limited",
+      "offered": [
+        {
+          "engine": "4-0-v6",
+          "years": [2010, 2024]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "trail"
+      ],
+      "years": [2010, 2016],
+      "size": "265/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "limited"
+      ],
+      "years": [2010, 2017],
+      "size": "245/60R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sr5"
+      ],
+      "years": [2010, 2017],
+      "size": "265/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "trd-pro"
+      ],
+      "years": [2015, 2017],
+      "size": "265/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "trd-off-road"
+      ],
+      "years": [2017, 2017],
+      "size": "265/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "limited"
+      ],
+      "years": [2018, 2024],
+      "size": "245/60R20",
+      "load_index": 107
+    },
+    {
+      "trims": [
+        "sr5",
+        "trd-off-road",
+        "trd-pro"
+      ],
+      "years": [2018, 2024],
+      "size": "265/70R17",
+      "load_index": 113
+    },
+    {
+      "trims": [
+        "trd-sport"
+      ],
+      "years": [2022, 2024],
+      "size": "245/60R20",
+      "load_index": 107
+    }
+  ],
+  "gaps": [
+    "Special editions, such as the Venture, Nightshade and 40th Anniversary, are not listed as their own versions.",
+    "The site does not ask about two- or four-wheel drive, or the KDSS and X-REAS suspension options. Parts that differ say so in a note.",
+    "Load ratings of some factory tires are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_4Runner",
+      "type": "reference",
+      "title": "Wikipedia: Toyota 4Runner",
+      "checked": "2026-12-29",
+      "summary": "Covers every 4Runner, with the engines, versions and years of each generation."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2010-toyota-4runner-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2010 Toyota 4Runner tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2011-toyota-4runner-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2011 Toyota 4Runner tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2012-toyota-4runner-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2012 Toyota 4Runner tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2013-toyota-4runner-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2013 Toyota 4Runner tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2014-toyota-4runner-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2014 Toyota 4Runner tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-toyota-4runner-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Toyota 4Runner tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-toyota-4runner-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Toyota 4Runner tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-toyota-4runner-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Toyota 4Runner tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-toyota-4runner-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Toyota 4Runner tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-toyota-4runner-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Toyota 4Runner tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-toyota-4runner-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Toyota 4Runner tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-toyota-4runner-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Toyota 4Runner tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-toyota-4runner-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Toyota 4Runner tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-toyota-4runner-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Toyota 4Runner tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-toyota-4runner-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Toyota 4Runner tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

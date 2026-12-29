@@ -1,0 +1,96 @@
+{
+  "title": "Eibach Pro-Truck Sport front shock, one (4Runner V6, 2010-2024)",
+  "slug": "eibach-front-shock-4runner-2010",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "One front shock with slots that set the ride height, 0 to 2.5 in higher.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "toyota-4runner-5",
+      "years": [2010, 2024],
+      "engines": [
+        "4-0-v6"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "toyota-4runner-5",
+      "years": [2010, 2010],
+      "trims": [
+        "sr5"
+      ],
+      "engines": [
+        "2-7-i4"
+      ],
+      "note": "Eibach lists only a stock-height spring for the 2.7L."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Truck Stage 1 lift kit",
+      "item": "eibach-stage-1-lift-4runner-2010",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Truck Stage 1 HD lift kit",
+      "item": "eibach-stage-1-hd-lift-4runner-2010",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Truck Stage 1 Plus lift kit, front assembled",
+      "item": "eibach-stage-1-plus-lift-4runner-2010",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Truck Stage 2 coilover kit",
+      "item": "eibach-stage-2-lift-4runner-2010",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Truck Stage 2R coilover kit",
+      "item": "eibach-stage-2r-lift-4runner-2010",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Truck 2.0 front coilovers",
+      "item": "eibach-front-coilovers-2-0-4runner-2010",
+      "why": "Both replace the same suspension parts, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E60-82-071-02-10",
+  "price": {
+    "usd": 159.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E60-82-071-02-10",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E60-82-071-02-10",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2010-2024 4Runner with two- and four-wheel drive."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

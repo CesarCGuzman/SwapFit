@@ -1,0 +1,53 @@
+{
+  "title": "aFe Sway-A-Way rear shocks and springs (4Runner V6, 2010-2024)",
+  "slug": "afe-sway-a-way-rear-shocks-springs-4runner",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Rear shocks for rough roads, with matching springs.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-4runner-5",
+      "years": [2010, 2024],
+      "engines": [
+        "4-0-v6"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "102-0052-06",
+  "price": {
+    "usd": 1044.05,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-102-0052-06-afe-control-sway-a-way-2-0-rear-shock-kit-w-coil-springs",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-102-0052-06-afe-control-sway-a-way-2-0-rear-shock-kit-w-coil-springs",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2003-2024 4Runner."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

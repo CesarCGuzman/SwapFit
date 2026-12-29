@@ -219,8 +219,9 @@ describe("picker", () => {
   });
 });
 
+// Four-digit names such as a truck model are skipped: they look like any other number in the code.
 it("keeps car names out of the code", async () => {
   const { globSync } = await import("node:fs");
-  const names = new RegExp(`\\b(${[...new Set(content.generations.flatMap((g) => [g.make, g.model, ...g.aliases]))].filter((n) => n.length > 1).join("|")})\\b`, "i");
+  const names = new RegExp(`\\b(${[...new Set(content.generations.flatMap((g) => [g.make, g.model, ...g.aliases]))].filter((n) => n.length > 1 && !/^\d{4}$/.test(n)).join("|")})\\b`, "i");
   for (const f of globSync("src/**/*.{ts,tsx,css}")) expect(readFileSync(f, "utf8"), f).not.toMatch(names);
 });

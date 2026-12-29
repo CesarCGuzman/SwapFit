@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto oil catch can (F-150, 2021-2025)",
+  "title": "Mishimoto oil catch can (F-150, 2015-2025)",
   "slug": "mishimoto-catch-can-f-150-2021",
   "section": "mods",
   "category": "intake-intercooler",
@@ -10,6 +10,16 @@
     {
       "generation": "ford-f-150-14",
       "years": [2021, 2025],
+      "engines": [
+        "2-7-ecoboost",
+        "5-0-v8",
+        "3-5-ecoboost",
+        "3-5-ecoboost-ho"
+      ]
+    },
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
       "engines": [
         "2-7-ecoboost",
         "5-0-v8",
@@ -67,7 +77,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2011 and newer F-150 2.7L, 3.5L EcoBoost and 5.0L. Its list of trucks runs to 2025. Says it does not fit supercharged 5.0L engines."
+      "summary": "Names the 2011 and newer F-150 2.7L, 3.5L EcoBoost and 5.0L. Its list of trucks runs to 2025. Says it does not fit supercharged 5.0L engines. The 2015-2020 trucks are included."
     }
   ],
   "confidence": "verified",

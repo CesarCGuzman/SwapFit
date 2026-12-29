@@ -1,0 +1,59 @@
+{
+  "title": "Mishimoto baffled oil catch can (F-150 5.0L, 2015-2017)",
+  "slug": "mishimoto-baffled-catch-can-f-150-5-0-2015",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Collects oil mist before it reaches the intake.",
+  "fit_type": "direct",
+  "fit_notes": "Empty the can regularly.",
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2017],
+      "engines": [
+        "5-0-v8"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto oil catch can",
+      "item": "mishimoto-catch-can-f-150-2021",
+      "why": "Both do the same job, so choose one."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMBCC-F150-15PBE",
+  "price": {
+    "usd": 115.5,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/ford-f-150-2015-2017-v8-catch-can-kit.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/ford-f-150-2015-2017-v8-catch-can-kit.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2017 F-150 V8."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the truck and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Borne Off-Road skid plate kit, SuperCrew (F-150 Raptor, 2017-2020)",
+  "slug": "borne-skid-plate-kit-supercrew-raptor-2017",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "A full set of metal plates for the bottom of the truck. Uses the factory bolt holes.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2017, 2020],
+      "trims": [
+        "raptor"
+      ],
+      "note": "Only the SuperCrew cab with the 36-gallon tank."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Borne Off-Road engine skid plate",
+      "item": "borne-engine-skid-plate-raptor-2017",
+      "why": "The full kit already covers the engine."
+    },
+    {
+      "name": "Borne Off-Road drivetrain skid plates",
+      "item": "borne-drivetrain-skid-plates-raptor-2017",
+      "why": "The full kit already includes these."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Borne Off-Road",
+  "part_number": "BNSD-F35T-17C",
+  "price": {
+    "usd": 769.5,
+    "checked": "2026-12-29",
+    "seller": "Borne Off-Road"
+  },
+  "product_url": "https://www.mishimoto.com/borne-off-road-complete-skid-plate-kit-ford-raptor-2017-c.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/borne-off-road-complete-skid-plate-kit-ford-raptor-2017-c.html",
+      "type": "manufacturer",
+      "title": "Borne Off-Road: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2017 and newer Raptor."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the truck and years.",
+  "last_reviewed": "2026-12-29"
+}

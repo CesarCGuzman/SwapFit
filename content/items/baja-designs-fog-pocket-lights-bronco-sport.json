@@ -1,0 +1,56 @@
+{
+  "title": "Baja Designs LED fog pocket lights, clear (Bronco Sport, 2021-2022)",
+  "slug": "baja-designs-fog-pocket-lights-bronco-sport",
+  "section": "mods",
+  "category": "lighting",
+  "summary": "LED lights that bolt into the factory fog light spot and use the factory switch.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2022]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2023, 2023],
+      "note": "The title includes 2023, but the fitment list stops at 2022."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Check your state rules before you use them on public roads."
+  },
+  "safety_critical": false,
+  "brand": "Baja Designs",
+  "part_number": "447682",
+  "price": {
+    "usd": 307.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/baja-designs-447682-bronco-sport-led-fog-pocket-light-kit-clear",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/baja-designs-447682-bronco-sport-led-fog-pocket-light-kit-clear",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title says 2021-2023 and the fitment list says 2021-2022."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

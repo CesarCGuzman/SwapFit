@@ -1,0 +1,264 @@
+{
+  "slug": "ford-explorer-u502",
+  "make": "Ford",
+  "model": "Explorer",
+  "vpic_models": [
+    "Explorer"
+  ],
+  "aliases": [],
+  "name": "Fifth generation (U502)",
+  "code": "U502",
+  "platform": "ford-u502",
+  "years": [2011, 2019],
+  "market": "US",
+  "summary": "The three-row SUV sold from 2011 to 2019, refreshed for 2016. The timing chain drives the V6 water pump, and a failed pump can leak coolant into the engine oil.",
+  "engines": [
+    {
+      "slug": "3-5-v6",
+      "name": "3.5L V6 (non-turbo)"
+    },
+    {
+      "slug": "2-0-ecoboost",
+      "name": "2.0L EcoBoost I4"
+    },
+    {
+      "slug": "2-3-ecoboost",
+      "name": "2.3L EcoBoost I4"
+    },
+    {
+      "slug": "3-5-ecoboost",
+      "name": "3.5L EcoBoost V6"
+    },
+    {
+      "slug": "3-7-v6",
+      "name": "3.7L V6 (police)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "Base",
+      "offered": [
+        {
+          "engine": "3-5-v6",
+          "years": [2011, 2019]
+        },
+        {
+          "engine": "2-0-ecoboost",
+          "years": [2012, 2015]
+        },
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2016, 2019]
+        }
+      ]
+    },
+    {
+      "slug": "xlt",
+      "name": "XLT",
+      "offered": [
+        {
+          "engine": "3-5-v6",
+          "years": [2011, 2019]
+        },
+        {
+          "engine": "2-0-ecoboost",
+          "years": [2012, 2015]
+        },
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2016, 2019]
+        }
+      ]
+    },
+    {
+      "slug": "limited",
+      "name": "Limited",
+      "offered": [
+        {
+          "engine": "3-5-v6",
+          "years": [2011, 2019]
+        },
+        {
+          "engine": "2-0-ecoboost",
+          "years": [2012, 2015]
+        },
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2016, 2019]
+        }
+      ]
+    },
+    {
+      "slug": "sport",
+      "name": "Sport",
+      "offered": [
+        {
+          "engine": "3-5-ecoboost",
+          "years": [2013, 2019]
+        }
+      ]
+    },
+    {
+      "slug": "platinum",
+      "name": "Platinum",
+      "offered": [
+        {
+          "engine": "3-5-ecoboost",
+          "years": [2016, 2019]
+        }
+      ]
+    },
+    {
+      "slug": "police",
+      "name": "Police Interceptor Utility",
+      "offered": [
+        {
+          "engine": "3-7-v6",
+          "years": [2013, 2019]
+        },
+        {
+          "engine": "3-5-ecoboost",
+          "years": [2014, 2019]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2011, 2014],
+      "size": "245/65R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "limited"
+      ],
+      "years": [2011, 2019],
+      "size": "255/50R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "xlt"
+      ],
+      "years": [2011, 2019],
+      "size": "245/60R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "police"
+      ],
+      "years": [2013, 2019],
+      "size": "245/55R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sport"
+      ],
+      "years": [2013, 2019],
+      "size": "255/50R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2015, 2019],
+      "size": "245/60R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "platinum"
+      ],
+      "years": [2016, 2019],
+      "size": "255/50R20",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "The site does not ask about front- or all-wheel drive. Parts that differ say so in a note.",
+    "Some XLT and Limited cars came with other wheel sizes, so check the label on the door frame.",
+    "Load ratings of some factory tires are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Explorer",
+      "type": "reference",
+      "title": "Wikipedia: Ford Explorer",
+      "checked": "2026-12-29",
+      "summary": "Covers every Explorer, with the engines, versions and years of each generation."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2011-ford-explorer-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2011 Ford Explorer tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2012-ford-explorer-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2012 Ford Explorer tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2013-ford-explorer-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2013 Ford Explorer tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2014-ford-explorer-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2014 Ford Explorer tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-ford-explorer-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Ford Explorer tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-ford-explorer-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Ford Explorer tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-ford-explorer-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Ford Explorer tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-ford-explorer-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Ford Explorer tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-ford-explorer-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Ford Explorer tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

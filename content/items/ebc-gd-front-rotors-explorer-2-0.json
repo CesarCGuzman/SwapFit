@@ -1,0 +1,62 @@
+{
+  "title": "EBC GD Sport front rotors (Explorer 2.0L EcoBoost, 2012-2015)",
+  "slug": "ebc-gd-front-rotors-explorer-2-0",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Slotted and dimpled rotors that clear heat and gas.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u502",
+      "years": [2012, 2015],
+      "engines": [
+        "2-0-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u502",
+      "engines": [
+        "3-5-v6",
+        "2-3-ecoboost"
+      ],
+      "note": "The store names only the 2.0L EcoBoost with front-wheel drive."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC",
+  "part_number": "GD7559",
+  "price": {
+    "usd": 422.89,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-gd7559-explorer-front-gd-sport-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-gd7559-explorer-front-gd-sport-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2011-2019 Explorer 2.0L EcoBoost."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Eibach Pro-Lift raising springs (Bronco Sport Badlands, 2021-2026)",
+  "slug": "eibach-pro-lift-bronco-sport-badlands",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Four taller springs. Raises the front about 1 in and the rear about 0.7 in. They work with the factory shocks.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2026],
+      "trims": [
+        "badlands"
+      ],
+      "note": "Not with the Sasquatch package."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-sport",
+      "trims": [
+        "first-edition",
+        "heritage-limited"
+      ],
+      "note": "Eibach names only the Badlands with this engine."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "Eibach front camber bolts",
+      "why": "Eibach says you need them when you raise the car.",
+      "item": "eibach-front-camber-bolts-maverick"
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E30-35-053-03-22",
+  "price": {
+    "usd": 399.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E30-35-053-03-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E30-35-053-03-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2027 Bronco Sport Badlands and leaves out the Sasquatch package."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,53 @@
+{
+  "title": "aFe turbo inlet pipe (F-150 3.5L EcoBoost, 2015-2016)",
+  "slug": "afe-turbo-inlet-pipe-f-150-3-5-2015",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A wider pipe that carries air into the turbo.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2016],
+      "engines": [
+        "3-5-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "59-20006",
+  "price": {
+    "usd": 379.25,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-59-20006-afe-power-turbo-inlet-pipe",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-59-20006-afe-power-turbo-inlet-pipe",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2016 F-150 3.5L EcoBoost."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

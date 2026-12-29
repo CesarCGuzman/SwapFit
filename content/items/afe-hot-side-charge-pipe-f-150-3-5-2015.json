@@ -1,0 +1,69 @@
+{
+  "title": "aFe hot-side charge pipe (F-150 3.5L EcoBoost, 2015-2016)",
+  "slug": "afe-hot-side-charge-pipe-f-150-3-5-2015",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A metal pipe from the turbos to the intercooler.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2016],
+      "engines": [
+        "3-5-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe charge pipe kit",
+      "item": "afe-charge-pipe-kit-f-150-3-5-2015",
+      "why": "The kit already includes this pipe."
+    },
+    {
+      "name": "aFe intercooler and pipe kit",
+      "item": "afe-intercooler-kit-f-150-3-5-2015",
+      "why": "The kit already includes these pipes."
+    },
+    {
+      "name": "Mishimoto intercooler pipe kit",
+      "item": "mishimoto-intercooler-pipes-f-150-3-5-2015",
+      "why": "Both replace the same pipes, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-20218-B",
+  "price": {
+    "usd": 422.72,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-20218-b-bladerunner-2-to-2-1-2-intercooler-tubes-hot-side",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-20218-b-bladerunner-2-to-2-1-2-intercooler-tubes-hot-side",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2016 F-150 3.5L EcoBoost."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

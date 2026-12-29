@@ -1,0 +1,15 @@
+{
+  "slug": "ford-cx430",
+  "name": "Ford Bronco Sport (CX430)",
+  "summary": "The small Bronco, built on the same car-based parts as the Maverick. It shares almost nothing with the full-size Bronco.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Bronco_Sport",
+      "type": "reference",
+      "title": "Wikipedia: Ford Bronco Sport",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2021 and newer Bronco Sport, its engines and versions, and the catalytic converter recall."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

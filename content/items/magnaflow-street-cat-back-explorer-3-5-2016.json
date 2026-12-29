@@ -1,0 +1,53 @@
+{
+  "title": "MagnaFlow Street cat-back exhaust (Explorer 3.5L V6, 2016-2019)",
+  "slug": "magnaflow-street-cat-back-explorer-3-5-2016",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "Stainless steel exhaust from the catalytic converters back.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u502",
+      "years": [2016, 2019],
+      "engines": [
+        "3-5-v6"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "MagnaFlow",
+  "part_number": "19274",
+  "price": {
+    "usd": 1342.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/magnaflow-19274-explorer-cat-back",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/magnaflow-19274-explorer-cat-back",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2019 Explorer with the non-turbo 3.5L."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

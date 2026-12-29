@@ -1,14 +1,23 @@
 import { checkFit, isRelevant, type FitResult, type Selection } from "./fitment";
 import { isWeak } from "./labels";
-import type { Generation, Item } from "./schema";
+import type { Generation } from "./schema";
+import type { ListItem } from "./slim";
 
-export type Filters = { category: string; bolts: boolean; hideUnfit: boolean };
-export type Row = { i: Item; fit?: FitResult; cars?: string[] };
+export type Filters = { category: string; bolts: boolean; hideUnfit: boolean; search?: string };
+export type Row = { i: ListItem; fit?: FitResult; cars?: string[] };
+
+const plain = (s: string) => s.toLowerCase().replace(/[^a-z0-9. ]+/g, "");
+/** Every word has to appear somewhere in the title, brand or part number. */
+function found(i: ListItem, search: string): boolean {
+  const text = plain([i.title, i.section === "mods" ? `${i.brand} ${i.part_number ?? ""}` : ""].join(" "));
+  return plain(search).split(" ").every((w) => text.includes(w));
+}
 
 /** What a section page lists. With no car, everything; with a car, only parts made for it. */
-export function browse(items: Item[], cars: Generation[], car: Generation | null, sel: Selection, f: Filters): Row[] {
+export function browse(items: ListItem[], cars: Generation[], car: Generation | null, sel: Selection, f: Filters): Row[] {
   return items
     .filter((i) => (!f.category || i.category === f.category) && (!f.bolts || i.fit_type === "direct"))
+    .filter((i) => !f.search || found(i, f.search))
     .filter((i) => !car || isRelevant(i, car))
     .map((i): Row => car
       ? { i, fit: checkFit(i, car, sel) }

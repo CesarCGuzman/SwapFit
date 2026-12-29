@@ -44,4 +44,5 @@
   .btn:disabled { background: var(--line); color: var(--soft); cursor: not-allowed; }
   .field { display: block; width: 100%; min-height: 3rem; margin-top: 0.25rem; padding-inline: 0.75rem; border: 1px solid var(--soft); background: var(--panel); color: var(--ink); }
   .field:disabled { opacity: 0.55; }
+  .field::placeholder { color: var(--soft); opacity: 1; }
 }

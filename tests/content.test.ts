@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest";
 import { carsFor, checkFit, fitTable, isRelevant } from "../src/lib/fitment";
 import { fitLabel } from "../src/lib/labels";
 import { loadContent } from "../src/lib/load";
+import { forList, forPicker } from "../src/lib/slim";
 import { modelChoices, otherYears } from "../src/lib/picker";
 import { checkContent, checkItem } from "../src/lib/rules";
 import { ItemSchema, type Item, type Source } from "../src/lib/schema";
@@ -172,7 +173,7 @@ describe("tire calculator", () => {
 
 describe("browsing a section", () => {
   const none = { category: "", bolts: false, hideUnfit: false };
-  const slugs = (r: { i: Item }[]) => r.map((x) => x.i.slug);
+  const slugs = (r: { i: { slug: string } }[]) => r.map((x) => x.i.slug);
   const items = [intake, cooler, adapter];
   it("lists every part, and what it is for, until a car is picked", () => {
     const all = browse(items, content.generations, null, {}, none);
@@ -194,6 +195,17 @@ describe("browsing a section", () => {
   it("filters by type and bolt-on", () => {
     expect(slugs(browse(items, content.generations, null, {}, { ...none, category: "cooling" }))).toEqual([cooler.slug]);
     expect(slugs(browse(items, content.generations, null, {}, { ...none, bolts: true }))).toEqual([intake.slug]);
+  });
+  it("searches titles, brands and part numbers", () => {
+    const find = (search: string) => slugs(browse([intake, cooler], content.generations, null, {}, { ...none, search }));
+    if (intake.section !== "mods") throw new Error("the intake is a mod");
+    expect(find(intake.part_number!.toLowerCase().replace("-", ""))).toEqual([intake.slug]);
+    expect(find(`intake ${intake.brand}`)).toEqual([intake.slug]);
+    expect(find("no such part")).toEqual([]);
+  });
+  it("judges fit the same from the short version of a part", () => {
+    for (const i of items) for (const g of content.generations)
+      expect(checkFit(forList(i), forPicker(g), {}).status).toBe(checkFit(i, g, {}).status);
   });
 });
 

@@ -5,6 +5,7 @@ import { BuildList } from "@/components/build-list";
 import { HubItems } from "@/components/hub-items";
 import { Sources } from "@/components/sources";
 import { getBuildsFor, getGeneration, getGenerations, getItemsFor, getPlatform, getSiblings } from "@/lib/data";
+import { forList, forPicker } from "@/lib/slim";
 import { carName, yearRange } from "@/lib/labels";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -47,7 +48,7 @@ export default async function CarPage({ params }: Props) {
           )}
         </div>
       </div>
-      <HubItems g={g} items={items} />
+      <HubItems g={forPicker(g)} items={items.map(forList)} />
       {builds.length > 0 && <section aria-labelledby="builds" className="wrap mt-14"><h2 id="builds">Builds</h2><BuildList builds={builds} cars={[g]} /></section>}
       <div className="wrap mt-16 grid gap-12 md:grid-cols-2">
         {g.gaps.length > 0 && (

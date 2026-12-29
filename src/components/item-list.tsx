@@ -1,12 +1,12 @@
 import Link from "next/link";
 import type { FitResult } from "@/lib/fitment";
 import { FIT_TYPE_LABEL, categoryLabel, usd } from "@/lib/labels";
-import type { Item } from "@/lib/schema";
+import type { ListItem } from "@/lib/slim";
 import { ConfidenceMark, FitMark } from "./marks";
 
 const ORDER = { fits: 0, some: 1, "not-confirmed": 2, "does-not-fit": 3 };
 /** `fit` is for the visitor's car. Without a car, `cars` names what the part is for instead. */
-export type Listed = { i: Item; fit?: FitResult; cars?: string[] };
+export type Listed = { i: ListItem; fit?: FitResult; cars?: string[] };
 
 export const byFit = (a: Listed, b: Listed) =>
   (a.fit ? ORDER[a.fit.status] : 0) - (b.fit ? ORDER[b.fit.status] : 0) || a.i.title.localeCompare(b.i.title);

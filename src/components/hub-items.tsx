@@ -3,11 +3,12 @@ import { useState } from "react";
 import { checkFit } from "@/lib/fitment";
 import { SECTION_LABEL, categoryLabel } from "@/lib/labels";
 import type { Generation, Item } from "@/lib/schema";
+import type { ListItem } from "@/lib/slim";
 import { ItemList, byFit } from "./item-list";
 import { useMyCar } from "./my-car";
 import { VersionPicker, validSelection } from "./version-picker";
 
-export function HubItems({ g, items }: { g: Generation; items: Item[] }) {
+export function HubItems({ g, items }: { g: Generation; items: ListItem[] }) {
   const mine = useMyCar();
   const sel = validSelection(g, mine?.car === g.slug ? mine : null);
   const [type, setType] = useState("");

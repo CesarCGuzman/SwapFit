@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto aluminum transmission pan (Explorer, Aviator, Mustang)",
+  "title": "Mishimoto aluminum transmission pan (Explorer, Aviator, Mustang, F-150, Bronco)",
   "slug": "mishimoto-transmission-pan-explorer-aviator",
   "section": "mods",
   "category": "drivetrain",
@@ -43,9 +43,34 @@
         "gt-premium"
       ],
       "note": "Ten-speed automatic only."
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2025],
+      "engines": [
+        "3-3-v6",
+        "2-7-ecoboost",
+        "5-0-v8",
+        "3-5-ecoboost",
+        "3-5-ecoboost-ho"
+      ]
+    },
+    {
+      "generation": "ford-bronco-6",
+      "years": [2021, 2025],
+      "note": "Only for the automatic transmission."
     }
   ],
-  "does_not_fit": [],
+  "does_not_fit": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2026],
+      "engines": [
+        "3-5-powerboost"
+      ],
+      "note": "Mishimoto says it does not fit PowerBoost models."
+    }
+  ],
   "unconfirmed": [
     {
       "generation": "ford-explorer-u625",
@@ -104,6 +129,13 @@
       "title": "Mishimoto: parts for the 2024-2026 Mustang",
       "checked": "2026-12-29",
       "summary": "Lists this pan for the Mustang. The product page says it fits the 10R60 and 10R80 automatics."
+    },
+    {
+      "url": "https://www.mishimoto.com/fits/ford/p/MMTP-RGR-19/aluminum-transmission-pan-ford-10r60-10r80-transmissions.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page for more models",
+      "checked": "2026-12-29",
+      "summary": "Its list of cars includes the 2021-2025 F-150 and Bronco."
     }
   ],
   "confidence": "verified",

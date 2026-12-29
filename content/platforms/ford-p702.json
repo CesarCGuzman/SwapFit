@@ -1,0 +1,15 @@
+{
+  "slug": "ford-p702",
+  "name": "Ford F-150, fourteenth generation (P702)",
+  "summary": "The F-150 since 2021. The Raptor has its own coil-spring rear suspension.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_F-Series_(fourteenth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Ford F-Series, fourteenth generation",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2021 and newer F-150, its engines and which versions got each one."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

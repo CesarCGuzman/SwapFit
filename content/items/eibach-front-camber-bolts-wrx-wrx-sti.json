@@ -1,5 +1,5 @@
 {
-  "title": "Eibach camber bolts, 14 mm (Mustang 2005-2014, WRX and STI 2004-2014, Evolution X)",
+  "title": "Eibach camber bolts, 14 mm (Mustang 2005-2014, WRX and STI 2004-2014, Evolution X, Civic 2006-2011)",
   "slug": "eibach-front-camber-bolts-wrx-wrx-sti",
   "section": "mods",
   "category": "suspension",
@@ -65,6 +65,31 @@
         "sti"
       ],
       "note": "On these cars, the bolts adjust the rear wheels."
+    },
+    {
+      "generation": "honda-civic-8",
+      "years": [2006, 2011],
+      "trims": [
+        "dx",
+        "lx",
+        "ex",
+        "gx",
+        "si"
+      ]
+    },
+    {
+      "generation": "honda-civic-8",
+      "years": [2008, 2011],
+      "trims": [
+        "ex-l"
+      ]
+    },
+    {
+      "generation": "honda-civic-8",
+      "years": [2009, 2011],
+      "trims": [
+        "lx-s"
+      ]
     }
   ],
   "does_not_fit": [],
@@ -77,6 +102,14 @@
         "final-edition"
       ],
       "note": "Eibach names only the GSR and MR."
+    },
+    {
+      "generation": "honda-civic-8",
+      "years": [2006, 2011],
+      "trims": [
+        "hybrid"
+      ],
+      "note": "Eibach leaves out the hybrid."
     }
   ],
   "required_parts": null,
@@ -106,7 +139,7 @@
       "type": "manufacturer",
       "title": "Eibach: product page",
       "checked": "2026-12-29",
-      "summary": "Lists 2008-2014 Subaru Impreza WRX; 2008-2014 Subaru Impreza WRX STI Wagon. Also lists the WRX, WRX STI 2004-2007, Mustang 2005-2014, Shelby GT500 2007-2014, Evolution X 2008-2015."
+      "summary": "Lists 2008-2014 Subaru Impreza WRX; 2008-2014 Subaru Impreza WRX STI Wagon. Also lists the WRX, WRX STI 2004-2007, Mustang 2005-2014, Shelby GT500 2007-2014, Evolution X 2008-2015. Also lists the 2006-2011 Civic."
     }
   ],
   "confidence": "verified",

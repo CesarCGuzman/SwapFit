@@ -1,0 +1,56 @@
+{
+  "title": "aFe BladeRunner hot and cold charge pipes (Ranger, 2019-2023)",
+  "slug": "afe-charge-pipe-kit-ranger-2019",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Aluminum pipes between the turbo, the intercooler and the engine.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-ranger-2019",
+      "years": [2019, 2023]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-20384-B",
+  "price": {
+    "usd": 407.0,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-20384-b-bladerunner-intercooler-hot-and-cold-side-tubes",
+  "power": [
+    {
+      "claim": "Up to +11 hp and +22 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-46-20384-b-bladerunner-intercooler-hot-and-cold-side-tubes"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-20384-b-bladerunner-intercooler-hot-and-cold-side-tubes",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2019-2023 Ranger 2.3L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

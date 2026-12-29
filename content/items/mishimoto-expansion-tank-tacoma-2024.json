@@ -1,0 +1,50 @@
+{
+  "title": "Mishimoto aluminum coolant expansion tank (Tacoma, 2024-2026)",
+  "slug": "mishimoto-expansion-tank-tacoma-2024",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A metal tank that replaces the plastic factory one.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-tacoma-4",
+      "years": [2024, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRT-TAC-24BK",
+  "price": {
+    "usd": 347.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/toyota/p/MMRT-TAC-24BK/aluminum-expansion-tank-fits-toyota-tacoma-2024-24bk.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/toyota/p/MMRT-TAC-24BK/aluminum-expansion-tank-fits-toyota-tacoma-2024-24bk.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2024-2026 Tacoma."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

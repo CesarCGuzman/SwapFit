@@ -1,0 +1,15 @@
+{
+  "slug": "ford-t6-p375",
+  "name": "Ford Ranger (2019-2023)",
+  "summary": "The first US Ranger on the global T6 truck platform.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Ranger_(T6)",
+      "type": "reference",
+      "title": "Wikipedia: Ford Ranger (T6)",
+      "checked": "2026-12-29",
+      "summary": "Covers the Ranger sold in the US from 2019 to 2023 and since 2024, with engines and versions."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

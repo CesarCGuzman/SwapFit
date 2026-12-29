@@ -1,0 +1,63 @@
+{
+  "title": "aFe Twisted Steel Y-pipe (Wrangler and Gladiator 3.6L, 2018-2026)",
+  "slug": "afe-y-pipe-wrangler-3-6",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A smoother pipe that joins the two sides of the exhaust.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2018, 2026],
+      "engines": [
+        "3-6-v6"
+      ]
+    },
+    {
+      "generation": "jeep-gladiator-jt",
+      "years": [2020, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "48-48026",
+  "price": {
+    "usd": 517.75,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-48-48026-twisted-steel-y-pipe-2-1-4-409-stainless-steel-exhaust-system",
+  "power": [
+    {
+      "claim": "Up to +8 hp and +14 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-48-48026-twisted-steel-y-pipe-2-1-4-409-stainless-steel-exhaust-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-48-48026-twisted-steel-y-pipe-2-1-4-409-stainless-steel-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2018-2026 Wrangler and the 2020-2026 Gladiator 3.6L. Says it fits two- and four-door models."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,65 @@
+{
+  "title": "aFe Twisted Steel coated short tube headers (Wrangler 392, 2021-2026)",
+  "slug": "afe-coated-headers-wrangler-392",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "The same headers with a heat-resistant ceramic coating.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2021, 2026],
+      "trims": [
+        "392"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe uncoated headers",
+      "item": "afe-headers-wrangler-392",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "48-38031-T",
+  "price": {
+    "usd": 1525.7,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-48-38031-t-twisted-steel-stainless-steel-headers-titanium-ceramic-coated",
+  "power": [
+    {
+      "claim": "Up to +11 hp and +13 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-48-38031-t-twisted-steel-stainless-steel-headers-titanium-ceramic-coated"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-48-38031-t-twisted-steel-stainless-steel-headers-titanium-ceramic-coated",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2026 Wrangler 392 6.4L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

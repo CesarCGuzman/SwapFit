@@ -1,0 +1,66 @@
+{
+  "title": "aFe Rapid Induction cold air intake (F-150 2.7L EcoBoost, 2021-2026)",
+  "slug": "afe-rapid-induction-intake-f-150-2-7-2021",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A cold air intake with a dry washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2026],
+      "engines": [
+        "2-7-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Momentum GT cold air intake",
+      "item": "afe-momentum-intake-f-150-2-7-2021",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-550-28 lists it for the 2015 and 2016 F-150 only. We found no approval for 2021 and newer trucks.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "51-32642-1B",
+  "price": {
+    "usd": 318.6,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-51-32642-1b-rapid-induction-pro-dry-s-cold-air-intake-system",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-51-32642-1b-rapid-induction-pro-dry-s-cold-air-intake-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2026 F-150 2.7L."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-28.pdf",
+      "type": "reference",
+      "title": "California approval D-550-28",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2015 and 2016 F-150 only."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

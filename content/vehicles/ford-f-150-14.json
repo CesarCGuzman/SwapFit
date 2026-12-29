@@ -1,0 +1,319 @@
+{
+  "slug": "ford-f-150-14",
+  "make": "Ford",
+  "model": "F-150",
+  "vpic_models": [
+    "F-150",
+    "F150"
+  ],
+  "aliases": [],
+  "name": "Fourteenth generation",
+  "code": "P702",
+  "platform": "ford-p702",
+  "years": [2021, 2026],
+  "market": "US",
+  "summary": "The full-size pickup sold since 2021, refreshed for 2024. It includes the Tremor and the Raptor.",
+  "engines": [
+    {
+      "slug": "3-3-v6",
+      "name": "3.3L V6"
+    },
+    {
+      "slug": "2-7-ecoboost",
+      "name": "2.7L EcoBoost V6"
+    },
+    {
+      "slug": "5-0-v8",
+      "name": "5.0L V8"
+    },
+    {
+      "slug": "3-5-ecoboost",
+      "name": "3.5L EcoBoost V6"
+    },
+    {
+      "slug": "3-5-powerboost",
+      "name": "3.5L PowerBoost hybrid V6"
+    },
+    {
+      "slug": "3-5-ecoboost-ho",
+      "name": "3.5L high-output EcoBoost V6 (Raptor)"
+    },
+    {
+      "slug": "5-2-supercharged",
+      "name": "5.2L supercharged V8 (Raptor R)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "xl",
+      "name": "XL",
+      "offered": [
+        {
+          "engine": "3-3-v6",
+          "years": [2021, 2023]
+        },
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2021, 2026]
+        },
+        {
+          "engine": "5-0-v8",
+          "years": [2021, 2026]
+        },
+        {
+          "engine": "3-5-ecoboost",
+          "years": [2021, 2026]
+        },
+        {
+          "engine": "3-5-powerboost",
+          "years": [2021, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "stx",
+      "name": "STX",
+      "offered": [
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2024, 2026]
+        },
+        {
+          "engine": "5-0-v8",
+          "years": [2024, 2026]
+        },
+        {
+          "engine": "3-5-powerboost",
+          "years": [2026, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "xlt",
+      "name": "XLT",
+      "offered": [
+        {
+          "engine": "3-3-v6",
+          "years": [2021, 2023]
+        },
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2021, 2026]
+        },
+        {
+          "engine": "5-0-v8",
+          "years": [2021, 2026]
+        },
+        {
+          "engine": "3-5-ecoboost",
+          "years": [2021, 2026]
+        },
+        {
+          "engine": "3-5-powerboost",
+          "years": [2021, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "lariat",
+      "name": "Lariat",
+      "offered": [
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2021, 2023]
+        },
+        {
+          "engine": "5-0-v8",
+          "years": [2021, 2026]
+        },
+        {
+          "engine": "3-5-ecoboost",
+          "years": [2021, 2026]
+        },
+        {
+          "engine": "3-5-powerboost",
+          "years": [2021, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "king-ranch",
+      "name": "King Ranch",
+      "offered": [
+        {
+          "engine": "5-0-v8",
+          "years": [2021, 2023]
+        },
+        {
+          "engine": "3-5-ecoboost",
+          "years": [2021, 2026]
+        },
+        {
+          "engine": "3-5-powerboost",
+          "years": [2021, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "platinum",
+      "name": "Platinum",
+      "offered": [
+        {
+          "engine": "5-0-v8",
+          "years": [2021, 2023]
+        },
+        {
+          "engine": "3-5-ecoboost",
+          "years": [2021, 2026]
+        },
+        {
+          "engine": "3-5-powerboost",
+          "years": [2021, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "limited",
+      "name": "Limited",
+      "offered": [
+        {
+          "engine": "3-5-ecoboost",
+          "years": [2021, 2022]
+        },
+        {
+          "engine": "3-5-powerboost",
+          "years": [2021, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "tremor",
+      "name": "Tremor",
+      "offered": [
+        {
+          "engine": "3-5-ecoboost",
+          "years": [2021, 2026]
+        },
+        {
+          "engine": "5-0-v8",
+          "years": [2023, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "raptor",
+      "name": "Raptor",
+      "offered": [
+        {
+          "engine": "3-5-ecoboost-ho",
+          "years": [2021, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "raptor-r",
+      "name": "Raptor R",
+      "offered": [
+        {
+          "engine": "5-2-supercharged",
+          "years": [2023, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "limited"
+      ],
+      "years": [2021, 2023],
+      "size": "275/50R22",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "platinum"
+      ],
+      "years": [2021, 2025],
+      "size": "275/60R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "raptor"
+      ],
+      "years": [2021, 2025],
+      "size": "LT315/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "tremor"
+      ],
+      "years": [2021, 2025],
+      "size": "275/70R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "king-ranch"
+      ],
+      "years": [2023, 2025],
+      "size": "275/60R20",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "The 2021 diesel and the electric Lightning are not listed.",
+    "XL, STX, XLT and Lariat trucks came with several tire sizes, so check the label on the door frame.",
+    "The site does not ask about the cab, bed length or two- or four-wheel drive. Parts that differ say so in a note.",
+    "Load ratings of some factory tires are not confirmed.",
+    "Tire sizes for 2026 are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_F-Series_(fourteenth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Ford F-Series, fourteenth generation",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2021 and newer F-150, its engines and which versions got each one."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-ford-f-150-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Ford F-150 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-ford-f-150-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Ford F-150 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-ford-f-150-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Ford F-150 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-ford-f-150-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Ford F-150 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-ford-f-150-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Ford F-150 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

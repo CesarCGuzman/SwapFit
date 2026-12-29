@@ -1,0 +1,139 @@
+{
+  "slug": "audi-s3-8v",
+  "make": "Audi",
+  "model": "S3",
+  "vpic_models": [
+    "S3"
+  ],
+  "aliases": [],
+  "name": "S3 (8V)",
+  "code": "8V",
+  "platform": "vw-mqb-8v",
+  "years": [2015, 2020],
+  "market": "US",
+  "summary": "A small all-wheel-drive sport sedan built from the same parts as the Golf R.",
+  "engines": [
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "premium",
+      "name": "Premium",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2020, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "premium-plus",
+      "name": "Premium Plus",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2015, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "prestige",
+      "name": "Prestige",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2015, 2019]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "premium-plus",
+        "prestige"
+      ],
+      "years": [2015, 2015],
+      "size": "225/40R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "premium-plus",
+        "prestige"
+      ],
+      "years": [2017, 2019],
+      "size": "225/40R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "premium",
+        "premium-plus"
+      ],
+      "years": [2020, 2020],
+      "size": "225/40R18",
+      "load_index": 92
+    }
+  ],
+  "gaps": [
+    "The 2016 tire size is not confirmed. Cars with the optional 19-inch wheels have other sizes.",
+    "Load ratings of some factory tires are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_A3",
+      "type": "reference",
+      "title": "Wikipedia: Audi A3",
+      "checked": "2026-12-29",
+      "summary": "Covers every A3 and S3, with the engines and years of each generation."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-audi-s3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Audi S3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-audi-s3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Audi S3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-audi-s3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Audi S3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-audi-s3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Audi S3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-audi-s3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Audi S3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-audi-s3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Audi S3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

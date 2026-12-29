@@ -1,0 +1,59 @@
+{
+  "title": "aFe Twisted Steel short tube headers (Wrangler 392, 2021-2026)",
+  "slug": "afe-headers-wrangler-392",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "Replace the factory exhaust manifolds.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2021, 2026],
+      "trims": [
+        "392"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "48-38031",
+  "price": {
+    "usd": 1204.6,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-48-38031-twisted-steel-304-stainless-steel-headers",
+  "power": [
+    {
+      "claim": "Up to +11 hp and +13 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-48-38031-twisted-steel-304-stainless-steel-headers"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-48-38031-twisted-steel-304-stainless-steel-headers",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2026 Wrangler 392 6.4L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

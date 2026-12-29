@@ -1,0 +1,195 @@
+{
+  "slug": "jeep-gladiator-jt",
+  "make": "Jeep",
+  "model": "Gladiator",
+  "vpic_models": [
+    "Gladiator"
+  ],
+  "aliases": [
+    "JT"
+  ],
+  "name": "JT",
+  "code": "JT",
+  "platform": "jeep-jt",
+  "years": [2020, 2026],
+  "market": "US",
+  "summary": "The pickup version of the Wrangler, with one gasoline engine.",
+  "engines": [
+    {
+      "slug": "3-6-v6",
+      "name": "3.6L V6"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "sport",
+      "name": "Sport and Sport S",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2020, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "willys",
+      "name": "Willys",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2021, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "overland",
+      "name": "Overland",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2020, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "high-altitude",
+      "name": "High Altitude",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2020, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "mojave",
+      "name": "Mojave",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2020, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "rubicon",
+      "name": "Rubicon",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2020, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "high-altitude"
+      ],
+      "years": [2020, 2023],
+      "size": "275/55R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "overland"
+      ],
+      "years": [2020, 2023],
+      "size": "255/70R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "mojave",
+        "rubicon"
+      ],
+      "years": [2020, 2025],
+      "size": "LT285/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sport"
+      ],
+      "years": [2020, 2025],
+      "size": "245/75R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "willys"
+      ],
+      "years": [2021, 2022],
+      "size": "LT245/75R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "willys"
+      ],
+      "years": [2023, 2025],
+      "size": "LT255/75R17",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "The 2021-2023 diesel is not listed.",
+    "Special editions, such as the Texas Trail, and the 2026 Sahara are not listed as their own versions.",
+    "Load ratings of some factory tires are not confirmed.",
+    "Tire sizes for 2026 are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jeep_Gladiator_(JT)",
+      "type": "reference",
+      "title": "Wikipedia: Jeep Gladiator (JT)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2020 and newer Gladiator, its engines and versions."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-jeep-gladiator-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Jeep Gladiator tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-jeep-gladiator-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Jeep Gladiator tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-jeep-gladiator-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Jeep Gladiator tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-jeep-gladiator-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Jeep Gladiator tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-jeep-gladiator-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Jeep Gladiator tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-jeep-gladiator-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Jeep Gladiator tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

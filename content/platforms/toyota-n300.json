@@ -1,0 +1,15 @@
+{
+  "slug": "toyota-n300",
+  "name": "Toyota Tacoma, third generation (N300)",
+  "summary": "The 2016-2023 Tacoma with a four-cylinder or V6 engine.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Tacoma",
+      "type": "reference",
+      "title": "Wikipedia: Toyota Tacoma",
+      "checked": "2026-12-29",
+      "summary": "Covers every Tacoma, with the engines, versions and years of each generation."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

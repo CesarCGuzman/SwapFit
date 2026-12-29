@@ -1,0 +1,55 @@
+{
+  "title": "Eibach 1 in rear lift blocks (Ranger, 2024-2026)",
+  "slug": "eibach-rear-lift-blocks-1-in-ranger-2024",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Metal blocks between the rear axle and the leaf springs. Raises the rear 1 in.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-ranger-2024",
+      "years": [2024, 2026],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "LB81-35-062-01-02",
+  "price": {
+    "usd": 155.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/LB81-35-062-01-02",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/LB81-35-062-01-02",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2024-2026 Ranger XL, XLT and Lariat."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto aluminum radiator (GTI and Golf R, 2015-2021)",
+  "title": "Mishimoto aluminum radiator (GTI, Golf R and Audi S3, 2015-2021)",
   "slug": "mishimoto-radiator-golf-gti-mk7",
   "section": "mods",
   "category": "cooling",
@@ -15,6 +15,10 @@
     {
       "generation": "volkswagen-golf-r-mk7",
       "years": [2015, 2019]
+    },
+    {
+      "generation": "audi-s3-8v",
+      "years": [2015, 2020]
     }
   ],
   "does_not_fit": [],
@@ -46,7 +50,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2015 and newer Mk7 Golf TSI, GTI and R."
+      "summary": "Names the 2015 and newer Mk7 Golf TSI, GTI and R. Its list of cars includes the 2015-2020 Audi S3."
     }
   ],
   "confidence": "verified",

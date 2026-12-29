@@ -1,0 +1,304 @@
+{
+  "slug": "honda-civic-8",
+  "make": "Honda",
+  "model": "Civic",
+  "vpic_models": [
+    "Civic"
+  ],
+  "aliases": [],
+  "name": "Eighth generation",
+  "code": null,
+  "platform": "honda-civic-8",
+  "years": [2006, 2011],
+  "market": "US",
+  "summary": "The Civic with the two-level dashboard, sold as a sedan and coupe.",
+  "engines": [
+    {
+      "slug": "1-8-i4",
+      "name": "1.8L I4 (R18)"
+    },
+    {
+      "slug": "2-0-i4",
+      "name": "2.0L I4 (Si, K20)"
+    },
+    {
+      "slug": "1-3-hybrid",
+      "name": "1.3L hybrid"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "dx",
+      "name": "DX",
+      "offered": [
+        {
+          "engine": "1-8-i4",
+          "years": [2006, 2011]
+        }
+      ]
+    },
+    {
+      "slug": "lx",
+      "name": "LX",
+      "offered": [
+        {
+          "engine": "1-8-i4",
+          "years": [2006, 2011]
+        }
+      ]
+    },
+    {
+      "slug": "lx-s",
+      "name": "LX-S",
+      "offered": [
+        {
+          "engine": "1-8-i4",
+          "years": [2009, 2011]
+        }
+      ]
+    },
+    {
+      "slug": "ex",
+      "name": "EX",
+      "offered": [
+        {
+          "engine": "1-8-i4",
+          "years": [2006, 2011]
+        }
+      ]
+    },
+    {
+      "slug": "ex-l",
+      "name": "EX-L",
+      "offered": [
+        {
+          "engine": "1-8-i4",
+          "years": [2008, 2011]
+        }
+      ]
+    },
+    {
+      "slug": "gx",
+      "name": "GX (natural gas)",
+      "offered": [
+        {
+          "engine": "1-8-i4",
+          "years": [2006, 2011]
+        }
+      ]
+    },
+    {
+      "slug": "hybrid",
+      "name": "Hybrid",
+      "offered": [
+        {
+          "engine": "1-3-hybrid",
+          "years": [2006, 2011]
+        }
+      ]
+    },
+    {
+      "slug": "si",
+      "name": "Si",
+      "offered": [
+        {
+          "engine": "2-0-i4",
+          "years": [2006, 2011]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "dx",
+        "hybrid"
+      ],
+      "years": [2006, 2006],
+      "size": "195/65R15",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "ex",
+        "lx"
+      ],
+      "years": [2006, 2006],
+      "size": "205/55R16",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "si"
+      ],
+      "years": [2006, 2006],
+      "size": "215/45R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "gx"
+      ],
+      "years": [2006, 2011],
+      "size": "195/65R15",
+      "load_index": 89
+    },
+    {
+      "trims": [
+        "dx",
+        "hybrid"
+      ],
+      "years": [2007, 2009],
+      "size": "195/65R15",
+      "load_index": 89
+    },
+    {
+      "trims": [
+        "ex",
+        "lx"
+      ],
+      "years": [2007, 2009],
+      "size": "205/55R16",
+      "load_index": 89
+    },
+    {
+      "trims": [
+        "si"
+      ],
+      "years": [2007, 2009],
+      "size": "215/45R17",
+      "load_index": 87
+    },
+    {
+      "trims": [
+        "ex-l"
+      ],
+      "years": [2008, 2009],
+      "size": "205/55R16",
+      "load_index": 89
+    },
+    {
+      "trims": [
+        "lx-s"
+      ],
+      "years": [2009, 2009],
+      "size": "205/55R16",
+      "load_index": 89
+    },
+    {
+      "trims": [
+        "dx",
+        "hybrid"
+      ],
+      "years": [2010, 2010],
+      "size": "195/65R15",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "ex",
+        "ex-l",
+        "lx",
+        "lx-s"
+      ],
+      "years": [2010, 2010],
+      "size": "205/55R16",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "si"
+      ],
+      "years": [2010, 2010],
+      "size": "215/45R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "dx",
+        "hybrid"
+      ],
+      "years": [2011, 2011],
+      "size": "195/65R15",
+      "load_index": 89
+    },
+    {
+      "trims": [
+        "ex",
+        "ex-l",
+        "lx",
+        "lx-s"
+      ],
+      "years": [2011, 2011],
+      "size": "205/55R16",
+      "load_index": 89
+    },
+    {
+      "trims": [
+        "si"
+      ],
+      "years": [2011, 2011],
+      "size": "215/45R17",
+      "load_index": 87
+    }
+  ],
+  "gaps": [
+    "The 2008 Mugen Si and the DX-VP are not listed.",
+    "The Si was also sold with summer tires in the same size.",
+    "The site does not ask about sedan or coupe. Parts that differ say so in a note.",
+    "Load ratings of some factory tires are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_(eighth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Honda Civic, eighth generation",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2006-2011 Civic, its engines and versions."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2006-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2006 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2007-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2007 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2008-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2008 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2009-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2009 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2010-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2010 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2011-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2011 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

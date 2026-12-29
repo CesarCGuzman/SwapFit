@@ -1,0 +1,87 @@
+{
+  "title": "Eibach Pro-Truck reservoir rear shock, passenger side (Tacoma V6, 2016-2023)",
+  "slug": "eibach-rear-reservoir-shock-passenger-tacoma-2016",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "One rear shock with an extra fluid reservoir. You need one for each side.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-tacoma-3",
+      "years": [2016, 2023],
+      "trims": [
+        "sr",
+        "sr5",
+        "trd-sport",
+        "trd-off-road",
+        "limited"
+      ],
+      "engines": [
+        "3-5-v6"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "toyota-tacoma-3",
+      "years": [2017, 2023],
+      "trims": [
+        "trd-pro"
+      ],
+      "note": "Eibach does not name the TRD Pro."
+    },
+    {
+      "generation": "toyota-tacoma-3",
+      "years": [2016, 2023],
+      "trims": [
+        "sr",
+        "sr5"
+      ],
+      "engines": [
+        "2-7-i4"
+      ],
+      "note": "Eibach lists the V6 only."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Truck Sport rear shock, one",
+      "item": "eibach-rear-shock-tacoma-2016",
+      "why": "Both replace the same suspension parts, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E60-82-007-04-01",
+  "price": {
+    "usd": 290.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E60-82-007-04-01",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E60-82-007-04-01",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2023 Tacoma V6 with two- and four-wheel drive."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

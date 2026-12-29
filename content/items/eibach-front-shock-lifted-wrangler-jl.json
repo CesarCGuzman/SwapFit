@@ -1,0 +1,67 @@
+{
+  "title": "Eibach Pro-Truck Sport front shock for a 2-4 in lift, one (Wrangler Rubicon and Sport four-door, 2018-2026)",
+  "slug": "eibach-front-shock-lifted-wrangler-jl",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "One front shock for a lifted Wrangler.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Eibach also advises longer end links and an adjustable track bar.",
+  "fits": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2018, 2026],
+      "trims": [
+        "rubicon"
+      ],
+      "note": "Four-door only."
+    },
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2018, 2026],
+      "trims": [
+        "sport"
+      ],
+      "note": "Four-door only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Longer brake lines or relocation brackets",
+      "why": "Eibach says the factory brake lines are too short for the lift."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E60-51-023-03-10",
+  "price": {
+    "usd": 149.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E60-51-023-03-10",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E60-51-023-03-10",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2018-2027 Wrangler Rubicon and Sport four-door."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

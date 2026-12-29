@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto aluminum coolant expansion tank (Bronco 2.3L and 2.7L, 2021-2026)",
+  "title": "Mishimoto aluminum coolant expansion tank (Bronco 2021-2026, Ranger 2024-2025)",
   "slug": "mishimoto-coolant-tank-bronco",
   "section": "mods",
   "category": "cooling",
@@ -13,6 +13,15 @@
       "engines": [
         "2-3-ecoboost",
         "2-7-ecoboost"
+      ]
+    },
+    {
+      "generation": "ford-ranger-2024",
+      "years": [2024, 2025],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
       ]
     }
   ],
@@ -45,7 +54,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2021 and newer Bronco 2.3L and 2.7L."
+      "summary": "Names the 2021 and newer Bronco 2.3L and 2.7L. Its list of cars includes the 2024-2025 Ranger."
     }
   ],
   "confidence": "verified",

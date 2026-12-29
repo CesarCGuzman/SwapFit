@@ -1,0 +1,53 @@
+{
+  "title": "Mishimoto silicone coolant hoses (Tacoma 2.7L, 2016-2023)",
+  "slug": "mishimoto-coolant-hoses-tacoma-2-7-2016",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Silicone hoses that replace the factory rubber ones.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-tacoma-3",
+      "years": [2016, 2023],
+      "engines": [
+        "2-7-i4"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-TAC27-16BK",
+  "price": {
+    "usd": 149.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/toyota/p/MMHOSE-TAC27-16BK/silicone-coolant-hose-black-kit-fits-toyota-tacoma-27l-2016-2023.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/toyota/p/MMHOSE-TAC27-16BK/silicone-coolant-hose-black-kit-fits-toyota-tacoma-27l-2016-2023.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2023 Tacoma 2.7L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

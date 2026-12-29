@@ -1,0 +1,70 @@
+{
+  "title": "aFe Super Stock intake (Tacoma V6, 2016-2023)",
+  "slug": "afe-super-stock-intake-tacoma-2016",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A smaller upgrade with an intake pipe and an oiled washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-tacoma-3",
+      "years": [2016, 2023],
+      "engines": [
+        "3-5-v6"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Momentum GT cold air intake",
+      "item": "afe-momentum-intake-tacoma-2016",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "aFe Takeda Momentum cold air intake",
+      "item": "afe-takeda-momentum-intake-tacoma-2016",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "55-10002R",
+  "price": {
+    "usd": 205.35,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-55-10002r-super-stock-induction-system-w-pro-5r-filter",
+  "power": [
+    {
+      "claim": "Up to +4 hp and +5 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-55-10002r-super-stock-induction-system-w-pro-5r-filter"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-55-10002r-super-stock-induction-system-w-pro-5r-filter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2023 Tacoma 3.5L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

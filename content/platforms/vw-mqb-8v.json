@@ -1,0 +1,15 @@
+{
+  "slug": "vw-mqb-8v",
+  "name": "Audi A3 and S3 (8V)",
+  "summary": "The third A3 and the S3, which share many parts with the Volkswagen Golf Mk7.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_A3",
+      "type": "reference",
+      "title": "Wikipedia: Audi A3",
+      "checked": "2026-12-29",
+      "summary": "Covers every A3 and S3, with the engines and years of each generation."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

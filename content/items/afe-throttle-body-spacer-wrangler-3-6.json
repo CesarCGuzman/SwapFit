@@ -1,0 +1,64 @@
+{
+  "title": "aFe Silver Bullet throttle body spacer (Wrangler and Gladiator 3.6L, 2018-2026)",
+  "slug": "afe-throttle-body-spacer-wrangler-3-6",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A plate between the throttle body and the manifold.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2018, 2026],
+      "engines": [
+        "3-6-v6"
+      ]
+    },
+    {
+      "generation": "jeep-gladiator-jt",
+      "years": [2020, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-550-41 lists it for the 2018-2019 Wrangler 3.6L. Check with aFe for other years.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-35008",
+  "price": {
+    "usd": 128.57,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-35008-silver-bullet-throttle-body-spacer",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-35008-silver-bullet-throttle-body-spacer",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2018-2026 Wrangler and Gladiator 3.6L."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-41.pdf",
+      "type": "reference",
+      "title": "California approval D-550-41",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2018-2019 Wrangler 3.6L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

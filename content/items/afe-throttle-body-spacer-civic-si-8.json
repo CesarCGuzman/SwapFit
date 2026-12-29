@@ -1,0 +1,53 @@
+{
+  "title": "aFe Silver Bullet throttle body spacer (Civic Si, 2006-2011)",
+  "slug": "afe-throttle-body-spacer-civic-si-8",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A plate between the throttle body and the manifold.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-8",
+      "years": [2006, 2011],
+      "trims": [
+        "si"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-37006",
+  "price": {
+    "usd": 128.57,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-37006-silver-bullet-throttle-body-spacer-silver",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-37006-silver-bullet-throttle-body-spacer-silver",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2006-2011 Civic Si 2.0L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

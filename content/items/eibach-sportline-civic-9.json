@@ -1,0 +1,85 @@
+{
+  "title": "Eibach Sportline lowering springs (Civic, 2012-2013)",
+  "slug": "eibach-sportline-civic-9",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lower the front about 1.8 in and the rear about 1.2 to 1.5 in. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "honda-civic-9",
+      "years": [2012, 2013],
+      "trims": [
+        "lx",
+        "ex",
+        "ex-l",
+        "si"
+      ]
+    },
+    {
+      "generation": "honda-civic-9",
+      "years": [2012, 2012],
+      "trims": [
+        "dx"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "honda-civic-9",
+      "years": [2014, 2015],
+      "note": "Eibach stops at 2013."
+    },
+    {
+      "generation": "honda-civic-9",
+      "years": [2012, 2013],
+      "trims": [
+        "hf",
+        "natural-gas",
+        "hybrid"
+      ],
+      "note": "Eibach does not name this version."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Kit lowering springs",
+      "item": "eibach-pro-kit-civic-si-9",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "4.8840",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/4.8840",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/4.8840",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2012-2013 Civic 1.8L sedan and coupe, and the Civic Si."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

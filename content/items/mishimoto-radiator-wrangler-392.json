@@ -1,0 +1,53 @@
+{
+  "title": "Mishimoto aluminum radiator (Wrangler 392, 2021-2026)",
+  "slug": "mishimoto-radiator-wrangler-392",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A larger aluminum radiator.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2021, 2026],
+      "trims": [
+        "392"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRAD-392-21",
+  "price": {
+    "usd": 899.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/jeep/p/MMRAD-392-21/performance-aluminum-radiator-jeep-wrangler-jl-392-2021.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/jeep/p/MMRAD-392-21/performance-aluminum-radiator-jeep-wrangler-jl-392-2021.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021 and newer Wrangler 392."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

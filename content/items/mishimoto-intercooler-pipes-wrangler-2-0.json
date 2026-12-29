@@ -1,0 +1,76 @@
+{
+  "title": "Mishimoto intercooler pipes (Wrangler 2.0L, 2018-2023)",
+  "slug": "mishimoto-intercooler-pipes-wrangler-2-0",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Aluminum pipes between the turbo, the intercooler and the engine.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2018, 2023],
+      "engines": [
+        "2-0-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2024, 2026],
+      "engines": [
+        "2-0-turbo"
+      ],
+      "note": "The list stops at 2023."
+    },
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2021, 2025],
+      "trims": [
+        "4xe"
+      ],
+      "note": "Mishimoto does not name the 4xe."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe hot charge pipe",
+      "item": "afe-hot-charge-pipe-wrangler-2-0",
+      "why": "Both replace the same part, so choose one."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMICP-JLH-18WBK",
+  "price": {
+    "usd": 399.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/jeep/p/MMICP-JLH-18WBK/jeep-wrangler-20l-performance-intercooler-pipe-2018.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/jeep/p/MMICP-JLH-18WBK/jeep-wrangler-20l-performance-intercooler-pipe-2018.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the Wrangler JL 2.0L from 2018. Its list runs to 2023."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

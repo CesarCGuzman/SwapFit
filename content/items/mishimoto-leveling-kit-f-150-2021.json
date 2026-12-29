@@ -1,0 +1,74 @@
+{
+  "title": "Borne Off-Road 2 in front leveling kit (F-150, 2021-2023)",
+  "slug": "mishimoto-leveling-kit-f-150-2021",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Raises the front about 2 in so the truck sits level.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2023],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2024, 2026],
+      "note": "Check with Mishimoto. The text says up to 2024 but the list is not clear."
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2026],
+      "trims": [
+        "tremor",
+        "raptor",
+        "raptor-r"
+      ],
+      "note": "These have their own suspension."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Mishimoto",
+  "part_number": "BNLK-F150-04-F2",
+  "price": {
+    "usd": 39.5,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/ford/p/BNLK-F150-04-F2/2-inch-front-leveling-kit-ford-f150-2004-2022.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/ford/p/BNLK-F150-04-F2/2-inch-front-leveling-kit-ford-f150-2004-2022.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Its list of trucks runs to 2024."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,89 @@
+{
+  "title": "Eibach Pro-Lift HD rear springs (Maverick all-wheel drive, 2022-2026)",
+  "slug": "eibach-pro-lift-hd-rear-maverick",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Stiffer rear springs for extra weight, up to about 500 lb. They work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Made for a truck that always carries weight. Without a load, the rear sits too high and rides badly.",
+  "fits": [
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2026],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ],
+      "engines": [
+        "2-0-ecoboost"
+      ],
+      "note": "All-wheel drive only."
+    },
+    {
+      "generation": "ford-maverick",
+      "years": [2025, 2026],
+      "trims": [
+        "tremor"
+      ],
+      "engines": [
+        "2-0-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-maverick",
+      "years": [2025, 2026],
+      "trims": [
+        "lobo"
+      ],
+      "note": "Eibach does not name the Lobo."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Kit lowering springs",
+      "item": "eibach-pro-kit-maverick-awd",
+      "why": "Both replace the factory springs, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Lift raising springs",
+      "item": "eibach-pro-lift-maverick",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E30-35-057-03-02",
+  "price": {
+    "usd": 275.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E30-35-057-03-02",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E30-35-057-03-02",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2022-2027 Maverick 2.0L with all-wheel drive, and the Tremor."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

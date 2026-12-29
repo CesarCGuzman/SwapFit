@@ -1,0 +1,78 @@
+{
+  "title": "aFe Gemini XV cat-back exhaust with cut-out (F-150 Tremor, 2021-2026)",
+  "slug": "afe-gemini-cat-back-f-150-tremor",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A 3 in stainless system with a remote-control valve that lets the exhaust bypass the muffler.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2026],
+      "trims": [
+        "tremor"
+      ],
+      "engines": [
+        "3-5-ecoboost"
+      ]
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2023, 2026],
+      "trims": [
+        "tremor"
+      ],
+      "engines": [
+        "5-0-v8"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Vulcan cat-back exhaust",
+      "item": "afe-vulcan-cat-back-f-150-tremor",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "With the cut-out open, exhaust gas skips the muffler. Many states do not allow that on the road."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-33160-B",
+  "price": {
+    "usd": 2039.1,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-33160-b-gemini-xv-3-in-304-stainless-steel-cat-back-exhaust-system-w-dual-black-tip",
+  "power": [
+    {
+      "claim": "Up to +7 hp and +13 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-33160-b-gemini-xv-3-in-304-stainless-steel-cat-back-exhaust-system-w-dual-black-tip"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-33160-b-gemini-xv-3-in-304-stainless-steel-cat-back-exhaust-system-w-dual-black-tip",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2026 F-150 Tremor 3.5L and 5.0L with the 145 in wheelbase."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Mishimoto silicone coolant hoses (Ranger, 2019-2023)",
+  "slug": "mishimoto-coolant-hoses-ranger-2019",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Silicone hoses that replace the factory rubber ones.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-ranger-2019",
+      "years": [2019, 2023]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-RGR-19BK",
+  "price": {
+    "usd": 170.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/ford/ranger/2020/p/MMHOSE-RGR-19BK/silicone-hose-kit-black-fits-ford-ranger-2-3l-ecoboost-2019-2023.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/ford/ranger/2020/p/MMHOSE-RGR-19BK/silicone-hose-kit-black-fits-ford-ranger-2-3l-ecoboost-2019-2023.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2019-2023 Ranger 2.3L EcoBoost."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

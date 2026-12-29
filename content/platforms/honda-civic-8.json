@@ -1,0 +1,15 @@
+{
+  "slug": "honda-civic-8",
+  "name": "Honda Civic, eighth generation",
+  "summary": "The 2006-2011 Civic. The Si has a larger engine and a limited-slip differential.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_(eighth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Honda Civic, eighth generation",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2006-2011 Civic, its engines and versions."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

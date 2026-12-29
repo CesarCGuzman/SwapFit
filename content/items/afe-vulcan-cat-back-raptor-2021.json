@@ -1,0 +1,66 @@
+{
+  "title": "aFe Vulcan cat-back exhaust (F-150 Raptor and Raptor R, 2021-2026)",
+  "slug": "afe-vulcan-cat-back-raptor-2021",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A 3 to 3.5 in stainless system with black tips.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2026],
+      "trims": [
+        "raptor"
+      ]
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2023, 2026],
+      "trims": [
+        "raptor-r"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-33151-B",
+  "price": {
+    "usd": 2333.7,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-33151-b-vulcan-series-cat-back-exhaust-system-black",
+  "power": [
+    {
+      "claim": "Up to +9 hp and +12 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-33151-b-vulcan-series-cat-back-exhaust-system-black"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-33151-b-vulcan-series-cat-back-exhaust-system-black",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2026 F-150 Raptor and Raptor R."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

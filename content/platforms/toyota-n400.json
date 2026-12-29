@@ -1,0 +1,15 @@
+{
+  "slug": "toyota-n400",
+  "name": "Toyota Tacoma, fourth generation (N400)",
+  "summary": "The Tacoma since 2024, with a turbo engine and an optional hybrid.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Tacoma",
+      "type": "reference",
+      "title": "Wikipedia: Toyota Tacoma",
+      "checked": "2026-12-29",
+      "summary": "Covers every Tacoma, with the engines, versions and years of each generation."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

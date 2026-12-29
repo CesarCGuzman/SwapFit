@@ -1,0 +1,147 @@
+{
+  "slug": "mazda-3-bp",
+  "make": "Mazda",
+  "model": "Mazda3",
+  "vpic_models": [
+    "MAZDA3",
+    "Mazda3"
+  ],
+  "aliases": [
+    "Mazda 3"
+  ],
+  "name": "Fourth generation (BP)",
+  "code": "BP",
+  "platform": "mazda-bp",
+  "years": [2019, 2026],
+  "market": "US",
+  "summary": "The compact sedan and hatchback sold since 2019, with an optional turbo engine from 2021.",
+  "engines": [
+    {
+      "slug": "2-0-i4",
+      "name": "2.0L I4"
+    },
+    {
+      "slug": "2-5-i4",
+      "name": "2.5L I4"
+    },
+    {
+      "slug": "2-5-turbo",
+      "name": "2.5L turbo I4"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "2-0",
+      "name": "2.0 sedan",
+      "offered": [
+        {
+          "engine": "2-0-i4",
+          "years": [2021, 2022]
+        }
+      ]
+    },
+    {
+      "slug": "2-5-s",
+      "name": "2.5 S and other non-turbo versions",
+      "offered": [
+        {
+          "engine": "2-5-i4",
+          "years": [2019, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "turbo",
+      "name": "2.5 Turbo",
+      "offered": [
+        {
+          "engine": "2-5-turbo",
+          "years": [2021, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "2-0"
+      ],
+      "years": [2021, 2022],
+      "size": "205/60R16",
+      "load_index": 92
+    },
+    {
+      "trims": [
+        "turbo"
+      ],
+      "years": [2021, 2025],
+      "size": "215/45R18",
+      "load_index": 89
+    }
+  ],
+  "gaps": [
+    "Non-turbo cars came with 16-inch or 18-inch wheels, so check the label on the door frame.",
+    "The site does not ask about sedan or hatchback, or front- or all-wheel drive. Parts that differ say so in a note.",
+    "Tire sizes for 2026 are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda3",
+      "type": "reference",
+      "title": "Wikipedia: Mazda3",
+      "checked": "2026-12-29",
+      "summary": "Covers every Mazda3, with the engines and years of each generation."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-mazda-mazda3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Mazda3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-mazda-mazda3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Mazda3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-mazda-mazda3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Mazda3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-mazda-mazda3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Mazda3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-mazda-mazda3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Mazda3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-mazda-mazda3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Mazda3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-mazda-mazda3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Mazda3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

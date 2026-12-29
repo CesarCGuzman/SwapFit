@@ -1,0 +1,62 @@
+{
+  "title": "aFe Rapid Induction cold air intake (Wrangler 2.0L, 2024-2026)",
+  "slug": "afe-rapid-induction-intake-wrangler-2-0-2024",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A cold air intake with an oiled washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2024, 2026],
+      "engines": [
+        "2-0-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2024, 2025],
+      "trims": [
+        "4xe"
+      ],
+      "note": "aFe sells other intakes for the 4xe."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "52-10021R",
+  "price": {
+    "usd": 247.9,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-52-10021r-rapid-induction-cold-air-intake-system-w-pro-5r-filter",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-52-10021r-rapid-induction-cold-air-intake-system-w-pro-5r-filter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2024-2027 Wrangler 2.0L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

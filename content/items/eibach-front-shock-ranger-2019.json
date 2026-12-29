@@ -1,0 +1,67 @@
+{
+  "title": "Eibach Pro-Truck Sport front shock, one (Ranger, 2019-2023)",
+  "slug": "eibach-front-shock-ranger-2019",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "One front shock with slots that set the ride height. You keep the factory spring. It sets the front 0 to 3 in higher.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-ranger-2019",
+      "years": [2019, 2023],
+      "note": "Eibach does not list the Tremor for this part."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Truck Stage 2 coilover kit",
+      "item": "eibach-stage-2-lift-ranger-2019",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Truck Stage 2R coilover kit",
+      "item": "eibach-stage-2r-lift-ranger-2019",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Truck 2.0 front coilovers",
+      "item": "eibach-front-coilovers-2-0-ranger-2019",
+      "why": "Both replace the same suspension parts, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E60-35-048-01-10",
+  "price": {
+    "usd": 159.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E60-35-048-01-10",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E60-35-048-01-10",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2019-2023 Ranger 2.3L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

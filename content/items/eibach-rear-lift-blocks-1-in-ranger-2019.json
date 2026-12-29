@@ -1,0 +1,51 @@
+{
+  "title": "Eibach 1 in rear lift blocks (Ranger, 2019-2023)",
+  "slug": "eibach-rear-lift-blocks-1-in-ranger-2019",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Metal blocks between the rear axle and the leaf springs. Raises the rear 1 in.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-ranger-2019",
+      "years": [2019, 2023],
+      "note": "Eibach does not list the Tremor for this part."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "LB81-35-048-01-02",
+  "price": {
+    "usd": 155.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/LB81-35-048-01-02",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/LB81-35-048-01-02",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2019-2023 Ranger 2.3L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

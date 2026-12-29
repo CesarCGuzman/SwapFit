@@ -1,0 +1,61 @@
+{
+  "title": "Eibach Pro-Truck reservoir rear shock, one (Ranger, 2024-2026)",
+  "slug": "eibach-rear-reservoir-shock-ranger-2024",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "One rear shock with an extra fluid reservoir.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-ranger-2024",
+      "years": [2024, 2026],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Truck Sport rear shock, one",
+      "item": "eibach-rear-shock-ranger-2024",
+      "why": "Both replace the same suspension parts, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E60-35-062-02-01",
+  "price": {
+    "usd": 290.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E60-35-062-02-01",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E60-35-062-02-01",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2024-2026 Ranger XL, XLT and Lariat."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,72 @@
+{
+  "title": "aFe turbo inlet pipe (F-150 3.5L EcoBoost and Raptor, 2021-2025)",
+  "slug": "afe-turbo-inlet-f-150-3-5-2021",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A smoother pipe into the turbo.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2025],
+      "engines": [
+        "3-5-ecoboost",
+        "3-5-ecoboost-ho"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2026],
+      "engines": [
+        "3-5-powerboost"
+      ],
+      "note": "aFe does not name the PowerBoost hybrid."
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2026, 2026],
+      "engines": [
+        "3-5-ecoboost",
+        "3-5-ecoboost-ho"
+      ],
+      "note": "The page stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "55-20002",
+  "price": {
+    "usd": 379.25,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-55-20002-afe-power-turbo-inlet-pipe",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-55-20002-afe-power-turbo-inlet-pipe",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2025 F-150 and Raptor 3.5L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

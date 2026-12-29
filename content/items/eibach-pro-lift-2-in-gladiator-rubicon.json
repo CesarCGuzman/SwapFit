@@ -1,0 +1,65 @@
+{
+  "title": "Eibach Pro-Lift raising springs, 2 in (Gladiator Rubicon, 2020-2026)",
+  "slug": "eibach-pro-lift-2-in-gladiator-rubicon",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Four taller springs. They raise the truck about 2 in.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "jeep-gladiator-jt",
+      "years": [2020, 2026],
+      "trims": [
+        "rubicon"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Eibach Pro-Truck Sport shocks",
+      "why": "Eibach says these springs work only with its Pro-Truck shocks.",
+      "item": "eibach-front-shock-lifted-gladiator"
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Truck Stage 1 lift kit, 2 in",
+      "item": "eibach-stage-1-lift-2-in-gladiator-rubicon",
+      "why": "The kit already includes these."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E30-51-024-02-22",
+  "price": {
+    "usd": 490.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E30-51-024-02-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E30-51-024-02-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2027 Gladiator Rubicon."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

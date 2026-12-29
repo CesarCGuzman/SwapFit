@@ -1,5 +1,5 @@
 {
-  "title": "Eibach front camber bolts (Mustang 2015-2026, Shelby GT350 2015-2020, Camaro 2010-2015)",
+  "title": "Eibach front camber bolts (Mustang 2015-2026, Shelby GT350 2015-2020, Camaro 2010-2015, Civic Si 2012-2013)",
   "slug": "eibach-front-camber-bolts-mustang-shelby-gt350",
   "section": "mods",
   "category": "suspension",
@@ -59,6 +59,13 @@
       "trims": [
         "zl1"
       ]
+    },
+    {
+      "generation": "honda-civic-9",
+      "years": [2012, 2013],
+      "trims": [
+        "si"
+      ]
     }
   ],
   "does_not_fit": [],
@@ -79,6 +86,14 @@
         "z28"
       ],
       "note": "Eibach does not name the Z/28."
+    },
+    {
+      "generation": "honda-civic-9",
+      "years": [2014, 2015],
+      "trims": [
+        "si"
+      ],
+      "note": "Eibach stops at 2013."
     }
   ],
   "required_parts": null,
@@ -108,7 +123,7 @@
       "type": "manufacturer",
       "title": "Eibach: product page",
       "checked": "2026-12-29",
-      "summary": "Lists 2015-2017 Ford Mustang Convertible 3.7L V6 S550; 2015-2017 Ford Mustang Coupe 3.7L V6 S550; 2015-2017 Ford Mustang EcoBoost Convertible S550; 2015-2017 Ford Mustang EcoBoost Coupe S550 and 12 more versions. Also lists the Camaro, 2010-2015."
+      "summary": "Lists 2015-2017 Ford Mustang Convertible 3.7L V6 S550; 2015-2017 Ford Mustang Coupe 3.7L V6 S550; 2015-2017 Ford Mustang EcoBoost Convertible S550; 2015-2017 Ford Mustang EcoBoost Coupe S550 and 12 more versions. Also lists the Camaro, 2010-2015. Also lists the 2012-2013 Civic Si."
     }
   ],
   "confidence": "verified",

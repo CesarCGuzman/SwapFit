@@ -1,0 +1,72 @@
+{
+  "title": "aFe Apollo GT cat-back exhaust (F-150 regular cab short bed, 2021-2026)",
+  "slug": "afe-apollo-cat-back-f-150-regular-cab",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A 3 in stainless system with a black tip.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2026],
+      "trims": [
+        "xl",
+        "xlt"
+      ],
+      "engines": [
+        "2-7-ecoboost",
+        "5-0-v8",
+        "3-5-ecoboost"
+      ],
+      "note": "Only for regular cab short bed trucks."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Gemini XV cat-back exhaust",
+      "item": "afe-gemini-cat-back-f-150-regular-cab",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-43163-B",
+  "price": {
+    "usd": 1153.95,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-43163-b-apollo-gt-series-3-409-stainless-steel-cat-back-exhaust-system",
+  "power": [
+    {
+      "claim": "Up to +7 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-43163-b-apollo-gt-series-3-409-stainless-steel-cat-back-exhaust-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-43163-b-apollo-gt-series-3-409-stainless-steel-cat-back-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2027 F-150 with the 122.8 in wheelbase."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

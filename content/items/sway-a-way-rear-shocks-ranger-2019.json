@@ -1,0 +1,50 @@
+{
+  "title": "Sway-A-Way 2.0 rear shocks (Ranger, 2019-2023)",
+  "slug": "sway-a-way-rear-shocks-ranger-2019",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A pair of rear shocks that replace the factory ones. aFe makes them.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-ranger-2019",
+      "years": [2019, 2023]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "302-0052-10",
+  "price": {
+    "usd": 683.05,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-302-0052-10-sway-a-way-2-0-rear-shock-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-302-0052-10-sway-a-way-2-0-rear-shock-kit",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2019-2023 Ranger 2.3L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

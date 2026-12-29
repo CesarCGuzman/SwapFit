@@ -1,0 +1,57 @@
+{
+  "title": "aFe loop delete pipe, 2.5-inch (Wrangler 2018-2026, Gladiator 2020-2026 V6)",
+  "slug": "afe-loop-delete-pipe-wrangler-gladiator",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "Replaces the factory exhaust loop that can hit long-arm lift kits.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2018, 2026],
+      "engines": [
+        "3-6-v6"
+      ]
+    },
+    {
+      "generation": "jeep-gladiator-jt",
+      "years": [2020, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "48-48024",
+  "price": {
+    "usd": 180.6,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-48-48024-twisted-steel-loop-relocation-pipe",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-48-48024-twisted-steel-loop-relocation-pipe",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2018-2026 Wrangler and 2020-2026 Gladiator 3.6L V6."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

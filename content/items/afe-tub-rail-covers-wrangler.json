@@ -1,0 +1,51 @@
+{
+  "title": "aFe tub rail covers (Wrangler 4-door, 2018-2026)",
+  "slug": "afe-tub-rail-covers-wrangler",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "Covers that protect the painted edge when the hard top is off.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2018, 2026],
+      "note": "Only 4-door cars with the three-piece hard top."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "79-25001",
+  "price": {
+    "usd": 180.6,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-79-25001-terra-guard-tub-rail-covers",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-79-25001-terra-guard-tub-rail-covers",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2018-2026 Wrangler 4-door with the three-piece hard top."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

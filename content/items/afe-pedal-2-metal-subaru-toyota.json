@@ -9,7 +9,10 @@
   "fits": [
     {
       "generation": "subaru-wrx-gr-gv",
-      "years": [2012, 2014],
+      "years": [
+        2012,
+        2014
+      ],
       "trims": [
         "base",
         "premium",
@@ -18,7 +21,10 @@
     },
     {
       "generation": "subaru-wrx-gr-gv",
-      "years": [2013, 2014],
+      "years": [
+        2013,
+        2014
+      ],
       "trims": [
         "sti",
         "sti-limited"
@@ -26,38 +32,62 @@
     },
     {
       "generation": "subaru-wrx-va",
-      "years": [2015, 2021]
+      "years": [
+        2015,
+        2021
+      ]
     },
     {
       "generation": "subaru-wrx-vb",
-      "years": [2022, 2026]
+      "years": [
+        2022,
+        2026
+      ]
     },
     {
       "generation": "subaru-brz-zc6",
-      "years": [2013, 2020]
+      "years": [
+        2013,
+        2020
+      ]
     },
     {
       "generation": "subaru-brz-zd8",
-      "years": [2022, 2026]
+      "years": [
+        2022,
+        2026
+      ]
     },
     {
       "generation": "scion-fr-s-zn6",
-      "years": [2013, 2016]
+      "years": [
+        2013,
+        2016
+      ]
     },
     {
       "generation": "toyota-86-zn6",
-      "years": [2017, 2020]
+      "years": [
+        2017,
+        2020
+      ]
     },
     {
       "generation": "toyota-gr86-zn8",
-      "years": [2022, 2026]
+      "years": [
+        2022,
+        2026
+      ]
     }
   ],
   "does_not_fit": [],
   "unconfirmed": [
     {
       "generation": "subaru-wrx-gr-gv",
-      "years": [2012, 2012],
+      "years": [
+        2012,
+        2012
+      ],
       "trims": [
         "sti",
         "sti-limited"
@@ -73,7 +103,7 @@
   "known_problems": null,
   "concerns": {
     "warranty": null,
-    "emissions": null,
+    "emissions": "aFe says it has no California approval.",
     "street_legal": null
   },
   "safety_critical": false,

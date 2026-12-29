@@ -1,0 +1,60 @@
+{
+  "title": "aFe electronic shock delete module (Corvette C7 and Camaro, 2014-2024)",
+  "slug": "afe-shock-delete-module-corvette-c7-camaro",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A module that stops a warning when you replace the factory MagneRide shocks.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "chevrolet-corvette-c7",
+      "note": "Only cars with the factory MagneRide shocks."
+    },
+    {
+      "generation": "chevrolet-camaro-gen-6",
+      "note": "Only cars with the factory MagneRide shocks."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "aFe ride height simulators",
+      "item": "afe-ride-height-simulators-corvette-c7-camaro",
+      "why": "aFe says you need both parts."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "436-401006-B",
+  "price": {
+    "usd": 583.8,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-436-401006-b-afe-control-suspension-logic-electronic-shock-delete-module-ride-height-simulators-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-436-401006-b-afe-control-suspension-logic-electronic-shock-delete-module-ride-height-simulators-kit",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2014-2019 Corvette C7 and the 2012-2024 Camaro. Says both electronic parts are needed when you replace MagneRide shocks."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

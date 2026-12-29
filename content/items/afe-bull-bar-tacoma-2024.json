@@ -1,0 +1,62 @@
+{
+  "title": "aFe Terra Guard bull bar (Tacoma, 2024-2026)",
+  "slug": "afe-bull-bar-tacoma-2024",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "A front bar that bolts under the bumper.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-tacoma-4",
+      "years": [2024, 2026],
+      "engines": [
+        "2-4-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "toyota-tacoma-4",
+      "years": [2024, 2026],
+      "engines": [
+        "2-4-turbo-hybrid"
+      ],
+      "note": "aFe does not name the hybrid."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "79-27030",
+  "price": {
+    "usd": 787.5,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-79-27030-afe-power-terra-guard-bull-bar",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-79-27030-afe-power-terra-guard-bull-bar",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Says the 2024-2026 Tacoma 2.4L turbo."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the truck, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

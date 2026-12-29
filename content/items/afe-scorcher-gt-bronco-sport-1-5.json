@@ -1,0 +1,59 @@
+{
+  "title": "aFe Scorcher GT power module (Bronco Sport 1.5L, 2021-2024)",
+  "slug": "afe-scorcher-gt-bronco-sport-1-5",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A plug-in box that raises boost.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2024],
+      "engines": [
+        "1-5-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it has no California approval.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-43049",
+  "price": {
+    "usd": 473.55,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-43049-scorcher-gt-power-module",
+  "power": [
+    {
+      "claim": "+21 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-77-43049-scorcher-gt-power-module"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-43049-scorcher-gt-power-module",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021-2024 Bronco Sport 1.5L turbo. Says it has no California approval."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

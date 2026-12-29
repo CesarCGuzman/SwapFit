@@ -9,23 +9,38 @@
   "fits": [
     {
       "generation": "volkswagen-gti-mk7",
-      "years": [2015, 2021]
+      "years": [
+        2015,
+        2021
+      ]
     },
     {
       "generation": "volkswagen-gti-mk8",
-      "years": [2022, 2025]
+      "years": [
+        2022,
+        2025
+      ]
     },
     {
       "generation": "volkswagen-golf-r-mk7",
-      "years": [2015, 2019]
+      "years": [
+        2015,
+        2019
+      ]
     },
     {
       "generation": "volkswagen-golf-r-mk8",
-      "years": [2022, 2025]
+      "years": [
+        2022,
+        2025
+      ]
     },
     {
       "generation": "audi-s3-8v",
-      "years": [2015, 2020]
+      "years": [
+        2015,
+        2020
+      ]
     }
   ],
   "does_not_fit": [],
@@ -38,7 +53,7 @@
   "known_problems": null,
   "concerns": {
     "warranty": null,
-    "emissions": null,
+    "emissions": "aFe says it has no California approval.",
     "street_legal": null
   },
   "safety_critical": false,

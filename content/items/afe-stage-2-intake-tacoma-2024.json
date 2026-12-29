@@ -1,0 +1,93 @@
+{
+  "title": "aFe Magnum FORCE Stage 2 intake (Tacoma, 2024-2026)",
+  "slug": "afe-stage-2-intake-tacoma-2024",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger washable filter behind a heat shield.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-tacoma-4",
+      "years": [2024, 2026],
+      "engines": [
+        "2-4-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "toyota-tacoma-4",
+      "trims": [
+        "trd-pro",
+        "trailhunter"
+      ],
+      "note": "aFe says it does not fit."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "toyota-tacoma-4",
+      "years": [2024, 2026],
+      "trims": [
+        "trd-sport",
+        "trd-off-road",
+        "limited"
+      ],
+      "engines": [
+        "2-4-turbo-hybrid"
+      ],
+      "note": "aFe does not name the hybrid."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto air intake",
+      "item": "mishimoto-intake-tacoma-2024",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "aFe Momentum GT intake",
+      "item": "afe-momentum-intake-tacoma-2024",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it has no California approval.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "54-13084R",
+  "price": {
+    "usd": 401.1,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-54-13084r-magnum-force-stage-2-cold-air-intake-system-w-pro-5r-filter",
+  "power": [
+    {
+      "claim": "+16 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-54-13084r-magnum-force-stage-2-cold-air-intake-system-w-pro-5r-filter"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-54-13084r-magnum-force-stage-2-cold-air-intake-system-w-pro-5r-filter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2024-2027 Tacoma 2.4L turbo. Says it does not fit the TRD Pro or Trailhunter. Says it has no California approval."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the truck, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

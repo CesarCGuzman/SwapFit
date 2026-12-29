@@ -1,0 +1,73 @@
+{
+  "title": "aFe BladeRunner hot charge pipe (Tacoma, 2024-2026)",
+  "slug": "afe-hot-charge-pipe-tacoma-2024",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A metal pipe between the turbo and the intercooler.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-tacoma-4",
+      "years": [2024, 2026],
+      "engines": [
+        "2-4-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "toyota-tacoma-4",
+      "years": [2024, 2026],
+      "engines": [
+        "2-4-turbo-hybrid"
+      ],
+      "note": "aFe does not name the hybrid."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto charge pipes",
+      "item": "mishimoto-charge-pipes-tacoma-2024",
+      "why": "Both replace the same pipe, so choose one."
+    },
+    {
+      "name": "aFe charge pipes",
+      "item": "afe-charge-pipes-tacoma-2024",
+      "why": "The kit already includes this pipe."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it has no California approval.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-20728-B",
+  "price": {
+    "usd": 294,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-20728-b-bladerunner-intercooler-tube-hot-side",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-20728-b-bladerunner-intercooler-tube-hot-side",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Says the 2024-2026 Tacoma 2.4L turbo. Says it has no California approval."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the truck, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

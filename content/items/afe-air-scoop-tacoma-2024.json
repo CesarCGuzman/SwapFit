@@ -1,0 +1,88 @@
+{
+  "title": "aFe Dynamic Air Scoop (Tacoma, 2024-2026)",
+  "slug": "afe-air-scoop-tacoma-2024",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A scoop that feeds more air to an aFe Momentum intake.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-tacoma-4",
+      "years": [2024, 2026],
+      "engines": [
+        "2-4-turbo"
+      ]
+    },
+    {
+      "generation": "toyota-tacoma-4",
+      "years": [2024, 2026],
+      "trims": [
+        "trd-pro"
+      ],
+      "note": "TRD Pro with the matching TRD Pro intake."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "toyota-tacoma-4",
+      "years": [2024, 2026],
+      "trims": [
+        "trd-sport",
+        "trd-off-road",
+        "limited",
+        "trailhunter"
+      ],
+      "engines": [
+        "2-4-turbo-hybrid"
+      ],
+      "note": "aFe does not name the hybrid."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "aFe Momentum GT intake",
+      "item": "afe-momentum-intake-tacoma-2024",
+      "why": "The scoop works only with this intake."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Stage 2 intake",
+      "item": "afe-stage-2-intake-tacoma-2024",
+      "why": "aFe says the scoop does not fit this intake."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it has no California approval.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "50-70119S",
+  "price": {
+    "usd": 92.4,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-50-70119s-momentum-gt-dynamic-air-scoop",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-50-70119s-momentum-gt-dynamic-air-scoop",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Says it fits only the Tacoma with an aFe Momentum intake. Says it has no California approval."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the truck, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

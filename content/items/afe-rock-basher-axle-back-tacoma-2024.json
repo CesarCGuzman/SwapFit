@@ -1,0 +1,83 @@
+{
+  "title": "aFe Rock Basher axle-back (Tacoma, 2024-2026)",
+  "slug": "afe-rock-basher-axle-back-tacoma-2024",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A short pipe in place of the factory muffler section.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-tacoma-4",
+      "years": [2024, 2026],
+      "engines": [
+        "2-4-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "toyota-tacoma-4",
+      "years": [2024, 2026],
+      "engines": [
+        "2-4-turbo-hybrid"
+      ],
+      "note": "aFe does not name the hybrid."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Apollo GT cat-back",
+      "item": "afe-apollo-cat-back-tacoma-2024",
+      "why": "Both replace the exhaust, so choose one."
+    },
+    {
+      "name": "aFe Vulcan cat-back",
+      "item": "afe-vulcan-cat-back-tacoma-2024",
+      "why": "Both replace the exhaust, so choose one."
+    },
+    {
+      "name": "aFe MACH Force-Xp cat-back",
+      "item": "afe-mach-force-cat-back-tacoma-2024",
+      "why": "Both replace the exhaust, so choose one."
+    },
+    {
+      "name": "aFe Rock Basher cat-back",
+      "item": "afe-rock-basher-cat-back-tacoma-2024",
+      "why": "Both replace the exhaust, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-46082",
+  "price": {
+    "usd": 140.7,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-46082-rock-basher-axle-back-exhaust-system",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-46082-rock-basher-axle-back-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Says the 2024-2026 Tacoma 2.4L turbo."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the truck, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,70 @@
+{
+  "title": "aFe Scorcher Blue power module (Wrangler 2.0L turbo, 2018-2026)",
+  "slug": "afe-scorcher-blue-wrangler-2-0",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A plug-in box that raises boost and is set from your phone.",
+  "fit_type": "direct",
+  "fit_notes": "aFe says not to use it with any other tuner.",
+  "fits": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2018, 2026],
+      "engines": [
+        "2-0-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Scorcher GT module",
+      "item": "afe-scorcher-gt-wrangler-2-0",
+      "why": "Both raise boost, so choose one."
+    },
+    {
+      "name": "aFe Scorcher GT Plus module",
+      "item": "afe-scorcher-gt-plus-wrangler-2-0",
+      "why": "Both raise boost, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe lists California order D-550-61 for some or all uses. Check that it names your car.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-86206",
+  "price": {
+    "usd": 610.05,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-86206-scorcher-blue-bluetooth-power-module",
+  "power": [
+    {
+      "claim": "+22 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-77-86206-scorcher-blue-bluetooth-power-module"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-86206-scorcher-blue-bluetooth-power-module",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2018-2026 Wrangler 2.0L turbo."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

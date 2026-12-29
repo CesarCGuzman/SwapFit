@@ -1,0 +1,74 @@
+{
+  "title": "aFe Scorcher Blue power module (Tacoma, 2024-2026)",
+  "slug": "afe-scorcher-blue-tacoma-2024",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A plug-in box that raises boost and is set from your phone.",
+  "fit_type": "direct",
+  "fit_notes": "aFe says not to use it with any other tuner. When you tow, use only the Sport or Sport + mode.",
+  "fits": [
+    {
+      "generation": "toyota-tacoma-4",
+      "years": [2024, 2026],
+      "engines": [
+        "2-4-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "toyota-tacoma-4",
+      "years": [2024, 2026],
+      "engines": [
+        "2-4-turbo-hybrid"
+      ],
+      "note": "aFe does not name the hybrid."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Scorcher GT module",
+      "item": "afe-scorcher-gt-tacoma-2024",
+      "why": "Both change engine boost, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it has no California approval.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-86015",
+  "price": {
+    "usd": 610.05,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-86015-scorcher-blue-bluetooth-power-module",
+  "power": [
+    {
+      "claim": "+38 hp and +47 lb-ft in the strongest mode, tested on a Land Cruiser",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-77-86015-scorcher-blue-bluetooth-power-module"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-86015-scorcher-blue-bluetooth-power-module",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Says the 2024-2026 Tacoma 2.4L turbo. Says it has no California approval."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the truck, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "aFe ride height simulators (Corvette, 2005-2013)",
+  "slug": "afe-ride-height-simulators-corvette-c6",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Plugs that stop a warning when you replace the factory electronic shocks.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "chevrolet-corvette-c6",
+      "note": "Only cars with the factory electronic shocks."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "436-401003-B",
+  "price": {
+    "usd": 151.2,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-436-401003-b-afe-control-ride-height-simulator",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-436-401003-b-afe-control-ride-height-simulator",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2005-2013 Corvette C6."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

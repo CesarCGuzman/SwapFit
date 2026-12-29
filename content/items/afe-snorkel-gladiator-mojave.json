@@ -1,0 +1,53 @@
+{
+  "title": "aFe snorkel (Gladiator Mojave, 2020-2026)",
+  "slug": "afe-snorkel-gladiator-mojave",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Raises the air intake for dust and water crossings. It is shaped for the Mojave hood.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "jeep-gladiator-jt",
+      "years": [2020, 2026],
+      "trims": [
+        "mojave"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it has no California approval.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "55-21005",
+  "price": {
+    "usd": 622.65,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-55-21005-dynamic-air-scoop-d-a-s-snorkel",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-55-21005-dynamic-air-scoop-d-a-s-snorkel",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020-2027 Gladiator Mojave. Says it has no California approval."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

@@ -9,36 +9,54 @@
   "fits": [
     {
       "generation": "hyundai-elantra-n",
-      "years": [2022, 2025]
+      "years": [
+        2022,
+        2025
+      ]
     },
     {
       "generation": "hyundai-veloster-n",
-      "years": [2019, 2022]
+      "years": [
+        2019,
+        2022
+      ]
     },
     {
       "generation": "genesis-g70",
-      "years": [2019, 2023],
+      "years": [
+        2019,
+        2023
+      ],
       "engines": [
         "2-0-turbo"
       ]
     },
     {
       "generation": "genesis-g70",
-      "years": [2019, 2025],
+      "years": [
+        2019,
+        2025
+      ],
       "engines": [
         "3-3-twin-turbo"
       ]
     },
     {
       "generation": "genesis-g70",
-      "years": [2024, 2025],
+      "years": [
+        2024,
+        2025
+      ],
       "engines": [
         "2-5-turbo"
       ]
     },
     {
       "generation": "kia-stinger",
-      "years": [2018, 2023]
+      "years": [
+        2018,
+        2023
+      ]
     }
   ],
   "does_not_fit": [],
@@ -51,7 +69,7 @@
   "known_problems": null,
   "concerns": {
     "warranty": null,
-    "emissions": null,
+    "emissions": "aFe says it has no California approval.",
     "street_legal": null
   },
   "safety_critical": false,

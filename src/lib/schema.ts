@@ -178,6 +178,31 @@ export const GenerationSchema = z.strictObject({
   last_reviewed: date,
 });
 
+/** One real car and what its owner says is on it. Only cars whose owner agreed to be shown. */
+export const BuildSchema = z.strictObject({
+  slug,
+  title: text,
+  generation: slug,
+  year: z.number().int(),
+  trim: slug,
+  engine: slug,
+  /** How the owner wants to be named. Never an email or a full name they did not offer. */
+  owner: text,
+  permission: z.literal(true),
+  summary: text,
+  parts: z.array(z.strictObject({
+    name: text,
+    category: z.enum([...new Set(Object.values(CATEGORIES).flat())]),
+    item: slug.optional().describe("our listing for this part, if we have one"),
+    /** null means the owner has not confirmed it. */
+    details: z.array(z.strictObject({ label: text, value: text.nullable() })).default([]),
+  })).min(1),
+  photos: z.array(PhotoSchema),
+  told_us: date.describe("when the owner gave us this list"),
+  last_reviewed: date,
+});
+
+export type Build = z.infer<typeof BuildSchema>;
 export type Item = z.infer<typeof ItemSchema>;
 export type Source = z.infer<typeof SourceSchema>;
 export type Target = z.infer<typeof TargetSchema>;

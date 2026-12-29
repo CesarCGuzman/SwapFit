@@ -25,6 +25,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               <Link href="/#cars" className="px-3 py-3 hover:underline">Cars</Link>
               <Link href="/mods/" className="px-3 py-3 hover:underline">Mods</Link>
               <Link href="/wheels-tires/" className="px-3 py-3 hover:underline">Wheels &amp; tires</Link>
+              <Link href="/swaps/" className="px-3 py-3 hover:underline">Swaps</Link>
+              <Link href="/builds/" className="px-3 py-3 hover:underline">Builds</Link>
               <Link href="/about/" className="px-3 py-3 hover:underline">About</Link>
             </nav>
           </div>

@@ -1,0 +1,65 @@
+{
+  "title": "Hard Dog roll bar (Miata RF, 2017-2026)",
+  "slug": "hard-dog-roll-bar-nd-rf",
+  "section": "mods",
+  "category": "safety-restraints",
+  "summary": "A bolt-in roll bar made for the folding hard top.",
+  "fit_type": "direct",
+  "fit_notes": "Check your head clearance with the top up and your helmet on before you order. Put padding on any bar your head could reach.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2017, 2026],
+      "trims": [
+        "club",
+        "grand-touring",
+        "gt-s",
+        "30th-anniversary",
+        "100th-anniversary",
+        "35th-anniversary"
+      ],
+      "note": "RF cars only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Hard Dog Sport roll bar",
+      "item": "hard-dog-sport-roll-bar-nd",
+      "why": "Both go in the same place, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Hard Dog Fabrication",
+  "part_number": "20-19030",
+  "price": {
+    "usd": 1345,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/rf-roll-bar",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/rf-roll-bar",
+      "type": "retailer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2017-2026 RF."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only the store's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Flyin' Miata Stage 2 brushless fan and shroud (Miata, 2006-2015)",
+  "slug": "flyin-miata-airflow-kit-stage-2-nc",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A quieter fan that runs only as fast as it needs to.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Stage 1 fan and shroud",
+      "item": "flyin-miata-airflow-kit-stage-1-nc",
+      "why": "Both replace the radiator fan, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Flyin' Miata",
+  "part_number": "09-56226",
+  "price": {
+    "usd": 979,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/stage-2-flyin-miata-airflow-kit-for-nc",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/stage-2-flyin-miata-airflow-kit-for-nc",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2006-2015 Miata. Says it plugs into the factory wiring."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

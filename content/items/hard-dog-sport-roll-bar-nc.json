@@ -1,0 +1,50 @@
+{
+  "title": "Hard Dog Sport roll bar (Miata soft top, 2006-2015)",
+  "slug": "hard-dog-sport-roll-bar-nc",
+  "section": "mods",
+  "category": "safety-restraints",
+  "summary": "A bolt-in roll bar with two diagonal braces.",
+  "fit_type": "direct",
+  "fit_notes": "Check your head clearance with the top up and your helmet on before you order. Put padding on any bar your head could reach.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc",
+      "note": "Soft top cars only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Hard Dog Fabrication",
+  "part_number": "20-19000",
+  "price": {
+    "usd": 1210,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/nc-hard-dog-sport-double-diagonal",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/nc-hard-dog-sport-double-diagonal",
+      "type": "retailer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "The title says soft top cars. Lists 2006-2015."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only the store's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

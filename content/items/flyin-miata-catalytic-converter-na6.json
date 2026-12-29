@@ -1,0 +1,50 @@
+{
+  "title": "Flyin' Miata catalytic converter (Miata, 1990-1993)",
+  "slug": "flyin-miata-catalytic-converter-na6",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A freer-flowing converter for the factory spot.",
+  "fit_type": "direct",
+  "fit_notes": "It is a little louder than factory.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1993]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "Not legal in California. The store will not ship it to California or Colorado.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Flyin' Miata",
+  "part_number": "06-76000",
+  "price": {
+    "usd": 329,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/na-flyin-miata-catalytic-converter",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/na-flyin-miata-catalytic-converter",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 1990-1993 Miata. Says it is not legal in California and cannot ship there or to Colorado."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

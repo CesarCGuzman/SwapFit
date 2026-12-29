@@ -1,0 +1,75 @@
+{
+  "title": "Flyin' Miata rear 11-inch rotor kit (Miata, 1990-2002)",
+  "slug": "flyin-miata-rear-brake-upgrade-na-nb",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Larger rear rotors, pads, lines and a balance valve that keep your factory calipers.",
+  "fit_type": "direct",
+  "fit_notes": "Use it with a front brake upgrade, not on its own. Flyin' Miata says it fits under every 15-inch wheel it has tried.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1994, 1997]
+    },
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1993],
+      "note": "Also needs rear caliper brackets from a 1994-2005 car."
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2002]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Stage 3 brakes",
+      "item": "flyin-miata-stage-3-brakes-nb",
+      "why": "Both replace the same brakes, so choose one."
+    },
+    {
+      "name": "Stage 4 brakes",
+      "item": "flyin-miata-stage-4-brakes-nb",
+      "why": "Both replace the same brakes, so choose one."
+    },
+    {
+      "name": "Stage 5 brakes",
+      "item": "flyin-miata-stage-5-brakes-nb",
+      "why": "Both replace the same brakes, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "14-16600",
+  "price": {
+    "usd": 952.99,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/stage-2-four-piston-rear-brake-upgrade",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/stage-2-four-piston-rear-brake-upgrade",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 1990-1997 and 1999-2002 Miata. Says 1990-1993 cars need brackets from a later car."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

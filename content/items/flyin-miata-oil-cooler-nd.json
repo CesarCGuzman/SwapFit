@@ -1,0 +1,66 @@
+{
+  "title": "Flyin' Miata oil cooler (Miata, 2016-2026)",
+  "slug": "flyin-miata-oil-cooler-nd",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "An oil cooler for track use.",
+  "fit_type": "direct",
+  "fit_notes": "It does not fit with the Spyder grille that has lights.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2018]
+    },
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2019, 2026],
+      "note": "Also needs Flyin' Miata parts kit 04-37249, and the factory cooler must come off."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto oil cooler (2016-2018)",
+      "item": "mishimoto-oil-cooler-miata-2016-2018",
+      "why": "Both add an oil cooler, so choose one."
+    },
+    {
+      "name": "Mishimoto oil cooler (2019-2026)",
+      "item": "mishimoto-oil-cooler-miata-2019-2026",
+      "why": "Both add an oil cooler, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Flyin' Miata",
+  "part_number": "04-37240",
+  "price": {
+    "usd": 679,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/nd-fm-complete-oil-cooler-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/nd-fm-complete-oil-cooler-kit",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2026 Miata and the 2017-2026 RF. Says 2019 and newer cars need an extra parts kit."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

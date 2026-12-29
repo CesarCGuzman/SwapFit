@@ -1,0 +1,80 @@
+{
+  "title": "Flyin' Miata Stage 5 big brake kit (Miata 2016-2026, Fiat 124)",
+  "slug": "flyin-miata-stage-5-brakes-nd",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Six-piston front calipers, four-piston rears and 12.88-inch front rotors.",
+  "fit_type": "direct",
+  "fit_notes": "Check wheel clearance with the store's paper template first.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd"
+    },
+    {
+      "generation": "fiat-124-spider-2017"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Little Big Brake Kit",
+      "item": "flyin-miata-little-big-brake-kit-nd",
+      "why": "Both replace the same brakes, so choose one."
+    },
+    {
+      "name": "Stage 1 big brake kit",
+      "item": "flyin-miata-stage-1-big-brake-kit-nd",
+      "why": "Both replace the same brakes, so choose one."
+    },
+    {
+      "name": "Front Little Big Brake Kit",
+      "item": "flyin-miata-front-little-big-brake-kit-nd",
+      "why": "Both replace the same brakes, so choose one."
+    },
+    {
+      "name": "Rear Little Big Brake Kit",
+      "item": "flyin-miata-rear-little-big-brake-kit-nd",
+      "why": "The kit already includes these calipers."
+    },
+    {
+      "name": "Stage 4 big brake kit",
+      "item": "flyin-miata-stage-4-brakes-nd",
+      "why": "Both replace the same brakes, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": [
+    "The parking brake is weaker than factory."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "12-162XXNDS5",
+  "price": {
+    "usd": 2919.97,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/nd-big-mama-jama-brake-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/nd-big-mama-jama-brake-kit",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2026 Miata, the 2017-2026 RF and the 2017-2020 Fiat 124. Says no rear rotors are included."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

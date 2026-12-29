@@ -1,0 +1,49 @@
+{
+  "title": "Flyin' Miata high-flow midpipe (Miata, 2016-2026)",
+  "slug": "flyin-miata-midpipe-nd",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A freer-flowing 2.5-inch pipe and converter in place of the factory ones.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "Not legal in California. The store will not ship it to California, Colorado, Maine or New York.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Flyin' Miata",
+  "part_number": "06-58500",
+  "price": {
+    "usd": 779,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/flyin-miata-high-flow-midpipe",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/flyin-miata-high-flow-midpipe",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2026 Miata and the 2017-2026 RF. It cannot be shipped to California, Colorado, Maine or New York."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

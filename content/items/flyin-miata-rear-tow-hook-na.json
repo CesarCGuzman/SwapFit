@@ -1,0 +1,49 @@
+{
+  "title": "Flyin' Miata rear tow hook (Miata, 1990-1997)",
+  "slug": "flyin-miata-rear-tow-hook-na",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "A steel tow eye for track days, in place of a factory tie-down.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Flyin' Miata",
+  "part_number": "29-99003",
+  "price": {
+    "usd": 43.99,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/tow-hook-powdercoated-na-rear",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/tow-hook-powdercoated-na-rear",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 1990-1997 Miata."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

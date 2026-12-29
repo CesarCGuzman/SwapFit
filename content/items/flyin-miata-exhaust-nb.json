@@ -1,0 +1,67 @@
+{
+  "title": "Flyin' Miata exhaust (Miata, 1999-2005)",
+  "slug": "flyin-miata-exhaust-nb",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless rear muffler.",
+  "fit_type": "direct",
+  "fit_notes": "It may not fit with some trailer hitches.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005],
+      "trims": [
+        "base",
+        "ls",
+        "se",
+        "10th-anniversary",
+        "shinsen",
+        "club-sport"
+      ],
+      "note": "1999-2000 automatics also need the matching midpipe."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "trims": [
+        "mazdaspeed"
+      ],
+      "note": "It bolts to the factory pipe, but Flyin' Miata recommends its Mazdaspeed exhaust instead."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Flyin' Miata",
+  "part_number": "06-18000",
+  "price": {
+    "usd": 529,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/nb-flyin-miata-naturally-aspirated-exhaust",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/nb-flyin-miata-naturally-aspirated-exhaust",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 1999-2005 Miata. Recommends a different exhaust for the Mazdaspeed."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

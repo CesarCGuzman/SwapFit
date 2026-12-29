@@ -1,0 +1,49 @@
+{
+  "title": "Flyin' Miata dual exhaust (Miata, 2006-2015)",
+  "slug": "flyin-miata-dual-exhaust-nc",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless rear muffler with two adjustable tips.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Flyin' Miata",
+  "part_number": "06-49005",
+  "price": {
+    "usd": 799,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/nc-flyin-miata-dual-exhaust",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/nc-flyin-miata-dual-exhaust",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2006-2015 Miata. Does not recommend it for supercharged cars because of the noise."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -7,6 +7,8 @@ import { loadContent } from "../src/lib/load";
 import { modelChoices, otherYears } from "../src/lib/picker";
 import { checkContent, checkItem } from "../src/lib/rules";
 import { ItemSchema, type Item, type Source } from "../src/lib/schema";
+import { browse } from "../src/lib/browse";
+import { compareTires, compareWheels, diameterIn, loadLb, parseTire } from "../src/lib/tire-math";
 import { tireLoadWarnings } from "../src/lib/tires";
 
 const { content, problems } = loadContent();
@@ -115,6 +117,51 @@ describe("tire load", () => {
   it("warns when the factory need is unknown", () => expect(tireLoadWarnings(setup(110), explorer)[0]).toContain("factory load requirement"));
   it("warns when below the factory need", () => expect(tireLoadWarnings(setup(100), rated(105))[0]).toContain("below"));
   it("stays quiet when it is enough", () => expect(tireLoadWarnings(setup(105), rated(105))).toEqual([]));
+});
+
+describe("tire calculator", () => {
+  it("reads sizes the way people write them", () => {
+    for (const s of ["275/45R21", "P275/45R21", "275/45 zr 21", "275/45-21"]) expect(parseTire(s)).toEqual({ width: 275, aspect: 45, rim: 21 });
+    for (const s of ["", "275", "275/45", "999/45R21", "275/45R99", "31x10.5R15"]) expect(parseTire(s)).toBeNull();
+  });
+  it("works out diameter and speed", () => {
+    // 205 mm x 55% = 112.75 mm of sidewall; 16 in + 2 x 112.75 mm = 24.88 in
+    expect(diameterIn(parseTire("205/55R16")!)).toBeCloseTo(24.88, 2);
+    const c = compareTires(parseTire("205/55R16")!, parseTire("225/45R17")!);
+    expect(c.diameterPct).toBeCloseTo(0.38, 1);
+    expect(c.actualAt60).toBeGreaterThan(60);
+    expect(c.widthMm).toBe(20);
+  });
+  it("moves wheel edges the right way", () => {
+    expect(compareWheels({ widthIn: 8, offsetMm: 40 }, { widthIn: 8, offsetMm: 30 })).toEqual({ out: 10, in: -10 });
+    expect(compareWheels({ widthIn: 8, offsetMm: 40 }, { widthIn: 9, offsetMm: 40 })).toEqual({ out: 12.7, in: 12.7 });
+  });
+  it("knows the load table and its limits", () => {
+    expect(loadLb(91)).toBe(1356);
+    expect(loadLb(100)).toBe(1764);
+    expect(loadLb(126)).toBe(3748);
+    expect([loadLb(69), loadLb(127), loadLb(90.5)]).toEqual([null, null, null]);
+  });
+});
+
+describe("browsing a section", () => {
+  const none = { category: "", bolts: false, hideUnfit: false };
+  const slugs = (r: { i: Item }[]) => r.map((x) => x.i.slug);
+  const items = [intake, cooler, adapter];
+  it("lists every part, and what it is for, until a car is picked", () => {
+    const all = browse(items, content.generations, null, {}, none);
+    expect(all).toHaveLength(3);
+    expect(all[0].cars).toEqual(["Ford Explorer", "Lincoln Aviator"]);
+  });
+  it("keeps only parts for the picked car", () => expect(slugs(browse(items, content.generations, miata, {}, none))).toEqual([cooler.slug, adapter.slug]));
+  it("can hide what is not confirmed for this exact version", () => {
+    const sel = { year: 2004, trim: "mazdaspeed" };
+    expect(slugs(browse(items, content.generations, miata, sel, { ...none, hideUnfit: true }))).toEqual([adapter.slug]);
+  });
+  it("filters by type and bolt-on", () => {
+    expect(slugs(browse(items, content.generations, null, {}, { ...none, category: "cooling" }))).toEqual([cooler.slug]);
+    expect(slugs(browse(items, content.generations, null, {}, { ...none, bolts: true }))).toEqual([intake.slug]);
+  });
 });
 
 describe("picker", () => {

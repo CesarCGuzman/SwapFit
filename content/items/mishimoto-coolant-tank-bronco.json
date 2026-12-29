@@ -1,0 +1,54 @@
+{
+  "title": "Mishimoto aluminum coolant expansion tank (Bronco 2.3L and 2.7L, 2021-2026)",
+  "slug": "mishimoto-coolant-tank-bronco",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Replaces the plastic tank, which can crack with age.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2021, 2026],
+      "engines": [
+        "2-3-ecoboost",
+        "2-7-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRT-BR-21MWBK",
+  "price": {
+    "usd": 335.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/ford/p/MMRT-BR-21MWBK/coolant-expansion-tank-ford-bronco-23l-27l-2021-wbk.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/ford/p/MMRT-BR-21MWBK/coolant-expansion-tank-ford-bronco-23l-27l-2021-wbk.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021 and newer Bronco 2.3L and 2.7L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

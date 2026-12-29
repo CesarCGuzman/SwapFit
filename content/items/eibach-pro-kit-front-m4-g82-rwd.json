@@ -1,0 +1,77 @@
+{
+  "title": "Eibach Pro-Kit front lowering springs (M4 rear-wheel drive, 2021-2026)",
+  "slug": "eibach-pro-kit-front-m4-g82-rwd",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers only the front, by about 0.75 in.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting. Changes only the front springs.",
+  "fits": [
+    {
+      "generation": "bmw-m4-g82",
+      "years": [2021, 2026],
+      "trims": [
+        "base"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "bmw-m4-g82",
+      "years": [2021, 2026],
+      "trims": [
+        "competition"
+      ],
+      "note": "Eibach lists the M4 with rear-wheel drive but does not name the Competition."
+    },
+    {
+      "generation": "bmw-m4-g82",
+      "years": [2023, 2025],
+      "trims": [
+        "csl",
+        "cs"
+      ],
+      "note": "Eibach does not name the CSL or CS."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Kit for front and rear",
+      "item": "eibach-pro-kit-m4-g82-rwd",
+      "why": "The set already includes the front springs."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-20-049-12-20",
+  "price": {
+    "usd": 250.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E10-20-049-12-20",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E10-20-049-12-20",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the M4 with rear-wheel drive (G82)."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Eibach Pro-Kit front lowering springs (M3 Competition xDrive, 2022-2026)",
+  "slug": "eibach-pro-kit-front-m3-g80-xdrive",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers only the front, by about 0.8 in.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting. Changes only the front springs. The page says it is for cars with different front and rear wheel sizes.",
+  "fits": [
+    {
+      "generation": "bmw-m3-g80",
+      "years": [2022, 2026],
+      "trims": [
+        "competition-xdrive"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "bmw-m3-g80",
+      "years": [2024, 2024],
+      "trims": [
+        "cs"
+      ],
+      "note": "Eibach does not name the CS."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Kit for front and rear",
+      "item": "eibach-pro-kit-m3-g80-xdrive",
+      "why": "The set already includes the front springs."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-20-049-10-20",
+  "price": {
+    "usd": 250.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E10-20-049-10-20",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E10-20-049-10-20",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the M3 Competition with all-wheel drive (G80)."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

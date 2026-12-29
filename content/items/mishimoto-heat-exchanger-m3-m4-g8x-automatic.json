@@ -1,0 +1,56 @@
+{
+  "title": "Mishimoto intercooler heat exchanger (M3 and M4 automatic, 2021-2026)",
+  "slug": "mishimoto-heat-exchanger-m3-m4-g8x-automatic",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A larger front cooler for the intercooler water, for automatic cars.",
+  "fit_type": "needs-modification",
+  "fit_notes": "Mishimoto says you have to remove a tab from the factory rock guard on the passenger side.",
+  "fits": [
+    {
+      "generation": "bmw-m3-g80",
+      "years": [2021, 2026],
+      "note": "Only for automatic cars."
+    },
+    {
+      "generation": "bmw-m4-g82",
+      "years": [2021, 2026],
+      "note": "Only for automatic cars."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHE-G80-21AT",
+  "price": {
+    "usd": 649.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/bmw/p/MMHE-G80-21AT/performance-heat-exchanger-automatic-transmission-bmw-g8x-m3-m4-2021.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/bmw/p/MMHE-G80-21AT/performance-heat-exchanger-automatic-transmission-bmw-g8x-m3-m4-2021.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021 and newer M3 and M4 with the automatic."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Mishimoto stone guards for its auxiliary radiators (M3 and M4, 2021-2026)",
+  "slug": "mishimoto-radiator-guards-m3-m4-g8x",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Steel mesh that protects the radiators from stones.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "bmw-m3-g80",
+      "years": [2021, 2026]
+    },
+    {
+      "generation": "bmw-m4-g82",
+      "years": [2021, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Mishimoto auxiliary radiators",
+      "item": "mishimoto-aux-radiators-m3-m4-g8x",
+      "why": "The guards attach to these radiators."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRAD-G80-21ARG",
+  "price": {
+    "usd": 99.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/bmw/p/MMRAD-G80-21ARG/performance-auxiliary-radiator-stone-guards-bmw-g8x-m3-m4-2021.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/bmw/p/MMRAD-G80-21ARG/performance-auxiliary-radiator-stone-guards-bmw-g8x-m3-m4-2021.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Says they fit the Mishimoto auxiliary radiators for these cars."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

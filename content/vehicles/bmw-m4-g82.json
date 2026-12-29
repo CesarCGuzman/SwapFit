@@ -1,0 +1,288 @@
+{
+  "slug": "bmw-m4-g82",
+  "make": "BMW",
+  "model": "M4",
+  "vpic_models": [
+    "M4"
+  ],
+  "aliases": [],
+  "name": "M4 (G82, G83)",
+  "code": "G82/G83",
+  "platform": "bmw-g80-g82",
+  "years": [2021, 2026],
+  "market": "US",
+  "summary": "The two-door version of the M3, sold as a coupe and a soft-top convertible.",
+  "engines": [
+    {
+      "slug": "3-0-twin-turbo",
+      "name": "3.0L twin-turbo inline-six (S58)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "M4 coupe",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2021, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "competition",
+      "name": "Competition coupe",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2021, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "competition-xdrive",
+      "name": "Competition xDrive coupe",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "convertible",
+      "name": "Competition xDrive convertible",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "csl",
+      "name": "CSL",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2023, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "cs",
+      "name": "M4 CS",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2025, 2025]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2021, 2022],
+      "size": "275/40R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2021, 2022],
+      "size": "285/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "competition"
+      ],
+      "years": [2021, 2022],
+      "size": "275/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "competition"
+      ],
+      "years": [2021, 2022],
+      "size": "285/30R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "competition-xdrive"
+      ],
+      "years": [2022, 2022],
+      "size": "275/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "competition-xdrive"
+      ],
+      "years": [2022, 2022],
+      "size": "285/30R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "convertible"
+      ],
+      "years": [2022, 2026],
+      "size": "275/35R19",
+      "load_index": 100,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "convertible"
+      ],
+      "years": [2022, 2026],
+      "size": "285/30R20",
+      "load_index": 99,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "csl"
+      ],
+      "years": [2023, 2023],
+      "size": "275/35R19",
+      "load_index": 100,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "csl"
+      ],
+      "years": [2023, 2023],
+      "size": "285/30R20",
+      "load_index": 99,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2023, 2026],
+      "size": "275/40R18",
+      "load_index": 103,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2023, 2026],
+      "size": "285/35R19",
+      "load_index": 103,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "competition",
+        "competition-xdrive"
+      ],
+      "years": [2023, 2026],
+      "size": "275/35R19",
+      "load_index": 100,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "competition",
+        "competition-xdrive"
+      ],
+      "years": [2023, 2026],
+      "size": "285/30R20",
+      "load_index": 99,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "cs"
+      ],
+      "years": [2025, 2025],
+      "size": "275/35R19",
+      "load_index": 100,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "cs"
+      ],
+      "years": [2025, 2025],
+      "size": "285/30R20",
+      "load_index": 99,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "Load ratings of some factory tires are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M4",
+      "type": "reference",
+      "title": "Wikipedia: BMW M4",
+      "checked": "2026-12-29",
+      "summary": "Covers the G82 coupe and G83 convertible, the S58 engine and the special versions."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-bmw-m4-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 BMW M4 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-bmw-m4-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 BMW M4 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-bmw-m4-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 BMW M4 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-bmw-m4-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 BMW M4 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-bmw-m4-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 BMW M4 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-bmw-m4-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 BMW M4 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

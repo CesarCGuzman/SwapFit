@@ -1,5 +1,5 @@
 {
-  "title": "aFe 65 mm throttle body (Explorer, Aviator, Mustang EcoBoost)",
+  "title": "aFe 65 mm throttle body (Explorer, Aviator, Mustang EcoBoost, Bronco)",
   "slug": "afe-throttle-body-explorer-aviator",
   "section": "mods",
   "category": "intake-intercooler",
@@ -49,6 +49,16 @@
         "ecoboost",
         "ecoboost-premium"
       ]
+    },
+    {
+      "generation": "ford-bronco-6",
+      "years": [2021, 2026],
+      "engines": [
+        "2-3-ecoboost",
+        "2-7-ecoboost",
+        "3-0-ecoboost"
+      ],
+      "note": "The page names the Bronco without years. Check yours with aFe."
     }
   ],
   "does_not_fit": [],
@@ -107,7 +117,7 @@
       "type": "manufacturer",
       "title": "aFe Power: product page",
       "checked": "2026-12-29",
-      "summary": "Names the Explorer with the 2.3L and 3.0L engines. Gives the claimed gain, price and the California restriction."
+      "summary": "Names the Explorer with the 2.3L and 3.0L engines. Gives the claimed gain, price and the California restriction. Also names the Bronco, without years."
     },
     {
       "url": "https://blog.afepower.com/afe-power-73mm-throttle-body-for-ford-expedition-f-150-raptor-transit-17-26-v6-3-5l-tt-ecoboost/",

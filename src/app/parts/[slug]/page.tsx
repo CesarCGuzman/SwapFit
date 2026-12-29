@@ -26,6 +26,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+/** Keeps "Stage-2" and "2015-2023" on one line. */
+const keepTogether = (t: string) => t.split(/(\S+-\S+)/).map((w, n) => (n % 2 && w.length < 14 ? <span key={n} className="whitespace-nowrap">{w}</span> : w));
+
 const NC = <span className="text-soft">Not confirmed</span>;
 type Row = [string, React.ReactNode];
 
@@ -89,7 +92,7 @@ export default async function PartPage({ params }: Props) {
     <article>
       <div className="wrap py-10">
         <p>{SECTION_LABEL[i.section]}: {categoryLabel(i.category)}</p>
-        <h1 className="mt-2 max-w-4xl text-5xl sm:text-6xl">{i.title}</h1>
+        <h1 className="mt-2 max-w-4xl text-5xl sm:text-6xl">{keepTogether(i.title)}</h1>
         {i.sample && <p className="mt-3 inline-block bg-paint px-3 py-1 font-semibold text-[#15191c]">Sample data, not a real part</p>}
         <p className="mt-4 max-w-prose text-lg">{i.summary}</p>
       </div>

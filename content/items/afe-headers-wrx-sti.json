@@ -1,0 +1,66 @@
+{
+  "title": "aFe Twisted Steel headers (WRX and STI, 2008-2021)",
+  "slug": "afe-headers-wrx-sti",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "Stainless pipes between the engine and the turbo.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2008, 2014]
+    },
+    {
+      "generation": "subaru-wrx-va",
+      "years": [2015, 2021],
+      "engines": [
+        "2-5-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "subaru-wrx-va",
+      "years": [2015, 2021],
+      "engines": [
+        "2-0-turbo"
+      ],
+      "note": "The page says 2.0L turbo, but the 2015 WRX has a different 2.0L engine. Ask aFe first."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "48-36803",
+  "price": {
+    "usd": 802.75,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-48-36803-twisted-steel-long-tube-header",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-48-36803-twisted-steel-long-tube-header",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2002-2021 WRX, STI and Legacy with the 2.0L and 2.5L turbo engines."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

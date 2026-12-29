@@ -1,0 +1,63 @@
+{
+  "title": "aFe Sway-A-Way 2.5 rear coilovers (Bronco, 2021-2026)",
+  "slug": "afe-rear-coilovers-bronco",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Adjustable rear coilovers with separate fluid tanks. Set for about 2 in of lift.",
+  "fit_type": "direct",
+  "fit_notes": "Lift varies by version.",
+  "fits": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2021, 2026],
+      "engines": [
+        "2-3-ecoboost",
+        "2-7-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2022, 2026],
+      "trims": [
+        "raptor"
+      ],
+      "note": "The page does not name the Raptor, which has its own suspension."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "302-0056-13-CA",
+  "price": {
+    "usd": 2337.95,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-302-0056-13-ca-sway-a-way-2-5-rear-coilover-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-302-0056-13-ca-sway-a-way-2-5-rear-coilover-kit",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2026 Bronco. Lift was measured on a 2023 four-door Badlands 2.7L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

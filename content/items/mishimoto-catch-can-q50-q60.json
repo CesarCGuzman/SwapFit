@@ -1,0 +1,60 @@
+{
+  "title": "Mishimoto baffled oil catch can (Q50 2016-2024, Q60 2017-2022, 3.0t)",
+  "slug": "mishimoto-catch-can-q50-q60",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Catches oil vapor before it reaches the intake.",
+  "fit_type": "direct",
+  "fit_notes": "Empty the can regularly. It does not fit with some aftermarket strut braces.",
+  "fits": [
+    {
+      "generation": "infiniti-q50-v37",
+      "years": [2016, 2024],
+      "engines": [
+        "3-0-twin-turbo"
+      ]
+    },
+    {
+      "generation": "infiniti-q60-v37",
+      "years": [2017, 2022],
+      "engines": [
+        "3-0-twin-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMBCC-Q50-16PBE",
+  "price": {
+    "usd": 259.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/infiniti/p/MMBCC-Q50-16PBE/infiniti-q50-q60-catch-can-2016.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/infiniti/p/MMBCC-Q50-16PBE/infiniti-q50-q60-catch-can-2016.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016 and newer Q50 and Q60 with the 3.0L twin-turbo V6."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Mishimoto intercooler (Accord, 2018-2022)",
+  "slug": "mishimoto-intercooler-accord",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger intercooler in the factory spot.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-accord-10",
+      "years": [2018, 2022]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-759-14 lists it for the 2018-2021 Accord. Check with Mishimoto for other years.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMINT-ACRD-18BK",
+  "price": {
+    "usd": 674.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/acura/p/MMINT-ACRD-18BK/performance-intercooler-fits-honda-accord-1-5t-2-0t-2018-2022-black.html",
+  "power": [
+    {
+      "claim": "Up to +13 whp and +14 lb-ft on a stock 2.0T",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.mishimoto.com/fits/acura/p/MMINT-ACRD-18BK/performance-intercooler-fits-honda-accord-1-5t-2-0t-2018-2022-black.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/acura/p/MMINT-ACRD-18BK/performance-intercooler-fits-honda-accord-1-5t-2-0t-2018-2022-black.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2018-2022 Accord 1.5T and 2.0T."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759-14.pdf",
+      "type": "reference",
+      "title": "California approval D-759-14",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2018-2021 Accord."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "aFe Takeda turbo inlet for the factory intake (Veloster N, 2019-2022)",
+  "slug": "afe-turbo-inlet-veloster-n",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A smoother pipe between the factory intake and the turbo.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "hyundai-veloster-n",
+      "years": [2019, 2022]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Takeda Stage-2 intake",
+      "item": "afe-stage-2-intake-veloster-n",
+      "why": "This inlet works only with the factory intake."
+    },
+    {
+      "name": "aFe Takeda Momentum intake",
+      "item": "afe-momentum-intake-veloster-n",
+      "why": "This inlet works only with the factory intake."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "59-20001",
+  "price": {
+    "usd": 143.37,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-59-20001-takeda-turbo-inlet-black",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-59-20001-takeda-turbo-inlet-black",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2019-2022 Veloster N. Says it fits only with the factory intake."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

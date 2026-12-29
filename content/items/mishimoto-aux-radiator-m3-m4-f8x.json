@@ -1,0 +1,54 @@
+{
+  "title": "Mishimoto auxiliary radiator (M3 2015-2018, M4 2015-2020)",
+  "slug": "mishimoto-aux-radiator-m3-m4-f8x",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A larger version of the extra radiator beside the main one.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "bmw-m3-f80",
+      "years": [2015, 2018]
+    },
+    {
+      "generation": "bmw-m4-f82",
+      "years": [2015, 2020]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRAD-F80-15A",
+  "price": {
+    "usd": 448.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/bmw/p/MMRAD-F80-15A/performance-auxiliary-radiator-bmw-f8x-m3-m4-2015-2020.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/bmw/p/MMRAD-F80-15A/performance-auxiliary-radiator-bmw-f8x-m3-m4-2015-2020.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2020 M3 and M4."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

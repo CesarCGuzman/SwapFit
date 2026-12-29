@@ -1,0 +1,69 @@
+{
+  "title": "Borne Off-Road 50-inch roof light bar (Bronco, 2021-2026)",
+  "slug": "borne-light-bar-50-bronco",
+  "section": "mods",
+  "category": "lighting",
+  "summary": "A wider light bar above the windshield.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2021, 2026],
+      "engines": [
+        "2-3-ecoboost",
+        "2-7-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2022, 2026],
+      "trims": [
+        "raptor"
+      ],
+      "note": "The page does not name the Raptor. Ask Mishimoto first."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Borne 40-inch roof light bar",
+      "item": "borne-light-bar-40-bronco",
+      "why": "Both go in the same place, so choose one."
+    }
+  ],
+  "difficulty": "hard",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Many states do not allow off-road lights to be on while driving on public roads."
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "BNLT-BR-21-SS50",
+  "price": {
+    "usd": 357.5,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/ford/p/BNLT-BR-21-SS50/borne-off-road-direct-fit-light-bar-standard-50in-fit-bronco-2021.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/ford/p/BNLT-BR-21-SS50/borne-off-road-direct-fit-light-bar-standard-50in-fit-bronco-2021.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021 and newer Bronco."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

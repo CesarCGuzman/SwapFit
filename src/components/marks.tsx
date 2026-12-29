@@ -4,8 +4,8 @@ import { CONFIDENCE_LABEL, fitLabel, isWeak } from "@/lib/labels";
 
 const TONE = { fits: "text-go", some: "text-part", "does-not-fit": "text-stop", "not-confirmed": "text-unknown" } as const;
 const SHAPE = {
-  fits: "M4 12.5 10 18 20 6",
-  some: "M4 12.5 10 18 20 6 M4 21.5h16",
+  fits: "M 4 12.5 10 18 20 6",
+  some: "M 4 12.5 10 18 20 6 M 4 21.5h16",
   "does-not-fit": "M5 5l14 14 M19 5 5 19",
   "not-confirmed": "M8 8.5a4 4 0 1 1 5.5 3.7c-1 .5-1.5 1.2-1.5 2.8 M12 19v.5",
 } as const;

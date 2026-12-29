@@ -1,0 +1,51 @@
+{
+  "title": "aFe BladeRunner hot and cold charge pipes (Veloster N manual, 2019-2022)",
+  "slug": "afe-charge-pipes-veloster-n-manual",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Aluminum pipes before and after the intercooler.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "hyundai-veloster-n",
+      "years": [2019, 2022],
+      "note": "Manual cars only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-20764-B",
+  "price": {
+    "usd": 597.55,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-20764-b-bladerunner-aluminum-hot-and-cold-charge-pipe-kit-black",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-20764-b-bladerunner-aluminum-hot-and-cold-charge-pipe-kit-black",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2019-2022 Veloster N. Manual only."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

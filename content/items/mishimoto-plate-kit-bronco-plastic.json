@@ -1,0 +1,64 @@
+{
+  "title": "Mishimoto license plate relocation kit (Bronco with plastic bumper, 2021-2026)",
+  "slug": "mishimoto-plate-kit-bronco-plastic",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "Moves the front plate off the center of the bumper.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2021, 2026],
+      "engines": [
+        "2-3-ecoboost",
+        "2-7-ecoboost"
+      ],
+      "note": "Only for the standard plastic front bumper."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2022, 2026],
+      "trims": [
+        "raptor"
+      ],
+      "note": "The page does not name the Raptor. Ask Mishimoto first."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Some states have rules on where the front plate goes."
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMLP-BR-21S",
+  "price": {
+    "usd": 82.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/ford/p/MMLP-BR-21S/license-plate-relocation-kit-ford-bronco-2021-plastic-bumper.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/ford/p/MMLP-BR-21S/license-plate-relocation-kit-ford-bronco-2021-plastic-bumper.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021 and newer Bronco."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

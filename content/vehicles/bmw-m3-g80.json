@@ -1,0 +1,233 @@
+{
+  "slug": "bmw-m3-g80",
+  "make": "BMW",
+  "model": "M3",
+  "vpic_models": [
+    "M3"
+  ],
+  "aliases": [],
+  "name": "M3 (G80)",
+  "code": "G80",
+  "platform": "bmw-g80-g82",
+  "years": [2021, 2026],
+  "market": "US",
+  "summary": "The four-door M3 with a twin-turbo inline-six. It comes with rear-wheel drive or, as the xDrive, all-wheel drive.",
+  "engines": [
+    {
+      "slug": "3-0-twin-turbo",
+      "name": "3.0L twin-turbo inline-six (S58)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "M3",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2021, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "competition",
+      "name": "Competition",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2021, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "competition-xdrive",
+      "name": "Competition xDrive",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "cs",
+      "name": "M3 CS",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2024, 2024]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2021, 2024],
+      "size": "275/40R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2021, 2024],
+      "size": "285/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "competition"
+      ],
+      "years": [2021, 2024],
+      "size": "275/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "competition"
+      ],
+      "years": [2021, 2024],
+      "size": "285/30R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "competition-xdrive"
+      ],
+      "years": [2022, 2024],
+      "size": "275/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "competition-xdrive"
+      ],
+      "years": [2022, 2024],
+      "size": "285/30R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "cs"
+      ],
+      "years": [2024, 2024],
+      "size": "275/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "cs"
+      ],
+      "years": [2024, 2024],
+      "size": "285/30R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2025, 2026],
+      "size": "275/40R18",
+      "load_index": 103,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2025, 2026],
+      "size": "285/35R19",
+      "load_index": 103,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "competition",
+        "competition-xdrive"
+      ],
+      "years": [2025, 2026],
+      "size": "275/35R19",
+      "load_index": 100,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "competition",
+        "competition-xdrive"
+      ],
+      "years": [2025, 2026],
+      "size": "285/30R20",
+      "load_index": 99,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "The M3 Touring wagon was not sold in the US.",
+    "Load ratings of some factory tires are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M3",
+      "type": "reference",
+      "title": "Wikipedia: BMW M3",
+      "checked": "2026-12-29",
+      "summary": "Covers every M3, including the G80 sold since 2021."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-bmw-m3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 BMW M3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-bmw-m3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 BMW M3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-bmw-m3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 BMW M3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-bmw-m3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 BMW M3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-bmw-m3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 BMW M3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-bmw-m3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 BMW M3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

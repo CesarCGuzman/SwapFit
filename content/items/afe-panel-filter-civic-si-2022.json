@@ -1,5 +1,5 @@
 {
-  "title": "aFe washable air filter (Civic Si, 2022-2026)",
+  "title": "aFe washable air filter (Civic Si 2022-2026, Integra 2023-2026)",
   "slug": "afe-panel-filter-civic-si-2022",
   "section": "mods",
   "category": "intake-intercooler",
@@ -12,6 +12,13 @@
       "years": [2022, 2026],
       "trims": [
         "si"
+      ]
+    },
+    {
+      "generation": "acura-integra-5",
+      "years": [2023, 2026],
+      "engines": [
+        "1-5-turbo"
       ]
     }
   ],
@@ -59,7 +66,7 @@
       "type": "manufacturer",
       "title": "aFe Power: product page",
       "checked": "2026-12-29",
-      "summary": "Lists the 2022-2026 Civic Si."
+      "summary": "Lists the 2022-2026 Civic Si. Also lists the Integra 1.5T."
     }
   ],
   "confidence": "verified",

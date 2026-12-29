@@ -1,5 +1,5 @@
 {
-  "title": "aFe Scorcher Blue power module (Explorer ST, 2025-2026)",
+  "title": "aFe Scorcher Blue power module (Explorer ST 2025-2026, Bronco Raptor 2022-2026)",
   "slug": "afe-scorcher-blue-explorer-st-2025-2026",
   "section": "mods",
   "category": "tuning",
@@ -12,6 +12,13 @@
       "years": [2025, 2026],
       "trims": [
         "st"
+      ]
+    },
+    {
+      "generation": "ford-bronco-6",
+      "years": [2022, 2026],
+      "trims": [
+        "raptor"
       ]
     }
   ],
@@ -73,7 +80,7 @@
       "type": "manufacturer",
       "title": "aFe Power: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2025-2026 Explorer and Explorer ST with the 3.0L engine, and gives the price, the claimed gain in race mode, the towing advice and the California restriction."
+      "summary": "Names the 2025-2026 Explorer and Explorer ST with the 3.0L engine, and gives the price, the claimed gain in race mode, the towing advice and the California restriction. Also lists the 2022-2026 Bronco Raptor."
     }
   ],
   "confidence": "verified",

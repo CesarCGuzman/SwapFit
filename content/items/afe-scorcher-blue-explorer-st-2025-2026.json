@@ -1,0 +1,82 @@
+{
+  "title": "aFe Scorcher Blue power module (Explorer ST, 2025-2026)",
+  "slug": "afe-scorcher-blue-explorer-st-2025-2026",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A plug-in box that raises turbo boost, with four settings. It does not rewrite the engine computer.",
+  "fit_type": "direct",
+  "fit_notes": "aFe says not to use it with any other tuner or module, and to use only Sport or Sport+ when towing.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2025, 2026],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2025, 2026],
+      "trims": [
+        "platinum",
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "aFe writes \"Explorer/ST\" without naming this trim. Ask before buying."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Scorcher Blue (2020-2024)",
+      "item": "afe-scorcher-blue-explorer-st-2020-2024",
+      "why": "Each is made for different years, and aFe says to use only one module."
+    },
+    {
+      "name": "Any other tuner or power module",
+      "why": "aFe says not to combine them."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-83050",
+  "price": {
+    "usd": 548.52,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-83050-scorcher-blue-bluetooth-power-module",
+  "power": [
+    {
+      "claim": "+54 hp and +64 lb-ft in race mode",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-77-83050-scorcher-blue-bluetooth-power-module"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-83050-scorcher-blue-bluetooth-power-module",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2025-2026 Explorer and Explorer ST with the 3.0L engine, and gives the price, the claimed gain in race mode, the towing advice and the California restriction."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names the model, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

@@ -19,6 +19,8 @@ You need [Node.js](https://nodejs.org) 22 or newer. Open PowerShell in this fold
 | `npm test` | Runs the tests |
 | `npm run build` | Checks content, then builds the finished site into `out/` |
 | `npm run preview` | Serves the built site locally |
+| `npm run sources:check` | Reports parts that no longer match their source page |
+| `npm run draft` | Drafts a new part from a link, for you to finish. See [docs/gathering-data.md](docs/gathering-data.md) |
 | `npm run vehicles:update` | Continues or refreshes the NHTSA car list (slow on purpose) |
 
 ## Where things are

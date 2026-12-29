@@ -3,6 +3,7 @@ node_modules/
 out/
 next-env.d.ts
 *.tsbuildinfo
+drafts/
 .env*
 !.env.example
 photos-original/

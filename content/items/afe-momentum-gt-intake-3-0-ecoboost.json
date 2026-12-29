@@ -15,6 +15,13 @@
       ]
     },
     {
+      "generation": "ford-explorer-u625",
+      "years": [2024, 2026],
+      "trims": [
+        "st"
+      ]
+    },
+    {
       "generation": "lincoln-aviator-u611",
       "years": [2020, 2023],
       "engines": [
@@ -26,10 +33,23 @@
     {
       "generation": "ford-explorer-u625",
       "years": [2024, 2026],
+      "trims": [
+        "king-ranch",
+        "platinum",
+        "tremor"
+      ],
       "engines": [
         "3-0-ecoboost"
       ],
-      "note": "The aFe page we checked stops at 2023. aFe's store menu suggests newer years, but we could not confirm this part number for them."
+      "note": "aFe's 2024 and newer listing names only the ST."
+    },
+    {
+      "generation": "lincoln-aviator-u611",
+      "years": [2024, 2025],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "aFe only names the 2020-2023 Aviator."
     },
     {
       "generation": "lincoln-aviator-u611",
@@ -47,13 +67,17 @@
   "known_problems": null,
   "concerns": {
     "warranty": null,
-    "emissions": "The page we checked does not mention a California (CARB) approval number. Check before buying if your state inspects for it.",
-    "street_legal": null
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
   },
   "safety_critical": false,
   "brand": "aFe Power",
   "part_number": "50-70076KR",
-  "price": null,
+  "price": {
+    "usd": 597.55,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
   "product_url": "https://afepower.com/afe-power-50-70076kr-momentum-gt-red-edition-cold-air-intake-system-w-black-pro-5r-filters",
   "power": [
     {
@@ -69,9 +93,16 @@
       "title": "aFe Power: Momentum GT intake for the 3.0L Explorer",
       "checked": "2026-12-28",
       "summary": "Gives the part number and lists 2020-2023 Explorer and Explorer ST with the 3.0L twin-turbo V6, plus 2020-2023 Aviator with the same engine. States no modifications are needed."
+    },
+    {
+      "url": "https://afepower.com/afe-power-50-70076kr-momentum-gt-red-edition-cold-air-intake-system-w-black-pro-5r-filters",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Confirms 50-70076KR is the red version, lists the 2020-2027 Explorer ST 3.0L, and gives the price and the California restriction."
     }
   ],
   "confidence": "verified",
   "confidence_reason": "The manufacturer names the part number, years and engine for both cars.",
-  "last_reviewed": "2026-12-28"
+  "last_reviewed": "2026-12-29"
 }

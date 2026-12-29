@@ -14,6 +14,10 @@ export const CONFIDENCE_LABEL: Record<Confidence, { name: string; meaning: strin
   disputed: { name: "Disputed", meaning: "Sources disagree." },
   unverified: { name: "Unverified", meaning: "Someone claims it fits, but we found no proof of an install." },
 };
+/** Nothing better than a claim, or sources that disagree. Never shown as a plain "Fits". */
+export const isWeak = (c: Confidence) => c === "unverified" || c === "disputed";
+export const fitLabel = (status: FitResult["status"], c: Confidence) =>
+  !isWeak(c) ? FIT_LABEL[status] : status === "fits" ? "Claimed to fit" : status === "some" ? "Claimed to fit some versions" : FIT_LABEL[status];
 export const FIT_TYPE_LABEL: Record<Item["fit_type"], string> = {
   direct: "Bolts on",
   "needs-extra-parts": "Needs extra parts",

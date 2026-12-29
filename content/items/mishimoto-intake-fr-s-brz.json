@@ -1,0 +1,65 @@
+{
+  "title": "Mishimoto air intake with airbox, blue (FR-S, first BRZ)",
+  "slug": "mishimoto-intake-fr-s-brz",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Intake with its own airbox that installs without removing the bumper. Mishimoto says it needs no tune.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "years": [2013, 2016]
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [2013, 2020]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "toyota-86-zn6",
+      "note": "Mishimoto lists the shared chassis and engine codes but does not name the Toyota 86."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval (CARB EO D-759-3) covers 2013-2017 cars only, according to Mishimoto.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMAI-BRZ-13BBL",
+  "price": {
+    "usd": 381.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/performance-air-intake-blue-w-airbox-fits-subaru-brz-scion-fr-s-2013-2020.html",
+  "power": [
+    {
+      "claim": "+7 hp and +5 lb-ft at the wheels",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.mishimoto.com/performance-air-intake-blue-w-airbox-fits-subaru-brz-scion-fr-s-2013-2020.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/performance-air-intake-blue-w-airbox-fits-subaru-brz-scion-fr-s-2013-2020.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: intake product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2013-2020 BRZ and FR-S, claims the power gain, and gives the California approval number and the years it covers."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names both cars, the years and the engine.",
+  "last_reviewed": "2026-12-29"
+}

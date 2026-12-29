@@ -1,0 +1,124 @@
+{
+  "title": "Eibach front sway bar (FR-S, 86, GR86, BRZ)",
+  "slug": "eibach-front-anti-roll-bar-86-brz",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "One adjustable 25 mm front bar that Eibach lists for both generations, across all three brands.",
+  "fit_type": "direct",
+  "fit_notes": "The instructions reuse the factory end links and mounting hardware.",
+  "fits": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "years": [2013, 2016],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "toyota-86-zn6",
+      "years": [2017, 2020],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [2013, 2020],
+      "trims": [
+        "premium",
+        "limited"
+      ],
+      "note": "Eibach calls this car \"Base\", which is not a US BRZ trim. We read that as the regular Premium and Limited."
+    },
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2022, 2026]
+    },
+    {
+      "generation": "subaru-brz-zd8",
+      "years": [2022, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "trims": [
+        "10-series",
+        "monogram",
+        "release-series-1",
+        "release-series-2"
+      ],
+      "note": "Eibach lists only the base version of this car. Special editions can have different suspension parts."
+    },
+    {
+      "generation": "toyota-86-zn6",
+      "trims": [
+        "860-special-edition",
+        "gt",
+        "gt-black",
+        "trd-special-edition",
+        "hakone"
+      ],
+      "note": "Eibach lists only the base version of this car. Special editions can have different suspension parts."
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "trims": [
+        "series-blue",
+        "series-hyperblue",
+        "series-yellow",
+        "series-gray",
+        "ts"
+      ],
+      "note": "Eibach lists only the base version of this car. Special editions can have different suspension parts."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "82105.310",
+  "price": {
+    "usd": 279,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/82105.310",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/82105.310",
+      "type": "manufacturer",
+      "title": "Eibach: front bar product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the FR-S, first-generation BRZ and Toyota 86 as \"Base\", plus the 2022-2027 BRZ and GR86. States two adjustment settings and the price."
+    },
+    {
+      "url": "https://eibach.com/storage/instructions/D3175.pdf",
+      "type": "manufacturer",
+      "title": "Eibach: installation instructions",
+      "checked": "2026-12-29",
+      "summary": "Names the FR-S and both BRZ generations. Reuses the factory end links and hardware, and advises a qualified mechanic."
+    },
+    {
+      "url": "https://eibach.com/product-releases/2022-2023-toyota-gr86-subaru-brz",
+      "type": "manufacturer",
+      "title": "Eibach: GR86 and BRZ release page",
+      "checked": "2026-12-29",
+      "summary": "Gives the drop for the springs and the bar diameters for the sway bar kits, by car."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the part number for every car shown.",
+  "last_reviewed": "2026-12-29"
+}

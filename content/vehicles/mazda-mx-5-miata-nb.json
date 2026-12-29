@@ -101,7 +101,7 @@
   ],
   "gaps": [
     "1999-2000 and 2001-2005 engines differ, but the US engine codes by year still need a Mazda source.",
-    "Factory tire sizes and load ratings are not confirmed."
+    "Factory tire load ratings are not confirmed. Neither are tire sizes for 1999, 2000, 2002, the Club Sport or the Mazdaspeed."
   ],
   "photo": null,
   "sources": [
@@ -160,7 +160,83 @@
       "title": "Kelley Blue Book: 2005 MX-5 Miata specs",
       "checked": "2026-12-28",
       "summary": "Lists the US trims for the year with engine size and horsepower."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2001-mazda-mx__5_miata-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2001 Mazda MX-5 Miata tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2003-mazda-mx__5_miata-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2003 Mazda MX-5 Miata tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2004-mazda-mx__5_miata-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2004 Mazda MX-5 Miata tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2005-mazda-mx__5_miata-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2005 Mazda MX-5 Miata tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
     }
   ],
-  "last_reviewed": "2026-12-28"
+  "last_reviewed": "2026-12-29",
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2001, 2001],
+      "size": "195/50R15",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "ls",
+        "se"
+      ],
+      "years": [2001, 2001],
+      "size": "205/45R16",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "base",
+        "ls",
+        "se",
+        "shinsen"
+      ],
+      "years": [2003, 2003],
+      "size": "205/45R16",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "base",
+        "ls"
+      ],
+      "years": [2004, 2004],
+      "size": "205/45R16",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "base",
+        "ls"
+      ],
+      "years": [2005, 2005],
+      "size": "205/45R16",
+      "load_index": null
+    }
+  ]
 }

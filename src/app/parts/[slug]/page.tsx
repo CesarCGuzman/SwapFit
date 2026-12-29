@@ -6,7 +6,7 @@ import { MyFit } from "@/components/my-fit";
 import { Sources } from "@/components/sources";
 import { getGenerations, getItem, getItems } from "@/lib/data";
 import { fitTable, isRelevant } from "@/lib/fitment";
-import { CONFIDENCE_LABEL, FIT_LABEL, FIT_TYPE_LABEL, SECTION_LABEL, carName, categoryLabel, longDate, usd, yearRange } from "@/lib/labels";
+import { CONFIDENCE_LABEL, FIT_TYPE_LABEL, SECTION_LABEL, carName, categoryLabel, fitLabel, isWeak, longDate, usd, yearRange } from "@/lib/labels";
 import type { Item } from "@/lib/schema";
 import { tireLoadWarnings } from "@/lib/tires";
 
@@ -118,7 +118,7 @@ export default async function PartPage({ params }: Props) {
             <p className="mt-3">Any version not listed here is not confirmed.</p>
             {relevant.map((g) => (
               <div key={g.slug} className="mt-5 overflow-x-auto">
-                <table className="w-full min-w-[26rem] text-left">
+                <table className="w-full text-left">
                   <caption className="pb-2 text-left"><Link href={`/cars/${g.slug}/`} className="font-display text-2xl font-bold hover:underline">{carName(g)}</Link></caption>
                   <thead className="border-b-2 border-ink"><tr><th className="py-2 pr-4 font-semibold">Trim</th><th className="py-2 pr-4 font-semibold">Engine</th><th className="py-2 font-semibold">Result</th></tr></thead>
                   <tbody>
@@ -127,7 +127,7 @@ export default async function PartPage({ params }: Props) {
                         <td className="py-2 pr-4">{g.trims.find((t) => t.slug === r.trim)!.name}</td>
                         <td className="py-2 pr-4">{g.engines.find((e) => e.slug === r.engine)!.name}</td>
                         <td className="py-2">{r.spans.map((s) => (
-                          <span key={s.years[0]} className={`block ${{ fits: "font-semibold text-go", "does-not-fit": "text-stop", "not-confirmed": "text-soft" }[s.verdict]}`}>{yearRange(s.years)}: {FIT_LABEL[s.verdict]}</span>
+                          <span key={s.years[0]} className={`block ${{ fits: isWeak(i.confidence) ? "font-semibold text-part" : "font-semibold text-go", "does-not-fit": "text-stop", "not-confirmed": "text-soft" }[s.verdict]}`}>{yearRange(s.years)}: {fitLabel(s.verdict, i.confidence)}</span>
                         ))}</td>
                       </tr>
                     ))}

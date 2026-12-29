@@ -1,0 +1,15 @@
+{
+  "slug": "toyota-subaru-zn8",
+  "name": "ZN8/ZD8",
+  "summary": "Second-generation Toyota and Subaru coupe with a larger 2.4L engine. Sold in the US as the Toyota GR86 and Subaru BRZ.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "type": "reference",
+      "title": "Wikipedia: Toyota 86",
+      "checked": "2026-12-29",
+      "summary": "Covers both generations sold as the Scion FR-S, Toyota 86, Toyota GR86 and Subaru BRZ, with chassis codes, engines and model years."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

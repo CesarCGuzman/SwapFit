@@ -7,6 +7,8 @@
     "dev": "next dev",
     "validate": "tsx scripts/validate.ts",
     "vehicles:update": "tsx scripts/update-vehicles.ts",
+    "sources:check": "tsx scripts/check-sources.ts",
+    "draft": "tsx scripts/draft.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "build": "npm run validate && next build",

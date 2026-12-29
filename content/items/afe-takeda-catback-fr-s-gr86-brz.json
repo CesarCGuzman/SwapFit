@@ -1,0 +1,73 @@
+{
+  "title": "aFe Takeda 3-inch cat-back exhaust (FR-S, BRZ, GR86)",
+  "slug": "afe-takeda-catback-fr-s-gr86-brz",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "Stainless exhaust from the catalytic converter back. It bolts to the factory flange and hangers, and aFe calls the sound aggressive.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "years": [2013, 2016]
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [2013, 2020]
+    },
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2022, 2026]
+    },
+    {
+      "generation": "subaru-brz-zd8",
+      "years": [2022, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "toyota-86-zn6",
+      "note": "aFe names the FR-S, BRZ and GR86 but not the Toyota 86. Ask them before buying."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says this part does not need a California approval number.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-36057-H",
+  "price": {
+    "usd": 795.6,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-36057-h-takeda-3-in-304-stainless-steel-cat-back-exhaust-system-w-brushed-finish-tip",
+  "power": [
+    {
+      "claim": "Up to +7 hp and +5 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-36057-h-takeda-3-in-304-stainless-steel-cat-back-exhaust-system-w-brushed-finish-tip"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-36057-h-takeda-3-in-304-stainless-steel-cat-back-exhaust-system-w-brushed-finish-tip",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2013-2026 FR-S, BRZ and GR86 with either engine, and gives the price and claimed gain."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names these cars, the years and both engines.",
+  "last_reviewed": "2026-12-29"
+}

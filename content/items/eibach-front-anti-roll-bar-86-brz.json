@@ -76,7 +76,13 @@
   ],
   "required_parts": null,
   "recommended_parts": null,
-  "conflicts": null,
+  "conflicts": [
+    {
+      "name": "aFe Control front and rear sway bars",
+      "item": "afe-sway-bars-fr-s-gr86-brz",
+      "why": "That kit replaces the front bar too."
+    }
+  ],
   "difficulty": null,
   "tools": null,
   "known_problems": null,

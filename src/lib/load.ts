@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import type { z } from "zod";
-import { GenerationSchema, ItemSchema, PlatformSchema } from "./schema";
+import { BuildSchema, GenerationSchema, ItemSchema, PlatformSchema } from "./schema";
 import { checkContent, type Content, type Problem } from "./rules";
 
 /** Reads and checks the JSON files. Only data.ts and the validator should use this. */
@@ -40,6 +40,7 @@ export function loadContent(root = path.resolve("content"), withSamples = false)
     platforms: read("platforms", PlatformSchema),
     generations: read("vehicles", GenerationSchema),
     items: [...items, ...samples],
+    builds: read("builds", BuildSchema),
   };
   problems.push(...checkContent(content));
   return { content, problems };

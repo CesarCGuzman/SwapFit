@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { getGenerations, getItems, getItemsFor } from "@/lib/data";
+import { getBuilds, getGenerations, getItems, getItemsFor } from "@/lib/data";
 import { site } from "@/lib/site";
 
 export const dynamic = "force-static";
@@ -13,6 +13,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${site.url}/about/` },
     { url: `${site.url}/mods/` },
     { url: `${site.url}/wheels-tires/` },
+    { url: `${site.url}/swaps/` },
+    { url: `${site.url}/builds/` },
+    ...(await getBuilds()).map((b) => ({ url: `${site.url}/builds/${b.slug}/`, lastModified: b.last_reviewed })),
     ...cars.map((g) => ({ url: `${site.url}/cars/${g.slug}/`, lastModified: g.last_reviewed })),
     ...items.map((i) => ({ url: `${site.url}/parts/${i.slug}/`, lastModified: i.last_reviewed })),
   ];

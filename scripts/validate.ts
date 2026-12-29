@@ -7,4 +7,4 @@ if (problems.length) {
   process.exit(1);
 }
 const real = content.items.filter((i) => !i.sample).length;
-console.log(`OK: ${content.generations.length} cars, ${content.platforms.length} platforms, ${real} items, ${content.items.length - real} samples.`);
+console.log(`OK: ${content.generations.length} cars, ${content.platforms.length} platforms, ${real} items, ${content.items.length - real} samples, ${content.builds.length} builds.`);

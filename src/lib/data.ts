@@ -1,7 +1,7 @@
 import "server-only";
 import { loadContent } from "./load";
 import { isRelevant } from "./fitment";
-import type { Generation, Item, Platform } from "./schema";
+import type { Build, Generation, Item, Platform } from "./schema";
 
 /**
  * The only way pages read content. To move to a database later, rewrite this
@@ -27,3 +27,7 @@ export async function getItemsFor(g: Generation): Promise<Item[]> { return all()
 export async function getSiblings(g: Generation): Promise<Generation[]> {
   return all().generations.filter((x) => x.platform === g.platform && x.slug !== g.slug);
 }
+export async function getBuilds(): Promise<Build[]> { return all().builds; }
+export async function getBuild(slug: string): Promise<Build | undefined> { return all().builds.find((b) => b.slug === slug); }
+export async function getBuildsFor(g: Generation): Promise<Build[]> { return all().builds.filter((b) => b.generation === g.slug); }
+export async function getBuildsWith(item: Item): Promise<Build[]> { return all().builds.filter((b) => b.parts.some((p) => p.item === item.slug)); }

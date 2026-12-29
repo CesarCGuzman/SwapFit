@@ -1,0 +1,17 @@
+{
+  "slug": "",
+  "title": "",
+  "generation": "",
+  "year": 2004,
+  "trim": "",
+  "engine": "",
+  "owner": "How the owner wants to be named",
+  "permission": true,
+  "summary": "",
+  "parts": [
+    { "name": "", "category": "wheels", "item": "", "details": [{ "label": "Size", "value": null }] }
+  ],
+  "photos": [],
+  "told_us": "YYYY-MM-DD",
+  "last_reviewed": "YYYY-MM-DD"
+}

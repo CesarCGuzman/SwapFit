@@ -32,3 +32,13 @@ If these overlap, `does_not_fit` wins, then `unconfirmed`, then `fits`.
 - If a source disagrees, give it `"stance": "disputes"` and set the confidence to `disputed`.
 - Only use photos you have permission for. Cover license plates and faces.
 - Practice entries go in `content/samples/` with `"sample": true`. They show in `npm run dev` but never in the real site.
+
+## Adding a build
+
+Copy `docs/templates/build.json` to `content/builds/<slug>.json`.
+
+- Only add a car whose owner said yes, to the parts list and to each photo. That is what `"permission": true` means.
+- Use the name the owner chose. Leave out emails, full names, plates and home locations. Check photos for plates.
+- Set `item` when we have a listing for the part, and leave the line out when we do not. If our listing says the part does not fit that car, the check fails, because one of the two is wrong.
+- Write only what the owner told you. Use `null` for a size or rating they are not sure about.
+- Photos go in `public/photos/` as `name.webp` and a smaller `name-sm.webp`.

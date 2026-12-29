@@ -1,0 +1,114 @@
+{
+  "section": "swaps",
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "platform": "toyota-subaru-zn8",
+      "note": "This guide covers 2013-2020 cars only."
+    }
+  ],
+  "recommended_parts": [
+    {
+      "name": "50-degree VTC cam gear",
+      "why": "The maker's starting tune is made for it."
+    },
+    {
+      "name": "2017 or newer factory release bearing",
+      "why": "The maker calls this the minimum to replace while the transmission is out."
+    }
+  ],
+  "conflicts": null,
+  "difficulty": "shop",
+  "tools": null,
+  "known_problems": [
+    "An oil jet in the block has to be removed and plugged. If you skip it, oil pressure drops dangerously low.",
+    "Without the kit's exhaust hanger, the header or exhaust can crack early.",
+    "These engines trap air in the cooling system and take several tries to bleed."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": "The guide does not cover emissions testing. This swap replaces the factory engine computer, so check your state's engine swap rules before you buy.",
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "confidence": "verified",
+  "last_reviewed": "2026-12-29",
+  "oem_part_numbers": [
+    {
+      "number": "15100-PRB-A01",
+      "part": "K20 oil pump, needs machining",
+      "source_url": "https://cdn.shopify.com/s/files/1/1109/4350/files/KPower_86_Installation_Guide_-_November_2021-compressed.pdf"
+    },
+    {
+      "number": "14310-RBC-003",
+      "part": "50-degree VTC cam gear",
+      "source_url": "https://cdn.shopify.com/s/files/1/1109/4350/files/KPower_86_Installation_Guide_-_November_2021-compressed.pdf"
+    },
+    {
+      "number": "90011-PNA-B00",
+      "part": "flywheel bolts",
+      "source_url": "https://cdn.shopify.com/s/files/1/1109/4350/files/KPower_86_Installation_Guide_-_November_2021-compressed.pdf"
+    },
+    {
+      "number": "90701-PW5-000",
+      "part": "engine dowel pins, if damaged or from a manual car",
+      "source_url": "https://cdn.shopify.com/s/files/1/1109/4350/files/KPower_86_Installation_Guide_-_November_2021-compressed.pdf"
+    }
+  ],
+  "programming": "Haltech Elite 1500 with the kit maker's starting tune. The maker recommends a dyno tune, and requires one if the engine has changes beyond the cam gear.",
+  "title": "Honda K24A2 engine swap for manual cars (KPower kit)",
+  "slug": "honda-k24a2-swap-fr-s-86-brz",
+  "category": "engine",
+  "summary": "Replaces the flat-four with a 2.4L Honda four and keeps the factory 6-speed manual, using KPower's mounts, adapter plate and wiring.",
+  "fit_type": "needs-modification",
+  "fit_notes": "Wiring plugs in, but you hammer clearance into the subframe tabs, the transmission mount bracket and one side of the engine bay.",
+  "fits": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "note": "Manual transmission cars only. The kit maker has no adapter for the automatic."
+    },
+    {
+      "generation": "toyota-86-zn6",
+      "note": "Manual transmission cars only. The kit maker has no adapter for the automatic."
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "note": "Manual transmission cars only. The kit maker has no adapter for the automatic."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "KPower 86 swap package",
+      "why": "Mounts, adapter plate, flywheel, oil pan, wiring, header and coolant parts made for this swap."
+    },
+    {
+      "name": "Haltech Elite 1500 engine computer",
+      "why": "The kit's wiring is made for it."
+    },
+    {
+      "name": "K20 oil pump from a 2002-2006 Acura RSX, machined to fit",
+      "why": "Needed to clear the kit's oil pan."
+    },
+    {
+      "name": "K20 starter from a 2002-2006 Acura RSX",
+      "why": "A K24 starter damages the transmission housing."
+    },
+    {
+      "name": "Clutch kit for a 2013-2020 car",
+      "why": "Must be one made for the factory flywheel."
+    }
+  ],
+  "donors": [
+    "2004-2008 Acura TSX (K24A2)"
+  ],
+  "sources": [
+    {
+      "url": "https://cdn.shopify.com/s/files/1/1109/4350/files/KPower_86_Installation_Guide_-_November_2021-compressed.pdf",
+      "type": "manufacturer",
+      "title": "KPower: 86 installation guide, November 2021",
+      "checked": "2026-12-29",
+      "summary": "The kit maker's own guide. It covers every 2013-2020 FR-S, BRZ and 86 with the factory manual transmission, and lists compatible engines, required parts and body changes."
+    }
+  ],
+  "confidence_reason": "The kit maker's guide covers it. The guide is from 2021, so confirm what the kit includes today."
+}

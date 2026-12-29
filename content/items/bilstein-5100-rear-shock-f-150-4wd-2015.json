@@ -1,0 +1,99 @@
+{
+  "title": "Bilstein B8 5100 rear shock, 0 to 2 in lift, one (F-150 four-wheel drive, 2015-2023)",
+  "slug": "bilstein-5100-rear-shock-f-150-4wd-2015",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "One rear shock for up to 2 in of rear lift.",
+  "fit_type": "direct",
+  "fit_notes": "Replace both sides together.",
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "note": "Four-wheel drive only."
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2023],
+      "trims": [
+        "xl",
+        "stx",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "note": "Four-wheel drive only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Belltech rear shock for lowered trucks, one",
+      "item": "belltech-lowered-rear-shock-f-150-2015",
+      "why": "Both replace the same shocks, so choose one."
+    },
+    {
+      "name": "Belltech rear shock for leveled trucks, one",
+      "item": "belltech-leveled-rear-shock-f-150-2015",
+      "why": "Both replace the same shocks, so choose one."
+    },
+    {
+      "name": "Bilstein B8 5160 rear shock, one",
+      "item": "bilstein-5160-rear-shock-f-150-4wd-2015",
+      "why": "Both replace the same shocks, so choose one."
+    },
+    {
+      "name": "Bilstein B8 8100 rear shock, one",
+      "item": "bilstein-8100-rear-shock-f-150-4wd-2015",
+      "why": "Both replace the same shocks, so choose one."
+    },
+    {
+      "name": "Bilstein B8 8100 adjustable rear shock, one",
+      "item": "bilstein-8100-dsa-rear-shock-f-150-4wd-2015",
+      "why": "Both replace the same shocks, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Bilstein",
+  "part_number": "33-318950",
+  "price": {
+    "usd": 123.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/bilstein-33-318950-f-150-b8-5100-rear-shock",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/bilstein-33-318950-f-150-b8-5100-rear-shock",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2023 F-150 with four-wheel drive."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

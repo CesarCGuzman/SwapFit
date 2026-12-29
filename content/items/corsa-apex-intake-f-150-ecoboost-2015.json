@@ -1,0 +1,86 @@
+{
+  "title": "Corsa APEX intake (F-150 2.7L 2015-2020 and 3.5L 2015-2016)",
+  "slug": "corsa-apex-intake-f-150-ecoboost-2015",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "An open filter behind a metal heat shield.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "engines": [
+        "2-7-ecoboost"
+      ]
+    },
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2016],
+      "engines": [
+        "3-5-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "K&N FIPK cold air intake",
+      "item": "kn-fipk-intake-f-150-3-5-2015",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "K&N FIPK cold air intake",
+      "item": "kn-fipk-intake-f-150-2-7-2015",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "K&N AirCharger cold air intake",
+      "item": "kn-aircharger-intake-f-150-3-5-2015",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "K&N AirCharger cold air intake",
+      "item": "kn-aircharger-intake-f-150-2-7-2015",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "Corsa closed box intake",
+      "item": "corsa-closed-box-intake-f-150-ecoboost-2015",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Corsa",
+  "part_number": "619635-O",
+  "price": {
+    "usd": 389.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/corsa-619635-o-corsa-f-150-2-7l-3-5l-apex-cold-air-intake-oiled-filter",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/corsa-619635-o-corsa-f-150-2-7l-3-5l-apex-cold-air-intake-oiled-filter",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2020 F-150 2.7L and the 2015-2016 3.5L EcoBoost. Says it needs no tune."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

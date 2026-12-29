@@ -1,0 +1,85 @@
+{
+  "title": "Bilstein B8 5100 front strut, one (F-150 two-wheel drive, 2015-2020)",
+  "slug": "bilstein-5100-front-strut-f-150-2wd-2015",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "One height-adjustable front strut for 0 to 2.5 in of lift.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting. Replace both sides together.",
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "note": "Two-wheel drive only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Belltech Street Performance front strut, one",
+      "item": "belltech-lowering-strut-f-150-2015",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Belltech Trail Performance leveling strut, one",
+      "item": "belltech-leveling-strut-f-150-2015",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Belltech Trail Performance lift strut, one",
+      "item": "belltech-lift-strut-f-150-2015",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Bilstein B8 5100 front strut, one",
+      "item": "bilstein-5100-front-strut-f-150-4wd-2015",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Bilstein B6 4600 front strut, one",
+      "item": "bilstein-4600-front-strut-f-150-4wd-2015",
+      "why": "Both replace the same suspension parts, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Bilstein",
+  "part_number": "24-336987",
+  "price": {
+    "usd": 176.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/bilstein-24-336987-f-150-2wd-b8-5100-single-front-adjustable-strut-0-2-5in-lift",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/bilstein-24-336987-f-150-2wd-b8-5100-single-front-adjustable-strut-0-2-5in-lift",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2020 F-150 with two-wheel drive."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

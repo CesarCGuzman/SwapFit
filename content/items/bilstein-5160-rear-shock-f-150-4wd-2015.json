@@ -1,0 +1,84 @@
+{
+  "title": "Bilstein B8 5160 rear shock, one (F-150 four-wheel drive, 2015-2022)",
+  "slug": "bilstein-5160-rear-shock-f-150-4wd-2015",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "One rear shock with an extra fluid reservoir.",
+  "fit_type": "direct",
+  "fit_notes": "Replace both sides together.",
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "note": "Four-wheel drive only."
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2022],
+      "trims": [
+        "xl",
+        "stx",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "note": "Four-wheel drive only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Belltech rear shock for lowered trucks, one",
+      "item": "belltech-lowered-rear-shock-f-150-2015",
+      "why": "Both replace the same shocks, so choose one."
+    },
+    {
+      "name": "Belltech rear shock for leveled trucks, one",
+      "item": "belltech-leveled-rear-shock-f-150-2015",
+      "why": "Both replace the same shocks, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Bilstein",
+  "part_number": "25-311372",
+  "price": {
+    "usd": 299.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/bilstein-25-311372-f-150-b8-5160-rear-shock-absorber",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/bilstein-25-311372-f-150-b8-5160-rear-shock-absorber",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title says 2015-2023 and the fitment list says 2015-2022."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

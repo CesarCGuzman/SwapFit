@@ -1,0 +1,105 @@
+{
+  "title": "MBRP 4 in side exit cat-back exhaust (F-150 EcoBoost, 2015-2023)",
+  "slug": "mbrp-4-in-side-cat-back-f-150-ecoboost-2015",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "One exit behind the rear wheel with a 5 in tip. Aluminized steel.",
+  "fit_type": "direct",
+  "fit_notes": "The maker sells the same system in other finishes.",
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "engines": [
+        "2-7-ecoboost",
+        "3-5-ecoboost"
+      ]
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2023],
+      "trims": [
+        "xl",
+        "stx",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "engines": [
+        "2-7-ecoboost",
+        "3-5-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Ford Performance Extreme cat-back exhaust",
+      "item": "ford-performance-extreme-exhaust-f-150-2021",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "Ford Performance Sport cat-back exhaust",
+      "item": "ford-performance-sport-exhaust-f-150-2021",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "Ford Performance Touring cat-back exhaust",
+      "item": "ford-performance-touring-exhaust-f-150-2021",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "MBRP single side exit cat-back exhaust",
+      "item": "mbrp-single-side-cat-back-f-150-ecoboost-2015",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "MBRP dual split side exit cat-back exhaust",
+      "item": "mbrp-dual-side-cat-back-f-150-ecoboost-2015",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "MBRP",
+  "part_number": "S5259AL",
+  "price": {
+    "usd": 559.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/mbrp-s5259al-f150-cat-back-exhaust",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/mbrp-s5259al-f150-cat-back-exhaust",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2023 F-150 2.7L and 3.5L EcoBoost."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

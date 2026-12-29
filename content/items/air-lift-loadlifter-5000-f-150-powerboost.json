@@ -1,0 +1,53 @@
+{
+  "title": "Air Lift LoadLifter 5000 rear air springs (F-150 PowerBoost, 2021-2022)",
+  "slug": "air-lift-loadlifter-5000-f-150-powerboost",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Air bags over the rear axle that hold the truck level with a load. They support up to 5,000 lb.",
+  "fit_type": "direct",
+  "fit_notes": "They do not raise the weight limit on the door sticker.",
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2022],
+      "engines": [
+        "3-5-powerboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Air Lift",
+  "part_number": "57389",
+  "price": {
+    "usd": 553.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/air-lift-57389-f150-loadlifter-spring-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/air-lift-57389-f150-loadlifter-spring-kit",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021-2022 F-150 PowerBoost."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

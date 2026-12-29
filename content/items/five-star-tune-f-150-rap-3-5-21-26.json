@@ -1,0 +1,74 @@
+{
+  "title": "5 Star custom tunes with device (F-150 Raptor, 2021-2026)",
+  "slug": "five-star-tune-f-150-rap-3-5-21-26",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "Remote tunes sold with a tuning device.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2026],
+      "trims": [
+        "raptor"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "5 Star custom tunes with device",
+      "item": "five-star-tune-f-150-2-7-21-26",
+      "why": "A car can use one tune at a time."
+    },
+    {
+      "name": "5 Star custom tunes with device",
+      "item": "five-star-tune-f-150-3-5-21-26",
+      "why": "A car can use one tune at a time."
+    },
+    {
+      "name": "5 Star custom tunes with device",
+      "item": "five-star-tune-f-150-3-5-pb-21-26",
+      "why": "A car can use one tune at a time."
+    },
+    {
+      "name": "5 Star custom tunes with device",
+      "item": "five-star-tune-f-150-5-0-21-26",
+      "why": "A car can use one tune at a time."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "The store says it cannot be sold in California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "5 Star Tuning",
+  "part_number": "5ST-F-150-RAP-3-5-21-26-DEVICE-AND-TUNES",
+  "price": {
+    "usd": 799.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/5-star-tuning-5st-f-150-rap-3-5-21-26-device-and-tunes-f-150-raptor-3-5l-ecoboost-tuning-device-with-5-star-custom-tunes",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/5-star-tuning-5st-f-150-rap-3-5-21-26-device-and-tunes-f-150-raptor-3-5l-ecoboost-tuning-device-with-5-star-custom-tunes",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021-2026 F-150 Raptor. Prices start at this figure. Cannot be sold in California."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,62 @@
+{
+  "title": "MBRP side exit cat-back exhaust (F-150 PowerBoost, 2021-2026)",
+  "slug": "mbrp-side-exhaust-f-150-powerboost",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "One exit behind the rear wheel, made for the hybrid. Aluminized steel.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2026],
+      "trims": [
+        "xl",
+        "stx",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "engines": [
+        "3-5-powerboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "MBRP",
+  "part_number": "S5221AL",
+  "price": {
+    "usd": 449.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/mbrp-s5221al-f-150-side-exit-exhaust",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/mbrp-s5221al-f-150-side-exit-exhaust",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021-2026 F-150 PowerBoost."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

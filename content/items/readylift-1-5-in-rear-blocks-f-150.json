@@ -1,0 +1,79 @@
+{
+  "title": "ReadyLift 1.5 in rear lift blocks (F-150 two-wheel drive, 2015-2023)",
+  "slug": "readylift-1-5-in-rear-blocks-f-150",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Blocks between the rear axle and the leaf springs that raise the rear 1.5 in.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "note": "Two-wheel drive only."
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2023],
+      "trims": [
+        "xl",
+        "stx",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "note": "Two-wheel drive only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach 1.5 in rear lift blocks",
+      "item": "eibach-rear-lift-blocks-1-5-in-f-150-2wd-2015",
+      "why": "Never stack two sets of blocks."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "ReadyLift",
+  "part_number": "66-2051",
+  "price": {
+    "usd": 159.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/readylift-66-2051-f150-rear-block-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/readylift-66-2051-f150-rear-block-kit",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title names the 2004-2023 F-150 with rear-wheel drive."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

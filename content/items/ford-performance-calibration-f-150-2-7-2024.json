@@ -1,0 +1,69 @@
+{
+  "title": "Ford Performance calibration (F-150 2.7L EcoBoost, 2024-2026)",
+  "slug": "ford-performance-calibration-f-150-2-7-2024",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A tune from Ford Performance with new shift settings. It needs 91 octane or better.",
+  "fit_type": "direct",
+  "fit_notes": "Use 91 octane fuel or higher.",
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2024, 2026],
+      "engines": [
+        "2-7-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "5 Star custom tunes with device",
+      "item": "five-star-tune-f-150-2-7-21-26",
+      "why": "A car can use one tune at a time."
+    },
+    {
+      "name": "5 Star custom tunes with device",
+      "item": "five-star-tune-f-150-rap-3-5-21-26",
+      "why": "A car can use one tune at a time."
+    },
+    {
+      "name": "5 Star custom tunes with device",
+      "item": "five-star-tune-f-150-rapr-5-2-23-26",
+      "why": "A car can use one tune at a time."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": "The store says you keep a Ford Performance warranty of 3 years or 36,000 miles if a dealer or certified shop installs it.",
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Ford Performance",
+  "part_number": "M-9603-F27A",
+  "price": {
+    "usd": 740.31,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ford-performance-m-9603-f27a-f-150-performance-calibration",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ford-performance-m-9603-f27a-f-150-performance-calibration",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2024-2026 F-150 2.7L EcoBoost."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

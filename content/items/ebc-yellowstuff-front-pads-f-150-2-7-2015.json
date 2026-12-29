@@ -1,0 +1,72 @@
+{
+  "title": "EBC Yellowstuff front brake pads, DP43034R (F-150 2.7L EcoBoost, 2015-2020)",
+  "slug": "ebc-yellowstuff-front-pads-f-150-2-7-2015",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Pads with strong bite for towing and hard use.",
+  "fit_type": "direct",
+  "fit_notes": "EBC lists more than one brake pad shape for these years, so compare with your old pads first.",
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "engines": [
+        "2-7-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "engines": [
+        "5-0-v8",
+        "3-5-ecoboost",
+        "3-5-v6"
+      ],
+      "note": "The title names only the 2.7L EcoBoost."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC",
+  "part_number": "DP43034R",
+  "price": {
+    "usd": 183.64,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-dp43034r-f-150-front-yellowstuff-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-dp43034r-f-150-front-yellowstuff-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2020 F-150 2.7L EcoBoost."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

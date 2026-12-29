@@ -1,0 +1,86 @@
+{
+  "title": "Belltech Street Performance front strut, one (F-150 two-wheel drive, 2021-2024)",
+  "slug": "belltech-lowering-strut-f-150-2wd-2021",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "One front strut. Lowers the front up to 3.5 in.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting. Replace both sides together.",
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2024],
+      "trims": [
+        "xl",
+        "stx",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "note": "Two-wheel drive only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Belltech front leveling coilovers",
+      "item": "belltech-leveling-coilovers-f-150-4wd-2021",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Belltech front leveling coilovers",
+      "item": "belltech-leveling-coilovers-f-150-2wd-2021",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Belltech 6 in lift kit",
+      "item": "belltech-6-in-lift-kit-f-150-4wd-2021",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Belltech 5 to 7 in lift kit",
+      "item": "belltech-5-7-in-lift-kit-f-150-4wd-2021",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Belltech Street Performance front strut, one",
+      "item": "belltech-lowering-strut-f-150-4wd-2021",
+      "why": "Both replace the same suspension parts, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Belltech",
+  "part_number": "25028",
+  "price": {
+    "usd": 142.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/belltech-25028-f150-lowering-strut",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/belltech-25028-f150-lowering-strut",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title says 2021 and newer. The fitment list says 2021-2024."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,69 @@
+{
+  "title": "MBRP X-pipe (F-150 Raptor and Limited, 2017-2020)",
+  "slug": "mbrp-x-pipe-raptor-2017",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A 3 in stainless pipe that joins the two exhaust sides.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2017, 2020],
+      "trims": [
+        "raptor"
+      ]
+    },
+    {
+      "generation": "ford-f-150-13",
+      "years": [2019, 2020],
+      "trims": [
+        "limited"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2017, 2018],
+      "trims": [
+        "limited"
+      ],
+      "note": "These have the standard 3.5L EcoBoost. The store does not separate them."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "MBRP",
+  "part_number": "S5229409",
+  "price": {
+    "usd": 439.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/mbrp-s5229409-f-150-mid-pipe",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/mbrp-s5229409-f-150-mid-pipe",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2017-2020 F-150 Raptor and Limited 3.5L."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,193 @@
+{
+  "slug": "toyota-86-zn6",
+  "make": "Toyota",
+  "model": "86",
+  "vpic_models": [
+    "86"
+  ],
+  "aliases": [
+    "GT86",
+    "FT86"
+  ],
+  "name": "First generation",
+  "code": "ZN6",
+  "platform": "toyota-subaru-zn6",
+  "years": [2017, 2020],
+  "market": "US",
+  "summary": "The Scion FR-S under a Toyota badge, with a 2.0L flat-four and rear-wheel drive.",
+  "engines": [
+    {
+      "slug": "2-0",
+      "name": "2.0L flat-four (FA20)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "Base",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2017, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "860-special-edition",
+      "name": "860 Special Edition",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2017, 2017]
+        }
+      ]
+    },
+    {
+      "slug": "gt",
+      "name": "GT",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2018, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "gt-black",
+      "name": "GT Black",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2018, 2018]
+        }
+      ]
+    },
+    {
+      "slug": "trd-special-edition",
+      "name": "TRD Special Edition",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2019, 2019]
+        }
+      ]
+    },
+    {
+      "slug": "hakone",
+      "name": "Hakone Edition",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2020, 2020]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2017, 2020],
+      "size": "215/45R17",
+      "load_index": 87
+    },
+    {
+      "trims": [
+        "860-special-edition"
+      ],
+      "years": [2017, 2017],
+      "size": "215/45R17",
+      "load_index": 87
+    },
+    {
+      "trims": [
+        "gt"
+      ],
+      "years": [2018, 2020],
+      "size": "215/45R17",
+      "load_index": 87
+    },
+    {
+      "trims": [
+        "gt"
+      ],
+      "years": [2020, 2020],
+      "size": "215/40R18",
+      "load_index": 85
+    },
+    {
+      "trims": [
+        "gt-black"
+      ],
+      "years": [2018, 2018],
+      "size": "215/45R17",
+      "load_index": 87
+    },
+    {
+      "trims": [
+        "trd-special-edition"
+      ],
+      "years": [2019, 2019],
+      "size": "215/40R18",
+      "load_index": 85
+    },
+    {
+      "trims": [
+        "hakone"
+      ],
+      "years": [2020, 2020],
+      "size": "215/45R17",
+      "load_index": 87
+    }
+  ],
+  "gaps": [
+    "For 2020, the GT with a manual transmission came on 18-inch wheels and the automatic on 17s. Optional handling packages can also change the brakes, wheels and tires."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://pressroom.toyota.com/2020-toyota-86-brings-a-slice-of-legendary-japanese-road-to-america/",
+      "type": "oem",
+      "title": "Toyota: 2020 Toyota 86",
+      "checked": "2026-12-29",
+      "summary": "Describes the 2020 base, GT and Hakone Edition, the 205 hp engine, and which versions get 17-inch or 18-inch wheels."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "type": "reference",
+      "title": "Wikipedia: Toyota 86",
+      "checked": "2026-12-29",
+      "summary": "Covers both generations sold as the Scion FR-S, Toyota 86, Toyota GR86 and Subaru BRZ, with chassis codes, engines and model years."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-toyota-86-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Toyota 86 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year, with factory tire size and load index."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-toyota-86-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Toyota 86 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year, with factory tire size and load index."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-toyota-86-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Toyota 86 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year, with factory tire size and load index."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-toyota-86-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Toyota 86 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year, with factory tire size and load index."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

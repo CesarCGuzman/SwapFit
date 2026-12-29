@@ -39,7 +39,8 @@
   "tools": null,
   "known_problems": [
     "Mishimoto measured a 1-2 psi drop in oil pressure compared with stock.",
-    "Mishimoto recommends keeping the factory oil cooler in place."
+    "Mishimoto recommends keeping the factory oil cooler in place.",
+    "The page lists a mounting hardware set in the box, but also says mounting hardware is not included. Ask Mishimoto which is right."
   ],
   "concerns": {
     "warranty": null,
@@ -73,5 +74,5 @@
   ],
   "confidence": "verified",
   "confidence_reason": "The manufacturer lists it for the 1999-2005 NB with the 1.8L engine.",
-  "last_reviewed": "2026-12-28"
+  "last_reviewed": "2026-12-29"
 }

@@ -3,6 +3,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { checkFit, fitTable, isRelevant } from "../src/lib/fitment";
+import { fitLabel } from "../src/lib/labels";
 import { loadContent } from "../src/lib/load";
 import { modelChoices, otherYears } from "../src/lib/picker";
 import { checkContent, checkItem } from "../src/lib/rules";
@@ -35,7 +36,9 @@ describe("fitment", () => {
     expect(isRelevant(intake, police)).toBe(false);
   });
   it("does not stretch past the sourced years, engine or trim", () => {
-    expect(checkFit(intake, explorer, { year: 2024, trim: "st" }).status).toBe("not-confirmed");
+    expect(checkFit(intake, explorer, { year: 2024, trim: "st" }).status).toBe("fits");
+    expect(checkFit(intake, explorer, { year: 2024, trim: "king-ranch" }).status).toBe("not-confirmed");
+    expect(checkFit(intake, aviator, { year: 2024, trim: "reserve" }).status).toBe("not-confirmed");
     expect(checkFit(intake, explorer, { year: 2022, trim: "xlt" }).status).toBe("not-confirmed");
     expect(checkFit(intake, aviator, { trim: "grand-touring" }).status).toBe("not-confirmed");
   });
@@ -57,9 +60,19 @@ describe("fitment", () => {
   it("leaves versions no source mentions out of the table", () =>
     expect(fitTable(intake, explorer).some((r) => r.trim === "xlt")).toBe(false));
   it("joins years in the table", () =>
-    expect(fitTable(intake, explorer).find((r) => r.trim === "st")!.spans).toEqual([
-      { verdict: "fits", years: [2020, 2023] }, { verdict: "not-confirmed", years: [2024, 2026] },
-    ]));
+    {
+    const spans = (trim: string) => fitTable(intake, explorer).find((r) => r.trim === trim)!.spans;
+    expect(spans("st")).toEqual([{ verdict: "fits", years: [2020, 2026] }]);
+    expect(spans("king-ranch")).toEqual([{ verdict: "fits", years: [2021, 2023] }, { verdict: "not-confirmed", years: [2024, 2024] }]);
+  });
+  it("keeps two generations of one model apart, unless a source names both", () => {
+    const [first, second] = [car("subaru-brz-zc6"), car("subaru-brz-zd8")];
+    for (const s of ["mishimoto-oil-cooler-fr-s-86-brz", "mishimoto-intake-fr-s-brz"]) expect([isRelevant(item(s), first), isRelevant(item(s), second)]).toEqual([true, false]);
+    for (const s of ["mishimoto-oil-cooler-gr86-brz", "eibach-pro-kit-gr86-brz"]) expect([isRelevant(item(s), first), isRelevant(item(s), second)]).toEqual([false, true]);
+    const bar = item("eibach-front-anti-roll-bar-86-brz");
+    expect([isRelevant(bar, first), isRelevant(bar, second)]).toEqual([true, true]);
+    expect(checkFit(bar, first, { trim: "ts" }).status).toBe("not-confirmed");
+  });
 });
 
 describe("rules", () => {
@@ -120,6 +133,9 @@ describe("tire load", () => {
 });
 
 describe("tire calculator", () => {
+  it("can read every factory size we list", () => {
+    for (const g of content.generations) for (const f of g.factory_tires) expect(parseTire(f.size), `${g.slug} ${f.size}`).not.toBeNull();
+  });
   it("reads sizes the way people write them", () => {
     for (const s of ["275/45R21", "P275/45R21", "275/45 zr 21", "275/45-21"]) expect(parseTire(s)).toEqual({ width: 275, aspect: 45, rim: 21 });
     for (const s of ["", "275", "275/45", "999/45R21", "275/45R99", "31x10.5R15"]) expect(parseTire(s)).toBeNull();
@@ -157,6 +173,13 @@ describe("browsing a section", () => {
   it("can hide what is not confirmed for this exact version", () => {
     const sel = { year: 2004, trim: "mazdaspeed" };
     expect(slugs(browse(items, content.generations, miata, sel, { ...none, hideUnfit: true }))).toEqual([adapter.slug]);
+  });
+  it("does not call a seller's word confirmed", () => {
+    const wheel = item("velgen-classic5-v2-22x10-5-explorer-st"), sel = { year: 2024, trim: "st" };
+    expect(slugs(browse([wheel], content.generations, explorer, sel, none))).toEqual([wheel.slug]);
+    expect(browse([wheel], content.generations, explorer, sel, { ...none, hideUnfit: true })).toEqual([]);
+    expect(fitLabel("fits", wheel.confidence)).toBe("Claimed to fit");
+    expect(fitLabel("fits", intake.confidence)).toBe("Fits");
   });
   it("filters by type and bolt-on", () => {
     expect(slugs(browse(items, content.generations, null, {}, { ...none, category: "cooling" }))).toEqual([cooler.slug]);

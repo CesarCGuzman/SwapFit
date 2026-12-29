@@ -1,0 +1,167 @@
+{
+  "slug": "subaru-brz-zd8",
+  "make": "Subaru",
+  "model": "BRZ",
+  "vpic_models": [
+    "BRZ"
+  ],
+  "aliases": [
+    "ZD8"
+  ],
+  "name": "Second generation",
+  "code": "ZD8",
+  "platform": "toyota-subaru-zn8",
+  "years": [2022, 2026],
+  "market": "US",
+  "summary": "Subaru's version of the Toyota GR86, with the same 2.4L flat-four and rear-wheel drive.",
+  "engines": [
+    {
+      "slug": "2-4",
+      "name": "2.4L flat-four (FA24)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "premium",
+      "name": "Premium",
+      "offered": [
+        {
+          "engine": "2-4",
+          "years": [2022, 2025]
+        }
+      ]
+    },
+    {
+      "slug": "limited",
+      "name": "Limited",
+      "offered": [
+        {
+          "engine": "2-4",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "ts",
+      "name": "tS",
+      "offered": [
+        {
+          "engine": "2-4",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "series-purple",
+      "name": "Series.Purple",
+      "offered": [
+        {
+          "engine": "2-4",
+          "years": [2025, 2025]
+        }
+      ]
+    },
+    {
+      "slug": "series-yellow",
+      "name": "Series.Yellow",
+      "offered": [
+        {
+          "engine": "2-4",
+          "years": [2026, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "premium"
+      ],
+      "years": [2022, 2025],
+      "size": "215/45R17",
+      "load_index": 87
+    },
+    {
+      "trims": [
+        "limited"
+      ],
+      "years": [2022, 2026],
+      "size": "215/40R18",
+      "load_index": 85
+    },
+    {
+      "trims": [
+        "ts"
+      ],
+      "years": [2025, 2026],
+      "size": "215/40R18",
+      "load_index": 85
+    },
+    {
+      "trims": [
+        "series-purple"
+      ],
+      "years": [2025, 2025],
+      "size": "215/40R18",
+      "load_index": 85
+    },
+    {
+      "trims": [
+        "series-yellow"
+      ],
+      "years": [2026, 2026],
+      "size": "215/40R18",
+      "load_index": 85
+    }
+  ],
+  "gaps": [
+    "Sources disagree on whether the 2024 tS came on 17-inch or 18-inch wheels, so its tire size is left out.",
+    "2027 model year details are not checked yet."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "type": "reference",
+      "title": "Wikipedia: Toyota 86",
+      "checked": "2026-12-29",
+      "summary": "Covers both generations sold as the Scion FR-S, Toyota 86, Toyota GR86 and Subaru BRZ, with chassis codes, engines and model years."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-subaru-brz-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Subaru BRZ tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year, with factory tire size and load index."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-subaru-brz-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Subaru BRZ tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year, with factory tire size and load index."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-subaru-brz-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Subaru BRZ tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year, with factory tire size and load index."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-subaru-brz-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Subaru BRZ tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year, with factory tire size and load index."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-subaru-brz-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 Subaru BRZ tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year, with factory tire size and load index."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

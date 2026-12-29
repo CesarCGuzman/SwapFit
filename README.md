@@ -26,6 +26,7 @@ You need [Node.js](https://nodejs.org) 22 or newer. Open PowerShell in this fold
 - `content/`: all cars and parts. See [docs/adding-a-car.md](docs/adding-a-car.md).
 - `src/lib/schema.ts`, `rules.ts`: what a content file must contain, and the honesty rules.
 - `src/lib/fitment.ts`: decides what fits.
+- `src/lib/tire-math.ts`: the tire size calculator. Arithmetic only.
 - `src/lib/data.ts`: the only file pages use to read content. Replace it to move to a database.
 - `public/data/vehicles/`: cached NHTSA year, make and model list.
 

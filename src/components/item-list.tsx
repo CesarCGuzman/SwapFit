@@ -16,7 +16,7 @@ export function ItemList({ list }: { list: Listed[] }) {
     <ul className="mt-4 divide-y divide-line border-y border-line empty:hidden">
       {list.map(({ i, fit, cars }) => (
         <li key={i.slug} className="grid gap-x-8 gap-y-3 py-5 md:grid-cols-[13rem_1fr_14rem]">
-          {fit ? <FitMark status={fit.status} /> : <p>{i.universal ? "Any car" : cars?.map((c) => <span key={c} className="block">{c}</span>)}</p>}
+          {fit ? <FitMark status={fit.status} confidence={i.confidence} /> : <p>{i.universal ? "Any car" : cars?.map((c) => <span key={c} className="block">{c}</span>)}</p>}
           <div>
             <h3><Link href={`/parts/${i.slug}/`} className="hover:underline">{i.title}</Link></h3>
             <p className="mt-1 text-soft">{categoryLabel(i.category)}{i.sample && " (sample data)"}</p>

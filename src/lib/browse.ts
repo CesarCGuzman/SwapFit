@@ -1,4 +1,5 @@
 import { checkFit, isRelevant, type FitResult, type Selection } from "./fitment";
+import { isWeak } from "./labels";
 import type { Generation, Item } from "./schema";
 
 export type Filters = { category: string; bolts: boolean; hideUnfit: boolean };
@@ -12,5 +13,6 @@ export function browse(items: Item[], cars: Generation[], car: Generation | null
     .map((i): Row => car
       ? { i, fit: checkFit(i, car, sel) }
       : { i, cars: i.universal ? [] : cars.filter((g) => isRelevant(i, g)).map((g) => `${g.make} ${g.model}`) })
-    .filter((r) => !r.fit || !f.hideUnfit || r.fit.status === "fits" || r.fit.status === "some");
+    // "Confirmed" also rules out parts with nothing better than a seller's word behind them.
+    .filter((r) => !r.fit || !f.hideUnfit || (["fits", "some"].includes(r.fit.status) && !isWeak(r.i.confidence)));
 }

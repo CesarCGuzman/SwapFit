@@ -1,6 +1,6 @@
 import type { FitResult } from "@/lib/fitment";
 import type { Confidence } from "@/lib/schema";
-import { CONFIDENCE_LABEL, FIT_LABEL } from "@/lib/labels";
+import { CONFIDENCE_LABEL, fitLabel, isWeak } from "@/lib/labels";
 
 const TONE = { fits: "text-go", some: "text-part", "does-not-fit": "text-stop", "not-confirmed": "text-unknown" } as const;
 const SHAPE = {
@@ -10,13 +10,15 @@ const SHAPE = {
   "not-confirmed": "M8 8.5a4 4 0 1 1 5.5 3.7c-1 .5-1.5 1.2-1.5 2.8 M12 19v.5",
 } as const;
 
-export function FitMark({ status, big = false }: { status: FitResult["status"]; big?: boolean }) {
+export function FitMark({ status, confidence, big = false }: { status: FitResult["status"]; confidence: Confidence; big?: boolean }) {
+  // A claim gets the caution color and a question mark, not a green tick.
+  const claimed = isWeak(confidence) && (status === "fits" || status === "some");
   return (
-    <span className={`inline-flex items-center gap-2 self-start font-display font-bold ${TONE[status]} ${big ? "text-4xl" : "text-xl"}`}>
+    <span className={`inline-flex items-center gap-2 self-start font-display font-bold ${TONE[claimed ? "some" : status]} ${big ? "text-4xl" : "text-xl"}`}>
       <svg viewBox="0 0 24 24" aria-hidden="true" className={big ? "size-9 shrink-0" : "size-5 shrink-0"} fill="none" stroke="currentColor" strokeWidth="3.5">
-        <path d={SHAPE[status]} />
+        <path d={SHAPE[claimed ? "not-confirmed" : status]} />
       </svg>
-      {FIT_LABEL[status]}
+      {fitLabel(status, confidence)}
     </span>
   );
 }

@@ -1,0 +1,59 @@
+{
+  "title": "Mishimoto silicone radiator hoses, black (first BRZ)",
+  "slug": "mishimoto-radiator-hoses-brz",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Silicone replacements for the factory radiator hoses on the 2.0L BRZ.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [2013, 2020]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "note": "Mishimoto names only the BRZ for this part number, even though this car is closely related."
+    },
+    {
+      "generation": "toyota-86-zn6",
+      "note": "Mishimoto names only the BRZ for this part number, even though this car is closely related."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-BRZ-13BK",
+  "price": {
+    "usd": 144.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/silicone-radiator-hose-kit-black-fits-subaru-brz-2013.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/silicone-radiator-hose-kit-black-fits-subaru-brz-2013.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2013-2021 Subaru BRZ, and gives the price and difficulty."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names the car and the years.",
+  "last_reviewed": "2026-12-29"
+}

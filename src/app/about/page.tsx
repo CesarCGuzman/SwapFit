@@ -22,7 +22,7 @@ export default function About() {
       <section><h2>Links to stores</h2>
         <p className="mt-3">We do not earn anything from store links today. If that changes, this page will say so and paid links will be marked.</p></section>
       <section><h2>Your privacy</h2>
-        <p className="mt-3">Your car choice is saved in your own browser. We have no accounts and no tracking.</p></section>
+        <p className="mt-3">Your car choice and your build are saved in your own browser and never sent to us. We have no accounts and no tracking.</p></section>
     </div>
   );
 }

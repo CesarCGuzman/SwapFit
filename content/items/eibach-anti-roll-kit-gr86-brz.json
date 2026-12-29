@@ -25,6 +25,11 @@
       "name": "Eibach front sway bar (82105.310)",
       "item": "eibach-front-anti-roll-bar-86-brz",
       "why": "This kit already includes a front bar."
+    },
+    {
+      "name": "aFe Control front and rear sway bars",
+      "item": "afe-sway-bars-fr-s-gr86-brz",
+      "why": "That kit replaces the front bar too."
     }
   ],
   "difficulty": null,

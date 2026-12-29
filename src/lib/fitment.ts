@@ -65,17 +65,19 @@ export function isRelevant(item: FitFields, g: Generation): boolean {
 
 export type FitRow = { trim: string; engine: string; spans: { verdict: Verdict; years: [number, number] }[] };
 
-/** One row per trim and engine, with consecutive years of the same verdict joined. */
+/** One row per trim and engine we have something to say about, with years joined. */
 export function fitTable(item: FitFields, g: Generation): FitRow[] {
   const rows = new Map<string, FitRow>();
+  const stated = new Set<string>();
   for (const c of configurations(g).sort((a, b) => a.year - b.year)) {
     const key = `${c.trim}|${c.engine}`;
     const row = rows.get(key) ?? { trim: c.trim, engine: c.engine, spans: [] };
     rows.set(key, row);
     const verdict = judge(item, g, c);
+    if (verdict !== "not-confirmed" || item.unconfirmed.some((t) => matches(t, g, c))) stated.add(key);
     const last = row.spans.at(-1);
     if (last && last.verdict === verdict && last.years[1] === c.year - 1) last.years[1] = c.year;
     else row.spans.push({ verdict, years: [c.year, c.year] });
   }
-  return [...rows.values()];
+  return [...rows].filter(([key]) => stated.has(key)).map(([, row]) => row);
 }

@@ -101,7 +101,7 @@ export default async function PartPage({ params }: Props) {
         </div></div>
       )}
       <div className="wrap mt-12 grid gap-x-16 gap-y-14 lg:grid-cols-[1.4fr_1fr]">
-        <div className="space-y-14">
+        <div className="min-w-0 space-y-14">
           <section>
             <h2>What it takes to fit</h2>
             <p className="mt-4 font-semibold">{FIT_TYPE_LABEL[i.fit_type]}</p>
@@ -114,10 +114,11 @@ export default async function PartPage({ params }: Props) {
             </div>
           </section>
           <section>
-            <h2>Every version, year by year</h2>
+            <h2>Which versions it fits</h2>
+            <p className="mt-3">Any version not listed here is not confirmed.</p>
             {relevant.map((g) => (
               <div key={g.slug} className="mt-5 overflow-x-auto">
-                <table className="w-full min-w-[30rem] text-left">
+                <table className="w-full min-w-[26rem] text-left">
                   <caption className="pb-2 text-left"><Link href={`/cars/${g.slug}/`} className="font-display text-2xl font-bold hover:underline">{carName(g)}</Link></caption>
                   <thead className="border-b-2 border-ink"><tr><th className="py-2 pr-4 font-semibold">Trim</th><th className="py-2 pr-4 font-semibold">Engine</th><th className="py-2 font-semibold">Result</th></tr></thead>
                   <tbody>
@@ -136,7 +137,7 @@ export default async function PartPage({ params }: Props) {
             ))}
           </section>
         </div>
-        <div className="space-y-14">
+        <div className="min-w-0 space-y-14">
           <section>
             <h2>How sure are we?</h2>
             <p className="mt-4 text-xl"><ConfidenceMark level={i.confidence} /></p>

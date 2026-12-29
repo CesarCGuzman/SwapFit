@@ -1,0 +1,76 @@
+{
+  "title": "Brembo GTR front brake kit, 380 mm (Mustang, 2015-2023)",
+  "slug": "brembo-gtr-front-kit-380-mustang-s550",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Track kit with six-piston calipers machined from one block, and 2-piece rotors.",
+  "fit_type": "direct",
+  "fit_notes": "Check that your wheels clear the larger brakes before you order.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "v6",
+        "gt",
+        "gt-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "trims": [
+        "gt-50-years",
+        "bullitt",
+        "mach-1",
+        "gt350",
+        "gt350r",
+        "gt500"
+      ],
+      "note": "The store lists the Mustang but does not name this version."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda Brembo big brake kit",
+      "item": "steeda-brembo-big-brake-kit-s550",
+      "why": "Both replace the front calipers and rotors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Brembo",
+  "part_number": "1N1.9047AR",
+  "price": {
+    "usd": 9595.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/brembo-1n1-9047ar-mustang-front-6-piston-gtr-big-brake-kit-m6-calipers-2-pc-380x34-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/brembo-1n1-9047ar-mustang-front-6-piston-gtr-big-brake-kit-m6-calipers-2-pc-380x34-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2023 Mustang."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

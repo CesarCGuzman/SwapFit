@@ -1,0 +1,61 @@
+{
+  "title": "Hawk Performance Ceramic rear brake pads (Mustang GT Performance Pack, 2015-2023)",
+  "slug": "hawk-performance-ceramic-rear-brake-pads-mustang-s550-330-r",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Quiet, low-dust ceramic pads for the street.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "Only cars with the Performance Pack."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "DBA SP rear brake pads",
+      "item": "dba-sp-rear-brake-pads-mustang-s550-330-r",
+      "why": "Both are the same set of pads, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Hawk",
+  "part_number": "HB803Z.639",
+  "price": {
+    "usd": 171.89,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/hawk-hb803z-639-mustang-pc-rear-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/hawk-hb803z-639-mustang-pc-rear-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title names the 2015-2023 GT Performance Pack."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

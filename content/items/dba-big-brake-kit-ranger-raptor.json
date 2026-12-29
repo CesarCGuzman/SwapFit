@@ -1,0 +1,62 @@
+{
+  "title": "DBA big brake kit (Ranger Raptor, 2024-2025)",
+  "slug": "dba-big-brake-kit-ranger-raptor",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Six-piston calipers with larger rotors.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-ranger-2024",
+      "years": [2024, 2025],
+      "trims": [
+        "raptor"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-ranger-2024",
+      "years": [2026, 2026],
+      "trims": [
+        "raptor"
+      ],
+      "note": "The fitment list stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "DBA",
+  "part_number": "DBABU3000",
+  "price": {
+    "usd": 3938.55,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/dba-dbabu3000-ranger-raptor-big-brake-upgrade-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/dba-dbabu3000-ranger-raptor-big-brake-upgrade-kit",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the Ranger Raptor up to 2025 and says it fits factory 17-inch and larger wheels."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

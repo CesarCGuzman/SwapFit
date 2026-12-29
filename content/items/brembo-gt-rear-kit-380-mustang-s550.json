@@ -1,0 +1,70 @@
+{
+  "title": "Brembo GT rear brake kit, 380 mm (Mustang, 2015-2023)",
+  "slug": "brembo-gt-rear-kit-380-mustang-s550",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Four-piston rear calipers with 2-piece rotors. It keeps the parking brake.",
+  "fit_type": "direct",
+  "fit_notes": "Check that your wheels clear the larger brakes before you order.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "v6",
+        "gt",
+        "gt-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "trims": [
+        "gt-50-years",
+        "bullitt",
+        "mach-1",
+        "gt350",
+        "gt350r",
+        "gt500"
+      ],
+      "note": "The store lists the Mustang but does not name this version."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Brembo",
+  "part_number": "2P1.9049A1",
+  "price": {
+    "usd": 5495.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/brembo-2p1-9049a1-mustang-rear-4-piston-gt-big-brake-kit-park-brake-m4-calipers-2-pc-380x28-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/brembo-2p1-9049a1-mustang-rear-4-piston-gt-big-brake-kit-park-brake-m4-calipers-2-pc-380x28-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2023 Mustang and says it works with the parking brake."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,79 @@
+{
+  "title": "Steeda 2-piece front rotors, 352 mm (Mustang GT and EcoBoost, 2015-2023)",
+  "slug": "steeda-floating-front-rotors-352-mustang-s550",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Rotors with an aluminum center that resist cracking.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "GT: only without the Performance Pack."
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ],
+      "note": "EcoBoost: only with the Performance Pack."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2017],
+      "trims": [
+        "v6"
+      ],
+      "note": "The fitment list includes the V6, but the title does not."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda 2-piece rotor set",
+      "item": "steeda-two-piece-rotors-s550",
+      "why": "Both replace the same rotors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-6036",
+  "price": {
+    "usd": 722.46,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-s550-555-6036-s550-352mm-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-s550-555-6036-s550-352mm-rotors",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the EcoBoost with the Performance Pack and the base GT, 2015-2023."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

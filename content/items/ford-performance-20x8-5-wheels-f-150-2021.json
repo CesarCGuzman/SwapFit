@@ -1,0 +1,112 @@
+{
+  "title": "Ford Performance six-spoke wheels, 20 x 8.5 (F-150, 2021-2023)",
+  "slug": "ford-performance-20x8-5-wheels-f-150-2021",
+  "section": "wheels-tires",
+  "category": "wheels",
+  "summary": "A matte black factory-style wheel. Sold one at a time.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2023],
+      "trims": [
+        "xl",
+        "stx",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited",
+        "tremor"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-f-150-14",
+      "trims": [
+        "raptor",
+        "raptor-r"
+      ],
+      "note": "The store does not name the Raptor."
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2024, 2026],
+      "trims": [
+        "xl",
+        "stx",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited",
+        "tremor"
+      ],
+      "note": "The fitment list stops at 2023."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "20-inch tires",
+      "why": "Tires are not included. They must meet the load rating on the sticker in the driver's door."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "front": {
+    "wheel": {
+      "diameter_in": 20,
+      "width_in": 8.5,
+      "offset_mm": 44,
+      "bolt_pattern": "6x135",
+      "center_bore_mm": null
+    },
+    "tire": {
+      "size": null,
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "rear": {
+    "wheel": {
+      "diameter_in": 20,
+      "width_in": 8.5,
+      "offset_mm": 44,
+      "bolt_pattern": "6x135",
+      "center_bore_mm": null
+    },
+    "tire": {
+      "size": null,
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "suspension_height": null,
+  "rubbing": null,
+  "spacers": null,
+  "brake_clearance": null,
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ford-performance-m-1007-p2085mb-f150-six-spoke-wheel-matte-black",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2023 F-150 and gives the size, offset and bolt pattern."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

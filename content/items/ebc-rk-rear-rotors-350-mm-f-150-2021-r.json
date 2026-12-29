@@ -1,0 +1,73 @@
+{
+  "title": "EBC RK rear rotors, 350 mm (F-150 2.7L two-wheel drive, 2021-2024)",
+  "slug": "ebc-rk-rear-rotors-350-mm-f-150-2021-r",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Plain replacement rotors with a coating against rust.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2024],
+      "trims": [
+        "xl",
+        "stx",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited",
+        "tremor"
+      ],
+      "engines": [
+        "2-7-ecoboost"
+      ],
+      "note": "Only two-wheel-drive trucks with 350 mm rear rotors."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2025, 2026],
+      "engines": [
+        "2-7-ecoboost"
+      ],
+      "note": "The fitment list stops at 2024."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC",
+  "part_number": "RK7844",
+  "price": {
+    "usd": 229.92,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-rk7844-f-150-rear-rk-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-rk7844-f-150-rear-rk-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title names the 2021-2026 F-150 2.7L two-wheel drive with 350 mm rotors. The fitment list covers 2021-2024."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

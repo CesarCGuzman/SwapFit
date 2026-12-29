@@ -1,0 +1,50 @@
+{
+  "title": "Steeda braided rear brake lines (Focus ST, 2013-2018)",
+  "slug": "steeda-rear-brake-lines-focus-st",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Stainless steel hoses for a firmer pedal.",
+  "fit_type": "direct",
+  "fit_notes": "Bleed the brakes after fitting.",
+  "fits": [
+    {
+      "generation": "ford-focus-st",
+      "years": [2013, 2018]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-6022",
+  "price": {
+    "usd": 104.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-focus-st-stainless-braided-rear-brake-lines-13-15-st-555-6022",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-focus-st-stainless-braided-rear-brake-lines-13-15-st-555-6022",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2013-2018 Focus ST."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

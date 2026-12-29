@@ -1,0 +1,78 @@
+{
+  "title": "DBA Street Series T2 rear rotor (Ranger, 2024-2025)",
+  "slug": "dba-street-series-t2-rear-rotor-ranger-2024-r",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "A slotted street rotor. The price is for one.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-ranger-2024",
+      "years": [2024, 2025],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-ranger-2024",
+      "years": [2026, 2026],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ],
+      "note": "The fitment list stops at 2025."
+    },
+    {
+      "generation": "ford-ranger-2024",
+      "trims": [
+        "raptor"
+      ],
+      "note": "The page does not name the Raptor."
+    },
+    {
+      "generation": "ford-ranger-2019",
+      "years": [2023, 2023],
+      "note": "The page starts at 2023, but the truck changed for 2024. Ask DBA first."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "DBA",
+  "part_number": "DBA3162S",
+  "price": {
+    "usd": 165.71,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/dba-dba3162s-ranger-rear-street-series-t2-slotted-brake-rotor",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/dba-dba3162s-ranger-rear-street-series-t2-slotted-brake-rotor",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2023-2025 Ranger."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

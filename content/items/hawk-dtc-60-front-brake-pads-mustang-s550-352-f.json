@@ -1,0 +1,70 @@
+{
+  "title": "Hawk DTC-60 front brake pads (Mustang GT and EcoBoost Performance Pack, 2015-2023)",
+  "slug": "hawk-dtc-60-front-brake-pads-mustang-s550-352-f",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Track pads for hard, repeated stops.",
+  "fit_type": "direct",
+  "fit_notes": "Made for the track. Ask Hawk before you use them on the street.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ],
+      "note": "EcoBoost: only with the Performance Pack."
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "GT: only without the Performance Pack."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "DBA SP front brake pads, 352 mm",
+      "item": "dba-sp-front-brake-pads-352-mm-mustang-s550-352-f",
+      "why": "Both are the same set of pads, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Hawk",
+  "part_number": "HB802G.661",
+  "price": {
+    "usd": 314.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/hawk-hb802g-661-s550-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/hawk-hb802g-661-s550-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title names the 2015-2023 GT and EcoBoost Performance Pack."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

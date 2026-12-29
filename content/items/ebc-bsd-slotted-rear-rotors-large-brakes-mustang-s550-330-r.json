@@ -1,0 +1,98 @@
+{
+  "title": "EBC BSD slotted rear rotors, large brakes (Mustang GT and EcoBoost Performance Pack, 2015-2023)",
+  "slug": "ebc-bsd-slotted-rear-rotors-large-brakes-mustang-s550-330-r",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Rotors with overlapping slots that work in both directions.",
+  "fit_type": "direct",
+  "fit_notes": "EBC sells two rear rotor sizes for this car. Measure yours before you order.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ],
+      "note": "EcoBoost: only with the Performance Pack."
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2019, 2020],
+      "trims": [
+        "bullitt"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2021, 2023],
+      "trims": [
+        "mach-1"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "DBA 4000 Series HD rear rotor, 330 mm",
+      "item": "dba-4000-series-hd-rear-rotor-330-mm-mustang-s550-330-r",
+      "why": "Both replace the same rotors, so choose one."
+    },
+    {
+      "name": "DBA 4000 Series XS rear rotor, 330 mm",
+      "item": "dba-4000-series-xs-rear-rotor-330-mm-mustang-s550-330-r",
+      "why": "Both replace the same rotors, so choose one."
+    },
+    {
+      "name": "DBA 5000 Series rear rotor, 330 mm",
+      "item": "dba-5000-series-rear-rotor-330-mm-mustang-s550-330-r",
+      "why": "Both replace the same rotors, so choose one."
+    },
+    {
+      "name": "EBC RK rear rotors, large brakes",
+      "item": "ebc-rk-rear-rotors-large-brakes-mustang-s550-330-r",
+      "why": "Both replace the same rotors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC",
+  "part_number": "BSD7696",
+  "price": {
+    "usd": 372.36,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-bsd7696-mustang-rear-bsd-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-bsd7696-mustang-rear-bsd-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title says EcoBoost with the Performance Pack. The fitment list includes the GT, Bullitt and Mach 1, 2015-2023."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

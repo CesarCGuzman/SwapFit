@@ -1,0 +1,64 @@
+{
+  "title": "EBC Yellowstuff rear brake pads (Mustang GT350, 2016-2018)",
+  "slug": "ebc-yellowstuff-rear-brake-pads-mustang-gt350-r",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Pads with more bite for fast street driving and towing.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2016, 2018],
+      "trims": [
+        "gt350",
+        "gt350r"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2019, 2020],
+      "trims": [
+        "gt350",
+        "gt350r"
+      ],
+      "note": "The fitment list stops at 2018."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC",
+  "part_number": "DP43056R",
+  "price": {
+    "usd": 196.84,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-dp43056r-mustang-rear-yellowstuff-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-dp43056r-mustang-rear-yellowstuff-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the GT350 and GT350R up to 2018."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

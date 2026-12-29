@@ -1,0 +1,61 @@
+{
+  "title": "Brembo GT front brake kit, 365 mm (Focus ST, 2013-2018)",
+  "slug": "brembo-gt-front-kit-365-focus-st",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Four-piston calipers with larger 2-piece drilled rotors.",
+  "fit_type": "direct",
+  "fit_notes": "Check that your wheels clear the larger brakes before you order.",
+  "fits": [
+    {
+      "generation": "ford-focus-st",
+      "years": [2013, 2018]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Brembo GTS front kit",
+      "item": "brembo-gts-front-kit-365-focus-st",
+      "why": "Both replace the front calipers and rotors, so choose one."
+    },
+    {
+      "name": "Brembo GT front kit, 336 mm",
+      "item": "brembo-gt-front-kit-336-focus-st",
+      "why": "Both replace the front calipers and rotors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Brembo",
+  "part_number": "1P1.8518A2",
+  "price": {
+    "usd": 3695.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/brembo-1p1-8518a2-focus-st-front-4-piston-gt-big-brake-kit-m4-calipers-2-pc-365x29-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/brembo-1p1-8518a2-focus-st-front-4-piston-gt-big-brake-kit-m4-calipers-2-pc-365x29-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2013-2018 Focus ST."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

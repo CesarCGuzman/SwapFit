@@ -21,6 +21,7 @@ export async function getGenerations(): Promise<Generation[]> { return all().gen
 export async function getGeneration(slug: string): Promise<Generation | undefined> { return all().generations.find((g) => g.slug === slug); }
 export async function getPlatform(slug: string): Promise<Platform | undefined> { return all().platforms.find((p) => p.slug === slug); }
 export async function getItems(): Promise<Item[]> { return all().items; }
+export async function getItemsIn(section: Item["section"]): Promise<Item[]> { return all().items.filter((i) => i.section === section); }
 export async function getItem(slug: string): Promise<Item | undefined> { return all().items.find((i) => i.slug === slug); }
 export async function getItemsFor(g: Generation): Promise<Item[]> { return all().items.filter((i) => isRelevant(i, g)); }
 export async function getSiblings(g: Generation): Promise<Generation[]> {

@@ -12,6 +12,7 @@ export function checkItem(item: Item, today = new Date().toISOString().slice(0, 
   const installs = supports.filter((s) => s.type === "owner" && s.installed);
   const owners = new Set(installs.map((s) => s.owner));
 
+  for (const m of new Set(JSON.stringify(item).match(/\bTODO\b[^"]*/g))) p.push(m);
   if (!item.sources.length) p.push("has no source");
   for (const s of item.sources) {
     if (s.checked > today) p.push(`source "${s.title}" has a check date in the future`);

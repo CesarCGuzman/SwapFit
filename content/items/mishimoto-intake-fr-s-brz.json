@@ -30,7 +30,7 @@
   "known_problems": null,
   "concerns": {
     "warranty": null,
-    "emissions": "California approval (CARB EO D-759-3) covers 2013-2017 cars only, according to Mishimoto.",
+    "emissions": "California approval D-759-3 covers the 2013-2017 BRZ and Toyota 86. It does not name the FR-S or later years.",
     "street_legal": null
   },
   "safety_critical": false,
@@ -63,6 +63,13 @@
       "title": "Mishimoto: parts for the 2017-2020 Toyota 86",
       "checked": "2026-12-29",
       "summary": "Lists this part number for the 2017-2020 Toyota 86."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759-3.pdf",
+      "type": "reference",
+      "title": "California Air Resources Board: approval D-759-3",
+      "checked": "2026-12-29",
+      "summary": "The state approval lists this intake for the 2013-2017 Subaru BRZ and Toyota GT86."
     }
   ],
   "confidence": "verified",

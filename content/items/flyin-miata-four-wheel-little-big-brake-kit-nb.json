@@ -1,5 +1,5 @@
 {
-  "title": "Flyin' Miata Little Big Brake Kit, four wheels (NB Miata)",
+  "title": "Flyin' Miata Little Big Brake Kit, four wheels (Miata, 1990-2005)",
   "slug": "flyin-miata-four-wheel-little-big-brake-kit-nb",
   "section": "mods",
   "category": "brakes",
@@ -7,6 +7,15 @@
   "fit_type": "direct",
   "fit_notes": "Choose the version for your rotor size and parking brake. Keeping the parking brake requires 15-inch wheels.",
   "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1994, 1997]
+    },
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1993],
+      "note": "The kit is built around rotors from 1994-2002 cars or 2001-2005 Sport cars, so you need those rotors as well."
+    },
     {
       "generation": "mazda-mx-5-miata-nb",
       "years": [1999, 2005]
@@ -60,7 +69,7 @@
       "type": "manufacturer",
       "title": "Flyin' Miata: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the contents, parking brake choices, ABS advice and price."
+      "summary": "Names the 1994-1997 and 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the contents, parking brake choices, ABS advice and price."
     }
   ],
   "confidence": "verified",

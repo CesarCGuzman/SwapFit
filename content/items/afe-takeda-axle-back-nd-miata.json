@@ -1,0 +1,62 @@
+{
+  "title": "aFe Takeda axle-back exhaust, black tips (Miata, 2016-2026)",
+  "slug": "afe-takeda-axle-back-nd-miata",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless rear section that replaces only the factory muffler.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Takeda cat-back exhaust",
+      "item": "afe-takeda-catback-nd-miata",
+      "why": "The cat-back already includes this section."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says this part does not need a California approval number.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-37004-B",
+  "price": {
+    "usd": 647.1,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-37004-b-takeda-2-1-2-to-2-1-4-304-stainless-steel-axle-back-exhaust-system",
+  "power": [
+    {
+      "claim": "Up to +3 hp and +4 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-37004-b-takeda-2-1-2-to-2-1-4-304-stainless-steel-axle-back-exhaust-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-37004-b-takeda-2-1-2-to-2-1-4-304-stainless-steel-axle-back-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2026 Miata with the 2.0L engine. Gives the pipe size, claimed gain and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

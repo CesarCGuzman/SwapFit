@@ -1,0 +1,67 @@
+{
+  "title": "aFe Takeda Momentum intake (Miata, 2016-2026)",
+  "slug": "afe-takeda-momentum-intake-nd-miata",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A sealed intake box with a washable filter and a louder sound under power.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe drop-in air filter",
+      "item": "afe-panel-filter-nd-miata",
+      "why": "Both replace the air filter setup, so choose one."
+    },
+    {
+      "name": "aFe Takeda Rapid Induction intake",
+      "item": "afe-takeda-rapid-intake-nd-miata",
+      "why": "Both replace the air filter setup, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "56-70006R",
+  "price": {
+    "usd": 338.4,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-56-70006r-takeda-momentum-pro-5r-cold-air-intake-system",
+  "power": [
+    {
+      "claim": "Up to +6 hp and +5 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-56-70006r-takeda-momentum-pro-5r-cold-air-intake-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-56-70006r-takeda-momentum-pro-5r-cold-air-intake-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2027 Miata with the 2.0L engine. Gives the claimed gain, price and California restriction."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

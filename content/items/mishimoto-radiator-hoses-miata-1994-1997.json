@@ -1,0 +1,56 @@
+{
+  "title": "Mishimoto silicone radiator hoses (Miata, 1994-1997)",
+  "slug": "mishimoto-radiator-hoses-miata-1994-1997",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Silicone hoses that replace the rubber ones and last longer under heat.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1994, 1997]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1993],
+      "note": "These years use a different Mishimoto hose kit."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-MIA-94BK",
+  "price": {
+    "usd": 113.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/mazda/miata/p/MMHOSE-MIA-94BK/silicone-radiator-hose-kit-black-fits-mazda-miata-1994-1997.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/mazda/miata/p/MMHOSE-MIA-94BK/silicone-radiator-hose-kit-black-fits-mazda-miata-1994-1997.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "States a direct fit for the 1994-1997 Miata, and gives the price and difficulty."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

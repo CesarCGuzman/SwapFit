@@ -1,0 +1,15 @@
+{
+  "slug": "mazda-na",
+  "name": "Mazda NA",
+  "summary": "First-generation MX-5 Miata chassis. No other US model shares it, but the second generation (NB) takes many of the same parts.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(NA)",
+      "type": "reference",
+      "title": "Wikipedia: Mazda MX-5 (NA)",
+      "checked": "2026-12-29",
+      "summary": "Covers the first-generation MX-5 (code NA), its engines and its US special editions."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

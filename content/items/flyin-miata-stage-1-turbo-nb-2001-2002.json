@@ -51,12 +51,12 @@
   "known_problems": null,
   "concerns": {
     "warranty": null,
-    "emissions": "Flyin' Miata says it is emissions legal everywhere in the US, under CARB EO D-601-3.",
+    "emissions": "Legal in California under approval D-601-3, which names this kit and these years.",
     "street_legal": null
   },
   "safety_critical": false,
   "brand": "Flyin' Miata",
-  "part_number": null,
+  "part_number": "22-14200",
   "price": {
     "usd": 4866.99,
     "checked": "2026-12-29",
@@ -77,6 +77,13 @@
       "title": "Flyin' Miata: product page",
       "checked": "2026-12-29",
       "summary": "Lists the 2001-2002 Miata. Gives the California approval number, expected power, the extra parts needed and the starting price."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-601-3.pdf",
+      "type": "reference",
+      "title": "California Air Resources Board: approval D-601-3",
+      "checked": "2026-12-29",
+      "summary": "The state approval lists kit 22-14200 for the 2001-2002 Miata. Limits boost to 8 psi."
     }
   ],
   "confidence": "verified",

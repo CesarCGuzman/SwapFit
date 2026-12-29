@@ -1,0 +1,52 @@
+{
+  "title": "Flyin' Miata front and rear sway bars (Miata, 2016-2026)",
+  "slug": "flyin-miata-sway-bars-nd",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Bars with three settings front and rear. Brackets and bushings are included.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": [
+    "The front bar mounts can tear off with factory springs, very sticky tires and hard driving. Flyin' Miata sells reinforcement brackets."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "13-36500 2016+",
+  "price": {
+    "usd": 349,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/nd-flyin-miata-sway-bars",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/nd-flyin-miata-sway-bars",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2026 Miata and RF. Gives the bar sizes, settings, price and a warning about the front mounts."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -2,6 +2,11 @@
   "section": "swaps",
   "does_not_fit": [
     {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1993],
+      "note": "The brackets are made for calipers from 1994-2002 cars."
+    },
+    {
       "generation": "mazda-mx-5-miata-nb",
       "years": [2004, 2005],
       "note": "These cars already have these rotors."
@@ -48,6 +53,10 @@
   "fit_type": "needs-extra-parts",
   "fit_notes": "Measure first. The larger rotors are about 11 inches across, and the smaller ones about 10.",
   "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1994, 1997]
+    },
     {
       "generation": "mazda-mx-5-miata-nb",
       "years": [1999, 2000]

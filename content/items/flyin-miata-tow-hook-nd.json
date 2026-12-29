@@ -1,0 +1,56 @@
+{
+  "title": "Flyin' Miata front tow hook (Miata, 2016-2026)",
+  "slug": "flyin-miata-tow-hook-nd",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "A rotating hook that screws into the threaded hole behind the front bumper, for track days.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "mazda-mx-5-miata-nc",
+      "years": [2006, 2015],
+      "note": "The page title includes this car, but the fitment line does not. Ask Flyin' Miata first."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Flyin' Miata",
+  "part_number": "29-99010",
+  "price": {
+    "usd": 69.99,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/flyin-miata-front-tow-hook-for-nc-and-nd-silver",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/flyin-miata-front-tow-hook-for-nc-and-nd-silver",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2026 Miata and RF, and says it is too short for the Fiat 124. Gives the price and tools needed."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,62 @@
+{
+  "title": "aFe Takeda Rapid Induction intake (Miata, 2016-2026)",
+  "slug": "afe-takeda-rapid-intake-nd-miata",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "An open intake with a washable filter that replaces the top of the factory airbox.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe drop-in air filter",
+      "item": "afe-panel-filter-nd-miata",
+      "why": "Both replace the air filter setup, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "56-20040R",
+  "price": {
+    "usd": 282.6,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-56-20040r-takeda-rapid-induction-cold-air-intake-system-w-pro-5r-filter",
+  "power": [
+    {
+      "claim": "Up to +5 hp and +4 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-56-20040r-takeda-rapid-induction-cold-air-intake-system-w-pro-5r-filter"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-56-20040r-takeda-rapid-induction-cold-air-intake-system-w-pro-5r-filter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2027 Miata with the 2.0L engine. Gives the claimed gain, price and California restriction."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

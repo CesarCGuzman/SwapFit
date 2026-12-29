@@ -18,13 +18,27 @@
     "flyin-miata-stage-1-brakes-nb-sport | years | Mazda MX-5 Miata: we say 2004-2005. The sources say 2001-2005, counting only years we cover.": "2026-12-29",
     "mrt-axle-back-explorer | years | Ford Explorer: we say 2020-2022. The sources say 2020-2026, counting only years we cover.": "2026-12-29",
     "steeda-intercooler-explorer | years | Ford Explorer: we say 2020-2022. The sources say 2020-2026, counting only years we cover.": "2026-12-29",
-    "steeda-rear-diff-brace-explorer | years | Ford Explorer: we say 2020-2025. The sources say 2020-2026, counting only years we cover.": "2026-12-29"
+    "steeda-rear-diff-brace-explorer | years | Ford Explorer: we say 2020-2025. The sources say 2020-2026, counting only years we cover.": "2026-12-29",
+    "flyin-miata-stage-1-turbo-na-1990-1993 | emissions | The product page gives California approval number D-602-3, which we do not mention.": "2026-12-29",
+    "flyin-miata-stage-1-turbo-na-1994-1995 | emissions | The product page gives California approval number D-602-3, which we do not mention.": "2026-12-29",
+    "flyin-miata-stage-1-turbo-na-1996-1997 | emissions | The product page gives California approval number D-602-3, which we do not mention.": "2026-12-29",
+    "kogeki-15x7-nb-miata | years | Mazda MX-5 Miata: we say 1990-1997. The sources say 1990-1993, counting only years we cover.": "2026-12-29",
+    "kogeki-15x8-nb-miata | years | Mazda MX-5 Miata: we say 1990-1997. The sources say 1990-1993, counting only years we cover.": "2026-12-29",
+    "kogeki-15x9-nb-miata | years | Mazda MX-5 Miata: we say 1990-1997. The sources say 1990-1993, counting only years we cover.": "2026-12-29"
   },
   "files": {
     "https://eibach.com/storage/instructions/D3175.pdf": "7145714a6de0df3f",
     "https://eibach.com/storage/instructions/D4106.pdf": "d3cd02ea1891fb96",
     "https://cdn.shopify.com/s/files/1/1109/4350/files/KPower_86_Installation_Guide_-_November_2021-compressed.pdf": "4d321e6f76dba8dd",
     "https://cdn.shopify.com/s/files/1/1109/4350/files/K24A2_Miata_Installation_Guide_-_January_2022_revision-compressed.pdf": "09e1352b86c4ac9a",
-    "https://cdn.shopify.com/s/files/1/1109/4350/files/K24Z3_Installation_Guide_-_Oct_2020_revision_2.pdf": "3ef290a6e38444a6"
+    "https://cdn.shopify.com/s/files/1/1109/4350/files/K24Z3_Installation_Guide_-_Oct_2020_revision_2.pdf": "3ef290a6e38444a6",
+    "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-23.pdf": "ee88be33cd74d63b",
+    "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-42.pdf": "7b707c465ed0b139",
+    "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-601-3.pdf": "6fce587a461f78fc",
+    "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-601-6.pdf": "167cc954db0ca0d3",
+    "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-431-4.pdf": "a6f6e4228dd9799a",
+    "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759-3.pdf": "c17498a0bdff46ed",
+    "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-231-72.pdf": "9b9fe0b4f23c8726",
+    "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-231-73.pdf": "cc0a0b30f12169da"
   }
 }

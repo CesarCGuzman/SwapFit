@@ -1,0 +1,97 @@
+{
+  "title": "Flyin' Miata Stage 2 suspension with sway bars (Miata, 1990-1993)",
+  "slug": "flyin-miata-stage-2-suspension-na",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "The Stage 1 springs and Koni shocks, plus adjustable sway bars front and rear.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1993]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1994, 1997],
+      "note": "The fitment line stops at 1993, but the text mentions 1990-2005 cars. Ask Flyin' Miata for the right version."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata lowering springs",
+      "item": "flyin-miata-springs-na",
+      "why": "Both replace the springs, so choose one set."
+    },
+    {
+      "name": "V-Maxx Classic coilovers",
+      "item": "flyin-miata-v-maxx-coilovers-na",
+      "why": "Both replace the springs, so choose one set."
+    },
+    {
+      "name": "V-Maxx XXtreme Sport coilovers",
+      "item": "flyin-miata-xxtreme-coilovers-na",
+      "why": "Both replace the springs, so choose one set."
+    },
+    {
+      "name": "V-Maxx XXtreme Track Pack coilovers",
+      "item": "flyin-miata-xxtreme-track-coilovers-na",
+      "why": "Both replace the springs, so choose one set."
+    },
+    {
+      "name": "Fox coilovers",
+      "item": "fox-coilovers-na-miata",
+      "why": "Both replace the springs, so choose one set."
+    },
+    {
+      "name": "Flyin' Miata Stage 1 suspension",
+      "item": "flyin-miata-stage-1-suspension-na",
+      "why": "Both replace the springs, so choose one set."
+    },
+    {
+      "name": "Evolver 15 x 9 wheels",
+      "item": "evolver-15x9-nb-miata",
+      "why": "These 9-inch wheels need springs 2.5 inches wide or smaller."
+    },
+    {
+      "name": "Kogeki 15 x 9 wheels",
+      "item": "kogeki-15x9-nb-miata",
+      "why": "These 9-inch wheels need springs 2.5 inches wide or smaller."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": null,
+  "price": {
+    "usd": 2198.94,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/na-koni-stage-2-suspension-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/na-koni-stage-2-suspension-kit",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1990-1993 Miata. Gives the spring rates, ride height, contents and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years.",
+  "last_reviewed": "2026-12-29"
+}

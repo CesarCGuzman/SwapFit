@@ -1,0 +1,15 @@
+{
+  "slug": "mazda-nd",
+  "name": "Mazda ND",
+  "summary": "Fourth-generation MX-5 Miata chassis. The Fiat 124 Spider uses it with a different, turbocharged engine.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(ND)",
+      "type": "reference",
+      "title": "Wikipedia: Mazda MX-5 (ND)",
+      "checked": "2026-12-29",
+      "summary": "Covers the fourth-generation MX-5 (code ND), the RF, the 2019 engine change and the Fiat 124 built on it."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

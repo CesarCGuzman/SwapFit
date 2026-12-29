@@ -1,5 +1,5 @@
 {
-  "title": "Flyin' Miata Stage 5 big brake kit (NB Miata)",
+  "title": "Flyin' Miata Stage 5 big brake kit (Miata, 1990-2005)",
   "slug": "flyin-miata-stage-5-brakes-nb",
   "section": "mods",
   "category": "brakes",
@@ -7,6 +7,10 @@
   "fit_type": "direct",
   "fit_notes": "Print Flyin' Miata's template to check that your wheels clear the calipers. Choose which kind of parking brake you want.",
   "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1997]
+    },
     {
       "generation": "mazda-mx-5-miata-nb",
       "years": [1999, 2005]
@@ -79,7 +83,7 @@
       "type": "manufacturer",
       "title": "Flyin' Miata: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the contents, parking brake choices and starting price."
+      "summary": "Names the 1990-1997 and 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the contents, parking brake choices and starting price."
     }
   ],
   "confidence": "verified",

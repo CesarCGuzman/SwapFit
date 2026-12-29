@@ -1,0 +1,82 @@
+{
+  "title": "Flyin' Miata Stage 1 brake kit (Miata, 1990-1993)",
+  "slug": "flyin-miata-stage-1-brakes-na",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "New rotors, Porterfield pads and stainless lines in the factory size.",
+  "fit_type": "direct",
+  "fit_notes": "Made for street and autocross. The pads are not meant for hard track use.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1993]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1994, 1997],
+      "note": "These cars have larger brakes and need the 1994-2002 kit."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Little Big Brake Kit, front",
+      "item": "flyin-miata-little-big-brake-kit-nb",
+      "why": "Both replace the same front brake parts, so choose one."
+    },
+    {
+      "name": "Little Big Brake Kit, four wheels",
+      "item": "flyin-miata-four-wheel-little-big-brake-kit-nb",
+      "why": "Both replace the same front brake parts, so choose one."
+    },
+    {
+      "name": "Stage 4 big brake kit",
+      "item": "flyin-miata-stage-4-brakes-nb",
+      "why": "Both replace the same front brake parts, so choose one."
+    },
+    {
+      "name": "Stage 5 big brake kit",
+      "item": "flyin-miata-stage-5-brakes-nb",
+      "why": "Both replace the same front brake parts, so choose one."
+    },
+    {
+      "name": "Flyin' Miata stainless brake lines",
+      "item": "flyin-miata-brake-lines-nb",
+      "why": "The kit already includes these lines."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": null,
+  "price": {
+    "usd": 715.96,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/1990-93-stage-1-performance-brake-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/1990-93-stage-1-performance-brake-kit",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1990-1993 Miata, says it fits all factory Miata wheels, and lists the contents and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -30,7 +30,7 @@
   "known_problems": null,
   "concerns": {
     "warranty": null,
-    "emissions": "aFe says some or all of these cars are covered by California approval CARB EO D-550-42. Check that yours is on it.",
+    "emissions": "California approval D-550-42 covers the 2013-2016 FR-S, 2013-2019 BRZ and 2017-2019 Toyota 86. It does not name 2020 cars.",
     "street_legal": null
   },
   "safety_critical": false,
@@ -56,6 +56,13 @@
       "title": "aFe Power: product page",
       "checked": "2026-12-29",
       "summary": "Names the cars, years and engine. Gives the claimed gain and price."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-42.pdf",
+      "type": "reference",
+      "title": "California Air Resources Board: approval D-550-42",
+      "checked": "2026-12-29",
+      "summary": "The state approval lists part 46-38009 for these cars, through 2019."
     }
   ],
   "confidence": "verified",

@@ -1,5 +1,5 @@
 {
-  "title": "Flyin' Miata extended lower ball joints (NB Miata)",
+  "title": "Flyin' Miata extended lower ball joints (Miata, 1990-2005)",
   "slug": "flyin-miata-extended-ball-joints-nb",
   "section": "mods",
   "category": "suspension",
@@ -7,6 +7,10 @@
   "fit_type": "direct",
   "fit_notes": "You need an alignment afterwards. Then check that the upper arms do not touch the shocks, mainly on later cars.",
   "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1997]
+    },
     {
       "generation": "mazda-mx-5-miata-nb",
       "years": [1999, 2005]

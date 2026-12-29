@@ -1,0 +1,50 @@
+{
+  "title": "Mishimoto thermostat with housing (Miata, 2006-2015)",
+  "slug": "mishimoto-thermostat-nc-miata",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Opens about 25°F earlier than the factory thermostat. The housing is included.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc",
+      "years": [2006, 2015]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMTS-MAZ-04",
+  "price": {
+    "usd": 91.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/mazda/mx-5-miata/p/MMTS-MAZ-04/mazda-3-racing-thermostat-2004-2013.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/mazda/mx-5-miata/p/MMTS-MAZ-04/mazda-3-racing-thermostat-2004-2013.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2006-2015 Miata, and gives the opening temperature, price and difficulty."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

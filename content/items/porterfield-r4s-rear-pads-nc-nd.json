@@ -1,0 +1,54 @@
+{
+  "title": "Porterfield R4-S rear brake pads (Miata, 2006-2026)",
+  "slug": "porterfield-r4s-rear-pads-nc-nd",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Street and autocross pads that also handle light track use.",
+  "fit_type": "direct",
+  "fit_notes": "One box does both rear wheels. New clips and springs are not included.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc",
+      "years": [2006, 2015]
+    },
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Porterfield",
+  "part_number": "14-39200",
+  "price": {
+    "usd": 119,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/porterfield-r4s-sport-brake-pads-rear-nc",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/porterfield-r4s-sport-brake-pads-rear-nc",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Says these fit all 2006-2015 and 2016-2026 Miatas. Gives the price and what the pads are good for."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "A Miata specialist lists these years. We have not read a page from Porterfield.",
+  "last_reviewed": "2026-12-29"
+}

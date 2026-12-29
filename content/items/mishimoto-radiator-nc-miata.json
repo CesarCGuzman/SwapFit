@@ -1,0 +1,51 @@
+{
+  "title": "Mishimoto aluminum radiator (Miata, 2006-2015)",
+  "slug": "mishimoto-radiator-nc-miata",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "An aluminum radiator with about twice the core volume of the factory one.",
+  "fit_type": "direct",
+  "fit_notes": "For manual cars only.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc",
+      "years": [2006, 2015],
+      "note": "Manual cars only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRAD-MIA-06",
+  "price": {
+    "usd": 448.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/mazda/mx-5-miata/2006-2015/p/MMRAD-MIA-06/mazda-nc-miata-mx5-performance-aluminum-radiator-2006-2015.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/mazda/mx-5-miata/2006-2015/p/MMRAD-MIA-06/mazda-nc-miata-mx5-performance-aluminum-radiator-2006-2015.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2006-2015 Miata with a manual transmission, and gives the core size, price and difficulty."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

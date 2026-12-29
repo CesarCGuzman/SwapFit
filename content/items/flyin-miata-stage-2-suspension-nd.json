@@ -1,0 +1,82 @@
+{
+  "title": "Flyin' Miata Stage 2 suspension with sway bars (Miata, 2016-2026)",
+  "slug": "flyin-miata-stage-2-suspension-nd",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "The Stage 1 springs and Koni shocks, plus adjustable sway bars front and rear.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Soft tops and RFs use different rear springs, so choose the version for your roof.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026],
+      "note": "Choose the soft top or RF version."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Headlight leveling adjustment",
+      "why": "Lowering the car makes the headlights aim low. They must be recalibrated, or you will see less at night."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata lowering springs",
+      "item": "flyin-miata-springs-nd",
+      "why": "Both replace the springs, so choose one set."
+    },
+    {
+      "name": "Koni GTS coilovers",
+      "item": "koni-gts-coilovers-nd-miata",
+      "why": "Both replace the springs, so choose one set."
+    },
+    {
+      "name": "Fox coilovers",
+      "item": "fox-coilovers-nd-miata",
+      "why": "Both replace the springs, so choose one set."
+    },
+    {
+      "name": "Flyin' Miata Stage 1 suspension",
+      "item": "flyin-miata-stage-1-suspension-nd",
+      "why": "Both replace the springs, so choose one set."
+    },
+    {
+      "name": "Flyin' Miata sway bars",
+      "item": "flyin-miata-sway-bars-nd",
+      "why": "This kit already includes sway bars."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": null,
+  "price": {
+    "usd": 2116.97,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/nd-koni-stage-2-suspension-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/nd-koni-stage-2-suspension-kit",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Offers soft top and RF versions. Gives the spring rates, ride height, contents and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells the kit offers a version for each roof. Its fitment line names only the RF.",
+  "last_reviewed": "2026-12-29"
+}

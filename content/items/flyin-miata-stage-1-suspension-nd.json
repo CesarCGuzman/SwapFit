@@ -1,0 +1,72 @@
+{
+  "title": "Flyin' Miata Stage 1 suspension, springs and Koni shocks (Miata, 2016-2026)",
+  "slug": "flyin-miata-stage-1-suspension-nd",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Matched springs, adjustable Koni shocks and new rear bump stops.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Soft tops and RFs use different rear springs, so choose the version for your roof.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026],
+      "note": "Choose the soft top or RF version."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Headlight leveling adjustment",
+      "why": "Lowering the car makes the headlights aim low. They must be recalibrated, or you will see less at night."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata lowering springs",
+      "item": "flyin-miata-springs-nd",
+      "why": "Both replace the springs, so choose one set."
+    },
+    {
+      "name": "Koni GTS coilovers",
+      "item": "koni-gts-coilovers-nd-miata",
+      "why": "Both replace the springs, so choose one set."
+    },
+    {
+      "name": "Fox coilovers",
+      "item": "fox-coilovers-nd-miata",
+      "why": "Both replace the springs, so choose one set."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": null,
+  "price": {
+    "usd": 1627.99,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/nd-koni-stage-1-suspension-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/nd-koni-stage-1-suspension-kit",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Offers soft top and RF versions. Gives the spring rates, ride height, headlight advice and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells the kit offers a version for each roof. Its fitment line names only the RF.",
+  "last_reviewed": "2026-12-29"
+}

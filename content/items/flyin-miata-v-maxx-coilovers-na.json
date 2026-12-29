@@ -1,0 +1,56 @@
+{
+  "title": "Flyin' Miata V-Maxx Classic coilovers (Miata, 1990-1997)",
+  "slug": "flyin-miata-v-maxx-coilovers-na",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Height-adjustable springs and shocks for all four corners. The damping is fixed.",
+  "fit_type": "direct",
+  "fit_notes": "Comes with upper mounts from the second-generation car, so you reuse none of the old suspension parts.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1997]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata lowering springs",
+      "item": "flyin-miata-springs-na",
+      "why": "Both replace the springs, so choose one set."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "13-16210",
+  "price": {
+    "usd": 1018,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/na-fm-v-maxx-classic-coil-overs",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/na-fm-v-maxx-classic-coil-overs",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1990-1997 Miata. Gives the contents, spring rates and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years.",
+  "last_reviewed": "2026-12-29"
+}

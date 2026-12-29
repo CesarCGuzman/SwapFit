@@ -1,5 +1,5 @@
 {
-  "title": "Flyin' Miata crossflow radiator (NB Miata)",
+  "title": "Flyin' Miata crossflow radiator (Miata, 1990-2005)",
   "slug": "flyin-miata-crossflow-radiator-nb",
   "section": "mods",
   "category": "cooling",
@@ -7,6 +7,11 @@
   "fit_type": "needs-extra-parts",
   "fit_notes": "Not for automatic cars unless you add a separate transmission cooler. It may not fit with every intake, so ask first.",
   "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1997],
+      "note": "Reuses your factory radiator mounts."
+    },
     {
       "generation": "mazda-mx-5-miata-nb",
       "years": [1999, 2005]
@@ -60,7 +65,7 @@
       "type": "manufacturer",
       "title": "Flyin' Miata: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Lists the brackets and hose an NB needs, the automatic limit and the price."
+      "summary": "Names the 1990-1997 and 1999-2005 Miata and the 2004-2005 Mazdaspeed. Lists the brackets and hose an NB needs, the automatic limit and the price."
     }
   ],
   "confidence": "verified",

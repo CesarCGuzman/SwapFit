@@ -1,0 +1,80 @@
+{
+  "title": "Flyin' Miata Stage 1 turbo kit (Miata, 1996-1997)",
+  "slug": "flyin-miata-stage-1-turbo-na-1996-1997",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A complete turbo kit for a car with its original engine. You also need a new clutch.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1996, 1997],
+      "note": "Best on manual cars. Automatics need a modified downpipe and are not recommended."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Upgraded clutch",
+      "why": "Flyin' Miata says you will need a new clutch with this kit."
+    }
+  ],
+  "recommended_parts": [
+    {
+      "name": "Flyin' Miata Level 1 clutch",
+      "item": "flyin-miata-clutch-level-1-nb",
+      "why": "A clutch from the same company, rated for turbo cars."
+    },
+    {
+      "name": "Flyin' Miata crossflow radiator",
+      "item": "flyin-miata-crossflow-radiator-nb",
+      "why": "The kit needs a radiator upgrade for track use or hot climates."
+    }
+  ],
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "Legal in California under approval D-601-3, which names this kit and these years.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Flyin' Miata",
+  "part_number": "22-12250",
+  "price": {
+    "usd": 4877.99,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/flyin-miata-stage-1-turbo-system-1996-97",
+  "power": [
+    {
+      "claim": "About 175 hp at the rear wheels, against 100 hp stock",
+      "basis": "manufacturer-claim",
+      "source_url": "https://flyinmiata.com/products/flyin-miata-stage-1-turbo-system-1996-97"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/flyin-miata-stage-1-turbo-system-1996-97",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 1996-1997 Miata. Gives the California approval number, expected power, the extra parts needed and the starting price."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-601-3.pdf",
+      "type": "reference",
+      "title": "California Air Resources Board: approval D-601-3",
+      "checked": "2026-12-29",
+      "summary": "The state approval lists kit 22-12250 for the 1996-1997 Miata. The kit maker's page also shows D-602-3 once, but D-601-3 is the document that covers it."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that makes the kit lists these years.",
+  "last_reviewed": "2026-12-29"
+}

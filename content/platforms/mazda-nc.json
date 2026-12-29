@@ -1,0 +1,15 @@
+{
+  "slug": "mazda-nc",
+  "name": "Mazda NC",
+  "summary": "Third-generation MX-5 Miata chassis, with a five-bolt wheel pattern. No other US model shares it.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(NC)",
+      "type": "reference",
+      "title": "Wikipedia: Mazda MX-5 (NC)",
+      "checked": "2026-12-29",
+      "summary": "Covers the third-generation MX-5 (code NC), including the power hardtop and US editions."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

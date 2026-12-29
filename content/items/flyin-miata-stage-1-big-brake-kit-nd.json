@@ -1,0 +1,66 @@
+{
+  "title": "Flyin' Miata Stage 1 big brake kit, front (Miata, 2016-2026)",
+  "slug": "flyin-miata-stage-1-big-brake-kit-nd",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Four-piston Wilwood front calipers with larger 12.2-inch two-piece rotors.",
+  "fit_type": "direct",
+  "fit_notes": "Clears factory 17-inch wheels without spacers. It has not been tested with factory 16-inch wheels.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Little Big Brake Kit",
+      "item": "flyin-miata-little-big-brake-kit-nd",
+      "why": "Both replace the same brake parts, so choose one."
+    },
+    {
+      "name": "Front brake rotors",
+      "item": "flyin-miata-front-rotors-nd",
+      "why": "Both replace the same brake parts, so choose one."
+    },
+    {
+      "name": "Flyin' Miata stainless brake lines",
+      "item": "flyin-miata-brake-lines-nd",
+      "why": "This kit comes with its own lines. The lines for factory calipers are different."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": null,
+  "price": {
+    "usd": 1369,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/wilwood-big-brake-kit-for-nd-stage-1",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/wilwood-big-brake-kit-for-nd-stage-1",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2026 Miata and RF. Lists the contents, wheel clearance and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years.",
+  "last_reviewed": "2026-12-29"
+}

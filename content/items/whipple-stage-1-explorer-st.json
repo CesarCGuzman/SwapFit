@@ -1,5 +1,5 @@
 {
-  "title": "Whipple Stage 1 package, intercooler and tune (Explorer ST)",
+  "title": "Whipple Stage 1 package, intercooler and tune (Explorer)",
   "slug": "whipple-stage-1-explorer-st",
   "section": "mods",
   "category": "tuning",
@@ -13,6 +13,14 @@
       "trims": [
         "st"
       ]
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2021],
+      "engines": [
+        "2-3-ecoboost"
+      ],
+      "note": "Named in California's approval, not on the store page."
     }
   ],
   "does_not_fit": [],
@@ -74,7 +82,7 @@
   "known_problems": null,
   "concerns": {
     "warranty": null,
-    "emissions": "The store says 2020-2023 models are covered by California approval D-231-73.",
+    "emissions": "The store says 2020-2023 cars are covered, but California approval D-231-73 lists 2020-2021 cars only. For a newer car, ask Whipple for proof before relying on it.",
     "street_legal": null
   },
   "safety_critical": false,
@@ -100,9 +108,16 @@
       "title": "Steeda: product page",
       "checked": "2026-12-29",
       "summary": "Names the 2020-2024 Explorer ST. Gives the claimed gain, fuel, California approval number and price."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-231-73.pdf",
+      "type": "reference",
+      "title": "California Air Resources Board: approval D-231-73",
+      "checked": "2026-12-29",
+      "summary": "The state approval lists EB-8170 for the 2020-2021 Explorer 2.3L and Explorer ST. The Aviator has its own part number, EB-8175."
     }
   ],
   "confidence": "unverified",
-  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "confidence_reason": "A store page and California's approval document name these cars. We have not read a page from Whipple.",
   "last_reviewed": "2026-12-29"
 }

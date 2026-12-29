@@ -1,0 +1,66 @@
+{
+  "title": "Fox coilovers (Miata, 2006-2015)",
+  "slug": "fox-coilovers-nc-miata",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Adjustable coilovers tuned by Fox and Flyin' Miata, with a Sport or Track spring set.",
+  "fit_type": "direct",
+  "fit_notes": "You reuse your factory rear mounts. Flyin' Miata advises a softer rear sway bar with these.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc",
+      "years": [2006, 2015]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata lowering springs",
+      "item": "flyin-miata-springs-nc",
+      "why": "Both replace the springs, so choose one set."
+    },
+    {
+      "name": "Flyin' Miata Stage 1 suspension",
+      "item": "flyin-miata-stage-1-suspension-nc",
+      "why": "Both replace the springs, so choose one set."
+    },
+    {
+      "name": "Flyin' Miata Stage 2 suspension",
+      "item": "flyin-miata-stage-2-suspension-nc",
+      "why": "Both replace the springs, so choose one set."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Fox",
+  "part_number": null,
+  "price": {
+    "usd": 2389,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/flyin-miata-fox-suspension-for-nc-chassis",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/flyin-miata-fox-suspension-for-nc-chassis",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2006-2015 Miata, with either roof. Gives the spring rates, contents and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "Flyin' Miata developed these with Fox and lists these years.",
+  "last_reviewed": "2026-12-29"
+}

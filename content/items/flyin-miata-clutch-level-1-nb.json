@@ -1,5 +1,5 @@
 {
-  "title": "Flyin' Miata Level 1 clutch (NB Miata)",
+  "title": "Flyin' Miata Level 1 clutch (Miata, 1990-2005)",
   "slug": "flyin-miata-clutch-level-1-nb",
   "section": "mods",
   "category": "drivetrain",
@@ -7,6 +7,16 @@
   "fit_type": "direct",
   "fit_notes": "For manual cars. The five-speed also needs a transmission input gasket; the six-speed does not.",
   "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1994, 1997],
+      "note": "Manual cars only."
+    },
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1993],
+      "note": "Manual cars only. The 1.6L engine also needs a flywheel from a 1.8L car."
+    },
     {
       "generation": "mazda-mx-5-miata-nb",
       "years": [1999, 2005],
@@ -42,7 +52,7 @@
       "type": "manufacturer",
       "title": "Flyin' Miata: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the torque rating, contents, price and gasket advice."
+      "summary": "Names the 1994-1997 and 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the torque rating, contents, price and gasket advice."
     }
   ],
   "confidence": "verified",

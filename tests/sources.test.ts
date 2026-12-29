@@ -9,7 +9,7 @@ import { compare } from "../src/lib/source-check";
 
 const { content } = loadContent();
 const cars = content.generations;
-const explorer = "ford-explorer-u625", miata = "mazda-mx-5-miata-nb";
+const explorer = "ford-explorer-u625", miataNa = "mazda-mx-5-miata-na", miata = "mazda-mx-5-miata-nb";
 
 describe("reading a product page", () => {
   it("reads the ways people write years", () => {
@@ -23,6 +23,7 @@ describe("reading a product page", () => {
     const { fits } = pageFacts("<li>2020-2027 Ford Explorer ST 3.0L AWD</li><li>1990-2005 Mazda Miata</li>", cars);
     expect(fits.map(({ line, ...f }) => f)).toEqual([
       { generation: explorer, years: [2020, 2026], trims: ["st"], engines: ["3-0-ecoboost"] },
+      { generation: miataNa, years: [1990, 1997], trims: [], engines: [] },
       { generation: miata, years: [1999, 2005], trims: [], engines: [] },
     ]);
   });

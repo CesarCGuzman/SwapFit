@@ -1,5 +1,5 @@
 {
-  "title": "Flyin' Miata frame rail braces (NB Miata)",
+  "title": "Flyin' Miata frame rail braces (Miata, 1990-2005)",
   "slug": "flyin-miata-frame-rails-nb",
   "section": "mods",
   "category": "suspension",
@@ -7,6 +7,10 @@
   "fit_type": "needs-modification",
   "fit_notes": "No welding, but you drill 24 holes. On Sport cars and all 2003-2005 cars, a factory crossbar has to be removed or slightly modified.",
   "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1997]
+    },
     {
       "generation": "mazda-mx-5-miata-nb",
       "years": [1999, 2005]
@@ -41,7 +45,7 @@
       "type": "manufacturer",
       "title": "Flyin' Miata: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Explains the drilling, the Sport and 2003-2005 crossbar issue, and gives the price."
+      "summary": "Names the 1990-1997 and 1999-2005 Miata and the 2004-2005 Mazdaspeed. Explains the drilling, the Sport and 2003-2005 crossbar issue, and gives the price."
     }
   ],
   "confidence": "verified",

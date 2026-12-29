@@ -1,5 +1,5 @@
 {
-  "title": "Kogeki 15 x 7 wheels (NB Miata)",
+  "title": "Kogeki 15 x 7 wheels (Miata, 1990-2005)",
   "slug": "kogeki-15x7-nb-miata",
   "section": "wheels-tires",
   "category": "wheels",
@@ -7,6 +7,10 @@
   "fit_type": "needs-extra-parts",
   "fit_notes": "Factory lug nuts work, but many 21 mm impact sockets are too wide.",
   "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1997]
+    },
     {
       "generation": "mazda-mx-5-miata-nb",
       "years": [1999, 2005]
@@ -69,7 +73,7 @@
       "type": "manufacturer",
       "title": "Flyin' Miata: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the wheel size, offset, center bore, and tire and clearance advice."
+      "summary": "Names the 1990-1997 and 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the wheel size, offset, center bore, and tire and clearance advice."
     }
   ],
   "confidence": "verified",

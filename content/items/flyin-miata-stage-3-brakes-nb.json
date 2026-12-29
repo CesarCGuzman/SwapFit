@@ -1,5 +1,5 @@
 {
-  "title": "Flyin' Miata Stage 3 big brake kit (NB Miata)",
+  "title": "Flyin' Miata Stage 3 big brake kit (Miata, 1994-2002)",
   "slug": "flyin-miata-stage-3-brakes-nb",
   "section": "mods",
   "category": "brakes",
@@ -8,11 +8,21 @@
   "fit_notes": "Tell the shop whether your car has standard or Sport brakes, because the rear parts differ. Print their template to check that your wheels clear the calipers.",
   "fits": [
     {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1994, 1997]
+    },
+    {
       "generation": "mazda-mx-5-miata-nb",
       "years": [1999, 2002]
     }
   ],
-  "does_not_fit": [],
+  "does_not_fit": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1993],
+      "note": "Made for 1994 and later cars, which have larger brakes."
+    }
+  ],
   "unconfirmed": [
     {
       "generation": "mazda-mx-5-miata-nb",

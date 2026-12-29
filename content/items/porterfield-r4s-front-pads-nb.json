@@ -1,5 +1,5 @@
 {
-  "title": "Porterfield R4S front brake pads (NB Miata, standard brakes)",
+  "title": "Porterfield R4-S front brake pads (Miata, 1994-2002)",
   "slug": "porterfield-r4s-front-pads-nb",
   "section": "mods",
   "category": "brakes",
@@ -8,11 +8,20 @@
   "fit_notes": "Your front rotors must be 10.0 inches across. New clips and springs are not included.",
   "fits": [
     {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1994, 1997]
+    },
+    {
       "generation": "mazda-mx-5-miata-nb",
       "years": [1999, 2000]
     }
   ],
   "does_not_fit": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1993],
+      "note": "Made for 1994 and later cars, which have larger brakes."
+    },
     {
       "generation": "mazda-mx-5-miata-nb",
       "years": [2004, 2005],
@@ -69,7 +78,7 @@
       "type": "retailer",
       "title": "Flyin' Miata: product page",
       "checked": "2026-12-29",
-      "summary": "Names 1999-2002 cars with standard brakes, rules out the Sport brakes, and gives the rotor size, price and limits."
+      "summary": "Names 1994-2002 cars with standard brakes, rules out the Sport brakes, and gives the rotor size, price and limits."
     }
   ],
   "confidence": "unverified",

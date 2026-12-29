@@ -1,0 +1,50 @@
+{
+  "title": "Steeda Ultralite G-Trac brace, 2-point (Explorer, 2020-2026)",
+  "slug": "steeda-g-trac-brace-explorer",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A brace that stiffens the front subframe.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-5537",
+  "price": {
+    "usd": 99.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-5537-explorer-ultralite-2-point-g-trac-brace",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-5537-explorer-ultralite-2-point-g-trac-brace",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the Explorer from 2020 up. Says it clears aftermarket downpipes and 3-inch exhausts."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

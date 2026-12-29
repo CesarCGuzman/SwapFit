@@ -1,0 +1,56 @@
+{
+  "title": "Steeda rear vertical link inserts (Explorer, 2020-2025)",
+  "slug": "steeda-vertical-link-inserts-explorer",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Billet pieces that fit inside the factory links so they flex less.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2025]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2026, 2026],
+      "note": "The title stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-4466",
+  "price": {
+    "usd": 86.21,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-4466-explorer-vertical-link-billet-reinforcement-insert",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-4466-explorer-vertical-link-billet-reinforcement-insert",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020-2025 Explorer."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

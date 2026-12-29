@@ -1,0 +1,83 @@
+{
+  "title": "Steeda billet front leveling kit, 1.25 inch (Maverick 2.0L, 2022-2026)",
+  "slug": "steeda-leveling-kit-maverick",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Raises the front so the truck sits level.",
+  "fit_type": "direct",
+  "fit_notes": "Get an alignment after fitting.",
+  "fits": [
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2026],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ],
+      "engines": [
+        "2-0-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2026],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ],
+      "engines": [
+        "2-5-hybrid"
+      ],
+      "note": "The page says it does not fit hybrids."
+    },
+    {
+      "generation": "ford-maverick",
+      "years": [2025, 2026],
+      "trims": [
+        "tremor"
+      ],
+      "engines": [
+        "2-0-ecoboost"
+      ],
+      "note": "The page says it does not fit the Tremor package."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-4142",
+  "price": {
+    "usd": 203.96,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-4142-maverick-billet-aluminum-1in-front-leveling-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-4142-maverick-billet-aluminum-1in-front-leveling-kit",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2022-2026 Maverick. Says it does not fit the hybrid or the Tremor."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

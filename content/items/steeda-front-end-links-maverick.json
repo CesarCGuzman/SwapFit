@@ -1,0 +1,50 @@
+{
+  "title": "Steeda adjustable front sway bar links (Maverick, 2022-2026)",
+  "slug": "steeda-front-end-links-maverick",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lets you correct the sway bar angle after a lift or drop.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-1047",
+  "price": {
+    "usd": 189.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-1047-maverick-adjustable-front-sway-bar-end-links",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-1047-maverick-adjustable-front-sway-bar-end-links",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2022-2026 Maverick."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

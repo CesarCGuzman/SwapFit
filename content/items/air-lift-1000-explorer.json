@@ -1,0 +1,56 @@
+{
+  "title": "Air Lift 1000 air springs (Explorer, 2020-2025)",
+  "slug": "air-lift-1000-explorer",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Air bags inside the rear springs keep the car level with a trailer or a full load.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2025]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2026, 2026],
+      "note": "The fitment list stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Air Lift",
+  "part_number": "60855",
+  "price": {
+    "usd": 149.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/air-lift-60855-explorer-1000-air-spring-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/air-lift-60855-explorer-1000-air-spring-kit",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2025 Explorer."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

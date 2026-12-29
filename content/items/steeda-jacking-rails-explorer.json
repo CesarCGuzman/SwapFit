@@ -1,0 +1,50 @@
+{
+  "title": "Steeda jacking rails (Explorer, 2020-2026)",
+  "slug": "steeda-jacking-rails-explorer",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "Steel rails under the sills, so you can jack the car up anywhere along them.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Steeda",
+  "part_number": "555-5214",
+  "price": {
+    "usd": 296.96,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-5214-explorer-jacking-rails",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-5214-explorer-jacking-rails",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020-2026 Explorer."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

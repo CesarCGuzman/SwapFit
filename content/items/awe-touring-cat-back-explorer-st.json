@@ -5,7 +5,7 @@
   "category": "exhaust",
   "summary": "A stainless system with resonators made to cancel drone.",
   "fit_type": "direct",
-  "fit_notes": null,
+  "fit_notes": "It does not fit cars with a gasoline particulate filter (GPF). Check the emissions sticker under the hood first.",
   "fits": [
     {
       "generation": "ford-explorer-u625",
@@ -64,6 +64,13 @@
       "title": "Steeda product page",
       "checked": "2026-12-29",
       "summary": "Lists the 2020-2026 Explorer ST."
+    },
+    {
+      "url": "https://www.steeda.com/awe-3015-43625-explorer-st-touring-edition-3in-cat-back-exhaust-quad-diamond-black-tips",
+      "type": "retailer",
+      "title": "Steeda page for the version with black tips",
+      "checked": "2026-12-29",
+      "summary": "Says it does not fit Explorers with a GPF."
     }
   ],
   "confidence": "unverified",

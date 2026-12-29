@@ -1,0 +1,65 @@
+{
+  "slug": "ford-police-interceptor-utility-2020",
+  "make": "Ford",
+  "model": "Police Interceptor Utility",
+  "vpic_models": [],
+  "aliases": [
+    "PIU",
+    "Police Explorer",
+    "Explorer police"
+  ],
+  "name": "Second generation",
+  "code": null,
+  "platform": "ford-cd6",
+  "years": [2020, 2026],
+  "market": "US",
+  "summary": "Police version of the sixth-generation Explorer, sold with all-wheel drive. Do not assume retail Explorer parts fit: only parts confirmed for this version are shown as fitting.",
+  "engines": [
+    {
+      "slug": "3-3-v6",
+      "name": "3.3L V6"
+    },
+    {
+      "slug": "3-3-hybrid",
+      "name": "3.3L V6 hybrid"
+    },
+    {
+      "slug": "3-0-ecoboost",
+      "name": "3.0L EcoBoost V6 twin-turbo"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "police",
+      "name": "Police Interceptor Utility",
+      "offered": [
+        {
+          "engine": "3-3-v6",
+          "years": [2020, 2026]
+        },
+        {
+          "engine": "3-3-hybrid",
+          "years": [2020, 2026]
+        },
+        {
+          "engine": "3-0-ecoboost",
+          "years": [2020, 2026]
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Based on one reference source. Engine availability by year still needs a Ford document."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Explorer",
+      "type": "reference",
+      "title": "Wikipedia: Ford Explorer",
+      "checked": "2026-12-28",
+      "summary": "Describes the sixth generation (U625), its engines and trim changes by year, and the Police Interceptor Utility derived from it."
+    }
+  ],
+  "last_reviewed": "2026-12-28"
+}

@@ -1,0 +1,77 @@
+{
+  "title": "aFe Momentum GT cold air intake (red)",
+  "slug": "afe-momentum-gt-intake-3-0-ecoboost",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Sealed-housing intake for the twin-turbo 3.0L V6. aFe lists the same part for the Explorer and the Lincoln Aviator, so it is a true shared-platform part.",
+  "fit_type": "direct",
+  "fit_notes": "aFe says it uses the factory mounting points with no modifications.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2023],
+      "engines": [
+        "3-0-ecoboost"
+      ]
+    },
+    {
+      "generation": "lincoln-aviator-u611",
+      "years": [2020, 2023],
+      "engines": [
+        "3-0-ecoboost"
+      ]
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2024, 2026],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "The aFe page we checked stops at 2023. aFe's store menu suggests newer years, but we could not confirm this part number for them."
+    },
+    {
+      "generation": "lincoln-aviator-u611",
+      "engines": [
+        "3-0-phev"
+      ],
+      "note": "aFe does not say whether it fits the plug-in hybrid."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "The page we checked does not mention a California (CARB) approval number. Check before buying if your state inspects for it.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "50-70076KR",
+  "price": null,
+  "product_url": "https://afepower.com/afe-power-50-70076kr-momentum-gt-red-edition-cold-air-intake-system-w-black-pro-5r-filters",
+  "power": [
+    {
+      "claim": "Up to +15 hp and +17 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://blog.afepower.com/explorer-st-red-momentum-cold-air-intake/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://blog.afepower.com/explorer-st-red-momentum-cold-air-intake/",
+      "type": "manufacturer",
+      "title": "aFe Power: Momentum GT intake for the 3.0L Explorer",
+      "checked": "2026-12-28",
+      "summary": "Gives the part number and lists 2020-2023 Explorer and Explorer ST with the 3.0L twin-turbo V6, plus 2020-2023 Aviator with the same engine. States no modifications are needed."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names the part number, years and engine for both cars.",
+  "last_reviewed": "2026-12-28"
+}

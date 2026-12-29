@@ -1,0 +1,22 @@
+{
+  "slug": "ford-cd6",
+  "name": "Ford CD6",
+  "summary": "Rear-drive-based unibody SUV platform shared by the sixth-generation Ford Explorer, the Police Interceptor Utility and the second-generation Lincoln Aviator.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_CD6_platform",
+      "type": "reference",
+      "title": "Wikipedia: Ford CD6 platform",
+      "checked": "2026-12-28",
+      "summary": "Lists the 2020+ Explorer and second-generation Lincoln Aviator as the vehicles built on CD6."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Explorer",
+      "type": "reference",
+      "title": "Wikipedia: Ford Explorer",
+      "checked": "2026-12-28",
+      "summary": "Describes the sixth generation (U625), its engines and trim changes by year, and the Police Interceptor Utility derived from it."
+    }
+  ],
+  "last_reviewed": "2026-12-28"
+}

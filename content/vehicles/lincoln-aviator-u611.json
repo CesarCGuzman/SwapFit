@@ -1,0 +1,152 @@
+{
+  "slug": "lincoln-aviator-u611",
+  "make": "Lincoln",
+  "model": "Aviator",
+  "vpic_models": [
+    "Aviator"
+  ],
+  "aliases": [
+    "U611"
+  ],
+  "name": "Second generation",
+  "code": "U611",
+  "platform": "ford-cd6",
+  "years": [2020, 2025],
+  "market": "US",
+  "summary": "Lincoln's three-row SUV on the same platform as the 2020+ Explorer, with a twin-turbo 3.0L V6 as standard.",
+  "engines": [
+    {
+      "slug": "3-0-ecoboost",
+      "name": "3.0L EcoBoost V6 twin-turbo"
+    },
+    {
+      "slug": "3-0-phev",
+      "name": "3.0L V6 twin-turbo plug-in hybrid"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "standard",
+      "name": "Standard",
+      "offered": [
+        {
+          "engine": "3-0-ecoboost",
+          "years": [2020, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "premiere",
+      "name": "Premiere",
+      "offered": [
+        {
+          "engine": "3-0-ecoboost",
+          "years": [2024, 2025]
+        }
+      ]
+    },
+    {
+      "slug": "reserve",
+      "name": "Reserve",
+      "offered": [
+        {
+          "engine": "3-0-ecoboost",
+          "years": [2020, 2025]
+        }
+      ]
+    },
+    {
+      "slug": "black-label",
+      "name": "Black Label",
+      "offered": [
+        {
+          "engine": "3-0-ecoboost",
+          "years": [2020, 2025]
+        }
+      ]
+    },
+    {
+      "slug": "grand-touring",
+      "name": "Grand Touring",
+      "offered": [
+        {
+          "engine": "3-0-phev",
+          "years": [2020, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "black-label-grand-touring",
+      "name": "Black Label Grand Touring",
+      "offered": [
+        {
+          "engine": "3-0-phev",
+          "years": [2020, 2023]
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Model years after 2025 are not checked yet."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_CD6_platform",
+      "type": "reference",
+      "title": "Wikipedia: Ford CD6 platform",
+      "checked": "2026-12-28",
+      "summary": "Lists the 2020+ Explorer and second-generation Lincoln Aviator as the vehicles built on CD6."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lincoln_Aviator",
+      "type": "reference",
+      "title": "Wikipedia: Lincoln Aviator",
+      "checked": "2026-12-28",
+      "summary": "Second generation (U611) with a 3.0L twin-turbo V6 and a plug-in hybrid Grand Touring version."
+    },
+    {
+      "url": "https://www.cars.com/research/lincoln-aviator-2020/",
+      "type": "reference",
+      "title": "Cars.com 2020 aviator trims",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year and the engine type fitted to each."
+    },
+    {
+      "url": "https://www.cars.com/research/lincoln-aviator-2021/",
+      "type": "reference",
+      "title": "Cars.com 2021 aviator trims",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year and the engine type fitted to each."
+    },
+    {
+      "url": "https://www.cars.com/research/lincoln-aviator-2022/",
+      "type": "reference",
+      "title": "Cars.com 2022 aviator trims",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year and the engine type fitted to each."
+    },
+    {
+      "url": "https://www.cars.com/research/lincoln-aviator-2023/",
+      "type": "reference",
+      "title": "Cars.com 2023 aviator trims",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year and the engine type fitted to each."
+    },
+    {
+      "url": "https://www.cars.com/research/lincoln-aviator-2024/",
+      "type": "reference",
+      "title": "Cars.com 2024 aviator trims",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year and the engine type fitted to each."
+    },
+    {
+      "url": "https://www.cars.com/research/lincoln-aviator-2025/",
+      "type": "reference",
+      "title": "Cars.com 2025 aviator trims",
+      "checked": "2026-12-28",
+      "summary": "Lists the US trims for the year and the engine type fitted to each."
+    }
+  ],
+  "last_reviewed": "2026-12-28"
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Fab9Tuning Mazdaspeed intercooler adapter kit",
+  "slug": "fab9-mazdaspeed-intercooler-adapter",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Couplers and clamps that join Fab9's larger intercooler to the factory Mazdaspeed charge pipes. Only useful on the turbocharged 2004-2005 car.",
+  "fit_type": "needs-modification",
+  "fit_notes": "You have to cut the factory charge pipes back to clear the larger intercooler.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "trims": [
+        "mazdaspeed"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "engines": [
+        "1-8"
+      ],
+      "note": "Made to connect to the Mazdaspeed's factory turbo pipes, which other NB Miatas do not have."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "Fab9Tuning Stage 1 or Stage 2 intercooler",
+      "why": "This kit only connects that intercooler; it does nothing by itself."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": [
+    "Buyer reviews say the intercooler can clash with some aftermarket tow hooks and license plate brackets."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Fab9Tuning",
+  "part_number": null,
+  "price": {
+    "usd": 56,
+    "checked": "2026-12-28",
+    "seller": "Fab9Tuning"
+  },
+  "product_url": "https://fab9tuning.com/msm-to-fab9tuning-intercooler-adapter-kit/",
+  "sources": [
+    {
+      "url": "https://fab9tuning.com/msm-to-fab9tuning-intercooler-adapter-kit/",
+      "type": "manufacturer",
+      "title": "Fab9Tuning: adapter kit",
+      "checked": "2026-12-28",
+      "summary": "Sold to complete the Stage 1 or 2 intercooler install on a Mazdaspeed Miata. Says the charge pipes must be cut."
+    },
+    {
+      "url": "https://fab9tuning.com/fab9-intercooler-stage-1-350hp-capable/",
+      "type": "manufacturer",
+      "title": "Fab9Tuning: Stage 1 intercooler",
+      "checked": "2026-12-28",
+      "summary": "Says the intercooler can be adapted to the Mazdaspeed pipes; reviews mention tow hook and plate bracket clashes."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer sells it specifically for the Mazdaspeed Miata.",
+  "last_reviewed": "2026-12-28"
+}

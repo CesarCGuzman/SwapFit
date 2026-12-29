@@ -1,0 +1,81 @@
+{
+  "title": "aFe Takeda Stage-2 cold air intake (STI, 2015-2017)",
+  "slug": "afe-intake-sti-2015",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "An open intake with an oiled washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "subaru-wrx-va",
+      "years": [2015, 2017],
+      "engines": [
+        "2-5-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "subaru-wrx-va",
+      "years": [2018, 2019],
+      "engines": [
+        "2-5-turbo"
+      ],
+      "note": "aFe says it does not fit these years."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto air intake",
+      "item": "mishimoto-intake-sti-2015",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-550-23 lists it for the 2015-2016 STI. It does not name 2017.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "TA-4306B-R",
+  "price": {
+    "usd": 359.1,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-ta-4306b-r-takeda-stage-2-pro-5r-cold-air-intake-system",
+  "power": [
+    {
+      "claim": "Up to +21 hp and +24 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-ta-4306b-r-takeda-stage-2-pro-5r-cold-air-intake-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-ta-4306b-r-takeda-stage-2-pro-5r-cold-air-intake-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2017 STI and says it does not fit 2018-2019 cars."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-23.pdf",
+      "type": "reference",
+      "title": "California approval D-550-23",
+      "checked": "2026-12-29",
+      "summary": "Lists TA-4306B-R for the 2015-2016 STI."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

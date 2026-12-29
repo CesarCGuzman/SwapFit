@@ -1,0 +1,64 @@
+{
+  "title": "Steeda passenger-side oil separator (Explorer 3.0L, 2020-2026)",
+  "slug": "steeda-oil-separator-explorer-3-0",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Catches oil vapor before it reaches the intake.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "trims": [
+        "st",
+        "platinum",
+        "king-ranch"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto oil catch can",
+      "item": "mishimoto-catch-can-explorer-st",
+      "why": "Both filter the same kind of vapor. Ask which side of the engine each one uses."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "Steeda says it is not approved for sale in California or in states that need a California approval number.",
+    "street_legal": "Steeda sells it for off-road use only."
+  },
+  "safety_critical": false,
+  "brand": "Steeda",
+  "part_number": "555-3734",
+  "price": {
+    "usd": 249.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-3734-explorer-3-0l-premium-passenger-side-oil-separator",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-3734-explorer-3-0l-premium-passenger-side-oil-separator",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Says it fits every Explorer with the 3.0L engine, and is not approved for California."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

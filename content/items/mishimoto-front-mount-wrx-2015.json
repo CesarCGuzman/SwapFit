@@ -1,0 +1,72 @@
+{
+  "title": "Mishimoto front-mount intercooler kit (WRX, 2015-2021)",
+  "slug": "mishimoto-front-mount-wrx-2015",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Moves the intercooler to the front of the car. For cars with raised boost.",
+  "fit_type": "direct",
+  "fit_notes": "You lose the fog lights. Mishimoto suggests a retune after installing it.",
+  "fits": [
+    {
+      "generation": "subaru-wrx-va",
+      "years": [2015, 2021],
+      "engines": [
+        "2-0-turbo"
+      ],
+      "note": "Not with fog lights."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": [
+    {
+      "name": "A tune for the larger intercooler",
+      "why": "Mishimoto suggests a retune."
+    }
+  ],
+  "conflicts": [
+    {
+      "name": "Mishimoto oil cooler kit",
+      "item": "mishimoto-oil-cooler-wrx-2015",
+      "why": "Mishimoto says the two kits do not fit together."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-759 lists it for the 2015-2016 WRX. Check with Mishimoto for other years.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMINT-WRX-15BK",
+  "price": {
+    "usd": 1624.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMINT-WRX-15BK/front-mount-intercooler-kit-black-fits-subaru-wrx-2015-2021.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMINT-WRX-15BK/front-mount-intercooler-kit-black-fits-subaru-wrx-2015-2021.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2021 WRX. Says it does not work with fog lights or the Mishimoto oil cooler, and suggests a retune."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759.pdf",
+      "type": "reference",
+      "title": "California approval D-759",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2015-2016 WRX."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

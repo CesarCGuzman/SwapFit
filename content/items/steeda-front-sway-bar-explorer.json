@@ -1,0 +1,76 @@
+{
+  "title": "Steeda adjustable front sway bar (Explorer, 2020-2025)",
+  "slug": "steeda-front-sway-bar-explorer",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A stiffer front bar with three settings, for less lean in corners.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2025],
+      "trims": [
+        "base",
+        "xlt",
+        "limited",
+        "platinum",
+        "king-ranch",
+        "timberline",
+        "st-line",
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2026, 2026],
+      "trims": [
+        "st",
+        "st-line"
+      ],
+      "note": "The page title goes further, but its fitment list stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Control sway bar set",
+      "item": "afe-sway-bars-explorer-st",
+      "why": "That set already includes a front bar."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-1037",
+  "price": {
+    "usd": 279.97,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-1037-explorer-front-sway-bar",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-1037-explorer-front-sway-bar",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists every 2020-2025 trim, and the three settings."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

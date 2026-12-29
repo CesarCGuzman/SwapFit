@@ -1,0 +1,74 @@
+{
+  "title": "MBRP Installer Series cat-back exhaust (Explorer ST, 2020-2026)",
+  "slug": "mbrp-installer-cat-back-explorer-st",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "The lower-cost version of the MBRP system, in aluminized steel.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "platinum",
+        "king-ranch",
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "The page lists only the ST, though this trim has the same engine."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Thermal R&D 3-inch cat-back exhaust",
+      "item": "thermal-rd-3in-catback-explorer-st",
+      "why": "Both are full cat-back systems, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": [
+    "The store warns that aluminized steel may rust in harsh climates."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "MBRP",
+  "part_number": "S5205AL",
+  "price": {
+    "usd": 1074.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/mbrp-s5205al-explorer-st-al-series-cat-back",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/mbrp-s5205al-explorer-st-al-series-cat-back",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title names the 2020-2026 Explorer ST. Warns that aluminized steel may rust in harsh climates."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

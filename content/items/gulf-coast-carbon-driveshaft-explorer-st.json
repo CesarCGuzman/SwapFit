@@ -1,0 +1,54 @@
+{
+  "title": "Gulf Coast carbon fiber driveshaft (Explorer ST AWD, 2020-2026)",
+  "slug": "gulf-coast-carbon-driveshaft-explorer-st",
+  "section": "mods",
+  "category": "drivetrain",
+  "summary": "A one-piece driveshaft that is lighter than the factory one.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "trims": [
+        "st"
+      ],
+      "note": "All-wheel drive only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "shop",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Gulf Coast Driveshaft",
+  "part_number": "DS-EXPSTAW-325CF",
+  "price": {
+    "usd": 2150,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/gulf-coast-driveshaft-ds-expstaw-325cf-explorer-st-awd-1350-series-carbon-fiber-driveshaft-3-31in",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/gulf-coast-driveshaft-ds-expstaw-325cf-explorer-st-awd-1350-series-carbon-fiber-driveshaft-3-31in",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Says it fits the all-wheel-drive ST only and that a professional should install it. Built to order."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

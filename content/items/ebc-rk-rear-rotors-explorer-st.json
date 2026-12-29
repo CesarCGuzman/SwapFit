@@ -1,0 +1,59 @@
+{
+  "title": "EBC plain rear rotors (Explorer ST)",
+  "slug": "ebc-rk-rear-rotors-explorer-st",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Smooth replacement rotors in the factory size.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2024],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda slotted rotor set",
+      "item": "steeda-slotted-rotors-explorer-st",
+      "why": "Both replace the factory rotors, so choose one."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC Brakes",
+  "part_number": "RK7881",
+  "price": {
+    "usd": 293.48,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-rk7881-explorer-st-premium-replacement-rear-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-rk7881-explorer-st-premium-replacement-rear-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2024 Explorer ST 3.0L."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

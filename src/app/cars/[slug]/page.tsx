@@ -42,7 +42,7 @@ export default async function CarPage({ params }: Props) {
           <p className="mt-4 max-w-prose text-lg">{g.summary}</p>
           {siblings.length > 0 && (
             <p className="mt-4 max-w-prose">Shares the {platform?.name} platform with {siblings.map((s, i) => (
-              <span key={s.slug}>{i > 0 && (i === siblings.length - 1 ? " and " : ", ")}<Link href={`/cars/${s.slug}/`} className="underline">{s.make} {s.model}</Link></span>
+              <span key={s.slug}>{i > 0 && (i === siblings.length - 1 ? " and " : ", ")}<Link href={`/cars/${s.slug}/`} className="underline">{carName(s)}</Link></span>
             ))}. A shared platform does not mean every part swaps over.</p>
           )}
         </div>

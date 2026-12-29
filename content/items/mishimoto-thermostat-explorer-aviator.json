@@ -1,11 +1,11 @@
 {
-  "title": "Mishimoto racing thermostat (Explorer, Aviator)",
+  "title": "Mishimoto racing thermostat (Mustang, Explorer, Aviator)",
   "slug": "mishimoto-thermostat-explorer-aviator",
   "section": "mods",
   "category": "cooling",
   "summary": "Opens at 160°F instead of 190°F, so the engine runs cooler.",
   "fit_type": "direct",
-  "fit_notes": "The product page is titled for the Mustang. Mishimoto lists the same part number for these cars.",
+  "fit_notes": "The product page is titled for the Mustang. Mishimoto lists the same part number for the Explorer and Aviator.",
   "fits": [
     {
       "generation": "ford-explorer-u625",

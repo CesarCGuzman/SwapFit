@@ -1,0 +1,68 @@
+{
+  "title": "EBC USR slotted rear rotors (Explorer ST)",
+  "slug": "ebc-usr-rear-rotors-explorer-st",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Rotors with narrow slots that are quieter than most slotted ones.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2023],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2024, 2026],
+      "trims": [
+        "st"
+      ],
+      "note": "The page title goes further, but its fitment list stops at 2023."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda slotted rotor set",
+      "item": "steeda-slotted-rotors-explorer-st",
+      "why": "Both replace the factory rotors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC Brakes",
+  "part_number": "USR7881",
+  "price": {
+    "usd": 653.49,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-usr7881-explorer-rear-usr-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-usr7881-explorer-rear-usr-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title says 2020-2026, but the fitment list stops at 2023."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

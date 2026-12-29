@@ -1,0 +1,80 @@
+{
+  "title": "EBC Yellowstuff front brake pads (Explorer 2.3L)",
+  "slug": "ebc-yellowstuff-front-pads-explorer-2-3",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Pads with more bite for fast street driving and towing.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2023],
+      "trims": [
+        "base",
+        "xlt",
+        "limited",
+        "timberline"
+      ],
+      "engines": [
+        "2-3-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2024, 2026],
+      "trims": [
+        "base",
+        "xlt",
+        "limited",
+        "timberline",
+        "st-line",
+        "active"
+      ],
+      "note": "The title says 2020-2026, but the fitment list stops at 2023."
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "st"
+      ],
+      "note": "The fitment list includes the ST, but the title says these are for the 2.3L."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC Brakes",
+  "part_number": "DP43119R",
+  "price": {
+    "usd": 160.09,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-dp43119r-explorer-front-yellowstuff-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-dp43119r-explorer-front-yellowstuff-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title names the 2.3L Explorer."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

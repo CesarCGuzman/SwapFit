@@ -1,0 +1,319 @@
+{
+  "slug": "subaru-wrx-va",
+  "make": "Subaru",
+  "model": "WRX",
+  "vpic_models": [
+    "WRX"
+  ],
+  "aliases": [
+    "WRX",
+    "WRX STI",
+    "STI"
+  ],
+  "name": "First generation (VA)",
+  "code": "VA",
+  "platform": "subaru-va",
+  "years": [2015, 2021],
+  "market": "US",
+  "summary": "The WRX and WRX STI after they split from the Impreza. The WRX and the STI use different engines, so many parts are not shared.",
+  "engines": [
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo flat-4 (FA20)"
+    },
+    {
+      "slug": "2-5-turbo",
+      "name": "2.5L turbo flat-4 (EJ257)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "WRX",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2015, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "premium",
+      "name": "WRX Premium",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2015, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "limited",
+      "name": "WRX Limited",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2015, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "series-white",
+      "name": "WRX Series.White",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2020, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "sti",
+      "name": "STI",
+      "offered": [
+        {
+          "engine": "2-5-turbo",
+          "years": [2015, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "sti-limited",
+      "name": "STI Limited",
+      "offered": [
+        {
+          "engine": "2-5-turbo",
+          "years": [2015, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "sti-launch-edition",
+      "name": "STI Launch Edition",
+      "offered": [
+        {
+          "engine": "2-5-turbo",
+          "years": [2015, 2015]
+        }
+      ]
+    },
+    {
+      "slug": "sti-hyperblue",
+      "name": "STI Series.HyperBlue",
+      "offered": [
+        {
+          "engine": "2-5-turbo",
+          "years": [2016, 2016]
+        }
+      ]
+    },
+    {
+      "slug": "sti-type-ra",
+      "name": "STI Type RA",
+      "offered": [
+        {
+          "engine": "2-5-turbo",
+          "years": [2018, 2018]
+        }
+      ]
+    },
+    {
+      "slug": "sti-s209",
+      "name": "STI S209",
+      "offered": [
+        {
+          "engine": "2-5-turbo",
+          "years": [2019, 2019]
+        }
+      ]
+    },
+    {
+      "slug": "sti-series-white",
+      "name": "STI Series.White",
+      "offered": [
+        {
+          "engine": "2-5-turbo",
+          "years": [2020, 2020]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base",
+        "premium",
+        "limited"
+      ],
+      "years": [2015, 2015],
+      "size": "235/45R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sti",
+        "sti-limited",
+        "sti-launch-edition"
+      ],
+      "years": [2015, 2015],
+      "size": "245/40R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2016, 2016],
+      "size": "235/45R17",
+      "load_index": 94
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2017, 2017],
+      "size": "235/45R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2018, 2021],
+      "size": "235/45R17",
+      "load_index": 94
+    },
+    {
+      "trims": [
+        "premium",
+        "limited"
+      ],
+      "years": [2016, 2021],
+      "size": "245/40R18",
+      "load_index": 97
+    },
+    {
+      "trims": [
+        "sti",
+        "sti-limited"
+      ],
+      "years": [2016, 2017],
+      "size": "245/40R18",
+      "load_index": 97
+    },
+    {
+      "trims": [
+        "sti-hyperblue"
+      ],
+      "years": [2016, 2016],
+      "size": "245/40R18",
+      "load_index": 97
+    },
+    {
+      "trims": [
+        "sti",
+        "sti-limited"
+      ],
+      "years": [2018, 2021],
+      "size": "245/35R19",
+      "load_index": 89
+    },
+    {
+      "trims": [
+        "sti-type-ra"
+      ],
+      "years": [2018, 2018],
+      "size": "245/35R19",
+      "load_index": 89
+    },
+    {
+      "trims": [
+        "sti-s209"
+      ],
+      "years": [2019, 2019],
+      "size": "265/35R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "series-white"
+      ],
+      "years": [2020, 2020],
+      "size": "245/40R18",
+      "load_index": 97
+    },
+    {
+      "trims": [
+        "sti-series-white"
+      ],
+      "years": [2020, 2020],
+      "size": "245/35R19",
+      "load_index": 93
+    }
+  ],
+  "gaps": [
+    "The 2015 tire load ratings are not confirmed.",
+    "Sources disagree on the 2017 base WRX tire load rating, so we leave it blank.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_WRX",
+      "type": "reference",
+      "title": "Wikipedia: Subaru WRX",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2015-2021 WRX and WRX STI (code VA) and the 2022 and later WRX (code VB), with their engines and years."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-subaru-wrx-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Subaru WRX tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-subaru-wrx-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Subaru WRX tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-subaru-wrx-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Subaru WRX tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-subaru-wrx-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Subaru WRX tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-subaru-wrx-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Subaru WRX tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-subaru-wrx-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Subaru WRX tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-subaru-wrx-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Subaru WRX tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

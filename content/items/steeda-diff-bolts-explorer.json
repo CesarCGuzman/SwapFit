@@ -1,0 +1,52 @@
+{
+  "title": "Steeda differential bolt kit (Explorer, 2020-2025)",
+  "slug": "steeda-diff-bolts-explorer",
+  "section": "mods",
+  "category": "drivetrain",
+  "summary": "Stronger bolts for the rear differential, which can bend under hard launches.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2025]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": [
+    "Steeda says the factory differential bolts can bend."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-4464",
+  "price": {
+    "usd": 29.71,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-4464-explorer-differential-bolt-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-4464-explorer-differential-bolt-kit",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020-2025 Explorer and says the kit prevents bent bolts."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

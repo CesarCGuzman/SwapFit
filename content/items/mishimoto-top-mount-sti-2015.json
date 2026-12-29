@@ -1,0 +1,66 @@
+{
+  "title": "Mishimoto top-mount intercooler (STI, 2015-2021)",
+  "slug": "mishimoto-top-mount-sti-2015",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A thicker intercooler in the factory spot on top of the engine.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "subaru-wrx-va",
+      "years": [2015, 2021],
+      "engines": [
+        "2-5-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-759 lists it for 2008-2015 cars with the 2.5L engine. Check with Mishimoto for other years.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMTMIC-STI-08BKBK",
+  "price": {
+    "usd": 695.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMTMIC-STI-08BKBK/performance-top-mount-intercooler-kit-fits-subaru-wrx-sti-2008-2021-black-intercooler-black-hoses.html",
+  "power": [
+    {
+      "claim": "+5 hp and +7 lb-ft at the wheels",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMTMIC-STI-08BKBK/performance-top-mount-intercooler-kit-fits-subaru-wrx-sti-2008-2021-black-intercooler-black-hoses.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMTMIC-STI-08BKBK/performance-top-mount-intercooler-kit-fits-subaru-wrx-sti-2008-2021-black-intercooler-black-hoses.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2008-2021 STI and says it works with the factory Y-pipe and air conditioning line."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759.pdf",
+      "type": "reference",
+      "title": "California approval D-759",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for 2008-2015 cars with the 2.5L engine."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

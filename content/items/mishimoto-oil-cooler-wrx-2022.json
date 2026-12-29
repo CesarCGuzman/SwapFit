@@ -1,0 +1,51 @@
+{
+  "title": "Mishimoto oil cooler kit (WRX, 2022-2026)",
+  "slug": "mishimoto-oil-cooler-wrx-2022",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Keeps engine oil cooler on track days. A thermostat lets the oil warm up first.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "subaru-wrx-vb",
+      "years": [2022, 2026],
+      "note": "The page says 2022 and newer."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMOC-WRX-22TBK",
+  "price": {
+    "usd": 809.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMOC-WRX-22TBK/subaru-wrx-oil-cooler-kit-22-thermostatic-black.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMOC-WRX-22TBK/subaru-wrx-oil-cooler-kit-22-thermostatic-black.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2022 and newer WRX."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

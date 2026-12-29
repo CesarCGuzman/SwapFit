@@ -1,0 +1,69 @@
+{
+  "title": "Steeda intercooler pipe kit (Explorer ST and Platinum, 2025)",
+  "slug": "steeda-intercooler-pipes-explorer-2025",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Lets a 2020-2024 style intercooler connect to the newer car.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2025, 2025],
+      "trims": [
+        "st",
+        "platinum"
+      ],
+      "note": "Not for police or special service vehicles."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2026, 2026],
+      "note": "The title says 2025 and newer, but the fitment list stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": [
+    {
+      "name": "Steeda intercooler",
+      "item": "steeda-intercooler-explorer",
+      "why": "This kit is what lets the older style connect."
+    }
+  ],
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": [
+    "Older intercoolers bolt in on 2025 cars but do not connect to the factory pipes."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Steeda",
+  "part_number": "555-3724",
+  "price": {
+    "usd": 429.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-3724-explorer-st-intercooler-pipe-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-3724-explorer-st-intercooler-pipe-kit",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Explains that Ford changed the intercooler connections for 2025, and that this kit adapts the older style."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

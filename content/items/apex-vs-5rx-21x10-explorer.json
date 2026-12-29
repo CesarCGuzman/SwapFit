@@ -1,0 +1,73 @@
+{
+  "title": "Apex VS-5RX wheels, 21 x 10 (Explorer, 2020-2026)",
+  "slug": "apex-vs-5rx-21x10-explorer",
+  "section": "wheels-tires",
+  "category": "wheels",
+  "summary": "A forged 21-inch wheel rated for 2,100 lb. The store says most factory 21-inch tires fit it.",
+  "fit_type": "direct",
+  "fit_notes": "Cars that came with 18 or 20-inch wheels also need 21-inch tires.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "front": {
+    "wheel": {
+      "diameter_in": 21,
+      "width_in": 10,
+      "offset_mm": 30,
+      "bolt_pattern": "5x114.3",
+      "center_bore_mm": 70.5
+    },
+    "tire": {
+      "size": null,
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "rear": {
+    "wheel": {
+      "diameter_in": 21,
+      "width_in": 10,
+      "offset_mm": 30,
+      "bolt_pattern": "5x114.3",
+      "center_bore_mm": 70.5
+    },
+    "tire": {
+      "size": null,
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "suspension_height": null,
+  "rubbing": null,
+  "spacers": null,
+  "brake_clearance": "The store says it clears the factory brakes without spacers.",
+  "sources": [
+    {
+      "url": "https://www.steeda.com/apex-vs5rx2110et30-51143-705-d-nsbk-explorer-wheel",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Gives the size, offset, bolt pattern, center bore and 2,100 lb load rating. Says Apex measured the factory brakes for clearance."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have no manufacturer page and no owner who installed it.",
+  "last_reviewed": "2026-12-29"
+}

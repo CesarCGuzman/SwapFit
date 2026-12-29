@@ -1,0 +1,125 @@
+{
+  "title": "Eibach Pro-Spacer wheel spacers, 25 mm pair, 5x115 (Challenger, Charger)",
+  "slug": "eibach-pro-spacer-25mm-4-25-030-challenger",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two spacers that move a pair of wheels 25 mm outward each.",
+  "fit_type": "direct",
+  "fit_notes": "Made for a 5x115 bolt pattern and a 71.4 mm hub. Works with wheels that have pockets in the back for the factory studs. Without them, fit the shorter studs in the kit. Wheels that already sit further out than the factory ones may rub.",
+  "fits": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "trims": [
+        "sxt",
+        "gt"
+      ],
+      "note": "Eibach does not mention all-wheel drive. If your car has it, ask first."
+    },
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "trims": [
+        "rt",
+        "scat-pack",
+        "srt-hellcat"
+      ]
+    },
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2018],
+      "trims": [
+        "srt-392"
+      ]
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "trims": [
+        "se",
+        "sxt",
+        "gt"
+      ],
+      "note": "For rear-wheel drive only."
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "trims": [
+        "rt"
+      ],
+      "note": "For rear-wheel drive cars without self-leveling suspension."
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "trims": [
+        "scat-pack",
+        "srt-hellcat"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "dodge-challenger",
+      "trims": [
+        "ta",
+        "ta-392",
+        "srt-hellcat-redeye",
+        "srt-super-stock",
+        "srt-demon"
+      ],
+      "note": "Eibach does not name this version."
+    },
+    {
+      "generation": "dodge-charger",
+      "trims": [
+        "daytona",
+        "srt-392",
+        "daytona-392",
+        "srt-hellcat-redeye"
+      ],
+      "note": "Eibach does not name this version."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Spacer, 30 mm",
+      "item": "eibach-pro-spacer-30mm-4-30-017-challenger",
+      "why": "Do not stack spacers on the same wheel."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "S90-4-25-030",
+  "price": {
+    "usd": 225.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/S90-4-25-030",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/S90-4-25-030",
+      "type": "manufacturer",
+      "title": "Eibach: Pro-Spacer product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the part for these cars. Gives the bolt pattern, hub size and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the part number for every car shown.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,9 +1,9 @@
 {
-  "title": "Eibach Pro-Spacer wheel spacers, 20 mm pair (Explorer)",
+  "title": "Eibach Pro-Spacer wheel spacers, 20 mm pair (Explorer, Mustang)",
   "slug": "eibach-pro-spacer-20mm-explorer",
   "section": "mods",
   "category": "suspension",
-  "summary": "Two spacers that move a pair of wheels 20 mm outward each. They fit the car's hubs without a gap.",
+  "summary": "Two spacers that move a pair of wheels 20 mm outward each.",
   "fit_type": "direct",
   "fit_notes": "Made for a 5x114.3 bolt pattern and a 70.5 mm hub. Only works with wheels that have pockets in the back to clear the factory studs, and Eibach says some factory wheels may not. Wheels that already sit further out than the factory ones may rub.",
   "fits": [
@@ -19,6 +19,32 @@
       "years": [2020, 2026],
       "engines": [
         "2-3-ecoboost"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2017],
+      "trims": [
+        "v6"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "dark-horse"
       ]
     }
   ],
@@ -42,6 +68,25 @@
         "3-3-hybrid"
       ],
       "note": "Eibach does not mention the hybrid."
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "trims": [
+        "gt-50-years",
+        "bullitt",
+        "mach-1",
+        "gt500"
+      ],
+      "note": "Eibach does not name this version."
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ],
+      "note": "Eibach does not name the EcoBoost."
     }
   ],
   "required_parts": null,
@@ -77,7 +122,7 @@
       "type": "manufacturer",
       "title": "Eibach: Pro-Spacer product page",
       "checked": "2026-12-29",
-      "summary": "Lists the 2020-2027 Explorer ST 3.0L and Explorer 2.3L, with rear-wheel or all-wheel drive. Gives the bolt pattern, hub size and price."
+      "summary": "Lists the 2020-2027 Explorer ST 3.0L and Explorer 2.3L, with rear-wheel or all-wheel drive, plus the 2015-2023 Mustang. Gives the bolt pattern, hub size and price."
     }
   ],
   "confidence": "verified",

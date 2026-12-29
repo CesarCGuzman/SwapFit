@@ -1,0 +1,70 @@
+{
+  "title": "Eibach Pro-Spacer wheel spacers, 20 mm pair, 5x120 (C8 Corvette)",
+  "slug": "eibach-pro-spacer-20mm-4-20-032-b-corvette-c8",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two spacers that move a pair of wheels 20 mm outward each. Black.",
+  "fit_type": "direct",
+  "fit_notes": "Made for a 5x120 bolt pattern and a 66.9 mm hub. Only works with wheels that have pockets in the back to clear the factory studs. Some factory wheels may not work, or may need the studs trimmed. Wheels that already sit further out than the factory ones may rub.",
+  "fits": [
+    {
+      "generation": "chevrolet-corvette-c8",
+      "years": [2020, 2026],
+      "trims": [
+        "stingray"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "chevrolet-corvette-c8",
+      "trims": [
+        "e-ray",
+        "z06",
+        "zr1",
+        "zr1x"
+      ],
+      "note": "Eibach names only the Stingray."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Spacer, 15 mm",
+      "item": "eibach-pro-spacer-15mm-4-15-025-b-corvette-c8",
+      "why": "Do not stack spacers on the same wheel."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "S90-4-20-032-B",
+  "price": {
+    "usd": 255.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/S90-4-20-032-B",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/S90-4-20-032-B",
+      "type": "manufacturer",
+      "title": "Eibach: Pro-Spacer product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the part for these cars. Gives the bolt pattern, hub size and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the part number for every car shown.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Eibach Pro-Spacer wheel spacers, 30 mm pair, 5x120 (M3)",
+  "slug": "eibach-pro-spacer-30mm-7-30-002-m3-e46",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two spacers that move a pair of wheels 30 mm outward each.",
+  "fit_type": "direct",
+  "fit_notes": "Made for a 5x120 bolt pattern and a 72.5 mm hub. Ask Eibach which wheel bolts come in the kit. Wheels that already sit further out than the factory ones may rub.",
+  "fits": [
+    {
+      "generation": "bmw-m3-e46",
+      "years": [2001, 2006]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Spacer, 5 mm",
+      "item": "eibach-pro-spacer-5mm-1-05-017-m3-e46",
+      "why": "Do not stack spacers on the same wheel."
+    },
+    {
+      "name": "Eibach Pro-Spacer, 10 mm",
+      "item": "eibach-pro-spacer-10mm-2-10-004-m3-e46",
+      "why": "Do not stack spacers on the same wheel."
+    },
+    {
+      "name": "Eibach Pro-Spacer, 12 mm",
+      "item": "eibach-pro-spacer-12mm-2-12-002-m3-e46",
+      "why": "Do not stack spacers on the same wheel."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "S90-7-30-002",
+  "price": {
+    "usd": 235.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/S90-7-30-002",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/S90-7-30-002",
+      "type": "manufacturer",
+      "title": "Eibach: Pro-Spacer product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the part for these cars. Gives the bolt pattern, hub size and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the part number for every car shown.",
+  "last_reviewed": "2026-12-29"
+}

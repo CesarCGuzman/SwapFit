@@ -1,0 +1,131 @@
+{
+  "title": "Eibach Pro-Spacer wheel spacers, 10 mm pair, 5x112 (M3, M4, M2, GR Supra)",
+  "slug": "eibach-pro-spacer-10mm-2-10-038-m3-g80",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two spacers that move a pair of wheels 10 mm outward each.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Made for a 5x112 bolt pattern and a 66.5 mm hub. Wheels that already sit further out than the factory ones may rub.",
+  "fits": [
+    {
+      "generation": "bmw-m3-g80",
+      "years": [2021, 2026],
+      "trims": [
+        "competition-xdrive"
+      ]
+    },
+    {
+      "generation": "bmw-m4-g82",
+      "years": [2021, 2026],
+      "trims": [
+        "competition-xdrive"
+      ]
+    },
+    {
+      "generation": "bmw-m2-g87",
+      "years": [2023, 2026],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "toyota-gr-supra-j29",
+      "years": [2021, 2024],
+      "engines": [
+        "2-0-turbo"
+      ]
+    },
+    {
+      "generation": "toyota-gr-supra-j29",
+      "years": [2020, 2026],
+      "engines": [
+        "3-0-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "bmw-m3-g80",
+      "trims": [
+        "base",
+        "competition",
+        "cs"
+      ],
+      "note": "Eibach names only the Competition with all-wheel drive."
+    },
+    {
+      "generation": "bmw-m4-g82",
+      "trims": [
+        "base",
+        "competition",
+        "convertible",
+        "csl",
+        "cs"
+      ],
+      "note": "Eibach names only the Competition with all-wheel drive."
+    },
+    {
+      "generation": "bmw-m2-g87",
+      "years": [2026, 2026],
+      "trims": [
+        "cs"
+      ],
+      "note": "Eibach does not name the CS."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "Longer wheel bolts or studs",
+      "why": "Eibach sells them separately. They must be longer by the thickness of the spacer."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Spacer, 12 mm",
+      "item": "eibach-pro-spacer-12mm-2-12-023-m3-g80",
+      "why": "Do not stack spacers on the same wheel."
+    },
+    {
+      "name": "Eibach Pro-Spacer, 15 mm",
+      "item": "eibach-pro-spacer-15mm-2-15-055-m3-g80",
+      "why": "Do not stack spacers on the same wheel."
+    },
+    {
+      "name": "Eibach Pro-Spacer, 18 mm",
+      "item": "eibach-pro-spacer-18mm-2-18-003-supra",
+      "why": "Do not stack spacers on the same wheel."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "S90-2-10-038",
+  "price": {
+    "usd": 140.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/S90-2-10-038",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/S90-2-10-038",
+      "type": "manufacturer",
+      "title": "Eibach: Pro-Spacer product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the part for these cars. Gives the bolt pattern, hub size and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the part number for every car shown.",
+  "last_reviewed": "2026-12-29"
+}

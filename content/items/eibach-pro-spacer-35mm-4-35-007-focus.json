@@ -1,0 +1,70 @@
+{
+  "title": "Eibach Pro-Spacer wheel spacers, 35 mm pair, 5x108 (Focus ST, Focus RS)",
+  "slug": "eibach-pro-spacer-35mm-4-35-007-focus",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two spacers that move a pair of wheels 35 mm outward each.",
+  "fit_type": "direct",
+  "fit_notes": "Made for a 5x108 bolt pattern and a 63.3 mm hub. Only works with wheels that have pockets in the back to clear the factory studs. Wheels that already sit further out than the factory ones may rub.",
+  "fits": [
+    {
+      "generation": "ford-focus-st",
+      "years": [2013, 2018]
+    },
+    {
+      "generation": "ford-focus-rs",
+      "years": [2016, 2018]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Spacer, 15 mm",
+      "item": "eibach-pro-spacer-15mm-4-15-005-focus",
+      "why": "Do not stack spacers on the same wheel."
+    },
+    {
+      "name": "Eibach Pro-Spacer, 20 mm",
+      "item": "eibach-pro-spacer-20mm-4-20-008-b-focus",
+      "why": "Do not stack spacers on the same wheel."
+    },
+    {
+      "name": "Eibach Pro-Spacer, 25 mm",
+      "item": "eibach-pro-spacer-25mm-4-25-022-focus",
+      "why": "Do not stack spacers on the same wheel."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "S90-4-35-007",
+  "price": {
+    "usd": 250.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/S90-4-35-007",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/S90-4-35-007",
+      "type": "manufacturer",
+      "title": "Eibach: Pro-Spacer product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the part for these cars. Gives the bolt pattern, hub size and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the part number for every car shown.",
+  "last_reviewed": "2026-12-29"
+}

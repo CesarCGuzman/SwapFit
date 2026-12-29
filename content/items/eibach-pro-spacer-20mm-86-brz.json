@@ -1,9 +1,9 @@
 {
-  "title": "Eibach Pro-Spacer wheel spacers, 20 mm pair (FR-S, 86, GR86, BRZ)",
+  "title": "Eibach Pro-Spacer wheel spacers, 20 mm pair (FR-S, 86, GR86, BRZ, WRX)",
   "slug": "eibach-pro-spacer-20mm-86-brz",
   "section": "mods",
   "category": "suspension",
-  "summary": "Two spacers that move a pair of wheels 20 mm outward each. Listed for both generations.",
+  "summary": "Two spacers that move a pair of wheels 20 mm outward each.",
   "fit_type": "direct",
   "fit_notes": "Only works with wheels that have pockets in the back to clear the factory studs. Wheels that already sit further out than the factory ones may rub.",
   "fits": [
@@ -37,6 +37,14 @@
     {
       "generation": "subaru-brz-zd8",
       "years": [2022, 2026]
+    },
+    {
+      "generation": "subaru-wrx-gd-gg",
+      "years": [2004, 2007],
+      "trims": [
+        "wrx-sedan",
+        "wrx-wagon"
+      ]
     }
   ],
   "does_not_fit": [],
@@ -72,6 +80,15 @@
         "ts"
       ],
       "note": "Eibach lists only the base version of this car. Special editions can have different suspension parts."
+    },
+    {
+      "generation": "subaru-wrx-gd-gg",
+      "years": [2002, 2003],
+      "trims": [
+        "wrx-sedan",
+        "wrx-wagon"
+      ],
+      "note": "For these years Eibach names only the Impreza Base and RS."
     }
   ],
   "required_parts": null,
@@ -101,7 +118,7 @@
       "type": "manufacturer",
       "title": "Eibach: product page",
       "checked": "2026-12-29",
-      "summary": "Lists the base FR-S, first BRZ and Toyota 86, plus the 2022-2027 BRZ and GR86. Gives the stud clearance check and the price."
+      "summary": "Lists the base FR-S, first BRZ and Toyota 86, plus the 2022-2027 BRZ and GR86, plus the 2004-2007 WRX. Gives the bolt pattern, hub size and price."
     }
   ],
   "confidence": "verified",

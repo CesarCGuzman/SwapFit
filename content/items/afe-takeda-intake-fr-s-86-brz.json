@@ -1,0 +1,70 @@
+{
+  "title": "aFe Takeda Momentum cold air intake (FR-S, 86, first BRZ)",
+  "slug": "afe-takeda-intake-fr-s-86-brz",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A complete intake for the 2.0L cars, with a washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "years": [2013, 2016]
+    },
+    {
+      "generation": "toyota-86-zn6",
+      "years": [2017, 2020]
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [2013, 2020]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto air intake with airbox",
+      "item": "mishimoto-intake-fr-s-brz",
+      "why": "Both replace the factory intake."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says some or all of these cars are covered by California approval CARB EO D-550-23. Check that yours is on it.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "TM-2013B-R",
+  "price": {
+    "usd": 338.4,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-tm-2013b-r-takeda-stage-2-pro-5r-cold-air-intake-system",
+  "power": [
+    {
+      "claim": "+9 hp and +10 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-tm-2013b-r-takeda-stage-2-pro-5r-cold-air-intake-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-tm-2013b-r-takeda-stage-2-pro-5r-cold-air-intake-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2013-2016 FR-S, 2017-2020 Toyota 86 and 2013-2020 BRZ with the 2.0L engine. Gives the claimed gain, price and California approval number."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names all three cars and the years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,110 @@
+{
+  "title": "Eibach Pro-Spacer wheel spacers, 20 mm pair (FR-S, 86, GR86, BRZ)",
+  "slug": "eibach-pro-spacer-20mm-86-brz",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two spacers that move a pair of wheels 20 mm outward each. Listed for both generations.",
+  "fit_type": "direct",
+  "fit_notes": "Only works with wheels that have pockets in the back to clear the factory studs. Wheels that already sit further out than the factory ones may rub.",
+  "fits": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "years": [2013, 2016],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "toyota-86-zn6",
+      "years": [2017, 2020],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [2013, 2020],
+      "trims": [
+        "premium",
+        "limited"
+      ],
+      "note": "Eibach calls this car \"Base\", which is not a US BRZ trim. We read that as the regular Premium and Limited."
+    },
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2022, 2026]
+    },
+    {
+      "generation": "subaru-brz-zd8",
+      "years": [2022, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "trims": [
+        "10-series",
+        "monogram",
+        "release-series-1",
+        "release-series-2"
+      ],
+      "note": "Eibach lists only the base version of this car. Special editions can have different suspension parts."
+    },
+    {
+      "generation": "toyota-86-zn6",
+      "trims": [
+        "860-special-edition",
+        "gt",
+        "gt-black",
+        "trd-special-edition",
+        "hakone"
+      ],
+      "note": "Eibach lists only the base version of this car. Special editions can have different suspension parts."
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "trims": [
+        "series-blue",
+        "series-hyperblue",
+        "series-yellow",
+        "series-gray",
+        "ts"
+      ],
+      "note": "Eibach lists only the base version of this car. Special editions can have different suspension parts."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "S90-4-20-002",
+  "price": {
+    "usd": 210,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/S90-4-20-002",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/S90-4-20-002",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the base FR-S, first BRZ and Toyota 86, plus the 2022-2027 BRZ and GR86. Gives the stud clearance check and the price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the part number for every car shown.",
+  "last_reviewed": "2026-12-29"
+}

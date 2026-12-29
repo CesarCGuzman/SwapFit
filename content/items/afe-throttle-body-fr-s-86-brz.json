@@ -1,0 +1,58 @@
+{
+  "title": "aFe 70 mm throttle body (FR-S, 86, first BRZ)",
+  "slug": "afe-throttle-body-fr-s-86-brz",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger throttle body for the 2.0L cars that plugs into the factory wiring.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "years": [2013, 2016]
+    },
+    {
+      "generation": "toyota-86-zn6",
+      "years": [2017, 2020]
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [2013, 2020]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-39106",
+  "price": {
+    "usd": 341.05,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-39106-afe-power-70mm-throttle-body",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-39106-afe-power-70mm-throttle-body",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2013-2016 FR-S, 2017-2020 Toyota 86 and 2013-2020 BRZ with the 2.0L engine. Gives the price and the California restriction."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names all three cars and the years.",
+  "last_reviewed": "2026-12-29"
+}

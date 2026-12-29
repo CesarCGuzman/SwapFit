@@ -1,0 +1,71 @@
+{
+  "title": "aFe Takeda Super Stock intake tube and filter (GR86, BRZ)",
+  "slug": "afe-super-stock-gr86-brz",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A smoother tube and a washable filter that use the factory airbox. aFe says it needs no tune.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2022, 2026]
+    },
+    {
+      "generation": "subaru-brz-zd8",
+      "years": [2022, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto silicone induction hose",
+      "item": "mishimoto-induction-hose-gr86-brz",
+      "why": "Both replace the same intake tube."
+    },
+    {
+      "name": "aFe Takeda Momentum cold air intake",
+      "item": "afe-takeda-intake-gr86-brz",
+      "why": "Both change the same part of the intake."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "56-50056R",
+  "price": {
+    "usd": 128.57,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-56-50056r-takeda-super-stock-induction-system-w-pro-5r-filter",
+  "power": [
+    {
+      "claim": "Up to +6 hp and +7 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-56-50056r-takeda-super-stock-induction-system-w-pro-5r-filter"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-56-50056r-takeda-super-stock-induction-system-w-pro-5r-filter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2022-2027 GR86 and BRZ with the 2.4L engine. Gives the claimed gain, price and the California restriction."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names both cars, the years and the engine.",
+  "last_reviewed": "2026-12-29"
+}

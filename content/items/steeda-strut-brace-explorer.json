@@ -43,6 +43,10 @@
         "tremor"
       ],
       "note": "Steeda does not name this trim."
+    },
+    {
+      "generation": "ford-police-interceptor-utility-2020",
+      "note": "Steeda puts this part on its own Police Interceptor build but does not give the years. Ask before buying."
     }
   ],
   "required_parts": null,
@@ -73,6 +77,13 @@
       "title": "Steeda: product page",
       "checked": "2026-12-29",
       "summary": "Describes the brace as an upgrade over the one on the ST, for 2020-2025. Warns that other trims may lack threaded holes, and gives the price and difficulty. The title also says 2026."
+    },
+    {
+      "url": "https://www.steeda.com/steeda-explorer-interceptor",
+      "type": "manufacturer",
+      "title": "Steeda: Police Interceptor build",
+      "checked": "2026-12-29",
+      "summary": "Lists the parts Steeda fits to its Explorer Police Interceptor, with the 3.3L, hybrid or 3.0L engine. Gives no model years."
     }
   ],
   "confidence": "verified",

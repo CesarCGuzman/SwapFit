@@ -1,0 +1,67 @@
+{
+  "title": "Mishimoto racing thermostat (NB Miata)",
+  "slug": "mishimoto-thermostat-nb-miata",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Opens at 177°F instead of 195°F, so the engine runs cooler.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005],
+      "trims": [
+        "base",
+        "ls",
+        "se",
+        "10th-anniversary",
+        "shinsen",
+        "club-sport"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2004, 2005],
+      "trims": [
+        "mazdaspeed"
+      ],
+      "note": "The page does not mention the Mazdaspeed. Ask before buying."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMTS-MIA-99",
+  "price": {
+    "usd": 68.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/mazda-miata-racing-thermostat-99-05.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/mazda-miata-racing-thermostat-99-05.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1999-2005 Miata NB, and gives the opening temperature, price and difficulty."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

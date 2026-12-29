@@ -1,0 +1,56 @@
+{
+  "title": "Flyin' Miata stainless brake lines (NB Miata)",
+  "slug": "flyin-miata-brake-lines-nb",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Braided brake lines for all four corners, DOT-approved. They fit factory calipers only.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata Little Big Brake Kit",
+      "item": "flyin-miata-little-big-brake-kit-nb",
+      "why": "These lines do not fit Wilwood calipers, and that kit has its own."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "14-66000",
+  "price": {
+    "usd": 159,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/braided-stainless-steel-brake-line-kit-na-nb",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/braided-stainless-steel-brake-line-kit-na-nb",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Says the lines are DOT-approved and need the factory calipers. Gives the contents and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years and the Mazdaspeed.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,108 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (FR-S, 86, first BRZ)",
+  "slug": "eibach-pro-kit-fr-s-86-brz",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowering springs for the 2.0L cars, tested with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "years": [2013, 2016],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "toyota-86-zn6",
+      "years": [2017, 2020],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [2013, 2020],
+      "trims": [
+        "premium",
+        "limited"
+      ],
+      "note": "Eibach calls this car \"Base\", which is not a US BRZ trim. We read that as the regular Premium and Limited."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "trims": [
+        "10-series",
+        "monogram",
+        "release-series-1",
+        "release-series-2"
+      ],
+      "note": "Eibach lists only the base version of this car. Special editions can have different suspension parts."
+    },
+    {
+      "generation": "toyota-86-zn6",
+      "trims": [
+        "860-special-edition",
+        "gt",
+        "gt-black",
+        "trd-special-edition",
+        "hakone"
+      ],
+      "note": "Eibach lists only the base version of this car. Special editions can have different suspension parts."
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "trims": [
+        "series-blue",
+        "series-hyperblue",
+        "series-yellow",
+        "series-gray",
+        "ts"
+      ],
+      "note": "Eibach lists only the base version of this car. Special editions can have different suspension parts."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Sportline springs",
+      "item": "eibach-sportline-fr-s-86-brz",
+      "why": "Both replace the same springs."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "82105.140",
+  "price": {
+    "usd": 395,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/82105.140",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/82105.140",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the base FR-S, BRZ and Toyota 86, says the springs were tested with factory shocks, and gives the price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the part number for all three cars.",
+  "last_reviewed": "2026-12-29"
+}

@@ -44,6 +44,10 @@
         "3-3-hybrid"
       ],
       "note": "Steeda does not mention the hybrid."
+    },
+    {
+      "generation": "ford-police-interceptor-utility-2020",
+      "note": "Steeda puts this part on its own Police Interceptor build but does not give the years. Ask before buying."
     }
   ],
   "required_parts": null,
@@ -80,6 +84,13 @@
       "title": "Steeda: product page",
       "checked": "2026-12-29",
       "summary": "Says the springs suit every trim from base to ST, with rear-wheel or all-wheel drive, for 2020-2025. Gives the drop, price and difficulty. The title also says 2026."
+    },
+    {
+      "url": "https://www.steeda.com/steeda-explorer-interceptor",
+      "type": "manufacturer",
+      "title": "Steeda: Police Interceptor build",
+      "checked": "2026-12-29",
+      "summary": "Lists the parts Steeda fits to its Explorer Police Interceptor, with the 3.3L, hybrid or 3.0L engine. Gives no model years."
     }
   ],
   "confidence": "verified",

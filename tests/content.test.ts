@@ -1,0 +1,132 @@
+import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import path from "node:path";
+import { describe, expect, it } from "vitest";
+import { checkFit, fitTable, isRelevant } from "../src/lib/fitment";
+import { loadContent } from "../src/lib/load";
+import { modelChoices, otherYears } from "../src/lib/picker";
+import { checkContent, checkItem } from "../src/lib/rules";
+import { ItemSchema, type Item, type Source } from "../src/lib/schema";
+import { tireLoadWarnings } from "../src/lib/tires";
+
+const { content, problems } = loadContent();
+const car = (s: string) => content.generations.find((g) => g.slug === s)!;
+const item = (s: string) => content.items.find((i) => i.slug === s)!;
+const explorer = car("ford-explorer-u625"), aviator = car("lincoln-aviator-u611"), police = car("ford-police-interceptor-utility-2020"), miata = car("mazda-mx-5-miata-nb");
+const intake = item("afe-momentum-gt-intake-3-0-ecoboost"), cooler = item("mishimoto-oil-cooler-nb-miata"), adapter = item("fab9-mazdaspeed-intercooler-adapter");
+
+const src = (over: Partial<Source> = {}): Source => ({ url: "https://example.com/a", type: "owner", title: "Post", checked: "2026-01-01", summary: "x", owner: "a", installed: true, stance: "supports", ...over });
+const make = (over: Partial<Item>) => ({ ...structuredClone(intake), power: [], ...over }) as Item;
+
+describe("real content", () => {
+  it("passes every rule", () => expect(problems).toEqual([]));
+  it("holds no sample data", () => expect(content.items.some((i) => i.sample)).toBe(false));
+});
+
+describe("fitment", () => {
+  it("shares one part across brands on a platform", () => {
+    expect(checkFit(intake, explorer, { year: 2022, trim: "st" }).status).toBe("fits");
+    expect(checkFit(intake, aviator, { year: 2022, trim: "reserve" }).status).toBe("fits");
+  });
+  it("does not assume a sibling fits just because it shares the engine", () => {
+    expect(checkFit(intake, police, { engine: "3-0-ecoboost" }).status).toBe("not-confirmed");
+    expect(isRelevant(intake, police)).toBe(false);
+  });
+  it("does not stretch past the sourced years, engine or trim", () => {
+    expect(checkFit(intake, explorer, { year: 2024, trim: "st" }).status).toBe("not-confirmed");
+    expect(checkFit(intake, explorer, { year: 2022, trim: "xlt" }).status).toBe("not-confirmed");
+    expect(checkFit(intake, aviator, { trim: "grand-touring" }).status).toBe("not-confirmed");
+  });
+  it("says 'some' until the car is specific enough", () => expect(checkFit(intake, explorer).status).toBe("some"));
+  it("separates the Mazdaspeed from other NB Miatas", () => {
+    expect(checkFit(cooler, miata, { year: 2004, trim: "ls" }).status).toBe("fits");
+    const ms = checkFit(cooler, miata, { year: 2004, trim: "mazdaspeed" });
+    expect(ms.status).toBe("not-confirmed");
+    expect(ms.notes).toHaveLength(1);
+    expect(checkFit(adapter, miata, { trim: "mazdaspeed" }).status).toBe("fits");
+    expect(checkFit(adapter, miata, { trim: "base" }).status).toBe("does-not-fit");
+  });
+  it("never leaks between unrelated cars", () => {
+    expect(isRelevant(intake, miata)).toBe(false);
+    expect(isRelevant(cooler, explorer)).toBe(false);
+  });
+  it("treats a combination that was never sold as not confirmed", () =>
+    expect(checkFit(adapter, miata, { year: 1999, trim: "mazdaspeed" }).status).toBe("not-confirmed"));
+  it("joins years in the table", () =>
+    expect(fitTable(intake, explorer).find((r) => r.trim === "st")!.spans).toEqual([
+      { verdict: "fits", years: [2020, 2023] }, { verdict: "not-confirmed", years: [2024, 2026] },
+    ]));
+});
+
+describe("rules", () => {
+  const says = (i: Item, words: string) => expect(checkItem(i).join("\n")).toContain(words);
+  it("needs a source", () => says(make({ sources: [] }), "no source"));
+  it("needs a maker source for verified", () => says(make({ sources: [src()] }), "OEM or manufacturer"));
+  it("needs two different owners for owner-confirmed", () => {
+    says(make({ confidence: "owner-confirmed", sources: [src(), src({ url: "https://example.com/b" })] }), "found 1");
+    expect(checkItem(make({ confidence: "owner-confirmed", sources: [src(), src({ owner: "b" })] }))).toEqual([]);
+  });
+  it("does not count owners who never installed it", () => says(make({ confidence: "reported", sources: [src({ installed: false })] }), "needs an owner"));
+  it("caps safety-critical parts at reported without a maker source", () => {
+    const brakes = { category: "brakes", safety_critical: true } as Partial<Item>;
+    says(make({ ...brakes, confidence: "owner-confirmed", sources: [src(), src({ owner: "b" })] }), "above");
+    expect(checkItem(make({ ...brakes, confidence: "reported", sources: [src()] }))).toEqual([]);
+  });
+  it.each(["brakes", "suspension", "drivetrain", "safety-restraints"])("forces the safety flag on %s", (category) =>
+    says(make({ category } as Partial<Item>), "safety_critical"));
+  it("makes conflicting sources disputed", () => says(make({ sources: [...intake.sources, src({ stance: "disputes" })] }), "disputed"));
+  it("rejects maker claims dressed up as independent tests", () =>
+    says(make({ power: [{ claim: "+15 hp", basis: "independent-test", source_url: intake.sources[0].url! }] } as Partial<Item>), "not an independent test"));
+  it("rejects dates in the future", () => says(make({ last_reviewed: "2999-01-01" }), "future"));
+  it("requires details when extra parts or modification are needed", () => {
+    says(make({ fit_type: "needs-extra-parts", required_parts: null }), "which");
+    says(make({ fit_type: "needs-modification", fit_notes: null }), "what");
+  });
+  it("rejects unknown cars, trims and years", () => {
+    const run = (fits: Item["fits"]) => checkContent({ ...content, items: [make({ slug: "x", fits, unconfirmed: [] })] }).map((p) => p.message).join("\n");
+    expect(run([{ generation: "nope" }])).toContain("unknown car");
+    expect(run([{ generation: explorer.slug, trims: ["st", "typo"] }])).toContain('unknown trim "typo"');
+    expect(run([{ generation: explorer.slug, years: [1990, 1991] }])).toContain("matches no real");
+  });
+  it("rejects misspelled fields", () => expect(ItemSchema.safeParse({ ...intake, confidnce: "x" }).success).toBe(false));
+});
+
+describe("sample data", () => {
+  it("fails validation if it sits with real items", () => {
+    const dir = mkdtempSync(path.join(tmpdir(), "content-"));
+    try {
+      cpSync("content", dir, { recursive: true });
+      const f = path.join(dir, "items", `${intake.slug}.json`);
+      writeFileSync(f, JSON.stringify({ ...JSON.parse(readFileSync(f, "utf8")), sample: true }));
+      expect(loadContent(dir).problems.map((p) => p.message).join()).toContain("sample data");
+    } finally { rmSync(dir, { recursive: true, force: true }); }
+  });
+});
+
+describe("tire load", () => {
+  const setup = (load_index: number | null) => {
+    const corner = { wheel: { diameter_in: null, width_in: null, offset_mm: null, bolt_pattern: null, center_bore_mm: null }, tire: { size: null, load_index, speed_rating: null } };
+    return { ...intake, section: "wheels-tires", category: "tires", front: corner, rear: corner, fits: [{ generation: explorer.slug, years: [2025, 2025], trims: ["st"] }] } as unknown as Item;
+  };
+  const rated = (n: number) => ({ ...explorer, factory_tires: [{ trims: ["st"], years: [2025, 2025] as [number, number], size: "x", load_index: n }] });
+  it("warns when unknown", () => expect(tireLoadWarnings(setup(null), explorer)[0]).toContain("not confirmed"));
+  it("warns when the factory need is unknown", () => expect(tireLoadWarnings(setup(110), explorer)[0]).toContain("factory load requirement"));
+  it("warns when below the factory need", () => expect(tireLoadWarnings(setup(100), rated(105))[0]).toContain("below"));
+  it("stays quiet when it is enough", () => expect(tireLoadWarnings(setup(105), rated(105))).toEqual([]));
+});
+
+describe("picker", () => {
+  const covered = [{ slug: miata.slug, make: "Mazda", model: "MX-5 Miata", vpic: ["MX-5"], years: [1999, 2005] as [number, number] }];
+  it("replaces the government name with ours when covered", () =>
+    expect(modelChoices("Mazda", 2001, ["626", "MX-5"], covered)).toEqual([{ label: "626", car: null }, { label: "MX-5 Miata", car: miata.slug }]));
+  it("keeps it uncovered in other years, and points to ours", () => {
+    expect(modelChoices("Mazda", 2010, ["MX-5"], covered)).toEqual([{ label: "MX-5", car: null }]);
+    expect(otherYears("Mazda", "MX-5", covered)).toHaveLength(1);
+  });
+});
+
+it("keeps car names out of the code", async () => {
+  const { globSync } = await import("node:fs");
+  const names = new RegExp(`\\b(${[...new Set(content.generations.flatMap((g) => [g.make, g.model, ...g.aliases]))].join("|")})\\b`, "i");
+  for (const f of globSync("src/**/*.{ts,tsx,css}")) expect(readFileSync(f, "utf8"), f).not.toMatch(names);
+});

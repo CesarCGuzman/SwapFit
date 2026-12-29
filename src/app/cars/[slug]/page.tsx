@@ -1,3 +1,4 @@
+import { asset } from "@/lib/base-path";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -33,7 +34,7 @@ export default async function CarPage({ params }: Props) {
     <>
       <div className={g.photo ? "bg-[#15191c] text-white md:grid md:grid-cols-2" : ""}>
         {g.photo && (
-          <img src={g.photo.file} srcSet={`${g.photo.file.replace(".webp", "-sm.webp")} 900w, ${g.photo.file} ${g.photo.width}w`} sizes="(min-width: 768px) 50vw, 100vw"
+          <img src={asset(g.photo.file)} srcSet={`${asset(g.photo.file.replace(".webp", "-sm.webp"))} 900w, ${asset(g.photo.file)} ${g.photo.width}w`} sizes="(min-width: 768px) 50vw, 100vw"
             alt={g.photo.alt} width={g.photo.width} height={g.photo.height} fetchPriority="high"
             className="h-80 w-full object-cover object-[50%_52%] md:order-2 md:h-[34rem]" />
         )}

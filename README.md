@@ -35,3 +35,9 @@ You need [Node.js](https://nodejs.org) 22 or newer. Open PowerShell in this fold
 - `public/data/vehicles/`: cached NHTSA year, make and model list.
 
 Set `NEXT_PUBLIC_SITE_URL` to the real address when building for release; the sitemap uses it.
+
+## Preview on GitHub Pages
+
+`.github/workflows/pages.yml` publishes `main` as a preview after each merge. It is skipped until Pages is turned on: in the repository, open Settings, then Pages, and set Source to "GitHub Actions". To publish without a merge, open Actions, choose "Preview site", then "Run workflow".
+
+The preview is public to anyone with the link, even if the repository is private. It asks search engines not to list it. Pages needs a public repository or a paid GitHub plan.

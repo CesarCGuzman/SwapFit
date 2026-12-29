@@ -52,6 +52,8 @@ describe("fitment", () => {
   });
   it("treats a combination that was never sold as not confirmed", () =>
     expect(checkFit(adapter, miata, { year: 1999, trim: "mazdaspeed" }).status).toBe("not-confirmed"));
+  it("leaves versions no source mentions out of the table", () =>
+    expect(fitTable(intake, explorer).some((r) => r.trim === "xlt")).toBe(false));
   it("joins years in the table", () =>
     expect(fitTable(intake, explorer).find((r) => r.trim === "st")!.spans).toEqual([
       { verdict: "fits", years: [2020, 2023] }, { verdict: "not-confirmed", years: [2024, 2026] },

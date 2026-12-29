@@ -12,7 +12,7 @@ const SHAPE = {
 
 export function FitMark({ status, big = false }: { status: FitResult["status"]; big?: boolean }) {
   return (
-    <span className={`inline-flex items-center gap-2 font-display font-bold ${TONE[status]} ${big ? "text-4xl" : "text-xl"}`}>
+    <span className={`inline-flex items-center gap-2 self-start font-display font-bold ${TONE[status]} ${big ? "text-4xl" : "text-xl"}`}>
       <svg viewBox="0 0 24 24" aria-hidden="true" className={big ? "size-9 shrink-0" : "size-5 shrink-0"} fill="none" stroke="currentColor" strokeWidth="3.5">
         <path d={SHAPE[status]} />
       </svg>

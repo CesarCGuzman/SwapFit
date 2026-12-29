@@ -13,7 +13,7 @@ export default async function Home() {
       <section className="relative isolate bg-[#15191c] text-white">
         <img src={site.hero.file} srcSet={`${site.hero.file.replace(".webp", "-sm.webp")} 900w, ${site.hero.file} 1920w`} sizes="100vw"
           alt={site.hero.alt} width={site.hero.width} height={site.hero.height} fetchPriority="high"
-          className="h-[46vh] min-h-72 w-full object-cover object-[60%_75%] sm:h-[60vh]" />
+          className="h-[32vh] min-h-56 w-full object-cover object-[60%_92%] sm:h-[60vh]" />
         <div className="wrap py-8 sm:py-10">
           <h1 className="text-5xl sm:text-7xl">{site.tagline}</h1>
           <p className="mt-3 max-w-prose text-lg">Pick your car to see which parts fit, what else you need, and where that information came from.</p>

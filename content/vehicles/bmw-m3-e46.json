@@ -1,0 +1,88 @@
+{
+  "slug": "bmw-m3-e46",
+  "make": "BMW",
+  "model": "M3",
+  "vpic_models": [
+    "M3"
+  ],
+  "aliases": [],
+  "name": "M3 (E46)",
+  "code": "E46",
+  "platform": "bmw-e46-m3",
+  "years": [2001, 2006],
+  "market": "US",
+  "summary": "A rear-wheel-drive coupe or convertible with a high-revving inline-six.",
+  "engines": [
+    {
+      "slug": "3-2-i6",
+      "name": "3.2L inline-six (S54)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "coupe",
+      "name": "Coupe",
+      "offered": [
+        {
+          "engine": "3-2-i6",
+          "years": [2001, 2006]
+        }
+      ]
+    },
+    {
+      "slug": "convertible",
+      "name": "Convertible",
+      "offered": [
+        {
+          "engine": "3-2-i6",
+          "years": [2001, 2006]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "convertible",
+        "coupe"
+      ],
+      "years": [2006, 2006],
+      "size": "225/45R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "convertible",
+        "coupe"
+      ],
+      "years": [2006, 2006],
+      "size": "255/40R18",
+      "load_index": null,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "We confirmed factory tire sizes for 2006 only. Cars with the 19-inch wheels have other sizes.",
+    "Load ratings of some factory tires are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M3",
+      "type": "reference",
+      "title": "Wikipedia: BMW M3",
+      "checked": "2026-12-29",
+      "summary": "Covers every M3, with the engine, body styles and years of each generation."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2006-bmw-m3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2006 BMW M3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

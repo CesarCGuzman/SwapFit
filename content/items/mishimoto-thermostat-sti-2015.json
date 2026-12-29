@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto racing thermostat (STI, 2015-2021)",
+  "title": "Mishimoto racing thermostat (WRX 2002-2014, STI 2004-2021)",
   "slug": "mishimoto-thermostat-sti-2015",
   "section": "mods",
   "category": "cooling",
@@ -13,6 +13,14 @@
       "engines": [
         "2-5-turbo"
       ]
+    },
+    {
+      "generation": "subaru-wrx-gd-gg",
+      "years": [2002, 2007]
+    },
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2008, 2014]
     }
   ],
   "does_not_fit": [],
@@ -44,7 +52,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Lists the 2001-2021 STI."
+      "summary": "Lists the 2001-2014 WRX and 2001-2021 STI."
     }
   ],
   "confidence": "verified",

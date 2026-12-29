@@ -1,0 +1,53 @@
+{
+  "title": "Eibach Sportline lowering springs (Mustang V6, 2005-2009)",
+  "slug": "eibach-sportline-mustang-v6",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the front about 1.6 in and the rear about 2.0 in. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2005, 2009],
+      "trims": [
+        "v6"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "4.10035",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/4.10035",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/4.10035",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2005-2009 Ford Mustang Convertible 6 Cyl. S197; 2005-2009 Ford Mustang Coupe 6 Cyl. S197."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

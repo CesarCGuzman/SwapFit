@@ -1,5 +1,5 @@
 {
-  "title": "aFe Control heavy duty end links (Corvette C7, 2014-2019)",
+  "title": "aFe Control heavy duty end links (Corvette C6 and C7, 2005-2019)",
   "slug": "afe-end-links-corvette-c7",
   "section": "mods",
   "category": "suspension",
@@ -10,6 +10,10 @@
     {
       "generation": "chevrolet-corvette-c7",
       "years": [2014, 2019]
+    },
+    {
+      "generation": "chevrolet-corvette-c6",
+      "years": [2005, 2013]
     }
   ],
   "does_not_fit": [],

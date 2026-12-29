@@ -1,0 +1,54 @@
+{
+  "title": "Mishimoto silicone intercooler hoses (WRX, 2002-2005)",
+  "slug": "mishimoto-intercooler-hoses-wrx-2002",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Silicone hoses that replace the factory rubber ones.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "subaru-wrx-gd-gg",
+      "years": [2002, 2005],
+      "trims": [
+        "wrx-sedan",
+        "wrx-wagon"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-SUB-INTBK",
+  "price": {
+    "usd": 160.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/subaru/p/MMHOSE-SUB-INTBK/silicone-intercooler-hoses-black-fits-subaru-impreza-wrx-2001-2005.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/subaru/p/MMHOSE-SUB-INTBK/silicone-intercooler-hoses-black-fits-subaru-impreza-wrx-2001-2005.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2001-2005 WRX."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

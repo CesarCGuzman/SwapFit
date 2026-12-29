@@ -1,0 +1,85 @@
+{
+  "title": "Eibach Pro-Plus springs and sway bars (G37 sedan, 2009-2013)",
+  "slug": "eibach-pro-plus-springs-and-sway-bars-g37-sedan",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the front about 1.5 in and the rear about 1.2 in. Includes front and rear sway bars.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2009, 2013],
+      "trims": [
+        "sedan"
+      ],
+      "note": "Rear-wheel drive only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2009, 2013],
+      "trims": [
+        "convertible",
+        "ipl-coupe"
+      ],
+      "note": "Eibach does not name this version."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach front and rear sway bar kit (370Z 2009-2020, Nissan Z 2023-2026, G37 coupe 2008-2013, G37 sedan 2009-2013)",
+      "item": "eibach-front-and-rear-sway-bar-kit-370z-nissan-z",
+      "why": "Both replace the same parts, so choose one."
+    },
+    {
+      "name": "Eibach front sway bar (370Z 2009-2020, Nissan Z 2023-2026, G37 coupe 2008-2013, G37 sedan 2009-2013)",
+      "item": "eibach-front-sway-bar-370z-nissan-z",
+      "why": "Both include a front bar, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Kit lowering springs (G37 sedan, 2009-2013)",
+      "item": "eibach-pro-kit-g37-sedan",
+      "why": "Both replace the factory springs, so choose one."
+    },
+    {
+      "name": "Eibach rear sway bar (370Z 2009-2020, Nissan Z 2023-2026, G37 coupe 2008-2013, G37 sedan 2009-2013)",
+      "item": "eibach-rear-sway-bar-370z-nissan-z",
+      "why": "Both include a rear bar, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "6390.880",
+  "price": {
+    "usd": 963.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/6390.880",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/6390.880",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2009-2013 Infiniti G37 Sedan RWD."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

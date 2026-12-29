@@ -9,6 +9,7 @@ import { carsFor, fitTable } from "@/lib/fitment";
 import { CONFIDENCE_LABEL, FIT_TYPE_LABEL, SECTION_LABEL, carName, categoryLabel, fitLabel, isWeak, longDate, usd, yearRange } from "@/lib/labels";
 import type { Item } from "@/lib/schema";
 import { tireLoadWarnings } from "@/lib/tires";
+import { keepTogether } from "@/components/title";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -25,9 +26,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     robots: i.sample ? { index: false } : undefined,
   };
 }
-
-/** Keeps "Stage-2" and "2015-2023" on one line. */
-const keepTogether = (t: string) => t.split(/(\S+-\S+)/).map((w, n) => (n % 2 && w.length < 14 ? <span key={n} className="whitespace-nowrap">{w}</span> : w));
 
 const NC = <span className="text-soft">Not confirmed</span>;
 type Row = [string, React.ReactNode];

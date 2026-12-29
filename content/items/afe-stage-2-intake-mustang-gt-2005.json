@@ -1,0 +1,75 @@
+{
+  "title": "aFe Magnum Force Stage-2 cold air intake (Mustang GT, 2005-2009)",
+  "slug": "afe-stage-2-intake-mustang-gt-2005",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "An open intake with an oiled washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2005, 2009],
+      "trims": [
+        "gt"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2010, 2010],
+      "trims": [
+        "gt"
+      ],
+      "note": "The page stops at 2009."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-550-31 lists it for 2005-2006 cars and maybe newer ones. Some cars built before April 2005 are left out. Check with aFe.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "54-10293",
+  "price": {
+    "usd": 328.5,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-54-10293-magnum-force-stage-2-pro-5r-cold-air-intake-system",
+  "power": [
+    {
+      "claim": "Up to +19 hp and +22 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-54-10293-magnum-force-stage-2-pro-5r-cold-air-intake-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-54-10293-magnum-force-stage-2-pro-5r-cold-air-intake-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2005-2009 Mustang GT 4.6L."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-31.pdf",
+      "type": "reference",
+      "title": "California approval D-550-31",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the Mustang 4.6L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

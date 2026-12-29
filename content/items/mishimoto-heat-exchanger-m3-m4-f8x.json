@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto intercooler heat exchanger (M3 2015-2018, M4 2015-2020)",
+  "title": "Mishimoto intercooler heat exchanger (M3 2015-2018, M4 2015-2020, M2 Competition 2019-2020)",
   "slug": "mishimoto-heat-exchanger-m3-m4-f8x",
   "section": "mods",
   "category": "cooling",
@@ -14,10 +14,35 @@
     {
       "generation": "bmw-m4-f82",
       "years": [2015, 2020]
+    },
+    {
+      "generation": "bmw-m2-f87",
+      "years": [2019, 2020],
+      "trims": [
+        "competition"
+      ],
+      "note": "Named in California's approval."
     }
   ],
   "does_not_fit": [],
-  "unconfirmed": [],
+  "unconfirmed": [
+    {
+      "generation": "bmw-m2-f87",
+      "years": [2020, 2020],
+      "trims": [
+        "cs"
+      ],
+      "note": "No page names the CS."
+    },
+    {
+      "generation": "bmw-m2-f87",
+      "years": [2021, 2021],
+      "trims": [
+        "competition"
+      ],
+      "note": "California's approval stops at 2020. Ask Mishimoto first."
+    }
+  ],
   "required_parts": null,
   "recommended_parts": null,
   "conflicts": null,
@@ -26,7 +51,7 @@
   "known_problems": null,
   "concerns": {
     "warranty": null,
-    "emissions": "California approval D-759-13 lists it for the 2015-2018 M3 and 2015-2020 M4.",
+    "emissions": "California approval D-759-13 lists it for the 2015-2018 M3, 2015-2020 M4 and 2019-2020 M2.",
     "street_legal": null
   },
   "safety_critical": false,
@@ -52,7 +77,7 @@
       "type": "reference",
       "title": "California approval D-759-13",
       "checked": "2026-12-29",
-      "summary": "Lists this part for the 2015-2018 M3 and 2015-2020 M4."
+      "summary": "Lists this part for the 2015-2018 M3, 2015-2020 M4 and 2019-2020 M2."
     }
   ],
   "confidence": "verified",

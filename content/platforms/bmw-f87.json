@@ -1,0 +1,15 @@
+{
+  "slug": "bmw-f87",
+  "name": "BMW M2 (F87)",
+  "summary": "The 2016-2021 M2. The first cars have the single-turbo N55 engine, and the Competition and CS have the S55 from the M3 and M4.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M2",
+      "type": "reference",
+      "title": "Wikipedia: BMW M2",
+      "checked": "2026-12-29",
+      "summary": "Covers both generations, with the engine and years of each version."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

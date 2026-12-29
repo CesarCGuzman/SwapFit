@@ -16,10 +16,27 @@
       "generation": "bmw-m4-g82",
       "years": [2021, 2026],
       "note": "Only for cars with the 8-speed automatic."
+    },
+    {
+      "generation": "bmw-m2-g87",
+      "years": [2023, 2026],
+      "trims": [
+        "base"
+      ],
+      "note": "Only for cars with the 8-speed automatic."
     }
   ],
   "does_not_fit": [],
-  "unconfirmed": [],
+  "unconfirmed": [
+    {
+      "generation": "bmw-m2-g87",
+      "years": [2026, 2026],
+      "trims": [
+        "cs"
+      ],
+      "note": "The page names the M2 and not the CS."
+    }
+  ],
   "required_parts": null,
   "recommended_parts": null,
   "conflicts": null,
@@ -47,7 +64,7 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2021-2027 M3 and M4 with the 8-speed automatic."
+      "summary": "Names the 2021-2027 M3 and M4 with the 8-speed automatic. Also names the M2 (G87)."
     }
   ],
   "confidence": "verified",

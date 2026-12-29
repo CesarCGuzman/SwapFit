@@ -31,6 +31,14 @@
         "gt-premium",
         "gt-50-years"
       ]
+    },
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2011, 2014],
+      "trims": [
+        "v6",
+        "gt"
+      ]
     }
   ],
   "does_not_fit": [],

@@ -1,0 +1,56 @@
+{
+  "title": "Mishimoto silicone intake hose (S2000, 2000-2005)",
+  "slug": "mishimoto-intake-hose-s2000",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Replaces the factory rubber intake hose.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-s2000-ap",
+      "years": [2000, 2005]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "honda-s2000-ap",
+      "years": [2006, 2009],
+      "note": "Mishimoto says it is for cars with a cable throttle only."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-S2K-00IHBK",
+  "price": {
+    "usd": 169.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/honda/p/MMHOSE-S2K-00IHBK/induction-hose-black-fits-honda-s2000-2000-2005.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/honda/p/MMHOSE-S2K-00IHBK/induction-hose-black-fits-honda-s2000-2000-2005.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2000-2005 S2000 with a cable throttle."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

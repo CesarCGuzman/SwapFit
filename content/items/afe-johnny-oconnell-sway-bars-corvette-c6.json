@@ -1,0 +1,56 @@
+{
+  "title": "aFe Control Johnny O'Connell sway bars, front and rear (Corvette C6, 2005-2013)",
+  "slug": "afe-johnny-oconnell-sway-bars-corvette-c6",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A sway bar set for street and track. It also fits the C5.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "chevrolet-corvette-c6",
+      "years": [2005, 2013]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Control sway bars",
+      "item": "afe-sway-bars-corvette-c6",
+      "why": "Both replace the same part, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "440-401001-J",
+  "price": {
+    "usd": 891.1,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-440-401001-j-afe-control-johnny-o-connell-sway-bar-set",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-440-401001-j-afe-control-johnny-o-connell-sway-bar-set",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 1997-2013 Corvette (C5 and C6)."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

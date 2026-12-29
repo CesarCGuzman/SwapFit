@@ -1,0 +1,69 @@
+{
+  "title": "Mishimoto intercooler kit with pipes (Evolution X, 2008-2015)",
+  "slug": "mishimoto-intercooler-kit-evo-x",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "The larger intercooler with new pipes.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mitsubishi-lancer-evolution-x",
+      "years": [2008, 2015]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto intercooler",
+      "item": "mishimoto-intercooler-evo-x",
+      "why": "The kit already includes one."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-759 lists it for the 2008-2015 Lancer Evolution.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMINT-EVO-10KBK",
+  "price": {
+    "usd": 1288.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/mitsubishi/p/MMINT-EVO-10KBK/performance-intercooler-kit-fits-mistubishi-lancer-evolution-x-2008-2015-black.html",
+  "power": [
+    {
+      "claim": "About +10 whp and +10 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.mishimoto.com/fits/mitsubishi/p/MMINT-EVO-10KBK/performance-intercooler-kit-fits-mistubishi-lancer-evolution-x-2008-2015-black.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/mitsubishi/p/MMINT-EVO-10KBK/performance-intercooler-kit-fits-mistubishi-lancer-evolution-x-2008-2015-black.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2008-2015 Lancer Evolution X."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759.pdf",
+      "type": "reference",
+      "title": "California approval D-759",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2008-2015 Lancer Evolution."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

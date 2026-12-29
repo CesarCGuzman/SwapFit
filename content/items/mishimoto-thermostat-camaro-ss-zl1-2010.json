@@ -1,0 +1,60 @@
+{
+  "title": "Mishimoto racing thermostat (Camaro SS and ZL1, 2010-2015)",
+  "slug": "mishimoto-thermostat-camaro-ss-zl1-2010",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Opens at 169 F instead of 187 F.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "chevrolet-camaro-gen-5",
+      "years": [2010, 2015],
+      "trims": [
+        "ss"
+      ]
+    },
+    {
+      "generation": "chevrolet-camaro-gen-5",
+      "years": [2012, 2015],
+      "trims": [
+        "zl1"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMTS-VET-05",
+  "price": {
+    "usd": 68.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/chevrolet/p/MMTS-VET-05/chevrolet-camaro-ss-zl1-racing-thermostat-10-15.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/chevrolet/p/MMTS-VET-05/chevrolet-camaro-ss-zl1-racing-thermostat-10-15.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2010-2015 Camaro SS and ZL1."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

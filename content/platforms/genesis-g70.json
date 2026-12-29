@@ -1,0 +1,15 @@
+{
+  "slug": "genesis-g70",
+  "name": "Genesis G70",
+  "summary": "The compact sport sedan sold since 2019. All-wheel drive is optional.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Genesis_G70",
+      "type": "reference",
+      "title": "Wikipedia: Genesis G70",
+      "checked": "2026-12-29",
+      "summary": "Covers the car, its engines and the years it was sold."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

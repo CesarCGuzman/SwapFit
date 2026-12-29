@@ -1,5 +1,5 @@
 {
-  "title": "aFe Twisted Steel headers (WRX and STI, 2008-2021)",
+  "title": "aFe Twisted Steel headers (WRX and STI, 2002-2021)",
   "slug": "afe-headers-wrx-sti",
   "section": "mods",
   "category": "exhaust",
@@ -17,6 +17,10 @@
       "engines": [
         "2-5-turbo"
       ]
+    },
+    {
+      "generation": "subaru-wrx-gd-gg",
+      "years": [2002, 2007]
     }
   ],
   "does_not_fit": [],

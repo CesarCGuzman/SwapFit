@@ -1,5 +1,5 @@
 {
-  "title": "aFe Silver Bullet throttle body spacers (370Z, 2009-2020)",
+  "title": "aFe Silver Bullet throttle body spacers (370Z 2009-2020, G37 2008-2013)",
   "slug": "afe-throttle-body-spacers-370z",
   "section": "mods",
   "category": "intake-intercooler",
@@ -10,6 +10,10 @@
     {
       "generation": "nissan-370z-z34",
       "years": [2009, 2020]
+    },
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2008, 2013]
     }
   ],
   "does_not_fit": [],
@@ -22,7 +26,7 @@
   "known_problems": null,
   "concerns": {
     "warranty": null,
-    "emissions": "California approval D-550-40 lists this part for the 2009-2019 370Z. Check with aFe for 2020.",
+    "emissions": "California approval D-550-40 lists this part for the 2009-2019 370Z and 2008-2013 G37. Check with aFe for 2020.",
     "street_legal": null
   },
   "safety_critical": false,
@@ -47,7 +51,7 @@
       "type": "manufacturer",
       "title": "aFe Power: product page",
       "checked": "2026-12-29",
-      "summary": "Lists the 2009-2020 370Z with the 3.7L V6."
+      "summary": "Lists the 2009-2020 370Z and 2008-2013 G37 with the 3.7L V6."
     },
     {
       "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-40.pdf",

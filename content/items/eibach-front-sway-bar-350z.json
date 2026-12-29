@@ -1,0 +1,78 @@
+{
+  "title": "Eibach front sway bar (350Z, 2003-2008)",
+  "slug": "eibach-front-sway-bar-350z",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A 34 mm front bar for less lean in corners. The front bar has 2 settings.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "nissan-350z-z33",
+      "years": [2004, 2008],
+      "trims": [
+        "roadster"
+      ]
+    },
+    {
+      "generation": "nissan-350z-z33",
+      "years": [2003, 2008],
+      "trims": [
+        "coupe",
+        "grand-touring"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "nissan-350z-z33",
+      "years": [2007, 2008],
+      "trims": [
+        "nismo"
+      ],
+      "note": "Eibach does not name the NISMO."
+    },
+    {
+      "generation": "nissan-350z-z33",
+      "years": [2009, 2009],
+      "trims": [
+        "roadster"
+      ],
+      "note": "Eibach stops at 2008."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "6364.310",
+  "price": {
+    "usd": 255.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/6364.310",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/6364.310",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2003-2008 Nissan 350Z Convertible; 2003-2008 Nissan 350Z Coupe."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

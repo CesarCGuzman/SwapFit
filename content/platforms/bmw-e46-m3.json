@@ -1,0 +1,15 @@
+{
+  "slug": "bmw-e46-m3",
+  "name": "BMW M3 (E46)",
+  "summary": "The six-cylinder M3 sold in the US from 2001 to 2006.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M3",
+      "type": "reference",
+      "title": "Wikipedia: BMW M3",
+      "checked": "2026-12-29",
+      "summary": "Covers every M3, with the engine, body styles and years of each generation."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

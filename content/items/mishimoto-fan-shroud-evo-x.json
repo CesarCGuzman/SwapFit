@@ -1,0 +1,50 @@
+{
+  "title": "Mishimoto aluminum fan shroud (Evolution X, 2008-2015)",
+  "slug": "mishimoto-fan-shroud-evo-x",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A fan shroud with electric fans that pulls more air through the radiator.",
+  "fit_type": "direct",
+  "fit_notes": "The fans can need extra wiring.",
+  "fits": [
+    {
+      "generation": "mitsubishi-lancer-evolution-x",
+      "years": [2008, 2015]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMFS-EVO-10",
+  "price": {
+    "usd": 262.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/mitsubishi/p/MMFS-EVO-10/mishimoto-mitsubishi-lancer-evolution-x-fan-shroud-08.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/mitsubishi/p/MMFS-EVO-10/mishimoto-mitsubishi-lancer-evolution-x-fan-shroud-08.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the Evolution GSR, MR, MR Touring, SE and Final Edition."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

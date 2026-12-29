@@ -1,0 +1,15 @@
+{
+  "slug": "mazda-se3p",
+  "name": "Mazda RX-8",
+  "summary": "The rotary-engine coupe sold in the US from 2004 to 2011. It was updated for 2009.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_RX-8",
+      "type": "reference",
+      "title": "Wikipedia: Mazda RX-8",
+      "checked": "2026-12-29",
+      "summary": "Covers the car, its rotary engine and the versions sold."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

@@ -10,6 +10,7 @@ import { browserStore } from "./browser-store";
 import { ConfidenceMark, FitMark } from "./marks";
 import { saveMyCar, useMyCar } from "./my-car";
 import { VersionPicker, validSelection } from "./version-picker";
+import { keepTogether } from "@/components/title";
 
 const store = browserStore<SavedBuilds>("my-builds", parseBuilds);
 const setPart = (car: string, part: string, status: PartStatus | null) => store.save(withPart(store.get(), car, part, status));
@@ -70,7 +71,7 @@ export function MyBuild({ items, cars }: { items: PlanItem[]; cars: Generation[]
               {r.parts.map(({ item: i, status, fit, alerts }) => (
                 <li key={i.slug} className="py-5">
                   <p className="text-soft">{categoryLabel(i.category)}</p>
-                  <h3><Link href={`/parts/${i.slug}/`} className="hover:underline">{i.title}</Link></h3>
+                  <h3><Link href={`/parts/${i.slug}/`} className="hover:underline">{keepTogether(i.title)}</Link></h3>
                   <div className="mt-2 flex flex-wrap items-center gap-x-6 gap-y-1"><FitMark status={fit.status} confidence={i.confidence} /><ConfidenceMark level={i.confidence} /></div>
                   {alerts.map((a) => <p key={a.text} className={`mt-2 max-w-prose ${a.level === "stop" ? "font-semibold text-stop" : ""}`}>{a.text}</p>)}
                   {i.safety_critical && <p className="mt-2 font-semibold text-stop">Safety-critical. Have a qualified shop check the parts and the work.</p>}

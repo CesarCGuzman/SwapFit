@@ -1,5 +1,5 @@
 {
-  "title": "Eibach front and rear sway bar kit (M3 2015-2018, M4 2015-2020)",
+  "title": "Eibach front and rear sway bar kit (M3 2015-2018, M4 2015-2020, M2 2016-2021)",
   "slug": "eibach-front-and-rear-sway-bar-kit-m3-m4",
   "section": "mods",
   "category": "suspension",
@@ -21,6 +21,10 @@
         "coupe",
         "convertible"
       ]
+    },
+    {
+      "generation": "bmw-m2-f87",
+      "years": [2016, 2021]
     }
   ],
   "does_not_fit": [],
@@ -70,7 +74,7 @@
       "type": "manufacturer",
       "title": "Eibach: product page",
       "checked": "2026-12-29",
-      "summary": "Lists 2015-2020 BMW M3 Sedan F80; 2015-2020 BMW M3 Sedan F80 | Competition Package; 2015-2020 BMW M4 Convertible F83; 2015-2020 BMW M4 Coupe F82."
+      "summary": "Lists 2015-2020 BMW M3 Sedan F80; 2015-2020 BMW M3 Sedan F80 | Competition Package; 2015-2020 BMW M4 Convertible F83; 2015-2020 BMW M4 Coupe F82. Also lists the M2, 2016-2021."
     }
   ],
   "confidence": "verified",

@@ -1,0 +1,149 @@
+{
+  "slug": "subaru-wrx-gd-gg",
+  "make": "Subaru",
+  "model": "WRX / STI",
+  "vpic_models": [],
+  "aliases": [
+    "Impreza WRX",
+    "STI"
+  ],
+  "name": "2002-2007 (GD, GG)",
+  "code": "GD/GG",
+  "platform": "subaru-wrx-gd-gg",
+  "years": [2002, 2007],
+  "market": "US",
+  "summary": "The all-wheel-drive turbo Impreza. The WRX came as a sedan and a wagon, and the STI only as a sedan.",
+  "engines": [
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo flat-four (EJ205)"
+    },
+    {
+      "slug": "2-5-turbo",
+      "name": "2.5L turbo flat-four (EJ255 or EJ257)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "wrx-sedan",
+      "name": "WRX sedan",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2002, 2005]
+        },
+        {
+          "engine": "2-5-turbo",
+          "years": [2006, 2007]
+        }
+      ]
+    },
+    {
+      "slug": "wrx-wagon",
+      "name": "WRX wagon",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2002, 2005]
+        },
+        {
+          "engine": "2-5-turbo",
+          "years": [2006, 2007]
+        }
+      ]
+    },
+    {
+      "slug": "sti",
+      "name": "WRX STI",
+      "offered": [
+        {
+          "engine": "2-5-turbo",
+          "years": [2004, 2007]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "wrx-sedan",
+        "wrx-wagon"
+      ],
+      "years": [2005, 2005],
+      "size": "205/55R16",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sti"
+      ],
+      "years": [2005, 2006],
+      "size": "225/45R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "wrx-sedan",
+        "wrx-wagon"
+      ],
+      "years": [2006, 2006],
+      "size": "215/45R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sti"
+      ],
+      "years": [2007, 2007],
+      "size": "225/45R17",
+      "load_index": 90
+    },
+    {
+      "trims": [
+        "wrx-sedan",
+        "wrx-wagon"
+      ],
+      "years": [2007, 2007],
+      "size": "215/45R17",
+      "load_index": 91
+    }
+  ],
+  "gaps": [
+    "The factory tire size is not confirmed for 2002-2004.",
+    "The Impreza without a turbo is not listed.",
+    "Load ratings of some factory tires are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_Impreza_WRX",
+      "type": "reference",
+      "title": "Wikipedia: Subaru Impreza WRX",
+      "checked": "2026-12-29",
+      "summary": "Covers every generation, including the 2002-2007 US cars and their engines."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2005-subaru-impreza-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2005 Subaru Impreza tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2006-subaru-impreza-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2006 Subaru Impreza tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2007-subaru-impreza-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2007 Subaru Impreza tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

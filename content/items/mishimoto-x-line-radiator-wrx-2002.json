@@ -1,0 +1,57 @@
+{
+  "title": "Mishimoto X-Line aluminum radiator (WRX and STI, 2002-2007)",
+  "slug": "mishimoto-x-line-radiator-wrx-2002",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A thicker radiator for tuned cars.",
+  "fit_type": "direct",
+  "fit_notes": "WRXs built before July 2002 need a small change to the filler neck. The parts are included.",
+  "fits": [
+    {
+      "generation": "subaru-wrx-gd-gg",
+      "years": [2002, 2007],
+      "note": "For manual cars. Mishimoto says automatics also need a separate transmission cooler."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto aluminum radiator",
+      "item": "mishimoto-radiator-wrx-2002",
+      "why": "Both replace the same part, so choose one."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRAD-WRX-01X",
+  "price": {
+    "usd": 449.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/subaru/p/MMRAD-WRX-01X/subaru-wrx-impreza-sti-performance-aluminum-radiator-01-triple.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/subaru/p/MMRAD-WRX-01X/subaru-wrx-impreza-sti-performance-aluminum-radiator-01-triple.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2001-2007 WRX and STI."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

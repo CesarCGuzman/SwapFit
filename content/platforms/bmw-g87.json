@@ -1,0 +1,15 @@
+{
+  "slug": "bmw-g87",
+  "name": "BMW M2 (G87)",
+  "summary": "The M2 since 2023, with the S58 engine from the M3 and M4.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M2",
+      "type": "reference",
+      "title": "Wikipedia: BMW M2",
+      "checked": "2026-12-29",
+      "summary": "Covers both generations, with the engine and years of each version."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

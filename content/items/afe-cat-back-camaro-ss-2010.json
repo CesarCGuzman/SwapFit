@@ -1,0 +1,68 @@
+{
+  "title": "aFe Mach Force-Xp cat-back exhaust (Camaro SS, 2010-2013)",
+  "slug": "afe-cat-back-camaro-ss-2010",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A 3 in stainless system with black tips.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "chevrolet-camaro-gen-5",
+      "years": [2010, 2013],
+      "trims": [
+        "ss"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "chevrolet-camaro-gen-5",
+      "years": [2014, 2015],
+      "trims": [
+        "ss"
+      ],
+      "note": "The page stops at 2013."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-44039-B",
+  "price": {
+    "usd": 1515.6,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-44039-b-mach-force-xp-3-409-stainless-steel-cat-back-exhaust-system",
+  "power": [
+    {
+      "claim": "Up to +22 hp and +26 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-44039-b-mach-force-xp-3-409-stainless-steel-cat-back-exhaust-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-44039-b-mach-force-xp-3-409-stainless-steel-cat-back-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2010-2013 Camaro SS 6.2L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

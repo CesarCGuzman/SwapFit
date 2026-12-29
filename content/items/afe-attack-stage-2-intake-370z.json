@@ -28,7 +28,7 @@
   "known_problems": null,
   "concerns": {
     "warranty": null,
-    "emissions": "aFe gives California approval D-550-21. Check with aFe which years it covers.",
+    "emissions": "California approval D-550-21 lists it for the 2009-2016 370Z. Check with aFe for newer cars.",
     "street_legal": null
   },
   "safety_critical": false,
@@ -54,6 +54,13 @@
       "title": "aFe Power: product page",
       "checked": "2026-12-29",
       "summary": "Lists the 2009-2020 Nissan 370Z and gives California approval D-550-21."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-21.pdf",
+      "type": "reference",
+      "title": "California approval D-550-21",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2009-2016 370Z."
     }
   ],
   "confidence": "verified",

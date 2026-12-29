@@ -1,0 +1,50 @@
+{
+  "title": "Mishimoto silicone ancillary hoses (WRX and STI, 2004-2007)",
+  "slug": "mishimoto-ancillary-hoses-wrx-2004",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Smaller silicone hoses that replace the factory rubber ones.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "subaru-wrx-gd-gg",
+      "years": [2004, 2007]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-SUB-ANC4BK",
+  "price": {
+    "usd": 149.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/subaru/p/MMHOSE-SUB-ANC4BK/silicone-ancillary-hoses-black-fits-subaru-wrx-wrx-sti-2004-2007.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/subaru/p/MMHOSE-SUB-ANC4BK/silicone-ancillary-hoses-black-fits-subaru-wrx-wrx-sti-2004-2007.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2004-2007 WRX and STI."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

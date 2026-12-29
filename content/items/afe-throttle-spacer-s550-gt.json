@@ -1,5 +1,5 @@
 {
-  "title": "aFe throttle body spacer (Mustang GT, 2015-2023)",
+  "title": "aFe throttle body spacer for the factory intake (Mustang GT, 2011-2023)",
   "slug": "afe-throttle-spacer-s550-gt",
   "section": "mods",
   "category": "intake-intercooler",
@@ -14,6 +14,13 @@
         "gt",
         "gt-premium",
         "gt-50-years"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2011, 2014],
+      "trims": [
+        "gt"
       ]
     }
   ],

@@ -1,0 +1,291 @@
+{
+  "slug": "ford-mustang-s197",
+  "make": "Ford",
+  "model": "Mustang",
+  "vpic_models": [
+    "Mustang"
+  ],
+  "aliases": [],
+  "name": "Fifth generation (S197)",
+  "code": "S197",
+  "platform": "ford-s197",
+  "years": [2005, 2014],
+  "market": "US",
+  "summary": "The retro-styled Mustang. The V6 and GT got new engines for 2011.",
+  "engines": [
+    {
+      "slug": "4-0-v6",
+      "name": "4.0L V6"
+    },
+    {
+      "slug": "3-7-v6",
+      "name": "3.7L V6"
+    },
+    {
+      "slug": "4-6-v8",
+      "name": "4.6L V8"
+    },
+    {
+      "slug": "5-0-v8",
+      "name": "5.0L V8"
+    },
+    {
+      "slug": "5-4-supercharged",
+      "name": "5.4L supercharged V8"
+    },
+    {
+      "slug": "5-8-supercharged",
+      "name": "5.8L supercharged V8"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "v6",
+      "name": "V6",
+      "offered": [
+        {
+          "engine": "4-0-v6",
+          "years": [2005, 2010]
+        },
+        {
+          "engine": "3-7-v6",
+          "years": [2011, 2014]
+        }
+      ]
+    },
+    {
+      "slug": "gt",
+      "name": "GT",
+      "offered": [
+        {
+          "engine": "4-6-v8",
+          "years": [2005, 2010]
+        },
+        {
+          "engine": "5-0-v8",
+          "years": [2011, 2014]
+        }
+      ]
+    },
+    {
+      "slug": "boss-302",
+      "name": "Boss 302",
+      "offered": [
+        {
+          "engine": "5-0-v8",
+          "years": [2012, 2013]
+        }
+      ]
+    },
+    {
+      "slug": "gt500",
+      "name": "Shelby GT500",
+      "offered": [
+        {
+          "engine": "5-4-supercharged",
+          "years": [2007, 2012]
+        },
+        {
+          "engine": "5-8-supercharged",
+          "years": [2013, 2014]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "gt"
+      ],
+      "years": [2005, 2005],
+      "size": "235/55R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "v6"
+      ],
+      "years": [2005, 2005],
+      "size": "215/65R16",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "gt"
+      ],
+      "years": [2006, 2008],
+      "size": "235/55R17",
+      "load_index": 98
+    },
+    {
+      "trims": [
+        "v6"
+      ],
+      "years": [2006, 2008],
+      "size": "215/65R16",
+      "load_index": 96
+    },
+    {
+      "trims": [
+        "gt"
+      ],
+      "years": [2009, 2009],
+      "size": "235/55R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "v6"
+      ],
+      "years": [2009, 2009],
+      "size": "215/65R16",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "v6"
+      ],
+      "years": [2010, 2010],
+      "size": "215/60R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "gt"
+      ],
+      "years": [2010, 2014],
+      "size": "235/50R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "v6"
+      ],
+      "years": [2011, 2011],
+      "size": "225/60R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "boss-302"
+      ],
+      "years": [2012, 2012],
+      "size": "255/40R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "boss-302"
+      ],
+      "years": [2012, 2012],
+      "size": "285/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "v6"
+      ],
+      "years": [2012, 2012],
+      "size": "215/60R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "v6"
+      ],
+      "years": [2013, 2014],
+      "size": "225/60R17",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "We have not confirmed the factory tires of the Shelby GT500 or the 2013 Boss 302.",
+    "The 2008-2009 Bullitt and the Shelby GT are not listed as their own versions. Both are based on the GT.",
+    "Lowering springs sit differently on coupes and convertibles. The part pages say so.",
+    "Load ratings of some factory tires are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(fifth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Ford Mustang, fifth generation",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2005-2014 Mustang, its engines and special versions."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2005-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2005 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2006-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2006 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2007-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2007 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2008-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2008 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2009-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2009 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2010-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2010 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2011-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2011 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2012-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2012 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2013-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2013 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2014-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2014 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

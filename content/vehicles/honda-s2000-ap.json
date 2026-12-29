@@ -1,0 +1,139 @@
+{
+  "slug": "honda-s2000-ap",
+  "make": "Honda",
+  "model": "S2000",
+  "vpic_models": [
+    "S2000"
+  ],
+  "aliases": [],
+  "name": "S2000 (AP1, AP2)",
+  "code": "AP1/AP2",
+  "platform": "honda-s2000",
+  "years": [2000, 2009],
+  "market": "US",
+  "summary": "A rear-wheel-drive roadster with a high-revving four-cylinder.",
+  "engines": [
+    {
+      "slug": "2-0-i4",
+      "name": "2.0L I4 (F20C)"
+    },
+    {
+      "slug": "2-2-i4",
+      "name": "2.2L I4 (F22C1)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "S2000",
+      "offered": [
+        {
+          "engine": "2-0-i4",
+          "years": [2000, 2003]
+        },
+        {
+          "engine": "2-2-i4",
+          "years": [2004, 2009]
+        }
+      ]
+    },
+    {
+      "slug": "cr",
+      "name": "CR",
+      "offered": [
+        {
+          "engine": "2-2-i4",
+          "years": [2008, 2009]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2005, 2009],
+      "size": "215/45R17",
+      "load_index": 87,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2005, 2009],
+      "size": "245/40R17",
+      "load_index": 91,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "cr"
+      ],
+      "years": [2008, 2009],
+      "size": "215/45R17",
+      "load_index": 87,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "cr"
+      ],
+      "years": [2008, 2009],
+      "size": "255/40R17",
+      "load_index": 94,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "The factory tire size is not confirmed for 2000-2004. Cars through 2003 came with 16-inch wheels.",
+    "Load ratings of some factory tires are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_S2000",
+      "type": "reference",
+      "title": "Wikipedia: Honda S2000",
+      "checked": "2026-12-29",
+      "summary": "Covers the car, the larger engine used in the US from 2004 and the CR version."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2005-honda-s2000-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2005 Honda S2000 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2006-honda-s2000-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2006 Honda S2000 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2007-honda-s2000-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2007 Honda S2000 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2008-honda-s2000-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2008 Honda S2000 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2009-honda-s2000-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2009 Honda S2000 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,190 @@
+{
+  "slug": "nissan-350z-z33",
+  "make": "Nissan",
+  "model": "350Z",
+  "vpic_models": [
+    "350Z"
+  ],
+  "aliases": [],
+  "name": "350Z (Z33)",
+  "code": "Z33",
+  "platform": "nissan-z33",
+  "years": [2003, 2009],
+  "market": "US",
+  "summary": "A rear-wheel-drive two-seater with a V6, sold as a coupe and a roadster.",
+  "engines": [
+    {
+      "slug": "3-5-v6-de",
+      "name": "3.5L V6 (VQ35DE)"
+    },
+    {
+      "slug": "3-5-v6-hr",
+      "name": "3.5L V6 (VQ35HR)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "coupe",
+      "name": "Coupe (all versions not listed below)",
+      "offered": [
+        {
+          "engine": "3-5-v6-de",
+          "years": [2003, 2006]
+        },
+        {
+          "engine": "3-5-v6-hr",
+          "years": [2007, 2008]
+        }
+      ]
+    },
+    {
+      "slug": "grand-touring",
+      "name": "Grand Touring coupe",
+      "offered": [
+        {
+          "engine": "3-5-v6-de",
+          "years": [2006, 2006]
+        },
+        {
+          "engine": "3-5-v6-hr",
+          "years": [2007, 2008]
+        }
+      ]
+    },
+    {
+      "slug": "nismo",
+      "name": "NISMO",
+      "offered": [
+        {
+          "engine": "3-5-v6-hr",
+          "years": [2007, 2008]
+        }
+      ]
+    },
+    {
+      "slug": "roadster",
+      "name": "Roadster",
+      "offered": [
+        {
+          "engine": "3-5-v6-de",
+          "years": [2004, 2006]
+        },
+        {
+          "engine": "3-5-v6-hr",
+          "years": [2007, 2009]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "coupe"
+      ],
+      "years": [2007, 2008],
+      "size": "225/45R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "coupe"
+      ],
+      "years": [2007, 2008],
+      "size": "245/45R18",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "nismo"
+      ],
+      "years": [2007, 2008],
+      "size": "245/40R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "nismo"
+      ],
+      "years": [2007, 2008],
+      "size": "265/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "roadster"
+      ],
+      "years": [2007, 2009],
+      "size": "225/45R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "roadster"
+      ],
+      "years": [2007, 2009],
+      "size": "245/45R18",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "grand-touring"
+      ],
+      "years": [2008, 2008],
+      "size": "245/40R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "grand-touring"
+      ],
+      "years": [2008, 2008],
+      "size": "265/35R19",
+      "load_index": null,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "We only show factory tire sizes for 2007 and newer. Older cars came with several sizes.",
+    "Load ratings of some factory tires are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_350Z",
+      "type": "reference",
+      "title": "Wikipedia: Nissan 350Z",
+      "checked": "2026-12-29",
+      "summary": "Covers the car, the engine change for 2007 and the NISMO version."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2007-nissan-350z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2007 Nissan 350Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2008-nissan-350z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2008 Nissan 350Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2009-nissan-350z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2009 Nissan 350Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

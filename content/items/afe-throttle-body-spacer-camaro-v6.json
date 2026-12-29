@@ -1,5 +1,5 @@
 {
-  "title": "aFe Silver Bullet throttle body spacer (Camaro V6, 2016-2024)",
+  "title": "aFe Silver Bullet throttle body spacer (Camaro V6, 2010-2024)",
   "slug": "afe-throttle-body-spacer-camaro-v6",
   "section": "mods",
   "category": "intake-intercooler",
@@ -12,6 +12,15 @@
       "years": [2016, 2024],
       "engines": [
         "3-6-v6"
+      ]
+    },
+    {
+      "generation": "chevrolet-camaro-gen-5",
+      "years": [2010, 2015],
+      "trims": [
+        "ls",
+        "1lt",
+        "2lt"
       ]
     }
   ],

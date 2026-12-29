@@ -1,0 +1,184 @@
+{
+  "slug": "kia-stinger",
+  "make": "Kia",
+  "model": "Stinger",
+  "vpic_models": [
+    "Stinger"
+  ],
+  "aliases": [],
+  "name": "First generation (CK)",
+  "code": "CK",
+  "platform": "hyundai-m2-stinger",
+  "years": [2018, 2023],
+  "market": "US",
+  "summary": "A five-door sport sedan with a four-cylinder or a twin-turbo V6.",
+  "engines": [
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4"
+    },
+    {
+      "slug": "2-5-turbo",
+      "name": "2.5L turbo I4"
+    },
+    {
+      "slug": "3-3-twin-turbo",
+      "name": "3.3L twin-turbo V6"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "Stinger and Premium",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2018, 2019]
+        }
+      ]
+    },
+    {
+      "slug": "gt-line",
+      "name": "GT-Line",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2020, 2021]
+        },
+        {
+          "engine": "2-5-turbo",
+          "years": [2022, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "gt",
+      "name": "GT, GT1, GT2 and GTS",
+      "offered": [
+        {
+          "engine": "3-3-twin-turbo",
+          "years": [2018, 2023]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2018, 2019],
+      "size": "225/45R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "gt"
+      ],
+      "years": [2018, 2021],
+      "size": "225/40R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "gt"
+      ],
+      "years": [2018, 2021],
+      "size": "255/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "gt-line"
+      ],
+      "years": [2020, 2021],
+      "size": "225/45R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "gt"
+      ],
+      "years": [2022, 2023],
+      "size": "225/40R19",
+      "load_index": 93,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "gt"
+      ],
+      "years": [2022, 2023],
+      "size": "255/35R19",
+      "load_index": 96,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "gt-line"
+      ],
+      "years": [2022, 2023],
+      "size": "225/45R18",
+      "load_index": 95
+    }
+  ],
+  "gaps": [
+    "The site does not ask about all-wheel drive. Springs sit differently on those cars, and the part pages say so.",
+    "Load ratings of some factory tires are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kia_Stinger",
+      "type": "reference",
+      "title": "Wikipedia: Kia Stinger",
+      "checked": "2026-12-29",
+      "summary": "Covers the car, its engines and the years it was built."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-kia-stinger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Kia Stinger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-kia-stinger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Kia Stinger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-kia-stinger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Kia Stinger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-kia-stinger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Kia Stinger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-kia-stinger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Kia Stinger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-kia-stinger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Kia Stinger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

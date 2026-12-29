@@ -1,0 +1,74 @@
+{
+  "title": "Eibach Pro-Plus springs and sway bars (Stinger GT, 2018-2023)",
+  "slug": "eibach-pro-plus-springs-and-sway-bars-stinger-gt",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the car about 0.8 to 1.4 in, depending on the version. Includes front and rear sway bars.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "kia-stinger",
+      "years": [2018, 2023],
+      "trims": [
+        "gt"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach front and rear sway bar kit (Stinger 2.0L 2018-2021, Stinger GT 2018-2023, G70 2.0T 2019-2022, Stinger 2.5L 2022-2023)",
+      "item": "eibach-front-and-rear-sway-bar-kit-stinger-2-0l-stinger-gt-g70-2-0t-stinger-2-5l",
+      "why": "Both replace the same parts, so choose one."
+    },
+    {
+      "name": "Eibach front sway bar (Stinger 2.0L 2018-2021, Stinger GT 2018-2023, G70 2.0T 2019-2022, Stinger 2.5L 2022-2023)",
+      "item": "eibach-front-sway-bar-stinger-2-0l-stinger-gt-g70-2-0t-stinger-2-5l",
+      "why": "Both include a front bar, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Kit lowering springs (Stinger GT, 2018-2023)",
+      "item": "eibach-pro-kit-stinger-gt",
+      "why": "Both replace the factory springs, so choose one."
+    },
+    {
+      "name": "Eibach rear sway bar (Stinger 2.0L 2018-2021, Stinger GT 2018-2023, G70 2.0T 2019-2022, Stinger 2.5L 2022-2023)",
+      "item": "eibach-rear-sway-bar-stinger-2-0l-stinger-gt-g70-2-0t-stinger-2-5l",
+      "why": "Both include a rear bar, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E43-46-035-01-22",
+  "price": {
+    "usd": 963.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E43-46-035-01-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E43-46-035-01-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2018-2023 Kia Stinger GT 3.3L AWD; 2018-2023 Kia Stinger GT 3.3L RWD."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

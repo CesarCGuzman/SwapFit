@@ -1,0 +1,144 @@
+{
+  "slug": "bmw-m3-e9x",
+  "make": "BMW",
+  "model": "M3",
+  "vpic_models": [
+    "M3"
+  ],
+  "aliases": [],
+  "name": "M3 (E90, E92, E93)",
+  "code": "E90/E92/E93",
+  "platform": "bmw-e9x-m3",
+  "years": [2008, 2013],
+  "market": "US",
+  "summary": "The only V8 version, sold as a sedan, coupe and folding-hardtop convertible.",
+  "engines": [
+    {
+      "slug": "4-0-v8",
+      "name": "4.0L V8 (S65)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "sedan",
+      "name": "Sedan (E90)",
+      "offered": [
+        {
+          "engine": "4-0-v8",
+          "years": [2008, 2011]
+        }
+      ]
+    },
+    {
+      "slug": "coupe",
+      "name": "Coupe (E92)",
+      "offered": [
+        {
+          "engine": "4-0-v8",
+          "years": [2008, 2013]
+        }
+      ]
+    },
+    {
+      "slug": "convertible",
+      "name": "Convertible (E93)",
+      "offered": [
+        {
+          "engine": "4-0-v8",
+          "years": [2008, 2013]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "sedan"
+      ],
+      "years": [2009, 2011],
+      "size": "245/40R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "sedan"
+      ],
+      "years": [2009, 2011],
+      "size": "265/40R18",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "convertible",
+        "coupe"
+      ],
+      "years": [2009, 2013],
+      "size": "245/40R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "convertible",
+        "coupe"
+      ],
+      "years": [2009, 2013],
+      "size": "265/40R18",
+      "load_index": null,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "The factory tire size is not confirmed for 2008. Cars with the 19-inch wheels have other sizes.",
+    "Load ratings of some factory tires are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M3",
+      "type": "reference",
+      "title": "Wikipedia: BMW M3",
+      "checked": "2026-12-29",
+      "summary": "Covers every M3, with the engine, body styles and years of each generation."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2009-bmw-m3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2009 BMW M3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2010-bmw-m3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2010 BMW M3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2011-bmw-m3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2011 BMW M3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2012-bmw-m3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2012 BMW M3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2013-bmw-m3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2013 BMW M3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

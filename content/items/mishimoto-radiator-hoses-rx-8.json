@@ -1,0 +1,56 @@
+{
+  "title": "Mishimoto silicone radiator hoses (RX-8, 2004-2011)",
+  "slug": "mishimoto-radiator-hoses-rx-8",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Silicone hoses that replace the factory rubber ones.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-rx-8",
+      "years": [2004, 2008]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "mazda-rx-8",
+      "years": [2009, 2011],
+      "note": "The title includes these years, but the text stops at 2008."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-RX8-03BK",
+  "price": {
+    "usd": 129.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/mazda/p/MMHOSE-RX8-03BK/silicone-radiator-hose-kit-black-fits-mazda-rx-8-2004-2011.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/mazda/p/MMHOSE-RX8-03BK/silicone-radiator-hose-kit-black-fits-mazda-rx-8-2004-2011.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "The title names 2004-2011 cars, but the text says 2004-2008."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

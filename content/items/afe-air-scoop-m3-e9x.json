@@ -1,0 +1,50 @@
+{
+  "title": "aFe Dynamic Air Scoop (M3 V8, 2008-2013)",
+  "slug": "afe-air-scoop-m3-e9x",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A scoop that feeds more outside air to the intake. Also sold in blue and red.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "bmw-m3-e9x",
+      "years": [2008, 2013]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "54-11478",
+  "price": {
+    "usd": 120.6,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-54-11478-magnum-force-intake-system-dynamic-air-scoops",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-54-11478-magnum-force-intake-system-dynamic-air-scoops",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2008-2013 M3 (E90, E92 and E93)."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

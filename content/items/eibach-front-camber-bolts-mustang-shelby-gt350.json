@@ -1,5 +1,5 @@
 {
-  "title": "Eibach front camber bolts (Mustang 2015-2026, Shelby GT350 2015-2020)",
+  "title": "Eibach front camber bolts (Mustang 2015-2026, Shelby GT350 2015-2020, Camaro 2010-2015)",
   "slug": "eibach-front-camber-bolts-mustang-shelby-gt350",
   "section": "mods",
   "category": "suspension",
@@ -9,14 +9,20 @@
   "fits": [
     {
       "generation": "ford-mustang-s550",
-      "years": [2015, 2017],
+      "years": [2015, 2023],
       "trims": [
         "ecoboost",
         "ecoboost-premium",
-        "v6",
         "gt",
         "gt-premium",
         "gt-50-years"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2017],
+      "trims": [
+        "v6"
       ]
     },
     {
@@ -28,17 +34,6 @@
       ]
     },
     {
-      "generation": "ford-mustang-s550",
-      "years": [2018, 2023],
-      "trims": [
-        "ecoboost",
-        "ecoboost-premium",
-        "gt",
-        "gt-premium",
-        "gt-50-years"
-      ]
-    },
-    {
       "generation": "ford-mustang-s650",
       "years": [2024, 2026],
       "trims": [
@@ -47,6 +42,23 @@
         "dark-horse"
       ],
       "note": "Eibach lists the coupe only. Ask first about a convertible."
+    },
+    {
+      "generation": "chevrolet-camaro-gen-5",
+      "years": [2010, 2015],
+      "trims": [
+        "ls",
+        "1lt",
+        "2lt",
+        "ss"
+      ]
+    },
+    {
+      "generation": "chevrolet-camaro-gen-5",
+      "years": [2013, 2015],
+      "trims": [
+        "zl1"
+      ]
     }
   ],
   "does_not_fit": [],
@@ -59,6 +71,14 @@
         "mach-1"
       ],
       "note": "Eibach does not name the Bullitt or Mach 1."
+    },
+    {
+      "generation": "chevrolet-camaro-gen-5",
+      "years": [2014, 2015],
+      "trims": [
+        "z28"
+      ],
+      "note": "Eibach does not name the Z/28."
     }
   ],
   "required_parts": null,
@@ -88,7 +108,7 @@
       "type": "manufacturer",
       "title": "Eibach: product page",
       "checked": "2026-12-29",
-      "summary": "Lists 2015-2017 Ford Mustang Convertible 3.7L V6 S550; 2015-2017 Ford Mustang Coupe 3.7L V6 S550; 2015-2017 Ford Mustang EcoBoost Convertible S550; 2015-2017 Ford Mustang EcoBoost Coupe S550 and 12 more versions."
+      "summary": "Lists 2015-2017 Ford Mustang Convertible 3.7L V6 S550; 2015-2017 Ford Mustang Coupe 3.7L V6 S550; 2015-2017 Ford Mustang EcoBoost Convertible S550; 2015-2017 Ford Mustang EcoBoost Coupe S550 and 12 more versions. Also lists the Camaro, 2010-2015."
     }
   ],
   "confidence": "verified",

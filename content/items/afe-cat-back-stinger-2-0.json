@@ -1,0 +1,60 @@
+{
+  "title": "aFe Gemini XV cat-back exhaust (Stinger 2.0L, 2018-2021)",
+  "slug": "afe-cat-back-stinger-2-0",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless system with a valve that opens for more sound.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "kia-stinger",
+      "years": [2018, 2019],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "kia-stinger",
+      "years": [2020, 2021],
+      "trims": [
+        "gt-line"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-37034",
+  "price": {
+    "usd": 1921.5,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-37034-gemini-xv-3-in-to-dual-2-1-2-in-304-stainless-steel-cat-back-exhaust-system-w-cut-out",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-37034-gemini-xv-3-in-to-dual-2-1-2-in-304-stainless-steel-cat-back-exhaust-system-w-cut-out",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2018-2021 Stinger 2.0L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

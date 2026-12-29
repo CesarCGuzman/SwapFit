@@ -1,0 +1,143 @@
+{
+  "slug": "bmw-m2-g87",
+  "make": "BMW",
+  "model": "M2",
+  "vpic_models": [
+    "M2"
+  ],
+  "aliases": [],
+  "name": "M2 (G87)",
+  "code": "G87",
+  "platform": "bmw-g87",
+  "years": [2023, 2026],
+  "market": "US",
+  "summary": "The second M2, a rear-wheel-drive coupe that shares many parts with the larger M3 and M4.",
+  "engines": [
+    {
+      "slug": "3-0-twin-turbo",
+      "name": "3.0L twin-turbo inline-six (S58)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "M2",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2023, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "cs",
+      "name": "M2 CS",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2026, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2023, 2024],
+      "size": "275/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2023, 2024],
+      "size": "285/30R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2025, 2026],
+      "size": "275/35R19",
+      "load_index": 100,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2025, 2026],
+      "size": "285/30R20",
+      "load_index": 99,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "cs"
+      ],
+      "years": [2026, 2026],
+      "size": "275/35R19",
+      "load_index": 100,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "cs"
+      ],
+      "years": [2026, 2026],
+      "size": "285/30R20",
+      "load_index": 99,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "The all-wheel-drive version is not listed.",
+    "Load ratings of some factory tires are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M2",
+      "type": "reference",
+      "title": "Wikipedia: BMW M2",
+      "checked": "2026-12-29",
+      "summary": "Covers both generations, with the engine and years of each version."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-bmw-m2-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 BMW M2 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-bmw-m2-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 BMW M2 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-bmw-m2-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 BMW M2 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-bmw-m2-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 BMW M2 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

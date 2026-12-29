@@ -1,5 +1,5 @@
 {
-  "title": "Eibach front sway bar (M3 and M4 rear-wheel drive, 2021-2026)",
+  "title": "Eibach front sway bar (M3 and M4 rear-wheel drive 2021-2026, M2 2023-2026)",
   "slug": "eibach-front-sway-bar-m3-m4-g8x",
   "section": "mods",
   "category": "suspension",
@@ -17,6 +17,13 @@
     {
       "generation": "bmw-m4-g82",
       "years": [2021, 2026],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "bmw-m2-g87",
+      "years": [2023, 2026],
       "trims": [
         "base"
       ]
@@ -39,6 +46,14 @@
         "competition"
       ],
       "note": "Eibach lists the bars for the M4 but does not name the rear-wheel-drive Competition."
+    },
+    {
+      "generation": "bmw-m2-g87",
+      "years": [2026, 2026],
+      "trims": [
+        "cs"
+      ],
+      "note": "Eibach does not name the CS."
     }
   ],
   "required_parts": null,
@@ -74,7 +89,7 @@
       "type": "manufacturer",
       "title": "Eibach: product page",
       "checked": "2026-12-29",
-      "summary": "Lists the M3 and M4 with rear-wheel drive (G80 and G82)."
+      "summary": "Lists the M3 and M4 with rear-wheel drive (G80 and G82). Also lists the M2, 2023-2026."
     }
   ],
   "confidence": "verified",

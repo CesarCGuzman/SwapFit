@@ -1,0 +1,94 @@
+{
+  "title": "Eibach Sport-Plus springs and sway bars, adjustable rear bar (Shelby GT500, 2011-2012)",
+  "slug": "eibach-sport-plus-springs-and-sway-bars-shelby-gt500-2011",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the front about 1.2 in and the rear about 1.7 in. Includes front and rear sway bars.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2011, 2012],
+      "trims": [
+        "gt500"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach front and rear sway bar kit (Shelby GT500, 2007-2012)",
+      "item": "eibach-front-and-rear-sway-bar-kit-shelby-gt500",
+      "why": "Both replace the same parts, so choose one."
+    },
+    {
+      "name": "Eibach front and rear sway bar kit (Shelby GT500, Mustang 2011-2014)",
+      "item": "eibach-front-and-rear-sway-bar-kit-shelby-gt500-mustang",
+      "why": "Both replace the same parts, so choose one."
+    },
+    {
+      "name": "Eibach front and rear sway bar kit (Shelby GT500, Mustang 2011-2014)",
+      "item": "eibach-front-and-rear-sway-bar-kit-shelby-gt500-mustang-2011",
+      "why": "Both replace the same parts, so choose one."
+    },
+    {
+      "name": "Eibach front sway bar (Shelby GT500, Mustang 2011-2014)",
+      "item": "eibach-front-sway-bar-shelby-gt500-mustang",
+      "why": "Both include a front bar, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Kit lowering springs (Shelby GT500, 2007-2014)",
+      "item": "eibach-pro-kit-shelby-gt500",
+      "why": "Both replace the factory springs, so choose one."
+    },
+    {
+      "name": "Eibach rear sway bar (Mustang 2005-2014, Shelby GT500 2007-2014)",
+      "item": "eibach-rear-sway-bar-mustang-shelby-gt500",
+      "why": "Both include a rear bar, so choose one."
+    },
+    {
+      "name": "Eibach rear sway bar (Shelby GT500, Mustang 2011-2014)",
+      "item": "eibach-rear-sway-bar-shelby-gt500-mustang",
+      "why": "Both include a rear bar, so choose one."
+    },
+    {
+      "name": "Eibach Sportline lowering springs (Shelby GT500, 2007-2014)",
+      "item": "eibach-sportline-shelby-gt500",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "4.13035.880",
+  "price": {
+    "usd": 993.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/4.13035.880",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/4.13035.880",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2011-2012 Ford Mustang Shelby GT500 Coupe S197."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

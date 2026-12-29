@@ -23,7 +23,7 @@
     },
     {
       "generation": "lincoln-aviator-u611",
-      "years": [2020, 2021],
+      "years": [2020, 2023],
       "engines": [
         "3-0-ecoboost"
       ],
@@ -50,11 +50,11 @@
     },
     {
       "generation": "lincoln-aviator-u611",
-      "years": [2022, 2025],
+      "years": [2024, 2025],
       "engines": [
         "3-0-ecoboost"
       ],
-      "note": "California's approval names 2020-2021 only. Ask Whipple."
+      "note": "California's approval names 2020-2023 only. Ask Whipple."
     }
   ],
   "required_parts": null,
@@ -76,7 +76,7 @@
   "known_problems": null,
   "concerns": {
     "warranty": null,
-    "emissions": "Steeda says 2020-2023 cars are covered, but California approval D-231-72 lists 2020-2021 cars only. For a newer car, ask Whipple for proof before relying on it.",
+    "emissions": "California approval D-231-95 lists it for 2020-2023 cars. For a 2024 car, ask Whipple for proof before relying on it.",
     "street_legal": null
   },
   "safety_critical": false,
@@ -98,11 +98,11 @@
       "summary": "Lists the 2020-2024 Explorer 2.3L and Explorer ST 3.0L. Gives the price, difficulty and California approval number."
     },
     {
-      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-231-72.pdf",
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-231-95.pdf",
       "type": "reference",
-      "title": "California Air Resources Board: approval D-231-72",
+      "title": "California approval D-231-95",
       "checked": "2026-12-29",
-      "summary": "The state approval lists EB-8130 for the 2020-2021 Explorer 2.3L, Explorer ST and Aviator 3.0L."
+      "summary": "Lists EB-8130 for the 2020-2023 Explorer 2.3L, Explorer 3.0L and Aviator 3.0L."
     }
   ],
   "confidence": "unverified",

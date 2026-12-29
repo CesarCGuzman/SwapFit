@@ -1,0 +1,15 @@
+{
+  "slug": "infiniti-v36",
+  "name": "Infiniti G37 (V36)",
+  "summary": "The sedan, coupe and convertible sold from 2008 to 2013. All-wheel-drive cars use different suspension parts.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Infiniti_G37",
+      "type": "reference",
+      "title": "Wikipedia: Infiniti G line",
+      "checked": "2026-12-29",
+      "summary": "Covers the G37 sedan, coupe and convertible, their engine and years."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

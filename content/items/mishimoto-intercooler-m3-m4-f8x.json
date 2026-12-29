@@ -1,5 +1,5 @@
 {
-  "title": "Mishimoto air-to-water intercooler (M3 2015-2018, M4 2015-2020)",
+  "title": "Mishimoto air-to-water intercooler (M3 2015-2018, M4 2015-2020, M2 Competition 2019-2021)",
   "slug": "mishimoto-intercooler-m3-m4-f8x",
   "section": "mods",
   "category": "intake-intercooler",
@@ -14,10 +14,26 @@
     {
       "generation": "bmw-m4-f82",
       "years": [2015, 2020]
+    },
+    {
+      "generation": "bmw-m2-f87",
+      "years": [2019, 2021],
+      "trims": [
+        "competition"
+      ]
     }
   ],
   "does_not_fit": [],
-  "unconfirmed": [],
+  "unconfirmed": [
+    {
+      "generation": "bmw-m2-f87",
+      "years": [2020, 2020],
+      "trims": [
+        "cs"
+      ],
+      "note": "The page names only the M2 Competition."
+    }
+  ],
   "required_parts": null,
   "recommended_parts": null,
   "conflicts": null,
@@ -26,7 +42,7 @@
   "known_problems": null,
   "concerns": {
     "warranty": null,
-    "emissions": "California approval D-759-13 lists it for the 2015-2018 M3 and 2015-2020 M4.",
+    "emissions": "California approval D-759-13 lists it for the 2015-2018 M3, 2015-2020 M4 and 2019-2020 M2.",
     "street_legal": null
   },
   "safety_critical": false,
@@ -45,14 +61,14 @@
       "type": "manufacturer",
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 2015-2020 M3 and M4."
+      "summary": "Names the 2015-2020 M3 and M4. Also names the M2 Competition."
     },
     {
       "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759-13.pdf",
       "type": "reference",
       "title": "California approval D-759-13",
       "checked": "2026-12-29",
-      "summary": "Lists this part for the 2015-2018 M3 and 2015-2020 M4."
+      "summary": "Lists this part for the 2015-2018 M3, 2015-2020 M4 and 2019-2020 M2."
     }
   ],
   "confidence": "verified",

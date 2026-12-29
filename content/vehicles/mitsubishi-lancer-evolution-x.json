@@ -1,0 +1,172 @@
+{
+  "slug": "mitsubishi-lancer-evolution-x",
+  "make": "Mitsubishi",
+  "model": "Lancer Evolution",
+  "vpic_models": [
+    "Lancer Evolution"
+  ],
+  "aliases": [],
+  "name": "Evolution X",
+  "code": "CZ4A",
+  "platform": "mitsubishi-evo-x",
+  "years": [2008, 2015],
+  "market": "US",
+  "summary": "An all-wheel-drive turbo sedan. The GSR is a manual and the MR has a dual-clutch gearbox.",
+  "engines": [
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4 (4B11T)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "gsr",
+      "name": "GSR",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2008, 2015]
+        }
+      ]
+    },
+    {
+      "slug": "mr",
+      "name": "MR and MR Touring",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2008, 2015]
+        }
+      ]
+    },
+    {
+      "slug": "se",
+      "name": "SE",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2010, 2010]
+        }
+      ]
+    },
+    {
+      "slug": "final-edition",
+      "name": "Final Edition",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2015, 2015]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "gsr",
+        "mr"
+      ],
+      "years": [2008, 2008],
+      "size": "245/40R18",
+      "load_index": 93
+    },
+    {
+      "trims": [
+        "se"
+      ],
+      "years": [2010, 2010],
+      "size": "245/40R18",
+      "load_index": 93
+    },
+    {
+      "trims": [
+        "gsr",
+        "mr"
+      ],
+      "years": [2010, 2013],
+      "size": "245/40R18",
+      "load_index": 93
+    },
+    {
+      "trims": [
+        "gsr",
+        "mr"
+      ],
+      "years": [2014, 2015],
+      "size": "245/40R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "final-edition"
+      ],
+      "years": [2015, 2015],
+      "size": "245/40R18",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "The factory tire size is not confirmed for 2009.",
+    "Load ratings of some factory tires are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution",
+      "type": "reference",
+      "title": "Wikipedia: Mitsubishi Lancer Evolution",
+      "checked": "2026-12-29",
+      "summary": "Covers every generation, including the Evolution X and its versions."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2008-mitsubishi-lancer-evolution-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2008 Mitsubishi Lancer Evolution tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2010-mitsubishi-lancer-evolution-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2010 Mitsubishi Lancer Evolution tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2011-mitsubishi-lancer-evolution-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2011 Mitsubishi Lancer Evolution tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2012-mitsubishi-lancer-evolution-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2012 Mitsubishi Lancer Evolution tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2013-mitsubishi-lancer-evolution-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2013 Mitsubishi Lancer Evolution tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2014-mitsubishi-lancer-evolution-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2014 Mitsubishi Lancer Evolution tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-mitsubishi-lancer-evolution-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Mitsubishi Lancer Evolution tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

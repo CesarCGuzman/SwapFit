@@ -1,5 +1,5 @@
 {
-  "title": "aFe washable air filters, pair (370Z, 2009-2018)",
+  "title": "aFe washable air filters, pair (370Z 2009-2018, 350Z 2007-2009)",
   "slug": "afe-panel-filters-370z",
   "section": "mods",
   "category": "intake-intercooler",
@@ -10,6 +10,10 @@
     {
       "generation": "nissan-370z-z34",
       "years": [2009, 2018]
+    },
+    {
+      "generation": "nissan-350z-z33",
+      "years": [2007, 2009]
     }
   ],
   "does_not_fit": [],
@@ -47,7 +51,7 @@
       "type": "manufacturer",
       "title": "aFe Power: product page",
       "checked": "2026-12-29",
-      "summary": "Lists the 2009-2018 Nissan 370Z."
+      "summary": "Lists the 2009-2018 Nissan 370Z and 2007-2009 350Z."
     }
   ],
   "confidence": "verified",

@@ -1,0 +1,56 @@
+{
+  "title": "Mishimoto oil cooler kit with thermostat (WRX and STI, 2006-2007)",
+  "slug": "mishimoto-oil-cooler-thermostatic-wrx-2006",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "The same kit with a thermostat that lets the oil warm up first.",
+  "fit_type": "direct",
+  "fit_notes": "It does not fit cars with a front-mount intercooler.",
+  "fits": [
+    {
+      "generation": "subaru-wrx-gd-gg",
+      "years": [2006, 2007]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto oil cooler kit",
+      "item": "mishimoto-oil-cooler-wrx-2006",
+      "why": "Both replace the same part, so choose one."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMOC-WRX-06TBK",
+  "price": {
+    "usd": 572.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/subaru/p/MMOC-WRX-06TBK/oil-cooler-kit-black-thermostatic-fits-subaru-wrx-sti-2006-2007.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/subaru/p/MMOC-WRX-06TBK/oil-cooler-kit-black-thermostatic-fits-subaru-wrx-sti-2006-2007.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2006-2007 WRX and STI."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

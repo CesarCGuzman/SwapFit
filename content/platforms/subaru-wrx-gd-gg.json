@@ -1,0 +1,15 @@
+{
+  "slug": "subaru-wrx-gd-gg",
+  "name": "Subaru WRX and STI (2002-2007)",
+  "summary": "The first WRX and STI sold in the US. The front end was restyled for 2004 and 2006.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_Impreza_WRX",
+      "type": "reference",
+      "title": "Wikipedia: Subaru Impreza WRX",
+      "checked": "2026-12-29",
+      "summary": "Covers every generation, including the 2002-2007 US cars and their engines."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

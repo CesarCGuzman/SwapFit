@@ -1,0 +1,91 @@
+{
+  "title": "aFe Takeda Attack Stage-2 cold air intake (G37, 2008-2013)",
+  "slug": "afe-attack-intake-g37",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A long-tube intake that draws air from low in the front bumper.",
+  "fit_type": "direct",
+  "fit_notes": "A low intake can draw in water, so avoid deep puddles.",
+  "fits": [
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2008, 2013],
+      "trims": [
+        "coupe",
+        "sport-coupe"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2009, 2013],
+      "trims": [
+        "sedan",
+        "convertible"
+      ],
+      "note": "The page says G37, but California lists the coupe only."
+    },
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2011, 2013],
+      "trims": [
+        "ipl-coupe"
+      ],
+      "note": "The IPL has a different front bumper. Ask aFe first."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Takeda Stage-2 cold air intake",
+      "item": "afe-stage-2-intake-g37-coupe",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-550-16 lists it for the 2008-2013 G37 coupe.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "TA-3016P",
+  "price": {
+    "usd": 490.5,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-ta-3016p-takeda-stage-2-pro-dry-s-cold-air-intake-system",
+  "power": [
+    {
+      "claim": "Up to +16 hp and +12 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-ta-3016p-takeda-stage-2-pro-dry-s-cold-air-intake-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-ta-3016p-takeda-stage-2-pro-dry-s-cold-air-intake-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2008-2013 G37 without naming the body style."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-16.pdf",
+      "type": "reference",
+      "title": "California approval D-550-16",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2008-2013 G37 coupe."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

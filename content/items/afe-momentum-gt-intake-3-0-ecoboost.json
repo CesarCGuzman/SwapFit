@@ -5,7 +5,7 @@
   "category": "intake-intercooler",
   "summary": "Sealed-housing intake for the twin-turbo 3.0L V6. aFe lists the same part for the Explorer and the Lincoln Aviator, so owners of either car can use it.",
   "fit_type": "direct",
-  "fit_notes": "aFe says it uses the factory mounting points with no modifications.",
+  "fit_notes": "aFe says it uses the factory mounting points with no modifications. The same intake without the red finish is part 50-70076R.",
   "fits": [
     {
       "generation": "ford-explorer-u625",

@@ -121,6 +121,17 @@ export function checkContent(c: Content, today?: string): Problem[] {
       seen.add(x.slug);
     }
   }
+  // The same part entered twice, which is easy to do once there are many files.
+  const parts = new Map<string, string>();
+  for (const i of c.items) {
+    if (i.section !== "mods") continue;
+    for (const key of [i.product_url, i.part_number && `${i.brand} ${i.part_number}`]) {
+      if (!key) continue;
+      const other = parts.get(key.toLowerCase());
+      if (other && other !== i.slug) add(i.slug, [`is the same part as "${other}" (${key})`]);
+      parts.set(key.toLowerCase(), i.slug);
+    }
+  }
   for (const g of c.generations) {
     add(g.slug, checkGeneration(g));
     if (!platforms.has(g.platform)) add(g.slug, [`points to unknown platform "${g.platform}"`]);

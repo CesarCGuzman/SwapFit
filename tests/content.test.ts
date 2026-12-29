@@ -26,6 +26,12 @@ describe("real content", () => {
   it("holds no sample data", () => expect(content.items.some((i) => i.sample)).toBe(false));
 });
 
+it("notices the same part entered twice", () => {
+  const twin = make({ slug: "twin" });
+  const said = checkContent({ ...content, items: [...content.items, twin] }).filter((p) => p.where === "twin").map((p) => p.message);
+  expect(said.some((m) => m.includes(`same part as "${intake.slug}"`))).toBe(true);
+});
+
 describe("fitment", () => {
   it("shares one part across brands on a platform", () => {
     expect(checkFit(intake, explorer, { year: 2022, trim: "st" }).status).toBe("fits");

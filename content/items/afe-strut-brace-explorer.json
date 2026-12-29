@@ -1,0 +1,64 @@
+{
+  "title": "aFe Control front strut brace (Explorer)",
+  "slug": "afe-strut-brace-explorer",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A one-piece steel brace across the engine bay that stiffens the front of the car.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "engines": [
+        "3-3-hybrid"
+      ],
+      "note": "aFe does not mention the hybrid."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda strut tower brace",
+      "item": "steeda-strut-brace-explorer",
+      "why": "Both mount in the same place."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "450-30T002-G",
+  "price": {
+    "usd": 336.3,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-450-30t002-g-afe-control-front-strut-brace",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-450-30t002-g-afe-control-front-strut-brace",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020-2026 Explorer with four-cylinder and V6 engines, and gives the price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names the model, years and engine types.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,3 +1,4 @@
+import { asset } from "@/lib/base-path";
 import Link from "next/link";
 import { CarPicker } from "@/components/car-picker";
 import { toCovered } from "@/lib/covered";
@@ -11,7 +12,7 @@ export default async function Home() {
   return (
     <>
       <section className="relative isolate bg-[#15191c] text-white">
-        <img src={site.hero.file} srcSet={`${site.hero.file.replace(".webp", "-sm.webp")} 900w, ${site.hero.file} 1920w`} sizes="100vw"
+        <img src={asset(site.hero.file)} srcSet={`${asset(site.hero.file.replace(".webp", "-sm.webp"))} 900w, ${asset(site.hero.file)} 1920w`} sizes="100vw"
           alt={site.hero.alt} width={site.hero.width} height={site.hero.height} fetchPriority="high"
           className="h-[32vh] min-h-56 w-full object-cover object-[60%_92%] sm:h-[60vh]" />
         <div className="wrap py-8 sm:py-10">

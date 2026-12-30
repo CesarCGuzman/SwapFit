@@ -1,0 +1,87 @@
+{
+  "title": "Porterfield R4-S front brake pads (Miata, 1994-2002)",
+  "slug": "porterfield-r4s-front-pads-nb",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Street and autocross pads for cars with 10-inch front rotors. Not meant for full track use.",
+  "fit_type": "direct",
+  "fit_notes": "Your front rotors must be 10.0 inches across. New clips and springs are not included.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1994, 1997]
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2000]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1993],
+      "note": "Made for 1994 and later cars, which have larger brakes."
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2004, 2005],
+      "note": "All 2004-2005 cars have the larger Sport brakes."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2001, 2002],
+      "note": "2001-2002 cars came with either size. Measure your front rotors first."
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2003, 2003],
+      "note": "One Flyin' Miata page says all 2003 US cars have Sport brakes, and another says only some do. Measure your front rotors first."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata Stage 1 brake kit",
+      "item": "flyin-miata-stage-1-brakes-nb-standard",
+      "why": "That kit comes with its own front pads."
+    },
+    {
+      "name": "Flyin' Miata Little Big Brake Kit",
+      "item": "flyin-miata-little-big-brake-kit-nb",
+      "why": "That kit uses a different caliper and pad."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Porterfield",
+  "part_number": "14-39100",
+  "price": {
+    "usd": 119,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/porterfield-r4s-sport-brake-pads-front-1994-02",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/porterfield-r4s-sport-brake-pads-front-1994-02",
+      "type": "retailer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names 1994-2002 cars with standard brakes, rules out the Sport brakes, and gives the rotor size, price and limits."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "A Miata specialist lists these years, but we have no page from the pad maker.",
+  "last_reviewed": "2026-12-29"
+}

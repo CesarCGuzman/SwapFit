@@ -1,0 +1,50 @@
+{
+  "title": "Flyin' Miata Level 1 clutch, 6-speed (Miata, 2006-2015)",
+  "slug": "flyin-miata-clutch-6-speed-nc",
+  "section": "mods",
+  "category": "drivetrain",
+  "summary": "A stronger clutch rated for 260 lb-ft at the engine.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc",
+      "note": "6-speed manual cars only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": "shop",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "08-19055",
+  "price": {
+    "usd": 419,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/fm-nc-6-speed-clutch-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/fm-nc-6-speed-clutch-kit",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2006-2015 Miata. The title says 6-speed."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

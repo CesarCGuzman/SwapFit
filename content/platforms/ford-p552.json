@@ -1,0 +1,15 @@
+{
+  "slug": "ford-p552",
+  "name": "Ford F-150, thirteenth generation (P552)",
+  "summary": "The 2015-2020 F-150, the first with an aluminum body.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_F-Series_(thirteenth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Ford F-Series, thirteenth generation",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2015-2020 F-150, its engines by year and its versions."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

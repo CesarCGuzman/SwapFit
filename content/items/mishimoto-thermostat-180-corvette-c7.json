@@ -1,0 +1,101 @@
+{
+  "title": "Mishimoto 180-degree racing thermostat (Corvette C7, Camaro V8 2016-2024)",
+  "slug": "mishimoto-thermostat-180-corvette-c7",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Opens earlier than the factory thermostat to keep the engine cooler.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Mishimoto says it is for racing only.",
+  "fits": [
+    {
+      "generation": "chevrolet-corvette-c7",
+      "years": [2014, 2019],
+      "engines": [
+        "6-2-lt1"
+      ]
+    },
+    {
+      "generation": "chevrolet-corvette-c7",
+      "years": [2015, 2019],
+      "trims": [
+        "z06"
+      ]
+    },
+    {
+      "generation": "chevrolet-camaro-gen-6",
+      "years": [2016, 2024],
+      "trims": [
+        "ss"
+      ]
+    },
+    {
+      "generation": "chevrolet-camaro-gen-6",
+      "years": [2017, 2024],
+      "trims": [
+        "zl1"
+      ]
+    },
+    {
+      "generation": "chevrolet-camaro-gen-6",
+      "years": [2020, 2024],
+      "trims": [
+        "lt1"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "chevrolet-corvette-c7",
+      "years": [2019, 2019],
+      "trims": [
+        "zr1"
+      ],
+      "note": "The page does not name the ZR1."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "GM thermostat housing 12657137 or 12671393",
+      "why": "Mishimoto says the thermostat fits only in one of these."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto 160-degree thermostat",
+      "item": "mishimoto-thermostat-160-corvette-c7",
+      "why": "Both replace the same thermostat, so choose one."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMTS-VET-180",
+  "price": {
+    "usd": 68.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/chevrolet/p/MMTS-VET-180/racing-thermostat-fits-chevrolet-corvette-c7-2014-high.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/chevrolet/p/MMTS-VET-180/racing-thermostat-fits-chevrolet-corvette-c7-2014-high.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the C7 Corvette in its web address or related parts, and lists the housing it needs. Its car list also names the Camaro SS, LT1 and ZL1."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

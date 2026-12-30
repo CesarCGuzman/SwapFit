@@ -1,0 +1,64 @@
+{
+  "title": "Mishimoto intercooler pipe kit (GR Corolla manual, 2023-2026)",
+  "slug": "mishimoto-intercooler-pipes-gr-corolla",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Larger pipes for the Mishimoto intercooler.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-gr-corolla",
+      "years": [2023, 2026],
+      "note": "Manual cars only. Only with the Mishimoto intercooler."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Mishimoto intercooler",
+      "item": "mishimoto-intercooler-gr-corolla",
+      "why": "The pipes do not connect to the factory intercooler."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-759-27 lists it for 2023-2024 cars. Check with Mishimoto for newer ones.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMICP-GRC-23BK",
+  "price": {
+    "usd": 499.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/toyota/gr-corolla/p/MMICP-GRC-23BK/performance-intercooler-charge-pipe-kit-toyota-gr-corolla-2023bk.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/toyota/gr-corolla/p/MMICP-GRC-23BK/performance-intercooler-charge-pipe-kit-toyota-gr-corolla-2023bk.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Says it works only with the Mishimoto intercooler."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759-27.pdf",
+      "type": "reference",
+      "title": "California approval D-759-27",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2023-2024 GR Corolla."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

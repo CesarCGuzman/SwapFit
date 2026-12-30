@@ -1,0 +1,82 @@
+{
+  "title": "aFe Scorcher Blue power module (M3 and M4 2021-2026, M2 2023-2026)",
+  "slug": "afe-scorcher-blue-m3-m4-g8x",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "The same kind of plug-in box, controlled from a phone.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "bmw-m3-g80",
+      "years": [2021, 2026]
+    },
+    {
+      "generation": "bmw-m4-g82",
+      "years": [2021, 2026]
+    },
+    {
+      "generation": "bmw-m2-g87",
+      "years": [2023, 2026],
+      "trims": [
+        "base"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "bmw-m2-g87",
+      "years": [2026, 2026],
+      "trims": [
+        "cs"
+      ],
+      "note": "The page names the M2 and not the CS."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Scorcher GT module",
+      "item": "afe-scorcher-gt-m3-m4-g8x",
+      "why": "Both plug into the same sensors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-86326",
+  "price": {
+    "usd": 548.52,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-86326-scorcher-blue-bluetooth-power-module",
+  "power": [
+    {
+      "claim": "Up to +44 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-77-86326-scorcher-blue-bluetooth-power-module"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-86326-scorcher-blue-bluetooth-power-module",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2026 M3 and M4 (G80, G82 and G83). Also names the M2 (G87)."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

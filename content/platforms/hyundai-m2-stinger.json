@@ -1,0 +1,15 @@
+{
+  "slug": "hyundai-m2-stinger",
+  "name": "Kia Stinger",
+  "summary": "The rear-wheel-drive-based Kia sold from 2018 to 2023. All-wheel drive was optional.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kia_Stinger",
+      "type": "reference",
+      "title": "Wikipedia: Kia Stinger",
+      "checked": "2026-12-29",
+      "summary": "Covers the car, its engines and the years it was built."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

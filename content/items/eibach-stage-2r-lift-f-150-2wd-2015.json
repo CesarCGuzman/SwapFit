@@ -1,0 +1,75 @@
+{
+  "title": "Eibach Pro-Truck Stage 2R coilover kit (F-150 two-wheel drive, 2015-2020)",
+  "slug": "eibach-stage-2r-lift-f-150-2wd-2015",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Height-adjustable front coilovers and two rear shocks with extra fluid reservoirs. It sets the front 0 to 2.75 in higher.",
+  "fit_type": "direct",
+  "fit_notes": "Do not go over the listed height. Extra preload is only for added weight. Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "engines": [
+        "2-7-ecoboost",
+        "3-5-ecoboost",
+        "5-0-v8"
+      ],
+      "note": "Two-wheel drive only. Eibach lists the SuperCrew cab for the 5.0L."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Truck Stage 1 lift kit",
+      "item": "eibach-stage-1-lift-f-150-2wd-2021",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Truck Stage 2 coilover kit",
+      "item": "eibach-stage-2-lift-f-150-2wd-2015",
+      "why": "Both replace the same suspension parts, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E86-35-037-02-22",
+  "price": {
+    "usd": 1565.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E86-35-037-02-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E86-35-037-02-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2020 F-150 2.7L, 3.5L EcoBoost and 5.0L with two-wheel drive."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

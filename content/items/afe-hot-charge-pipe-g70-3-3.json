@@ -1,0 +1,59 @@
+{
+  "title": "aFe BladeRunner hot charge pipe (G70 3.3T, 2019-2026)",
+  "slug": "afe-hot-charge-pipe-g70-3-3",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "An aluminum pipe between the turbos and the intercooler.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "genesis-g70",
+      "years": [2019, 2026],
+      "trims": [
+        "3-3t"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe hot and cold charge pipes",
+      "item": "afe-charge-pipes-g70-3-3",
+      "why": "The set already includes it."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-20808-B",
+  "price": {
+    "usd": 422.72,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-20808-b-bladerunner-2-1-2-in-to-3-in-aluminum-hot-charge-pipe-black",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-20808-b-bladerunner-2-1-2-in-to-3-in-aluminum-hot-charge-pipe-black",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2019-2026 G70 3.3L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

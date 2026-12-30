@@ -1,0 +1,71 @@
+{
+  "title": "Mishimoto X-pipe (Mustang GT, 2015-2026)",
+  "slug": "mishimoto-x-pipe-s550-gt",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "Replaces the middle resonator with an X-shaped pipe.",
+  "fit_type": "needs-modification",
+  "fit_notes": "The factory pipes must be cut.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "gt-50-years"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "dark-horse"
+      ],
+      "note": "Mishimoto has it in its fitment list, but the title stops at 2023."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda resonator-delete X-pipe",
+      "item": "steeda-x-pipe-mustang-5-0",
+      "why": "Both go in the same place, so choose one."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMEXH-MUS8-15XP",
+  "price": {
+    "usd": 348.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/ford-mustang-gt-x-pipe-15.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/ford-mustang-gt-x-pipe-15.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2023 Mustang GT. Says the factory exhaust must be cut. Its car list goes on to the 2026 GT and Dark Horse."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Eibach rear camber arms (Focus ST, 2013)",
+  "slug": "eibach-rear-camber-arms-focus-st",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Arms that let an alignment shop adjust rear camber.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment set after fitting.",
+  "fits": [
+    {
+      "generation": "ford-focus-st",
+      "years": [2013, 2013]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "5.67420K",
+  "price": {
+    "usd": 276.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/5.67420K",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/5.67420K",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2013-2013 Ford Focus ST."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

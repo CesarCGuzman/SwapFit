@@ -1,0 +1,53 @@
+{
+  "title": "Mishimoto transmission bypass valve (F-150 Raptor, 2017-2020)",
+  "slug": "mishimoto-thermal-bypass-raptor-2017",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Sends transmission fluid to the cooler sooner than the factory valve.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2017, 2020],
+      "trims": [
+        "raptor"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMTC-RPTR-TBV",
+  "price": {
+    "usd": 243.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/ford-raptor-transmission-thermal-bypass-valve-kit-2017.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/ford-raptor-transmission-thermal-bypass-valve-kit-2017.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2017-2020 Raptor."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the truck and years.",
+  "last_reviewed": "2026-12-29"
+}

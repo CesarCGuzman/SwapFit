@@ -1,0 +1,67 @@
+{
+  "title": "aFe Momentum GT intake (Mustang GT and Dark Horse, 2024-2026)",
+  "slug": "afe-intake-s650-gt",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A sealed intake system with washable filters.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "dark-horse"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe drop-in air filters",
+      "item": "afe-panel-filters-s650-gt",
+      "why": "Both replace the air filter setup, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "50-70117R",
+  "price": {
+    "usd": 500.4,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-50-70117r-momentum-gt-cold-air-intake-system-w-pro-5r-filter",
+  "power": [
+    {
+      "claim": "Up to +12 hp and +12 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-50-70117r-momentum-gt-cold-air-intake-system-w-pro-5r-filter"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-50-70117r-momentum-gt-cold-air-intake-system-w-pro-5r-filter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2024-2026 Mustang GT and Dark Horse. Gives the claimed gain, price and California restriction."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

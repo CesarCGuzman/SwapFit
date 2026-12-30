@@ -1,0 +1,54 @@
+{
+  "title": "Eibach rear sway bar with brace and end links (Civic Type R, 2017-2021)",
+  "slug": "eibach-rear-sway-bar-with-brace-and-end-links-civic-type-r",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A 25 mm rear bar with two settings, plus a brace and adjustable end links.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-10",
+      "years": [2017, 2021],
+      "trims": [
+        "type-r",
+        "type-r-limited"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E40-40-036-04-01",
+  "price": {
+    "usd": 450.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E40-40-036-04-01",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E40-40-036-04-01",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2017-2021 Honda Civic Type R."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

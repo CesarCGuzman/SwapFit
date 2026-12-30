@@ -1,0 +1,64 @@
+{
+  "title": "aFe drop-in air filter (FR-S, first BRZ)",
+  "slug": "afe-panel-filter-fr-s-86-brz",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A washable filter that fits in the factory airbox.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "years": [2013, 2016]
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [2013, 2016]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "toyota-86-zn6",
+      "note": "aFe also lists a different filter for these years. Compare it with your old filter, or ask aFe."
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [2017, 2020],
+      "note": "aFe also lists a different filter for these years. Compare it with your old filter, or ask aFe."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says this filter does not need California approval.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "30-10094-1",
+  "price": {
+    "usd": 60.35,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-30-10094-1-magnum-flow-pro-5r-air-filter",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-30-10094-1-magnum-flow-pro-5r-air-filter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2013-2016 FR-S, the Toyota 86 up to 2019 and the 2013-2019 BRZ. Gives the price and says it needs no California approval."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names both cars, the years and the engine.",
+  "last_reviewed": "2026-12-29"
+}

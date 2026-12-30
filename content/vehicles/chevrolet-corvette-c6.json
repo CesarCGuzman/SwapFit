@@ -1,0 +1,247 @@
+{
+  "slug": "chevrolet-corvette-c6",
+  "make": "Chevrolet",
+  "model": "Corvette",
+  "vpic_models": [
+    "Corvette"
+  ],
+  "aliases": [],
+  "name": "Sixth generation (C6)",
+  "code": "C6",
+  "platform": "chevrolet-corvette-c6",
+  "years": [2005, 2013],
+  "market": "US",
+  "summary": "The front-engine Corvette sold from 2005 to 2013.",
+  "engines": [
+    {
+      "slug": "6-0-v8",
+      "name": "6.0L V8 (LS2)"
+    },
+    {
+      "slug": "6-2-v8",
+      "name": "6.2L V8 (LS3)"
+    },
+    {
+      "slug": "7-0-v8",
+      "name": "7.0L V8 (LS7)"
+    },
+    {
+      "slug": "6-2-supercharged",
+      "name": "6.2L supercharged V8 (LS9)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "Coupe and convertible",
+      "offered": [
+        {
+          "engine": "6-0-v8",
+          "years": [2005, 2007]
+        },
+        {
+          "engine": "6-2-v8",
+          "years": [2008, 2013]
+        }
+      ]
+    },
+    {
+      "slug": "grand-sport",
+      "name": "Grand Sport",
+      "offered": [
+        {
+          "engine": "6-2-v8",
+          "years": [2010, 2013]
+        }
+      ]
+    },
+    {
+      "slug": "z06",
+      "name": "Z06",
+      "offered": [
+        {
+          "engine": "7-0-v8",
+          "years": [2006, 2013]
+        }
+      ]
+    },
+    {
+      "slug": "zr1",
+      "name": "ZR1",
+      "offered": [
+        {
+          "engine": "6-2-supercharged",
+          "years": [2009, 2013]
+        }
+      ]
+    },
+    {
+      "slug": "427-convertible",
+      "name": "427 Convertible",
+      "offered": [
+        {
+          "engine": "7-0-v8",
+          "years": [2013, 2013]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2007, 2013],
+      "size": "245/40R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2007, 2013],
+      "size": "285/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "z06"
+      ],
+      "years": [2007, 2013],
+      "size": "275/35R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "z06"
+      ],
+      "years": [2007, 2013],
+      "size": "325/30R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "zr1"
+      ],
+      "years": [2009, 2013],
+      "size": "285/30R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "zr1"
+      ],
+      "years": [2009, 2013],
+      "size": "335/25R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "grand-sport"
+      ],
+      "years": [2010, 2013],
+      "size": "275/35R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "grand-sport"
+      ],
+      "years": [2010, 2013],
+      "size": "325/30R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "427-convertible"
+      ],
+      "years": [2013, 2013],
+      "size": "285/30R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "427-convertible"
+      ],
+      "years": [2013, 2013],
+      "size": "335/25R20",
+      "load_index": null,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "The factory front tire size is not confirmed for 2005-2006.",
+    "The site does not ask about the Z51 or Z07 package or electronic shocks. Parts that differ say so in a note.",
+    "Load ratings of some factory tires are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C6)",
+      "type": "reference",
+      "title": "Wikipedia: Chevrolet Corvette (C6)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2005-2013 Corvette, with the engine and years of each version."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2007-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2007 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2008-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2008 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2009-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2009 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2010-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2010 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2011-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2011 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2012-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2012 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2013-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2013 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,86 @@
+{
+  "title": "Mishimoto oil catch can (F-150, 2015-2025)",
+  "slug": "mishimoto-catch-can-f-150-2021",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Catches oil vapor before it reaches the intake.",
+  "fit_type": "direct",
+  "fit_notes": "Empty the can regularly. It does not fit a 5.0L with an added supercharger.",
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2025],
+      "engines": [
+        "2-7-ecoboost",
+        "5-0-v8",
+        "3-5-ecoboost",
+        "3-5-ecoboost-ho"
+      ]
+    },
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "engines": [
+        "2-7-ecoboost",
+        "5-0-v8",
+        "3-5-ecoboost",
+        "3-5-ecoboost-ho"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2026],
+      "engines": [
+        "3-5-powerboost"
+      ],
+      "note": "Mishimoto names the EcoBoost and not the PowerBoost hybrid."
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2026, 2026],
+      "engines": [
+        "2-7-ecoboost",
+        "5-0-v8",
+        "3-5-ecoboost",
+        "3-5-ecoboost-ho"
+      ],
+      "note": "The list stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMBCC-FRD-11P",
+  "price": {
+    "usd": 169.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/ford/f-150/2022/p/MMBCC-FRD-11P/direct-fit-catch-can-pcv-side-ford-f150-27l-35l-ecoboost-50l-2011.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/ford/f-150/2022/p/MMBCC-FRD-11P/direct-fit-catch-can-pcv-side-ford-f150-27l-35l-ecoboost-50l-2011.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2011 and newer F-150 2.7L, 3.5L EcoBoost and 5.0L. Its list of trucks runs to 2025. Says it does not fit supercharged 5.0L engines. The 2015-2020 trucks are included."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

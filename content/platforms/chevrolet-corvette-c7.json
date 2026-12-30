@@ -1,0 +1,15 @@
+{
+  "slug": "chevrolet-corvette-c7",
+  "name": "Chevrolet Corvette (C7)",
+  "summary": "The last Corvette with the engine in front.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C7)",
+      "type": "reference",
+      "title": "Wikipedia: Chevrolet Corvette (C7)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2014-2019 Corvette, its engines and versions."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

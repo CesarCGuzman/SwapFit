@@ -1,0 +1,15 @@
+{
+  "slug": "honda-s2000",
+  "name": "Honda S2000",
+  "summary": "The two-seat roadster sold in the US from 2000 to 2009. It got a larger engine and other changes for 2004.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_S2000",
+      "type": "reference",
+      "title": "Wikipedia: Honda S2000",
+      "checked": "2026-12-29",
+      "summary": "Covers the car, the larger engine used in the US from 2004 and the CR version."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

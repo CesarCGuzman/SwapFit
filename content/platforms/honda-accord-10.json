@@ -1,0 +1,15 @@
+{
+  "slug": "honda-accord-10",
+  "name": "Honda Accord, tenth generation",
+  "summary": "The 2018-2022 Accord. The 1.5T and 2.0T have different engines, gearboxes and exhausts.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Accord_(tenth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Honda Accord",
+      "checked": "2026-12-29",
+      "summary": "Covers every Accord. The tenth generation was sold in the US from 2018 to 2022."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

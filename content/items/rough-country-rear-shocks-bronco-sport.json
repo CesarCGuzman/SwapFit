@@ -1,0 +1,105 @@
+{
+  "title": "Rough Country N3 rear shocks, 1 to 2 in lift (Bronco Sport, 2021-2026)",
+  "slug": "rough-country-rear-shocks-bronco-sport",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two rear shocks for a lifted Bronco Sport.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2023],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2026],
+      "trims": [
+        "big-bend"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2026],
+      "trims": [
+        "outer-banks"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2023, 2026],
+      "trims": [
+        "heritage"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2026],
+      "trims": [
+        "badlands"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2021],
+      "trims": [
+        "first-edition"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2024, 2025],
+      "trims": [
+        "free-wheeling"
+      ],
+      "note": "The store does not name this version."
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2023, 2023],
+      "trims": [
+        "heritage-limited"
+      ],
+      "note": "The store does not name this version."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Rough Country",
+  "part_number": "23324-A",
+  "price": {
+    "usd": 119.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/rough-country-23324-a-bronco-sport-4wd-n3-rear-shocks-1-2in-lift",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/rough-country-23324-a-bronco-sport-4wd-n3-rear-shocks-1-2in-lift",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2026 Bronco Sport, with the Badlands and First Edition."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

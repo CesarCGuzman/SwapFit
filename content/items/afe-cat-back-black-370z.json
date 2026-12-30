@@ -1,0 +1,50 @@
+{
+  "title": "aFe Takeda cat-back exhaust with black tips (370Z, 2009-2020)",
+  "slug": "afe-cat-back-black-370z",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A 2.5-inch stainless system behind the catalytic converters.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "nissan-370z-z34",
+      "years": [2009, 2020]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-36139-B",
+  "price": {
+    "usd": 1747.8,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-36139-b-takeda-2-1-2-in-304-stainless-steel-cat-back-exhaust-system-w-black-tip",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-36139-b-takeda-2-1-2-in-304-stainless-steel-cat-back-exhaust-system-w-black-tip",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2009-2020 Nissan 370Z."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

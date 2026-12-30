@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { parseRobots, robotsAllow } from "../scripts/lib/fetch-page";
+import { crawlDelay, parseRobots, robotsAllow } from "../scripts/lib/fetch-page";
 import { makeDraft } from "../src/lib/draft";
 import { loadContent } from "../src/lib/load";
 import { htmlToText, pageFacts, yearSpans } from "../src/lib/page-facts";
@@ -9,7 +9,7 @@ import { compare } from "../src/lib/source-check";
 
 const { content } = loadContent();
 const cars = content.generations;
-const explorer = "ford-explorer-u625", miata = "mazda-mx-5-miata-nb";
+const explorer = "ford-explorer-u625", miataNa = "mazda-mx-5-miata-na", miata = "mazda-mx-5-miata-nb";
 
 describe("reading a product page", () => {
   it("reads the ways people write years", () => {
@@ -23,6 +23,7 @@ describe("reading a product page", () => {
     const { fits } = pageFacts("<li>2020-2027 Ford Explorer ST 3.0L AWD</li><li>1990-2005 Mazda Miata</li>", cars);
     expect(fits.map(({ line, ...f }) => f)).toEqual([
       { generation: explorer, years: [2020, 2026], trims: ["st"], engines: ["3-0-ecoboost"] },
+      { generation: miataNa, years: [1990, 1997], trims: [], engines: [] },
       { generation: miata, years: [1999, 2005], trims: [], engines: [] },
     ]);
   });
@@ -36,6 +37,11 @@ describe("reading a product page", () => {
     expect(pageFacts("<p>2017-2020 Toyota 86</p>", cars).fits).toHaveLength(1);
   });
   it("drops scripts and reads entities", () => expect(htmlToText("<script>x</script><p>A &amp; B&#39;s</p>")).toBe("A & B's"));
+  it("waits as long as a site asks", () => {
+    expect(crawlDelay("User-agent: x\nCrawl-delay: 9\n\nUser-agent: *\nDisallow: /a\nCrawl-delay: 5")).toBe(5000);
+    expect(crawlDelay("User-agent: x\nCrawl-delay: 9")).toBe(0);
+    expect(crawlDelay("User-agent: *\nCrawl-delay: 9999")).toBe(30_000);
+  });
   it("obeys robots.txt", () => {
     const r = parseRobots("User-agent: other\nDisallow: /\n\nUser-agent: *\nDisallow: /cart\nDisallow: /*.pdf$\nAllow: /cart/help");
     expect(["/", "/cart/x", "/cart/help", "/a.pdf", "/a.pdf?x"].map((p) => robotsAllow(r, p))).toEqual([true, false, true, false, true]);

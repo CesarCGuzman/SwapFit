@@ -1,0 +1,56 @@
+{
+  "title": "Mishimoto oil cooler kit with thermostat (S2000, 2000-2009)",
+  "slug": "mishimoto-oil-cooler-thermostatic-s2000",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "The same kit with a thermostat that lets the oil warm up first.",
+  "fit_type": "direct",
+  "fit_notes": "On 2000-2003 (AP1) cars you have to bend the air conditioning lines slightly.",
+  "fits": [
+    {
+      "generation": "honda-s2000-ap",
+      "years": [2000, 2009]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto oil cooler kit",
+      "item": "mishimoto-oil-cooler-s2000",
+      "why": "Both replace the same part, so choose one."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMOC-S2K-00TBK",
+  "price": {
+    "usd": 616.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/honda/p/MMOC-S2K-00TBK/oil-cooler-kit-black-thermostatic-fits-honda-s2000-2000-2009.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/honda/p/MMOC-S2K-00TBK/oil-cooler-kit-black-thermostatic-fits-honda-s2000-2000-2009.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2000-2009 S2000."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,69 @@
+{
+  "title": "aFe Mach Force-Xp cat-back exhaust (Camaro SS manual, 2016-2024)",
+  "slug": "afe-cat-back-camaro-ss",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A 3-inch stainless system with black tips.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "chevrolet-camaro-gen-6",
+      "years": [2016, 2024],
+      "trims": [
+        "ss"
+      ],
+      "note": "The page lists manual cars only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "chevrolet-camaro-gen-6",
+      "years": [2020, 2024],
+      "trims": [
+        "lt1"
+      ],
+      "note": "The page names the SS. The LT1 has the same engine, but ask the maker first."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-34069-B",
+  "price": {
+    "usd": 2698.2,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-34069-b-mach-force-xp-3-304-stainless-steel-cat-back-exhaust-system",
+  "power": [
+    {
+      "claim": "Up to +13 hp and +10 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-34069-b-mach-force-xp-3-304-stainless-steel-cat-back-exhaust-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-34069-b-mach-force-xp-3-304-stainless-steel-cat-back-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2024 Camaro SS with a manual."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

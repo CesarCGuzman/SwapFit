@@ -1,0 +1,55 @@
+{
+  "title": "aFe throttle body spacers (Mustang GT and Dark Horse, 2024-2026)",
+  "slug": "afe-throttle-spacer-s650-gt",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Spacers between the throttle bodies and the engine.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "dark-horse"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-33026N",
+  "price": {
+    "usd": 228.47,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-33026n-silver-bullet-throttle-body-spacer",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-33026n-silver-bullet-throttle-body-spacer",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2024-2026 Mustang GT and Dark Horse. Gives the price and California restriction."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

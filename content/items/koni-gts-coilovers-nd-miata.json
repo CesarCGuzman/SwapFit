@@ -1,0 +1,60 @@
+{
+  "title": "Koni GTS coilovers (Miata 2016-2026, Fiat 124)",
+  "slug": "koni-gts-coilovers-nd-miata",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Height-adjustable Koni shocks and springs that keep nearly all the factory wheel travel.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026]
+    },
+    {
+      "generation": "fiat-124-spider-2017",
+      "years": [2017, 2020]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata lowering springs",
+      "item": "flyin-miata-springs-nd",
+      "why": "Both replace the springs, so choose one set."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Koni",
+  "part_number": "13-16440",
+  "price": {
+    "usd": 1899,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/koni-gts-coilover-kit-nd",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/koni-gts-coilover-kit-nd",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2026 Miata and Fiat 124, RF and Fiat 124. Gives the spring rates, travel, warranty and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "A Miata specialist that tested this kit lists these years. We have not read a page from Koni.",
+  "last_reviewed": "2026-12-29"
+}

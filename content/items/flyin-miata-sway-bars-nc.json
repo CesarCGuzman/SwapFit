@@ -1,0 +1,50 @@
+{
+  "title": "Flyin' Miata front and rear sway bars (Miata, 2006-2015)",
+  "slug": "flyin-miata-sway-bars-nc",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Bars with two front settings and three rear settings. Brackets and bushings are included.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc",
+      "years": [2006, 2015]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "13-36500 2006-15",
+  "price": {
+    "usd": 399,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/nc-flyin-miata-sway-bars",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/nc-flyin-miata-sway-bars",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2006-2015 Miata, with either roof. Gives the bar sizes, settings, contents and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years.",
+  "last_reviewed": "2026-12-29"
+}

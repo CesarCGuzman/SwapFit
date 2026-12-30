@@ -1,0 +1,62 @@
+{
+  "title": "Eibach front sway bar (S2000, 2000-2009)",
+  "slug": "eibach-front-sway-bar-s2000",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A 32 mm front bar for less lean in corners. The front bar has 2 settings.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-s2000-ap",
+      "years": [2000, 2009],
+      "trims": [
+        "base"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "honda-s2000-ap",
+      "years": [2008, 2009],
+      "trims": [
+        "cr"
+      ],
+      "note": "Eibach lists the base car only."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "4043.310",
+  "price": {
+    "usd": 299.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/4043.310",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/4043.310",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2000-2009 Honda S2000 Base."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

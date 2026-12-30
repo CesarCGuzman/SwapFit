@@ -1,0 +1,83 @@
+{
+  "title": "Hawk Performance Ceramic front brake pads (Mustang GT with Brembos, Boss 302 and GT500, 2007-2014)",
+  "slug": "hawk-performance-ceramic-front-brake-pads-mustang-s197-brembo-f",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Quiet, low-dust ceramic pads for the street.",
+  "fit_type": "direct",
+  "fit_notes": "Hawk has another pad for GT brakes without Brembos. Check yours first.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2011, 2014],
+      "trims": [
+        "gt"
+      ],
+      "note": "GT: only with the Brembo brakes."
+    },
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2012, 2013],
+      "trims": [
+        "boss-302"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2007, 2012],
+      "trims": [
+        "gt500"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2013, 2014],
+      "trims": [
+        "gt500"
+      ],
+      "note": "This car has six-piston calipers. Hawk has a different pad for them."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "G-Loc front brake pads",
+      "item": "g-loc-front-brake-pads-mustang-s197-brembo-f",
+      "why": "Both are the same set of pads, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Hawk",
+  "part_number": "HB453Z.585",
+  "price": {
+    "usd": 193.49,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/hawk-hb453z-585-s197-front-street-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/hawk-hb453z-585-s197-front-street-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title names the 2007-2014 GT, Boss 302 and GT500."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -5,10 +5,11 @@ import { ConfidenceMark } from "@/components/marks";
 import { MyFit } from "@/components/my-fit";
 import { Sources } from "@/components/sources";
 import { getBuildsWith, getGenerations, getItem, getItems } from "@/lib/data";
-import { fitTable, isRelevant } from "@/lib/fitment";
+import { carsFor, fitTable } from "@/lib/fitment";
 import { CONFIDENCE_LABEL, FIT_TYPE_LABEL, SECTION_LABEL, carName, categoryLabel, fitLabel, isWeak, longDate, usd, yearRange } from "@/lib/labels";
 import type { Item } from "@/lib/schema";
 import { tireLoadWarnings } from "@/lib/tires";
+import { keepTogether } from "@/components/title";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -17,7 +18,7 @@ export async function generateStaticParams() { return (await getItems()).map((i)
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const i = await getItem((await params).slug);
   if (!i) return {};
-  const cars = (await getGenerations()).filter((g) => isRelevant(i, g)).map((g) => `${g.make} ${g.model}`);
+  const cars = [...new Set(carsFor(i, await getGenerations()).map((g) => `${g.make} ${g.model}`))];
   return {
     title: i.universal ? i.title : `${i.title} fitment for ${cars.join(" and ")}`,
     description: i.summary,
@@ -80,7 +81,7 @@ export default async function PartPage({ params }: Props) {
   const i = await getItem((await params).slug);
   if (!i) notFound();
   const [all, builds] = await Promise.all([getGenerations(), getBuildsWith(i)]);
-  const relevant = all.filter((g) => isRelevant(i, g));
+  const relevant = carsFor(i, all);
   const platforms = new Set(relevant.map((g) => g.platform));
   const cars = all.filter((g) => platforms.has(g.platform));
   const loadWarnings = [...new Set(relevant.flatMap((g) => tireLoadWarnings(i, g)))];
@@ -89,7 +90,7 @@ export default async function PartPage({ params }: Props) {
     <article>
       <div className="wrap py-10">
         <p>{SECTION_LABEL[i.section]}: {categoryLabel(i.category)}</p>
-        <h1 className="mt-2 max-w-4xl text-5xl sm:text-6xl">{i.title}</h1>
+        <h1 className="mt-2 max-w-4xl text-5xl sm:text-6xl">{keepTogether(i.title)}</h1>
         {i.sample && <p className="mt-3 inline-block bg-paint px-3 py-1 font-semibold text-[#15191c]">Sample data, not a real part</p>}
         <p className="mt-4 max-w-prose text-lg">{i.summary}</p>
       </div>

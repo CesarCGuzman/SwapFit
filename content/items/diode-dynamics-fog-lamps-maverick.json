@@ -1,0 +1,62 @@
+{
+  "title": "Diode Dynamics Elite LED fog lamps (Maverick, 2022-2024)",
+  "slug": "diode-dynamics-fog-lamps-maverick",
+  "section": "mods",
+  "category": "lighting",
+  "summary": "Brighter fog lamps that plug into the factory wiring. Sold in cool white or yellow.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2024],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ],
+      "note": "The page says it does not fit the FX4 package or trucks with tow hooks."
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-maverick",
+      "years": [2025, 2026],
+      "note": "The page says it does not fit 2025 and newer trucks."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Diode Dynamics",
+  "part_number": "DD7768",
+  "price": {
+    "usd": 299.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/diode-dynamics-dd7768-maverick-elite-led-fog-lamp-kit-cool-white",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/diode-dynamics-dd7768-maverick-elite-led-fog-lamp-kit-cool-white",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2022-2024 XL, XLT and Lariat. Says it does not fit the FX4, the Tremor, 2025 trucks or trucks with tow hooks."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

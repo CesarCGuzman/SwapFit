@@ -1,0 +1,62 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (Camaro 2.0T 2016-2023, Camaro V6 2016-2024)",
+  "slug": "eibach-pro-kit-camaro-2-0t-camaro-v6",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the front about 0.6 in and the rear about 0.9 in. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "chevrolet-camaro-gen-6",
+      "years": [2016, 2023],
+      "engines": [
+        "2-0-turbo"
+      ],
+      "note": "Eibach lists the coupe only. Ask first about a convertible."
+    },
+    {
+      "generation": "chevrolet-camaro-gen-6",
+      "years": [2016, 2024],
+      "engines": [
+        "3-6-v6"
+      ],
+      "note": "Eibach lists the coupe only. Ask first about a convertible."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-23-018-02-22",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E10-23-018-02-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E10-23-018-02-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2016-2024 Chevrolet Camaro Coupe 2.0L Turbo; 2016-2024 Chevrolet Camaro Coupe 3.6L V6."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

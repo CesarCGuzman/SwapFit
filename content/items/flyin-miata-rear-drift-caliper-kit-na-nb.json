@@ -1,0 +1,68 @@
+{
+  "title": "Flyin' Miata rear drift caliper kit (Miata, 1990-2005)",
+  "slug": "flyin-miata-rear-drift-caliper-kit-na-nb",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "A second rear caliper for a hydraulic handbrake.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Check wheel clearance with the store's paper template first.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na"
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Rear rotors for 2001-2005 Sport brakes",
+      "item": "flyin-miata-sport-rear-rotors-nb",
+      "why": "The kit is built around these rotors and does not include them."
+    },
+    {
+      "name": "Hydraulic handbrake",
+      "why": "The kit has nothing to work the drift calipers."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Rear brake kit with separate parking brake",
+      "item": "flyin-miata-rear-parking-brake-kit-na-nb",
+      "why": "Both replace the same brakes, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "14-166XX",
+  "price": {
+    "usd": 1347,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/na-nb-rear-drift-caliper-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/na-nb-rear-drift-caliper-kit",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 1990-1997 and 1999-2005 Miata, including the 2004-2005 Mazdaspeed. Says rotors and the hydraulic handbrake are not included."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

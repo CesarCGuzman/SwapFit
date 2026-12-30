@@ -1,0 +1,56 @@
+{
+  "title": "BC Racing DS coilovers (Fiesta ST, 2014-2019)",
+  "slug": "bc-racing-ds-coilovers-fiesta-st",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Street-focused coilovers with adjustable height and damping.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-fiesta-st",
+      "years": [2014, 2019]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "BC Racing RM coilovers",
+      "item": "bc-racing-rm-coilovers-fiesta-st",
+      "why": "Both replace the springs and shocks, so choose one."
+    }
+  ],
+  "difficulty": "shop",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "BC Racing",
+  "part_number": "E-13-DS-DA",
+  "price": {
+    "usd": 1395.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/bc-racing-e-13-ds-fiesta-/-fiesta-st-fwd-coilovers-ds-series",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/bc-racing-e-13-ds-fiesta-/-fiesta-st-fwd-coilovers-ds-series",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2011-2019 Fiesta ST."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,81 @@
+{
+  "title": "aFe Twisted Steel mid-pipe (Civic 1.5 turbo and Si, 2016-2021)",
+  "slug": "afe-mid-pipe-civic-1-5t",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless pipe between the front pipe and the rest of the exhaust.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-10",
+      "years": [2016, 2021],
+      "trims": [
+        "ex-sedan",
+        "ex-t-sedan",
+        "ex-l-sedan",
+        "touring-sedan",
+        "ex-t-coupe",
+        "ex-coupe",
+        "ex-l-coupe",
+        "touring-coupe",
+        "lx-hatch",
+        "ex-hatch",
+        "ex-l-hatch",
+        "sport-hatch",
+        "sport-touring-hatch"
+      ],
+      "engines": [
+        "1-5-turbo"
+      ]
+    },
+    {
+      "generation": "honda-civic-10",
+      "years": [2017, 2020],
+      "trims": [
+        "si"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "48-36605",
+  "price": {
+    "usd": 441.9,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-48-36605-twisted-steel-down-pipe-rear",
+  "power": [
+    {
+      "claim": "Up to +8 hp and +16 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-48-36605-twisted-steel-down-pipe-rear"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-48-36605-twisted-steel-down-pipe-rear",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2021 Civic and Civic Si with the 1.5L turbo."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

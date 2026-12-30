@@ -1,0 +1,65 @@
+{
+  "title": "Flyin' Miata Stage 1 turbo kit (Miata, 2006-2015)",
+  "slug": "flyin-miata-stage-1-turbo-nc",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A complete turbo kit for the factory 2.0L engine, with its own tune.",
+  "fit_type": "direct",
+  "fit_notes": "For left-hand-drive cars with the factory 2.0L engine. The washer bottle has to move, and only the US bottle fits.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc",
+      "years": [2006, 2015]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": [
+    "The idle can stumble for a few seconds on a cold start."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": "Legal in California under approval D-601-6, which names this kit and these years.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Flyin' Miata",
+  "part_number": "22-17450",
+  "price": {
+    "usd": 5825.99,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/flyin-miata-stage-1-turbo-system-2006-15",
+  "power": [
+    {
+      "claim": "About 220 hp at the wheels at 8 psi, or 240 hp at 11 psi",
+      "basis": "manufacturer-claim",
+      "source_url": "https://flyinmiata.com/products/flyin-miata-stage-1-turbo-system-2006-15"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/flyin-miata-stage-1-turbo-system-2006-15",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2006-2015 Miata, with either roof. Gives the California approval number, power at two boost levels and the starting price."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-601-6.pdf",
+      "type": "reference",
+      "title": "California Air Resources Board: approval D-601-6",
+      "checked": "2026-12-29",
+      "summary": "The state approval lists kit 22-17450 for the 2006-2015 Miata with the 2.0L engine."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that makes the kit lists these years.",
+  "last_reviewed": "2026-12-29"
+}

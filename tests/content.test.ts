@@ -1,10 +1,11 @@
-import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { checkFit, fitTable, isRelevant } from "../src/lib/fitment";
+import { carsFor, checkFit, fitTable, isRelevant } from "../src/lib/fitment";
 import { fitLabel } from "../src/lib/labels";
 import { loadContent } from "../src/lib/load";
+import { forList, forPicker } from "../src/lib/slim";
 import { modelChoices, otherYears } from "../src/lib/picker";
 import { checkContent, checkItem } from "../src/lib/rules";
 import { ItemSchema, type Item, type Source } from "../src/lib/schema";
@@ -24,6 +25,12 @@ const make = (over: Partial<Item>) => ({ ...structuredClone(intake), power: [], 
 describe("real content", () => {
   it("passes every rule", () => expect(problems).toEqual([]));
   it("holds no sample data", () => expect(content.items.some((i) => i.sample)).toBe(false));
+});
+
+it("notices the same part entered twice", () => {
+  const twin = make({ slug: "twin" });
+  const said = checkContent({ ...content, items: [...content.items, twin] }).filter((p) => p.where === "twin").map((p) => p.message);
+  expect(said.some((m) => m.includes(`same part as "${intake.slug}"`))).toBe(true);
 });
 
 describe("fitment", () => {
@@ -73,6 +80,10 @@ describe("fitment", () => {
     expect([isRelevant(bar, first), isRelevant(bar, second)]).toEqual([true, true]);
     expect(checkFit(bar, first, { trim: "ts" }).status).toBe("not-confirmed");
   });
+  it("puts the car a part was made for first", () => {
+    const wheel = item("kogeki-17x8-nd-miata");
+    expect(carsFor(wheel, content.generations).map((g) => g.code)).toEqual(["ND", "NA", "NB", null]);
+  });
 });
 
 describe("rules", () => {
@@ -112,9 +123,11 @@ describe("sample data", () => {
   it("fails validation if it sits with real items", () => {
     const dir = mkdtempSync(path.join(tmpdir(), "content-"));
     try {
-      cpSync("content", dir, { recursive: true });
-      const f = path.join(dir, "items", `${intake.slug}.json`);
-      writeFileSync(f, JSON.stringify({ ...JSON.parse(readFileSync(f, "utf8")), sample: true }));
+      // Only this item and the cars it needs: copying every item is slow on Windows.
+      for (const folder of ["platforms", "vehicles"]) cpSync(path.join("content", folder), path.join(dir, folder), { recursive: true });
+      mkdirSync(path.join(dir, "items"));
+      const name = path.join("items", `${intake.slug}.json`);
+      writeFileSync(path.join(dir, name), JSON.stringify({ ...JSON.parse(readFileSync(path.join("content", name), "utf8")), sample: true }));
       expect(loadContent(dir).problems.map((p) => p.message).join()).toContain("sample data");
     } finally { rmSync(dir, { recursive: true, force: true }); }
   });
@@ -162,7 +175,7 @@ describe("tire calculator", () => {
 
 describe("browsing a section", () => {
   const none = { category: "", bolts: false, hideUnfit: false };
-  const slugs = (r: { i: Item }[]) => r.map((x) => x.i.slug);
+  const slugs = (r: { i: { slug: string } }[]) => r.map((x) => x.i.slug);
   const items = [intake, cooler, adapter];
   it("lists every part, and what it is for, until a car is picked", () => {
     const all = browse(items, content.generations, null, {}, none);
@@ -185,6 +198,17 @@ describe("browsing a section", () => {
     expect(slugs(browse(items, content.generations, null, {}, { ...none, category: "cooling" }))).toEqual([cooler.slug]);
     expect(slugs(browse(items, content.generations, null, {}, { ...none, bolts: true }))).toEqual([intake.slug]);
   });
+  it("searches titles, brands and part numbers", () => {
+    const find = (search: string) => slugs(browse([intake, cooler], content.generations, null, {}, { ...none, search }));
+    if (intake.section !== "mods") throw new Error("the intake is a mod");
+    expect(find(intake.part_number!.toLowerCase().replace("-", ""))).toEqual([intake.slug]);
+    expect(find(`intake ${intake.brand}`)).toEqual([intake.slug]);
+    expect(find("no such part")).toEqual([]);
+  });
+  it("judges fit the same from the short version of a part", () => {
+    for (const i of items) for (const g of content.generations)
+      expect(checkFit(forList(i), forPicker(g), {}).status).toBe(checkFit(i, g, {}).status);
+  });
 });
 
 describe("picker", () => {
@@ -197,8 +221,9 @@ describe("picker", () => {
   });
 });
 
+// Four-digit names such as a truck model are skipped: they look like any other number in the code.
 it("keeps car names out of the code", async () => {
   const { globSync } = await import("node:fs");
-  const names = new RegExp(`\\b(${[...new Set(content.generations.flatMap((g) => [g.make, g.model, ...g.aliases]))].join("|")})\\b`, "i");
+  const names = new RegExp(`\\b(${[...new Set(content.generations.flatMap((g) => [g.make, g.model, ...g.aliases]))].filter((n) => n.length > 1 && !/^\d{4}$/.test(n)).join("|")})\\b`, "i");
   for (const f of globSync("src/**/*.{ts,tsx,css}")) expect(readFileSync(f, "utf8"), f).not.toMatch(names);
 });

@@ -1,0 +1,54 @@
+{
+  "title": "Mishimoto oil catch can (GR Supra 3.0, 2020-2026)",
+  "slug": "mishimoto-catch-can-supra-3-0",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Catches oil vapor before it reaches the intake.",
+  "fit_type": "direct",
+  "fit_notes": "Empty the can regularly.",
+  "fits": [
+    {
+      "generation": "toyota-gr-supra-j29",
+      "years": [2020, 2026],
+      "engines": [
+        "3-0-turbo"
+      ],
+      "note": "The page says 2020 and newer."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMBCC-SUP-20CBE",
+  "price": {
+    "usd": 259.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/toyota/gr-supra/p/MMBCC-SUP-20CBE/toyota-supra-baffled-oil-catch-can-2020.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/toyota/gr-supra/p/MMBCC-SUP-20CBE/toyota-supra-baffled-oil-catch-can-2020.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020 and newer Supra 3.0L. The factory engine cover needs no changes."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

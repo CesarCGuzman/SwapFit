@@ -1,0 +1,93 @@
+{
+  "title": "aFe Vulcan rear-exit cat-back exhaust (F-150, 2021-2026)",
+  "slug": "afe-vulcan-rear-cat-back-f-150-2021",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A 3 in stainless system with two rear exits and black tips.",
+  "fit_type": "direct",
+  "fit_notes": "Fits crew and extended cabs with the 145 to 164 in wheelbases.",
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2026],
+      "trims": [
+        "xl",
+        "stx",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "engines": [
+        "2-7-ecoboost",
+        "5-0-v8",
+        "3-5-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2026],
+      "trims": [
+        "tremor"
+      ],
+      "note": "aFe sells other systems for the Tremor."
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2026],
+      "engines": [
+        "3-5-powerboost"
+      ],
+      "note": "aFe does not name the PowerBoost hybrid."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Vulcan side-exit cat-back exhaust",
+      "item": "afe-vulcan-side-cat-back-f-150-2021",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-33127-B",
+  "price": {
+    "usd": 1314.9,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-33127-b-vulcan-series-3-in-304-stainless-steel-cat-back-exhaust-system-w-black-tips",
+  "power": [
+    {
+      "claim": "Up to +10 hp and +11 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-33127-b-vulcan-series-3-in-304-stainless-steel-cat-back-exhaust-system-w-black-tips"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-33127-b-vulcan-series-3-in-304-stainless-steel-cat-back-exhaust-system-w-black-tips",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2026 F-150 2.7L, 3.5L and 5.0L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

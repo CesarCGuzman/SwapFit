@@ -1,0 +1,68 @@
+{
+  "title": "Mishimoto intercooler pipes (GTI manual, 2022-2024)",
+  "slug": "mishimoto-charge-pipes-gti-mk8",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Aluminum pipes to and from the factory intercooler.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "volkswagen-gti-mk8",
+      "years": [2022, 2024],
+      "note": "Manual cars only."
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "volkswagen-gti-mk8",
+      "years": [2025, 2026],
+      "note": "These years come only with the DSG automatic, which Mishimoto says it does not fit."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe hot and cold charge pipes",
+      "item": "afe-charge-pipes-gti-mk8",
+      "why": "Both replace the same part, so choose one."
+    },
+    {
+      "name": "Mishimoto intercooler with pipes",
+      "item": "mishimoto-intercooler-kit-gti-mk8",
+      "why": "The kit already includes these pipes."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMICP-MK8-22WBK",
+  "price": {
+    "usd": 416.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/volkswagen/gti/p/MMICP-MK8-22WBK/intercooler-pipe-kit-volkswagen-gti-mk8-mqb-2022-wrinkle-black.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/volkswagen/gti/p/MMICP-MK8-22WBK/intercooler-pipe-kit-volkswagen-gti-mk8-mqb-2022-wrinkle-black.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "The page says manual cars only, and that it will not fit the DSG automatic."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

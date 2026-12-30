@@ -1,0 +1,55 @@
+{
+  "title": "Mishimoto fan shroud kit (Miata, 1990-1997)",
+  "slug": "mishimoto-fan-shroud-na-miata",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "An aluminum shroud with two 12-inch fans.",
+  "fit_type": "direct",
+  "fit_notes": "Fits the factory radiator and the Mishimoto one.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1994, 1997]
+    },
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1993],
+      "note": "You may have to cut and splice the factory A/C fan connector."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMFS-MIA-90",
+  "price": {
+    "usd": 254.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/mazda/miata/p/MMFS-MIA-90/performance-aluminum-fan-shroud-kit-polished-fits-mazda-miata-1990-1997.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/mazda/miata/p/MMFS-MIA-90/performance-aluminum-fan-shroud-kit-polished-fits-mazda-miata-1990-1997.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1990-1997 Miata with the factory or Mishimoto radiator, and warns about wiring on 1990-1993 cars."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "aFe downpipe with catalyst (Camaro 2.0L turbo, 2016-2019)",
+  "slug": "afe-downpipe-camaro-2-0",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A 3-inch downpipe with a high-flow catalytic converter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "chevrolet-camaro-gen-6",
+      "years": [
+        2016,
+        2019
+      ],
+      "engines": [
+        "2-0-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not for cars certified for California.",
+    "street_legal": "aFe says you may replace a catalytic converter only if it is missing, has failed, or the car is more than five years old or past 50,000 miles with a documented need. Check your state rules."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "48-34126-HC",
+  "price": {
+    "usd": 1395.45,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-48-34126-hc-twisted-steel-down-pipe-3-in-304-stainless-steel-w-cat",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-48-34126-hc-twisted-steel-down-pipe-3-in-304-stainless-steel-w-cat",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2019 Camaro 2.0L turbo."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

@@ -32,7 +32,8 @@
     "The steering rack has to lose its power assist, so steering effort goes up.",
     "If the back of the transmission sits too low, the driveline can vibrate and the valve cover can touch the hood.",
     "The guide says to raise the engine fuse from 15A to 20A and the room fuse from 10A to 15A, or one will likely blow on the first drive.",
-    "The wiring steps come from a 1999-2000 car. Other years need their own wiring diagram."
+    "The wiring steps come from a 1999-2000 car. Other years need their own wiring diagram.",
+    "On most 1990-1997 cars, the shelf at the back of the engine bay may need trimming by about half an inch."
   ],
   "concerns": {
     "warranty": null,
@@ -60,13 +61,18 @@
     }
   ],
   "programming": "Runs on a 2002-2004 Acura RSX engine computer with Hondata KPro, not the Miata computer. That is the only setup the kit maker supports.",
-  "title": "Honda K24A2 engine swap (KMiata kit)",
+  "title": "Honda K24A2 engine swap (Miata, 1990-2005, KMiata kit)",
   "slug": "honda-k24a2-swap-nb-miata",
   "category": "engine",
   "summary": "Puts the older 2.4L Acura TSX engine in the Miata on its original transmission. This version replaces the factory front subframe with a tubular one.",
   "fit_type": "needs-modification",
   "fit_notes": "You cut a notch in the transmission housing for the starter and cut the hydraulic inlets off the steering rack. The dash has to come out for wiring.",
   "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1997],
+      "note": "1990-1997 cars also need a 1999-2005 steering rack and lower joint, a fuel pressure regulator, their return fuel line and a 1999-2005 throttle cable."
+    },
     {
       "generation": "mazda-mx-5-miata-nb",
       "trims": [

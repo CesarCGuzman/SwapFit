@@ -1,0 +1,66 @@
+{
+  "title": "Steeda lowering springs (Explorer, 2011-2019)",
+  "slug": "steeda-lowering-springs-explorer-2011",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lower the front about 0.9 in and the rear about 1.4 in.",
+  "fit_type": "direct",
+  "fit_notes": "The drop can vary with the version. Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u502",
+      "years": [2011, 2019],
+      "trims": [
+        "base",
+        "xlt",
+        "limited",
+        "sport",
+        "platinum"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u502",
+      "years": [2013, 2019],
+      "trims": [
+        "police"
+      ],
+      "note": "The store does not name the police version."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "hard",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-8202",
+  "price": {
+    "usd": 359.96,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-8202-explorer-lowering-springs",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-8202-explorer-lowering-springs",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2011-2019 Explorer Base, XLT, Limited, Sport and Platinum."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

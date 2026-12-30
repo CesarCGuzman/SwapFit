@@ -1,0 +1,64 @@
+{
+  "title": "Mishimoto radiator kit (GR Supra 3.0, 2020-2026)",
+  "slug": "mishimoto-radiator-kit-gr-supra",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "The main radiator and the two extra radiators in one kit.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-gr-supra-j29",
+      "years": [2020, 2026],
+      "engines": [
+        "3-0-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto aluminum radiator",
+      "item": "mishimoto-radiator-supra-3-0",
+      "why": "The kit already includes the radiator."
+    },
+    {
+      "name": "Mishimoto extra radiators",
+      "item": "mishimoto-aux-radiators-supra-3-0",
+      "why": "The kit already includes these radiators."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRAD-SUP-20K",
+  "price": {
+    "usd": 1220.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/toyota-gr-supra-30-aluminum-radiator-kit-2020.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/toyota-gr-supra-30-aluminum-radiator-kit-2020.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020 and newer GR Supra 3.0."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

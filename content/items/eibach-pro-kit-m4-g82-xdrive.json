@@ -1,0 +1,71 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (M4 Competition xDrive, 2022-2026)",
+  "slug": "eibach-pro-kit-m4-g82-xdrive",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the front about 0.9 in and the rear about 0.5 in. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "bmw-m4-g82",
+      "years": [2022, 2026],
+      "trims": [
+        "competition-xdrive"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "bmw-m4-g82",
+      "years": [2022, 2026],
+      "trims": [
+        "convertible"
+      ],
+      "note": "Eibach lists the coupe (G82), not the convertible."
+    },
+    {
+      "generation": "bmw-m4-g82",
+      "years": [2023, 2025],
+      "trims": [
+        "csl",
+        "cs"
+      ],
+      "note": "Eibach does not name the CSL or CS."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-20-049-09-22",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E10-20-049-09-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E10-20-049-09-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the M4 Competition with all-wheel drive (G82)."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

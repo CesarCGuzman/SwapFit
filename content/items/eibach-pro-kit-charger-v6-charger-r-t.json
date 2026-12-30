@@ -1,0 +1,79 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (Charger V6, Charger R/T 2015-2023)",
+  "slug": "eibach-pro-kit-charger-v6-charger-r-t",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the car about 1.2 to 1.5 in, depending on the version. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "trims": [
+        "se",
+        "sxt",
+        "gt"
+      ],
+      "note": "For rear-wheel drive only."
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "trims": [
+        "rt"
+      ],
+      "note": "For rear-wheel drive cars without self-leveling suspension."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "dodge-charger",
+      "years": [2017, 2018],
+      "trims": [
+        "daytona"
+      ],
+      "note": "Eibach does not name the Daytona."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Sportline lowering springs (Charger V6, Charger R/T 2015-2023)",
+      "item": "eibach-sportline-charger-v6-charger-r-t",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "28105.140",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/28105.140",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/28105.140",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2015-2024 Dodge Charger 3.6L V6 RWD; 2015-2024 Dodge Charger R/T RWD | Excludes Self Leveling."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Borne Off-Road bus bar kit (Bronco and Bronco Raptor, 2021-2026)",
+  "slug": "borne-bus-bar-bronco",
+  "section": "mods",
+  "category": "electronics",
+  "summary": "A tidy power connection point for lights and accessories.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2021, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "BNLT-BR-21-BUS",
+  "price": {
+    "usd": 134.5,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/ford/p/BNLT-BR-21-BUS/bus-bar-kit-ford-bronco-and-bronco-raptor-direct-fit-2021.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/ford/p/BNLT-BR-21-BUS/bus-bar-kit-ford-bronco-and-bronco-raptor-direct-fit-2021.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021 and newer Bronco and Bronco Raptor."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

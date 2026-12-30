@@ -1,0 +1,50 @@
+{
+  "title": "Mishimoto oil catch can (Focus ST, 2013-2018)",
+  "slug": "mishimoto-catch-can-focus-st",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A can that catches oil mist before it reaches the intake.",
+  "fit_type": "direct",
+  "fit_notes": "Empty the can regularly.",
+  "fits": [
+    {
+      "generation": "ford-focus-st",
+      "years": [2013, 2018]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMBCC-FOST-13PBE2",
+  "price": {
+    "usd": 219.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/ford-focus-st-baffled-oil-catch-can-2013.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/ford-focus-st-baffled-oil-catch-can-2013.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2013-2018 Focus ST."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

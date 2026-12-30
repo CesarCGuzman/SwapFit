@@ -1,0 +1,92 @@
+{
+  "title": "Borla S-Type cat-back exhaust (Explorer ST)",
+  "slug": "borla-s-type-catback-explorer-st",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless exhaust that is sporty but quieter than the ATAK version.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "king-ranch",
+        "platinum",
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "The store names only the ST, even though this trim can have the same engine."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe cat-back exhaust",
+      "item": "afe-catback-explorer-st",
+      "why": "Both replace the rear of the exhaust, so choose one."
+    },
+    {
+      "name": "Borla ATAK cat-back exhaust",
+      "item": "borla-atak-catback-explorer-st-aviator",
+      "why": "Both replace the rear of the exhaust, so choose one."
+    },
+    {
+      "name": "Thermal R&D 3-inch cat-back exhaust",
+      "item": "thermal-rd-3in-catback-explorer-st",
+      "why": "Both replace the rear of the exhaust, so choose one."
+    },
+    {
+      "name": "MBRP cat-back exhaust",
+      "item": "mbrp-catback-explorer-st",
+      "why": "Both replace the rear of the exhaust, so choose one."
+    },
+    {
+      "name": "MRT axle-back exhaust",
+      "item": "mrt-axle-back-explorer",
+      "why": "Both replace the rear of the exhaust, so choose one."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Borla",
+  "part_number": "140820",
+  "price": {
+    "usd": 1799.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/borla-140820-explorer-s-type-cat-back-exhuast",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/borla-140820-explorer-s-type-cat-back-exhuast",
+      "type": "retailer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2026 Explorer ST. Gives the material, price and difficulty."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

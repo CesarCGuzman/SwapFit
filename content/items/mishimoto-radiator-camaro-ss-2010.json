@@ -1,0 +1,53 @@
+{
+  "title": "Mishimoto aluminum radiator (Camaro SS, 2010-2011)",
+  "slug": "mishimoto-radiator-camaro-ss-2010",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A larger metal radiator in the factory spot.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "chevrolet-camaro-gen-5",
+      "years": [2010, 2011],
+      "trims": [
+        "ss"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRAD-CSS-10",
+  "price": {
+    "usd": 574.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/mishimoto-chevrolet-camaro-aluminum-radiator.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/mishimoto-chevrolet-camaro-aluminum-radiator.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2010-2011 Camaro SS."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

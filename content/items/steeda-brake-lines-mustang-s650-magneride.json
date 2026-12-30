@@ -1,0 +1,67 @@
+{
+  "title": "Steeda braided brake lines for MagneRide (Mustang GT and Dark Horse, 2024-2025)",
+  "slug": "steeda-brake-lines-mustang-s650-magneride",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Stainless steel hoses for cars with the MagneRide suspension.",
+  "fit_type": "direct",
+  "fit_notes": "Bleed the brakes after fitting.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2025],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "dark-horse"
+      ],
+      "note": "Only cars with MagneRide."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2026, 2026],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "dark-horse"
+      ],
+      "note": "The fitment list stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-6048",
+  "price": {
+    "usd": 299.2,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-6048-mustang-magneride-braided-stainless-brake-line-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-6048-mustang-magneride-braided-stainless-brake-line-kit",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Says it is for the GT and Dark Horse with MagneRide."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

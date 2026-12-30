@@ -1,0 +1,238 @@
+{
+  "slug": "chevrolet-camaro-gen-6",
+  "make": "Chevrolet",
+  "model": "Camaro",
+  "vpic_models": [
+    "Camaro"
+  ],
+  "aliases": [],
+  "name": "Sixth generation",
+  "code": "A1XC",
+  "platform": "gm-alpha-camaro",
+  "years": [2016, 2024],
+  "market": "US",
+  "summary": "Sold as a coupe and convertible with a four-cylinder turbo, a V6 or a V8. The ZL1 has a supercharged V8.",
+  "engines": [
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4 (LTG)"
+    },
+    {
+      "slug": "3-6-v6",
+      "name": "3.6L V6 (LGX)"
+    },
+    {
+      "slug": "6-2-v8",
+      "name": "6.2L V8 (LT1)"
+    },
+    {
+      "slug": "6-2-supercharged",
+      "name": "6.2L supercharged V8 (LT4)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "ls",
+      "name": "1LS",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2017, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "lt",
+      "name": "1LT, 2LT and 3LT",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2016, 2023]
+        },
+        {
+          "engine": "3-6-v6",
+          "years": [2016, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "lt1",
+      "name": "LT1",
+      "offered": [
+        {
+          "engine": "6-2-v8",
+          "years": [2020, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "ss",
+      "name": "1SS and 2SS",
+      "offered": [
+        {
+          "engine": "6-2-v8",
+          "years": [2016, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "zl1",
+      "name": "ZL1",
+      "offered": [
+        {
+          "engine": "6-2-supercharged",
+          "years": [2017, 2024]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "lt"
+      ],
+      "years": [2016, 2024],
+      "size": "245/50R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "ss"
+      ],
+      "years": [2016, 2024],
+      "size": "245/40R20",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "ss"
+      ],
+      "years": [2016, 2024],
+      "size": "275/35R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "ls"
+      ],
+      "years": [2017, 2023],
+      "size": "245/50R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "zl1"
+      ],
+      "years": [2017, 2024],
+      "size": "285/30R20",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "zl1"
+      ],
+      "years": [2017, 2024],
+      "size": "305/30R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "lt1"
+      ],
+      "years": [2020, 2024],
+      "size": "245/40R20",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "The site does not ask about the 1LE track packages or the RS package, which change the wheels, tires and suspension.",
+    "Load ratings of the factory tires are not confirmed.",
+    "Some makers list four-cylinder parts for 2024, but the list we used has no 1LS for 2024 and aFe ends its four-cylinder parts at 2023. We stop there too.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(sixth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Chevrolet Camaro (sixth generation)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2016-2024 Camaro and which engine comes in each version."
+    },
+    {
+      "url": "https://vpic.nhtsa.dot.gov/decoder/",
+      "type": "reference",
+      "title": "NHTSA VIN decoder",
+      "checked": "2026-12-29",
+      "summary": "The US government decoder. We used it to check trims by year."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-chevrolet-camaro-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Chevrolet Camaro tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-chevrolet-camaro-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Chevrolet Camaro tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-chevrolet-camaro-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Chevrolet Camaro tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-chevrolet-camaro-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Chevrolet Camaro tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-chevrolet-camaro-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Chevrolet Camaro tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-chevrolet-camaro-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Chevrolet Camaro tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-chevrolet-camaro-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Chevrolet Camaro tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-chevrolet-camaro-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Chevrolet Camaro tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-chevrolet-camaro-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Chevrolet Camaro tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

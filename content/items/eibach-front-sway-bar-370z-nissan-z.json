@@ -1,0 +1,102 @@
+{
+  "title": "Eibach front sway bar (370Z 2009-2020, Nissan Z 2023-2026, G37 coupe 2008-2013, G37 sedan 2009-2013)",
+  "slug": "eibach-front-sway-bar-370z-nissan-z",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A 32 mm front bar for less lean in corners. The front bar has 2 settings.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "nissan-370z-z34",
+      "years": [2010, 2019],
+      "trims": [
+        "roadster-base",
+        "roadster-touring",
+        "roadster-sport"
+      ]
+    },
+    {
+      "generation": "nissan-370z-z34",
+      "years": [2009, 2020],
+      "trims": [
+        "base",
+        "touring",
+        "sport",
+        "nismo"
+      ]
+    },
+    {
+      "generation": "nissan-z-rz34",
+      "years": [2023, 2026]
+    },
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2008, 2013],
+      "trims": [
+        "coupe",
+        "sport-coupe"
+      ],
+      "note": "Rear-wheel drive only."
+    },
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2009, 2013],
+      "trims": [
+        "sedan"
+      ],
+      "note": "Rear-wheel drive only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2009, 2013],
+      "trims": [
+        "convertible",
+        "ipl-coupe"
+      ],
+      "note": "Eibach does not name this version."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Control front and rear sway bars (370Z, 2009-2020)",
+      "item": "afe-sway-bars-370z",
+      "why": "Both include a front bar, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "6393.310",
+  "price": {
+    "usd": 299.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/6393.310",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/6393.310",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2010-2020 Nissan 370Z Convertible; 2009-2020 Nissan 370Z Coupe; 2009-2020 Nissan 370Z Nismo; 2023-2027 Nissan Z 3.0L, 6 Cyl. Twin Turbo RWD RZ34. Also lists the G37 coupe 2008-2013, G37 sedan 2009-2013."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

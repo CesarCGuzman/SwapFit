@@ -1,0 +1,72 @@
+{
+  "title": "Flyin' Miata Little Big Brake Kit, four wheels (Miata 2016-2026, Fiat 124)",
+  "slug": "flyin-miata-little-big-brake-kit-nd",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Lighter four-piston Wilwood calipers front and rear that use your factory rotors.",
+  "fit_type": "direct",
+  "fit_notes": "Clears factory 17-inch wheels without spacers. It has not been tested with factory 16-inch wheels.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026]
+    },
+    {
+      "generation": "fiat-124-spider-2017",
+      "years": [2017, 2020]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata stainless brake lines",
+      "item": "flyin-miata-brake-lines-nd",
+      "why": "This kit comes with its own lines. The lines for factory calipers are different."
+    },
+    {
+      "name": "Extended rear brake lines",
+      "item": "flyin-miata-rear-brake-lines-long-nc-nd",
+      "why": "This kit replaces the factory rear calipers these are made for."
+    },
+    {
+      "name": "Porterfield R4-S rear pads",
+      "item": "porterfield-r4s-rear-pads-nc-nd",
+      "why": "This kit replaces the factory rear calipers these are made for."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": [
+    "The parking brake is weaker than factory."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "14-16190",
+  "price": {
+    "usd": 1499.74,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/nd-stage-2-little-big-brake-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/nd-stage-2-little-big-brake-kit",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2026 Miata and Fiat 124, RF and Fiat 124. Gives the weight savings, wheel clearance, parking brake advice and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years.",
+  "last_reviewed": "2026-12-29"
+}

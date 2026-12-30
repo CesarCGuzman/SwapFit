@@ -1,0 +1,50 @@
+{
+  "title": "Mishimoto oil cooler kit (Evolution X, 2008-2015)",
+  "slug": "mishimoto-oil-cooler-evo-x",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A larger engine oil cooler for track use.",
+  "fit_type": "direct",
+  "fit_notes": "It does not work with Japanese-market crash bars.",
+  "fits": [
+    {
+      "generation": "mitsubishi-lancer-evolution-x",
+      "years": [2008, 2015]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMOC-EVO-08BK",
+  "price": {
+    "usd": 673.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/mitsubishi/p/MMOC-EVO-08BK/oil-cooler-kit-black-fits-mitsubishi-lancer-evolution-x-2008-2015.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/mitsubishi/p/MMOC-EVO-08BK/oil-cooler-kit-black-fits-mitsubishi-lancer-evolution-x-2008-2015.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2008-2015 Lancer Evolution X."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

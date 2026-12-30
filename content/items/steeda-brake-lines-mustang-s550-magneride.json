@@ -1,0 +1,87 @@
+{
+  "title": "Steeda braided brake lines for MagneRide (Mustang, 2016-2023)",
+  "slug": "steeda-brake-lines-mustang-s550-magneride",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Stainless steel hoses for cars with the MagneRide suspension.",
+  "fit_type": "direct",
+  "fit_notes": "Bleed the brakes after fitting.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2016, 2020],
+      "trims": [
+        "gt350"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2019, 2020],
+      "trims": [
+        "bullitt"
+      ],
+      "note": "Only cars with MagneRide."
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2021, 2023],
+      "trims": [
+        "mach-1"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2020, 2023],
+      "trims": [
+        "gt500"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2018, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium"
+      ],
+      "note": "It should work if your car has MagneRide. Check with Steeda."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-6042",
+  "price": {
+    "usd": 206.21,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-6042-mustang-gt350-braided-stainless-brake-line-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-6042-mustang-gt350-braided-stainless-brake-line-kit",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Says it works with every Mustang with MagneRide, and names the GT350, Bullitt, Mach 1 and GT500."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

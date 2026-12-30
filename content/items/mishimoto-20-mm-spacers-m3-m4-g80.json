@@ -1,0 +1,70 @@
+{
+  "title": "Mishimoto 20 mm wheel spacers, pair (M3 and M4, 2021-2026)",
+  "slug": "mishimoto-20-mm-spacers-m3-m4-g80",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two bolt-on spacers that push each wheel out 20 mm.",
+  "fit_type": "direct",
+  "fit_notes": "Use the longer wheel bolts in the kit. Tighten them to the torque in the maker's instructions.",
+  "fits": [
+    {
+      "generation": "bmw-m3-g80",
+      "years": [2021, 2026]
+    },
+    {
+      "generation": "bmw-m4-g82",
+      "years": [2021, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto 10 mm wheel spacers, pair",
+      "item": "mishimoto-10-mm-spacers-m3-m4-g80",
+      "why": "Never stack two spacers on one wheel."
+    },
+    {
+      "name": "Mishimoto 12 mm wheel spacers, pair",
+      "item": "mishimoto-12-mm-spacers-m3-m4-g80",
+      "why": "Never stack two spacers on one wheel."
+    },
+    {
+      "name": "Mishimoto 15 mm wheel spacers, pair",
+      "item": "mishimoto-15-mm-spacers-m3-m4-g80",
+      "why": "Never stack two spacers on one wheel."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Mishimoto",
+  "part_number": "MMWS-015-200BK",
+  "price": {
+    "usd": 159.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/wheel-spacers-black-5x112-20mm-fits-bmw-m3-m4-2021.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/wheel-spacers-black-5x112-20mm-fits-bmw-m3-m4-2021.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021 and newer M3 and M4. Lists a 5x112 pattern and M14x1.25 bolts."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

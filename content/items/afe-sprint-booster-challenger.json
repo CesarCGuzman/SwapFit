@@ -1,0 +1,49 @@
+{
+  "title": "aFe Sprint Booster throttle controller (Challenger, 2015-2023)",
+  "slug": "afe-sprint-booster-challenger",
+  "section": "mods",
+  "category": "electronics",
+  "summary": "It changes how fast the throttle reacts. It does not add power.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "dodge-challenger"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it has no California approval.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-12002",
+  "price": {
+    "usd": 329.7,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-12002-sprint-booster-power-converter",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-12002-sprint-booster-power-converter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2008-2023 Challenger V6 and V8. Says it has no California approval."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

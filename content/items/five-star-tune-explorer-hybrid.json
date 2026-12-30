@@ -1,0 +1,53 @@
+{
+  "title": "5 Star custom tunes with device (Explorer Hybrid, 2020-2023)",
+  "slug": "five-star-tune-explorer-hybrid",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "Remote tunes sold with a tuning device.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2023],
+      "engines": [
+        "3-3-hybrid"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "The store says it cannot be sold in California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "5 Star Tuning",
+  "part_number": "5ST-EXPL-3-3-DEVICE-AND-TUNES",
+  "price": {
+    "usd": 799.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/5-star-tuning-5st-expl-3-3-device-and-tunes-explorer-3-3l-hybrid-tuning-device-with-5-star-custom-tunes",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/5-star-tuning-5st-expl-3-3-device-and-tunes-explorer-3-3l-hybrid-tuning-device-with-5-star-custom-tunes",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020-2023 Explorer Hybrid only. Prices start at this figure. Cannot be sold in California."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,70 @@
+{
+  "title": "Ford Performance lowering springs (Maverick 2.0L all-wheel drive, 2022-2025)",
+  "slug": "ford-performance-lowering-springs-maverick-awd",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "The factory springs from the Lobo. Lowers the front 0.4 inch and the rear 1 inch.",
+  "fit_type": "direct",
+  "fit_notes": "Get an alignment after fitting.",
+  "fits": [
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2025],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ],
+      "engines": [
+        "2-0-ecoboost"
+      ],
+      "note": "Only trucks with all-wheel drive."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda Sport springs",
+      "item": "steeda-lowering-springs-maverick",
+      "why": "Both replace the springs, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Kit",
+      "item": "eibach-pro-kit-maverick-awd",
+      "why": "Both replace the springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Ford Performance",
+  "part_number": "M-5300-MV",
+  "price": {
+    "usd": 126.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ford-performance-maverick-2-0l-awd-lowering-springs",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ford-performance-maverick-2-0l-awd-lowering-springs",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Says it fits only the 2.0L all-wheel-drive Maverick, 2022-2025."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

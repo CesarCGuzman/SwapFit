@@ -1,0 +1,67 @@
+{
+  "title": "aFe 85 mm billet throttle body (Mustang GT, 2018-2023)",
+  "slug": "afe-throttle-body-billet-s550-gt",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger throttle body cut from solid aluminum.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2018, 2023],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-550-59 covers this throttle body on 2018-2023 Mustangs.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-39101",
+  "price": {
+    "usd": 654.55,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-39101-afe-85mm-billet-throttle-body",
+  "power": [
+    {
+      "claim": "Up to +17 hp and +15 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-46-39101-afe-85mm-billet-throttle-body"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-39101-afe-85mm-billet-throttle-body",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2018-2023 Mustang GT. Says no tuning is needed and gives a California approval number."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-59.pdf",
+      "type": "reference",
+      "title": "California approval D-550-59",
+      "checked": "2026-12-29",
+      "summary": "Approves the throttle body for 2018-2023 Mustangs."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

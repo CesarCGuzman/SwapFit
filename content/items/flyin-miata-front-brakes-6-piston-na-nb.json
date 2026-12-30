@@ -1,0 +1,78 @@
+{
+  "title": "Flyin' Miata front big brake kit, 6-piston (Miata, 1990-2005)",
+  "slug": "flyin-miata-front-brakes-6-piston-na-nb",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Six-piston Wilwood calipers and larger front rotors for hard track use.",
+  "fit_type": "direct",
+  "fit_notes": "It usually fits wheels of 15 inches or more. Check wheel clearance with the store's paper template first.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na"
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Stage 3 brakes",
+      "item": "flyin-miata-stage-3-brakes-nb",
+      "why": "Both replace the same brakes, so choose one."
+    },
+    {
+      "name": "Stage 4 brakes",
+      "item": "flyin-miata-stage-4-brakes-nb",
+      "why": "Both replace the same brakes, so choose one."
+    },
+    {
+      "name": "Stage 5 brakes",
+      "item": "flyin-miata-stage-5-brakes-nb",
+      "why": "Both replace the same brakes, so choose one."
+    },
+    {
+      "name": "Little Big Brake Kit",
+      "item": "flyin-miata-little-big-brake-kit-nb",
+      "why": "Both replace the same brakes, so choose one."
+    },
+    {
+      "name": "Front big brake kit, 4-piston",
+      "item": "flyin-miata-front-brakes-4-piston-na-nb",
+      "why": "Both replace the same brakes, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "14-16145",
+  "price": {
+    "usd": 1399,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/fm-na-nb-front-bbk-w-lines-6-piston-calipers",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/fm-na-nb-front-bbk-w-lines-6-piston-calipers",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 1990-1997 and 1999-2005 Miata, including the 2004-2005 Mazdaspeed. Says it is more than street driving needs."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

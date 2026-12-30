@@ -1,26 +1,36 @@
 {
-  "title": "Mishimoto silicone radiator hoses, black (first BRZ)",
+  "title": "Mishimoto silicone radiator hoses, black (FR-S, 86, first BRZ)",
   "slug": "mishimoto-radiator-hoses-brz",
   "section": "mods",
   "category": "cooling",
-  "summary": "Silicone replacements for the factory radiator hoses on the 2.0L BRZ.",
+  "summary": "Silicone replacements for the factory radiator hoses on the 2.0L cars.",
   "fit_type": "direct",
   "fit_notes": null,
   "fits": [
     {
       "generation": "subaru-brz-zc6",
       "years": [2013, 2020]
+    },
+    {
+      "generation": "scion-fr-s-zn6",
+      "years": [2013, 2016]
+    },
+    {
+      "generation": "toyota-86-zn6",
+      "years": [2017, 2020]
     }
   ],
   "does_not_fit": [],
   "unconfirmed": [
     {
-      "generation": "scion-fr-s-zn6",
-      "note": "Mishimoto names only the BRZ for this part number, even though this car is closely related."
+      "generation": "subaru-brz-zd8",
+      "years": [2022, 2026],
+      "note": "The car list includes these years, but the title stops at 2021. Ask Mishimoto first."
     },
     {
-      "generation": "toyota-86-zn6",
-      "note": "Mishimoto names only the BRZ for this part number, even though this car is closely related."
+      "generation": "toyota-gr86-zn8",
+      "years": [2022, 2026],
+      "note": "The car list includes these years, but the title stops at 2021. Ask Mishimoto first."
     }
   ],
   "required_parts": null,
@@ -51,9 +61,23 @@
       "title": "Mishimoto: product page",
       "checked": "2026-12-29",
       "summary": "Names the 2013-2021 Subaru BRZ, and gives the price and difficulty."
+    },
+    {
+      "url": "https://www.mishimoto.com/fits/toyota/86/2017-2020",
+      "type": "manufacturer",
+      "title": "Mishimoto: parts for the 2017-2020 Toyota 86",
+      "checked": "2026-12-29",
+      "summary": "Lists this part number for the 2017-2020 Toyota 86."
+    },
+    {
+      "url": "https://www.mishimoto.com/fits/scion/fr-s/2013-2016",
+      "type": "manufacturer",
+      "title": "Mishimoto: parts for the 2013-2016 Scion FR-S",
+      "checked": "2026-12-29",
+      "summary": "Lists this part number for the 2013-2016 Scion FR-S."
     }
   ],
   "confidence": "verified",
-  "confidence_reason": "The manufacturer names the car and the years.",
+  "confidence_reason": "The manufacturer names all three cars and the years.",
   "last_reviewed": "2026-12-29"
 }

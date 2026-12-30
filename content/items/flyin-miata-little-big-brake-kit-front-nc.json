@@ -1,0 +1,61 @@
+{
+  "title": "Flyin' Miata Little Big Brake Kit, front (Miata, 2006-2015)",
+  "slug": "flyin-miata-little-big-brake-kit-front-nc",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Lighter four or six-piston Wilwood calipers over your factory front rotors.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "You need a 3 mm spacer in front with factory 16 and 17-inch wheels, or 5 mm with 2013-2015 Club wheels. Use the printed template to check other wheels.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc",
+      "years": [2006, 2015]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Front wheel spacers, 3 mm or 5 mm",
+      "why": "Flyin' Miata says factory wheels need them to clear the calipers."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata stainless brake lines",
+      "item": "flyin-miata-brake-lines-nc",
+      "why": "This kit comes with its own lines. The lines for factory calipers are different."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": null,
+  "price": {
+    "usd": 749,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/flyin-miata-nc-little-big-brake-kit-front-only",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/flyin-miata-nc-little-big-brake-kit-front-only",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2006-2015 Miata, with either roof. Lists the contents, weight savings, spacer sizes and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years.",
+  "last_reviewed": "2026-12-29"
+}

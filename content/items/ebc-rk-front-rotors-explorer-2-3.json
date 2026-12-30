@@ -1,0 +1,88 @@
+{
+  "title": "EBC RK front rotors (Explorer 2.3L, 2020-2023)",
+  "slug": "ebc-rk-front-rotors-explorer-2-3",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Plain replacement rotors with a coating against rust.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2023],
+      "trims": [
+        "base",
+        "xlt",
+        "limited"
+      ],
+      "engines": [
+        "2-3-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2024, 2026],
+      "trims": [
+        "base",
+        "xlt",
+        "st-line",
+        "active"
+      ],
+      "engines": [
+        "2-3-ecoboost"
+      ],
+      "note": "The title says 2020-2026, but the fitment list stops at 2023."
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2023],
+      "trims": [
+        "st",
+        "platinum"
+      ],
+      "note": "The fitment list includes this trim, but the title names only the 2.3L. EBC has other rotors for the ST."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "EBC GD Sport rotors",
+      "item": "ebc-gd-front-rotors-explorer-2-3",
+      "why": "Both replace the same rotors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC",
+  "part_number": "RK7880",
+  "price": {
+    "usd": 324.37,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-rk7880-explorer-front-rk-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-rk7880-explorer-front-rk-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title names the 2020-2026 Explorer 2.3L. The fitment list covers 2020-2023."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

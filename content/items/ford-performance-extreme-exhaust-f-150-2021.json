@@ -1,0 +1,99 @@
+{
+  "title": "Ford Performance Extreme cat-back exhaust (F-150, 2021-2023)",
+  "slug": "ford-performance-extreme-exhaust-f-150-2021",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "The loudest of three stainless steel systems by Borla.",
+  "fit_type": "direct",
+  "fit_notes": "A 157 in wheelbase truck also needs pipe M-5248-FEXT.",
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2023],
+      "trims": [
+        "xl",
+        "stx",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "engines": [
+        "2-7-ecoboost",
+        "3-5-ecoboost",
+        "5-0-v8"
+      ],
+      "note": "Only the 145 or 157 in wheelbase."
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-f-150-14",
+      "engines": [
+        "3-5-powerboost"
+      ],
+      "note": "The store says it does not fit."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Vulcan rear-exit cat-back exhaust",
+      "item": "afe-vulcan-rear-cat-back-f-150-2021",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "MBRP dual split side exit cat-back exhaust",
+      "item": "mbrp-dual-side-cat-back-f-150-2021",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "aFe Rebel cat-back exhaust",
+      "item": "afe-rebel-cat-back-f-150-2021",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "AWE 0FG dual split rear exhaust",
+      "item": "awe-0fg-dual-split-exhaust-f-150-2021",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "Corsa Xtreme cat-back exhaust",
+      "item": "corsa-xtreme-cat-back-f-150-regular-cab-2021",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "Ford Performance",
+  "part_number": "M-5200-FEBR",
+  "price": {
+    "usd": 2057.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ford-performance-m-5200-febr-f-150-cat-back-exhaust",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ford-performance-m-5200-febr-f-150-cat-back-exhaust",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021-2023 F-150 2.7L, 3.5L EcoBoost and 5.0L. Says it does not fit the PowerBoost or the 122 and 141 in wheelbases."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

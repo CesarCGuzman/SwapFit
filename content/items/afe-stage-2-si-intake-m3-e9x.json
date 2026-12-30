@@ -1,0 +1,67 @@
+{
+  "title": "aFe Magnum Force Stage-2 Si sealed intake (M3 V8, 2008-2013)",
+  "slug": "afe-stage-2-si-intake-m3-e9x",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A sealed-box intake with an oiled washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "bmw-m3-e9x",
+      "years": [2008, 2013]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Stage-2 cold air intake",
+      "item": "afe-stage-2-intake-m3-e9x",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "aFe carbon fiber intake",
+      "item": "afe-carbon-intake-m3-e9x",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe gives California approval D-550-38. We have not read that document.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "54-82952-C",
+  "price": {
+    "usd": 490.5,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-54-82952-c-magnum-force-stage-2-si-pro-5r-cold-air-intake-system",
+  "power": [
+    {
+      "claim": "Up to +6 hp and +6 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-54-82952-c-magnum-force-stage-2-si-pro-5r-cold-air-intake-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-54-82952-c-magnum-force-stage-2-si-pro-5r-cold-air-intake-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2008-2013 M3 (E90, E92 and E93)."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

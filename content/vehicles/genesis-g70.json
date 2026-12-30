@@ -1,0 +1,197 @@
+{
+  "slug": "genesis-g70",
+  "make": "Genesis",
+  "model": "G70",
+  "vpic_models": [
+    "G70"
+  ],
+  "aliases": [],
+  "name": "First generation (IK)",
+  "code": "IK",
+  "platform": "genesis-g70",
+  "years": [2019, 2026],
+  "market": "US",
+  "summary": "A luxury sport sedan with a four-cylinder or a twin-turbo V6.",
+  "engines": [
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4"
+    },
+    {
+      "slug": "2-5-turbo",
+      "name": "2.5L turbo I4"
+    },
+    {
+      "slug": "3-3-twin-turbo",
+      "name": "3.3L twin-turbo V6"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "2-0t",
+      "name": "2.0T",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2019, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "2-5t",
+      "name": "2.5T",
+      "offered": [
+        {
+          "engine": "2-5-turbo",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "3-3t",
+      "name": "3.3T",
+      "offered": [
+        {
+          "engine": "3-3-twin-turbo",
+          "years": [2019, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "2-0t"
+      ],
+      "years": [2019, 2022],
+      "size": "225/45R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "3-3t"
+      ],
+      "years": [2021, 2026],
+      "size": "225/40R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "3-3t"
+      ],
+      "years": [2021, 2026],
+      "size": "255/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "2-0t"
+      ],
+      "years": [2023, 2023],
+      "size": "225/40R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "2-0t"
+      ],
+      "years": [2023, 2023],
+      "size": "255/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "2-5t"
+      ],
+      "years": [2024, 2026],
+      "size": "225/40R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "2-5t"
+      ],
+      "years": [2024, 2026],
+      "size": "255/35R19",
+      "load_index": null,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "Some versions of the 2019-2021 cars have other tire sizes. The factory size of the 3.3T is not confirmed for 2019-2020.",
+    "The site does not ask about all-wheel drive. Springs sit differently on those cars, and the part pages say so.",
+    "Load ratings of some factory tires are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Genesis_G70",
+      "type": "reference",
+      "title": "Wikipedia: Genesis G70",
+      "checked": "2026-12-29",
+      "summary": "Covers the car, its engines and the years it was sold."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-genesis-g70-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Genesis G70 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-genesis-g70-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Genesis G70 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-genesis-g70-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Genesis G70 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-genesis-g70-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Genesis G70 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-genesis-g70-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Genesis G70 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-genesis-g70-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Genesis G70 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-genesis-g70-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Genesis G70 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-genesis-g70-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 Genesis G70 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

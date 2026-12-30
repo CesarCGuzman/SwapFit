@@ -1,0 +1,66 @@
+{
+  "title": "Mishimoto air intake (WRX, 2015-2021)",
+  "slug": "mishimoto-intake-wrx-2015",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger intake and filter for the 2.0-liter WRX.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "subaru-wrx-va",
+      "years": [2015, 2021],
+      "engines": [
+        "2-0-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-759-3 lists it for 2015-2018 cars. Check with Mishimoto for other years.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMAI-WRX-15BWBK",
+  "price": {
+    "usd": 383.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMAI-WRX-15BWBK/performance-air-intake-black-fits-subaru-wrx-2015-2021.html",
+  "power": [
+    {
+      "claim": "Up to +33 hp and +30 lb-ft at the wheels",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMAI-WRX-15BWBK/performance-air-intake-black-fits-subaru-wrx-2015-2021.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMAI-WRX-15BWBK/performance-air-intake-black-fits-subaru-wrx-2015-2021.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2021 WRX."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759-3.pdf",
+      "type": "reference",
+      "title": "California approval D-759-3",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for 2015-2018 cars."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

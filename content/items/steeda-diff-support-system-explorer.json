@@ -1,0 +1,93 @@
+{
+  "title": "Steeda Pro differential support system (Explorer, 2020-2025)",
+  "slug": "steeda-diff-support-system-explorer",
+  "section": "mods",
+  "category": "drivetrain",
+  "summary": "A brace and stronger bolts that hold the rear differential still.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2025],
+      "engines": [
+        "3-0-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2024],
+      "trims": [
+        "xlt"
+      ],
+      "engines": [
+        "2-3-ecoboost"
+      ],
+      "note": "All-wheel-drive cars only. The brace does not fit their differential."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2025],
+      "trims": [
+        "base",
+        "limited",
+        "st-line",
+        "timberline",
+        "platinum",
+        "active"
+      ],
+      "engines": [
+        "2-3-ecoboost"
+      ],
+      "note": "The page rules out one 2.3L differential. Ask Steeda about yours."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda rear differential brace",
+      "item": "steeda-rear-diff-brace-explorer",
+      "why": "The system already includes a brace."
+    },
+    {
+      "name": "Steeda differential bolts",
+      "item": "steeda-diff-bolts-explorer",
+      "why": "The system already includes bolts."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-4467",
+  "price": {
+    "usd": 647.96,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-4467-explorer-pro-differential-support-system",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-4467-explorer-pro-differential-support-system",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020-2025 Explorer. Says the brace does not fit the 2.3L XLT all-wheel-drive differential."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

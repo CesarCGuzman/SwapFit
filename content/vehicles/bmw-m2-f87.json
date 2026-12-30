@@ -1,0 +1,170 @@
+{
+  "slug": "bmw-m2-f87",
+  "make": "BMW",
+  "model": "M2",
+  "vpic_models": [
+    "M2"
+  ],
+  "aliases": [],
+  "name": "M2 (F87)",
+  "code": "F87",
+  "platform": "bmw-f87",
+  "years": [2016, 2021],
+  "market": "US",
+  "summary": "The first M2, a small rear-wheel-drive coupe.",
+  "engines": [
+    {
+      "slug": "3-0-turbo",
+      "name": "3.0L turbo inline-six (N55)"
+    },
+    {
+      "slug": "3-0-twin-turbo-s55",
+      "name": "3.0L twin-turbo inline-six (S55)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "M2",
+      "offered": [
+        {
+          "engine": "3-0-turbo",
+          "years": [2016, 2018]
+        }
+      ]
+    },
+    {
+      "slug": "competition",
+      "name": "Competition",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo-s55",
+          "years": [2019, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "cs",
+      "name": "M2 CS",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo-s55",
+          "years": [2020, 2020]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2016, 2018],
+      "size": "245/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2016, 2018],
+      "size": "265/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "competition"
+      ],
+      "years": [2019, 2021],
+      "size": "245/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "competition"
+      ],
+      "years": [2019, 2021],
+      "size": "265/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "cs"
+      ],
+      "years": [2020, 2020],
+      "size": "245/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "cs"
+      ],
+      "years": [2020, 2020],
+      "size": "265/35R19",
+      "load_index": null,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "Load ratings of some factory tires are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M2",
+      "type": "reference",
+      "title": "Wikipedia: BMW M2",
+      "checked": "2026-12-29",
+      "summary": "Covers both generations, with the engine and years of each version."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-bmw-m2-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 BMW M2 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-bmw-m2-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 BMW M2 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-bmw-m2-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 BMW M2 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-bmw-m2-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 BMW M2 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-bmw-m2-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 BMW M2 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-bmw-m2-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 BMW M2 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

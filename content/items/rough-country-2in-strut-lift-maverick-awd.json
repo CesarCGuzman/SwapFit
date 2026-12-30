@@ -1,0 +1,101 @@
+{
+  "title": "Rough Country 2-inch strut lift kit (Maverick 2.0L all-wheel drive, 2022-2026)",
+  "slug": "rough-country-2in-strut-lift-maverick-awd",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "New front struts, rear springs and arm spacers. No cutting or welding.",
+  "fit_type": "direct",
+  "fit_notes": "Get an alignment after fitting.",
+  "fits": [
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2026],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ],
+      "engines": [
+        "2-0-ecoboost"
+      ],
+      "note": "Only trucks with all-wheel drive."
+    },
+    {
+      "generation": "ford-maverick",
+      "years": [2025, 2026],
+      "trims": [
+        "lobo"
+      ],
+      "engines": [
+        "2-0-ecoboost"
+      ],
+      "note": "Only trucks with all-wheel drive."
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2026],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ],
+      "engines": [
+        "2-5-hybrid"
+      ],
+      "note": "The page says it does not fit hybrids."
+    },
+    {
+      "generation": "ford-maverick",
+      "years": [2025, 2026],
+      "trims": [
+        "tremor"
+      ],
+      "engines": [
+        "2-0-ecoboost"
+      ],
+      "note": "The page says it does not fit the Tremor package."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Rough Country 2-inch lift kit",
+      "item": "rough-country-2in-lift-kit-maverick-awd",
+      "why": "Both raise the truck, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Rough Country",
+  "part_number": "51364",
+  "price": {
+    "usd": 699.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/rough-country-51364-maverick-2-0l-ecoboost-awd-2in-lift-strut-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/rough-country-51364-maverick-2-0l-ecoboost-awd-2in-lift-strut-kit",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Says it fits only the 2.0L all-wheel-drive Maverick, without the Tremor package."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

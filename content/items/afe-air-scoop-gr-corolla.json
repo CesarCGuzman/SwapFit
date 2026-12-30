@@ -1,0 +1,57 @@
+{
+  "title": "aFe air scoop for the Momentum intake (GR Corolla, 2023-2026)",
+  "slug": "afe-air-scoop-gr-corolla",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A clip-on scoop that feeds more air to the aFe intake.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-gr-corolla",
+      "years": [2023, 2026],
+      "note": "Only with the aFe Momentum intake."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "aFe Takeda Momentum intake",
+      "item": "afe-momentum-intake-gr-corolla",
+      "why": "The scoop works only with this intake."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "56-70065S",
+  "price": {
+    "usd": 59.4,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-56-70065s-takeda-momentum-dynamic-air-scoop",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-56-70065s-takeda-momentum-dynamic-air-scoop",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Says it clips to the radiator support and works only with the aFe GR Corolla intake."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Mishimoto aluminum radiator (Ram 1500 TRX, 2021-2024)",
+  "slug": "mishimoto-radiator-ram-trx",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A thicker metal radiator.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ram-1500-dt",
+      "years": [2021, 2024],
+      "trims": [
+        "trx"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRAD-TRX-21",
+  "price": {
+    "usd": 919.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/performance-aluminum-radiator-ram-1500-trx-6-2l-2021-2024.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/performance-aluminum-radiator-ram-1500-trx-6-2l-2021-2024.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021-2024 Ram 1500 TRX. It was a pre-order when we checked."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the truck and years.",
+  "last_reviewed": "2026-12-29"
+}

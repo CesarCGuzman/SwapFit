@@ -1,0 +1,83 @@
+{
+  "title": "DBA SP front brake pads, 352 mm (Mustang GT and EcoBoost Performance Pack, 2015-2018)",
+  "slug": "dba-sp-front-brake-pads-352-mm-mustang-s550-352-f",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Street pads with more bite than the factory ones.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2018],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ],
+      "note": "EcoBoost: only with the Performance Pack."
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2018],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "GT: only without the Performance Pack."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2019, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ],
+      "note": "The fitment list stops at 2018."
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2019, 2023],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "The fitment list stops at 2018."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "DBA",
+  "part_number": "DB9011SP",
+  "price": {
+    "usd": 136.54,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/dba-db9011sp-mustang-gt-non-pp-ecoboost-pp-front-sp-performance-brake-pads-352mm-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/dba-db9011sp-mustang-gt-non-pp-ecoboost-pp-front-sp-performance-brake-pads-352mm-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title names the 2015-2018 GT without the Performance Pack and the EcoBoost with it."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

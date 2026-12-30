@@ -3,17 +3,19 @@ import Link from "next/link";
 import { useState } from "react";
 import { categoryLabel, carName, longDate, usd } from "@/lib/labels";
 import { buildText, parseBuilds, reviewBuild, withPart, type PartStatus, type SavedBuilds } from "@/lib/my-build";
-import type { Generation, Item } from "@/lib/schema";
+import type { Generation } from "@/lib/schema";
+import type { PlanItem } from "@/lib/slim";
 import type { Selection } from "@/lib/fitment";
 import { browserStore } from "./browser-store";
 import { ConfidenceMark, FitMark } from "./marks";
 import { saveMyCar, useMyCar } from "./my-car";
 import { VersionPicker, validSelection } from "./version-picker";
+import { keepTogether } from "@/components/title";
 
 const store = browserStore<SavedBuilds>("my-builds", parseBuilds);
 const setPart = (car: string, part: string, status: PartStatus | null) => store.save(withPart(store.get(), car, part, status));
 
-export function AddToBuild({ item, g, sel }: { item: Item; g: Generation; sel: Selection }) {
+export function AddToBuild({ item, g, sel }: { item: { slug: string }; g: Generation; sel: Selection }) {
   const added = store.use()?.[g.slug]?.[item.slug];
   return (
     <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
@@ -24,7 +26,7 @@ export function AddToBuild({ item, g, sel }: { item: Item; g: Generation; sel: S
   );
 }
 
-export function MyBuild({ items, cars }: { items: Item[]; cars: Generation[] }) {
+export function MyBuild({ items, cars }: { items: PlanItem[]; cars: Generation[] }) {
   const mine = useMyCar();
   const builds = store.use();
   const [copied, setCopied] = useState("");
@@ -69,7 +71,7 @@ export function MyBuild({ items, cars }: { items: Item[]; cars: Generation[] }) 
               {r.parts.map(({ item: i, status, fit, alerts }) => (
                 <li key={i.slug} className="py-5">
                   <p className="text-soft">{categoryLabel(i.category)}</p>
-                  <h3><Link href={`/parts/${i.slug}/`} className="hover:underline">{i.title}</Link></h3>
+                  <h3><Link href={`/parts/${i.slug}/`} className="hover:underline">{keepTogether(i.title)}</Link></h3>
                   <div className="mt-2 flex flex-wrap items-center gap-x-6 gap-y-1"><FitMark status={fit.status} confidence={i.confidence} /><ConfidenceMark level={i.confidence} /></div>
                   {alerts.map((a) => <p key={a.text} className={`mt-2 max-w-prose ${a.level === "stop" ? "font-semibold text-stop" : ""}`}>{a.text}</p>)}
                   {i.safety_critical && <p className="mt-2 font-semibold text-stop">Safety-critical. Have a qualified shop check the parts and the work.</p>}

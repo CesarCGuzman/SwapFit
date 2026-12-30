@@ -1,0 +1,49 @@
+{
+  "title": "Hard Dog trailer hitch (Miata, 2016-2026)",
+  "slug": "hard-dog-hitch-nd",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "A hitch for a rack or small trailer.",
+  "fit_type": "direct",
+  "fit_notes": "Follow the weight limits from the maker and in your owner's manual.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Hard Dog Fabrication",
+  "part_number": "20-46100",
+  "price": {
+    "usd": 405,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/hard-dog-hitch-for-nd",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/hard-dog-hitch-for-nd",
+      "type": "retailer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2026 Miata and the 2017-2026 RF."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only the store's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

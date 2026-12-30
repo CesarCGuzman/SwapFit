@@ -1,0 +1,50 @@
+{
+  "title": "aFe Control rear toe links (Corvette C7, 2014-2019)",
+  "slug": "afe-rear-toe-links-corvette-c7",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Adjustable links that let a shop set the rear toe.",
+  "fit_type": "direct",
+  "fit_notes": "The wheels need an alignment afterward.",
+  "fits": [
+    {
+      "generation": "chevrolet-corvette-c7",
+      "years": [2014, 2019]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "shop",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "460-401006-A",
+  "price": {
+    "usd": 575.7,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-460-401006-a-afe-control-rear-toe-link",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-460-401006-a-afe-control-rear-toe-link",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2014-2019 Corvette."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,85 @@
+{
+  "title": "EBC RK front rotors, mid-size brakes (Mustang EcoBoost Performance Pack, 2015-2022)",
+  "slug": "ebc-rk-front-rotors-mid-size-brakes-mustang-s550-352-f",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Plain replacement rotors with a coating against rust.",
+  "fit_type": "direct",
+  "fit_notes": "EBC sells three front rotor sizes for this car. Measure yours before you order.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2022],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ],
+      "note": "Only cars with the Performance Pack."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "Another page for this rotor size names the 5.0L, but this fitment list leaves it out."
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2023, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ],
+      "note": "The fitment list stops at 2022."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "DBA 4000 Series HD front rotor, 352 mm",
+      "item": "dba-4000-series-hd-front-rotor-352-mm-mustang-s550-352-f",
+      "why": "Both replace the same rotors, so choose one."
+    },
+    {
+      "name": "DBA 4000 Series XS front rotor, 352 mm",
+      "item": "dba-4000-series-xs-front-rotor-352-mm-mustang-s550-352-f",
+      "why": "Both replace the same rotors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC",
+  "part_number": "RK7693",
+  "price": {
+    "usd": 276.65,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-rk7693-mustang-front-rk-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-rk7693-mustang-front-rk-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title says EcoBoost with the Performance Pack, 2015-2023. The fitment list stops at 2022."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,69 @@
+{
+  "title": "aFe 2 in front leveling kit (Ram 1500 four-wheel drive, 2019-2024)",
+  "slug": "afe-leveling-kit-ram-1500",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Spacers that raise the front about 2 in.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ram-1500-dt",
+      "years": [2019, 2024],
+      "trims": [
+        "tradesman",
+        "hfe",
+        "big-horn",
+        "laramie",
+        "rebel",
+        "longhorn",
+        "limited"
+      ],
+      "note": "Four-wheel drive only, and not with air suspension."
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ram-1500-dt",
+      "years": [2021, 2024],
+      "trims": [
+        "trx"
+      ],
+      "note": "aFe says it does not fit the TRX."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "416-20T001-R",
+  "price": {
+    "usd": 110.2,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-416-20t001-r-afe-control-2-0-in-leveling-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-416-20t001-r-afe-control-2-0-in-leveling-kit",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2006-2026 Ram 1500 with four-wheel drive. Leaves out air suspension, the Mega Cab and the TRX."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

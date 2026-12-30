@@ -1,0 +1,55 @@
+{
+  "title": "AWE Touring cat-back exhaust (Mustang GT, 2024-2026)",
+  "slug": "awe-touring-cat-back-mustang-gt-2024",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless system for cars with two exhaust tips.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "Cars with two tips."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "AWE",
+  "part_number": "3015-32650",
+  "price": {
+    "usd": 1945,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/awe-3015-32650-mustang-gt-touring-edition-cat-back-exhaust",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/awe-3015-32650-mustang-gt-touring-edition-cat-back-exhaust",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title names the 2024-2026 Mustang GT with dual tips."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,238 @@
+{
+  "slug": "chevrolet-corvette-c8",
+  "make": "Chevrolet",
+  "model": "Corvette",
+  "vpic_models": [
+    "Corvette"
+  ],
+  "aliases": [],
+  "name": "Corvette C8",
+  "code": "C8",
+  "platform": "chevrolet-corvette-c8",
+  "years": [2020, 2026],
+  "market": "US",
+  "summary": "A mid-engine V8 sports car with a dual-clutch automatic, sold as a coupe and a hardtop convertible.",
+  "engines": [
+    {
+      "slug": "6-2-lt2",
+      "name": "6.2L V8 (LT2)"
+    },
+    {
+      "slug": "5-5-lt6",
+      "name": "5.5L V8 (LT6)"
+    },
+    {
+      "slug": "5-5-lt7",
+      "name": "5.5L twin-turbo V8 (LT7)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "stingray",
+      "name": "Stingray",
+      "offered": [
+        {
+          "engine": "6-2-lt2",
+          "years": [2020, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "e-ray",
+      "name": "E-Ray",
+      "offered": [
+        {
+          "engine": "6-2-lt2",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "z06",
+      "name": "Z06",
+      "offered": [
+        {
+          "engine": "5-5-lt6",
+          "years": [2023, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "zr1",
+      "name": "ZR1",
+      "offered": [
+        {
+          "engine": "5-5-lt7",
+          "years": [2025, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "zr1x",
+      "name": "ZR1X",
+      "offered": [
+        {
+          "engine": "5-5-lt7",
+          "years": [2026, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "stingray"
+      ],
+      "years": [2020, 2026],
+      "size": "245/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "stingray"
+      ],
+      "years": [2020, 2026],
+      "size": "305/30R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "z06"
+      ],
+      "years": [2023, 2026],
+      "size": "275/30R20",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "z06"
+      ],
+      "years": [2023, 2026],
+      "size": "345/25R21",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "e-ray"
+      ],
+      "years": [2024, 2026],
+      "size": "275/30R20",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "e-ray"
+      ],
+      "years": [2024, 2026],
+      "size": "345/25R21",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "zr1"
+      ],
+      "years": [2025, 2026],
+      "size": "275/30R20",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "zr1"
+      ],
+      "years": [2025, 2026],
+      "size": "345/25R21",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "zr1x"
+      ],
+      "years": [2026, 2026],
+      "size": "275/30R20",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "zr1x"
+      ],
+      "years": [2026, 2026],
+      "size": "345/25R21",
+      "load_index": null,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "The site does not ask about the Z51 package, Magnetic Ride Control or the front lift. Those matter for shocks, springs and exhausts.",
+    "2027 cars have a new engine and are not covered yet.",
+    "Load ratings of the factory tires are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)",
+      "type": "reference",
+      "title": "Wikipedia: Chevrolet Corvette (C8)",
+      "checked": "2026-12-29",
+      "summary": "Covers the Corvette since 2020, its engines, versions and yearly changes."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

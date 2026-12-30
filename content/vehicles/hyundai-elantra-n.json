@@ -1,0 +1,104 @@
+{
+  "slug": "hyundai-elantra-n",
+  "make": "Hyundai",
+  "model": "Elantra N",
+  "vpic_models": [
+    "Elantra N"
+  ],
+  "aliases": [],
+  "name": "Elantra N (CN7)",
+  "code": "CN7",
+  "platform": "hyundai-elantra-cn7",
+  "years": [2022, 2026],
+  "market": "US",
+  "summary": "A front-wheel-drive sport sedan with a 276 hp 2.0L turbo engine.",
+  "engines": [
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "Elantra N",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "tcr",
+      "name": "Elantra N TCR",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2026, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2022, 2025],
+      "size": "245/35R19",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "Tire sizes for 2026 are not confirmed.",
+    "Load ratings of the factory tires are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+      "type": "reference",
+      "title": "Wikipedia: Hyundai Elantra",
+      "checked": "2026-12-29",
+      "summary": "Covers the Elantra N, its 2.0L turbo engine and gearboxes."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-hyundai-elantra_n-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Hyundai Elantra N tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-hyundai-elantra_n-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Hyundai Elantra N tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-hyundai-elantra_n-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Hyundai Elantra N tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-hyundai-elantra_n-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Hyundai Elantra N tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-hyundai-elantra_n-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 Hyundai Elantra N tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

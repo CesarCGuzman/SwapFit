@@ -1,0 +1,64 @@
+{
+  "title": "Ford Performance modular steel front bumper (Bronco, 2021-2026)",
+  "slug": "ford-modular-front-bumper-bronco",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "The steel bumper from the off-road versions, with a skid plate.",
+  "fit_type": "direct",
+  "fit_notes": "The factory fog lights from the plastic bumper do not work with it.",
+  "fits": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2021, 2026],
+      "engines": [
+        "2-3-ecoboost",
+        "2-7-ecoboost"
+      ],
+      "note": "Not for cars with front parking sensors or adaptive cruise control."
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2022, 2026],
+      "trims": [
+        "raptor"
+      ],
+      "note": "The page says it does not fit the Raptor."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Ford Performance",
+  "part_number": "M-17757-BM",
+  "price": {
+    "usd": 1013.25,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ford-performance-M-17757-BM-bronco-modular-front-bumper",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ford-performance-M-17757-BM-bronco-modular-front-bumper",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2026 Bronco. Says it does not fit the Raptor or work with front parking sensors or adaptive cruise control."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Steeda heavy-duty rear differential bushing kit (Explorer, 2020-2025)",
+  "slug": "steeda-diff-bushings-hd-explorer",
+  "section": "mods",
+  "category": "drivetrain",
+  "summary": "A stiffer version of the differential bushing kit, for racing.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2025],
+      "trims": [
+        "st",
+        "xlt",
+        "limited",
+        "platinum"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2026, 2026],
+      "trims": [
+        "st"
+      ],
+      "note": "The page title goes further, but its fitment list stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda rear differential bushing kit",
+      "item": "steeda-diff-bushings-explorer",
+      "why": "Both replace the same bushings, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-4469",
+  "price": {
+    "usd": 178.46,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-4469-explorer-rear-diff-pinion-race-bushing-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-4469-explorer-rear-diff-pinion-race-bushing-kit",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the ST, XLT, Limited and Platinum."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

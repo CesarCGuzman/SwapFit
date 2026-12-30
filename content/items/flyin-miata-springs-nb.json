@@ -1,0 +1,73 @@
+{
+  "title": "Flyin' Miata lowering springs (NB Miata)",
+  "slug": "flyin-miata-springs-nb",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Stiffer springs with a mild drop. They need better shocks than the factory ones.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Stock-format performance shocks, such as Koni Sport",
+      "why": "Flyin' Miata says the factory shocks cannot handle these springs."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata V-Maxx Classic coilovers",
+      "item": "flyin-miata-v-maxx-coilovers-nb",
+      "why": "The coilovers come with their own springs, and these springs do not fit them."
+    },
+    {
+      "name": "Kogeki 15 x 9 wheels",
+      "item": "kogeki-15x9-nb-miata",
+      "why": "Flyin' Miata says those wheels do not fit with these springs."
+    },
+    {
+      "name": "Evolver 15 x 9 wheels",
+      "item": "evolver-15x9-nb-miata",
+      "why": "Flyin' Miata says those wheels do not fit with these springs."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": [
+    "On the factory Mazdaspeed Bilstein shocks, the rear sits high."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "13-46500 1999-05",
+  "price": {
+    "usd": 259,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/nb-flyin-miata-springs",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/nb-flyin-miata-springs",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the spring rates, ride height, price and which shocks to use."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years and the Mazdaspeed.",
+  "last_reviewed": "2026-12-29"
+}

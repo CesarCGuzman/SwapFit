@@ -1,0 +1,67 @@
+{
+  "title": "aFe Takeda cat-back exhaust (Civic Sport hatchback 2.0, 2022-2026)",
+  "slug": "afe-cat-back-civic-sport-hatch-2022",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless system with black tips.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-11",
+      "years": [2022, 2026],
+      "trims": [
+        "sport-hatch"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "honda-civic-11",
+      "trims": [
+        "hybrid-hatch"
+      ],
+      "note": "The page does not mention the hybrid."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-36631-B",
+  "price": {
+    "usd": 819.9,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-36631-b-takeda-2-1-2-304-stainless-steel-cat-back-exhaust-system",
+  "power": [
+    {
+      "claim": "Up to +4 hp and +5 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-36631-b-takeda-2-1-2-304-stainless-steel-cat-back-exhaust-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-36631-b-takeda-2-1-2-304-stainless-steel-cat-back-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2022-2026 Civic Sport hatchback 2.0L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,74 @@
+{
+  "title": "G-Loc front brake pads (Maverick, 2022-2025)",
+  "slug": "g-loc-front-brake-pads-maverick-f",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Track and performance pads, sold in several compounds.",
+  "fit_type": "direct",
+  "fit_notes": "G-Loc sells several compounds. Ask which one suits street driving before you order.",
+  "fits": [
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2025],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-maverick",
+      "years": [2026, 2026],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ],
+      "note": "The fitment list stops at 2025."
+    },
+    {
+      "generation": "ford-maverick",
+      "years": [2025, 2026],
+      "trims": [
+        "tremor"
+      ],
+      "note": "The fitment list does not name this version."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "G-Loc",
+  "part_number": "GP2300",
+  "price": {
+    "usd": 189.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/g-loc-gp2300-maverick-front-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/g-loc-gp2300-maverick-front-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2022-2025 Maverick XL, XLT and Lariat. Prices start at this figure."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

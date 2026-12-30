@@ -1,0 +1,90 @@
+{
+  "title": "aFe Takeda Stage-2 cold air intake (G37 coupe and convertible, 2008-2013)",
+  "slug": "afe-stage-2-intake-g37-coupe",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "An open intake with dry washable filters.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2008, 2013],
+      "trims": [
+        "coupe",
+        "sport-coupe"
+      ]
+    },
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2009, 2013],
+      "trims": [
+        "convertible"
+      ]
+    },
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2011, 2013],
+      "trims": [
+        "ipl-coupe"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2009, 2013],
+      "trims": [
+        "sedan"
+      ],
+      "note": "aFe says it does not fit the sedan."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-550-16 lists it for the 2008-2014 G37.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "TR-3008P",
+  "price": {
+    "usd": 369.0,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-tr-3008p-takeda-stage-2-pro-dry-s-cold-air-intake-system",
+  "power": [
+    {
+      "claim": "Up to +18 hp and +20 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-tr-3008p-takeda-stage-2-pro-dry-s-cold-air-intake-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-tr-3008p-takeda-stage-2-pro-dry-s-cold-air-intake-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2008-2013 G37 coupe and says it includes the convertible, IPL and all-wheel drive, but not the sedan."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-16.pdf",
+      "type": "reference",
+      "title": "California approval D-550-16",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2008-2014 G37."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

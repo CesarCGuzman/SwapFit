@@ -1,0 +1,63 @@
+{
+  "title": "aFe MACH Force-Xp 3-inch cat-back exhaust (Mustang GT, 2024-2026)",
+  "slug": "afe-cat-back-s650-gt",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A full stainless system behind the catalytic converters.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "Fastback only. aFe lists the coupe."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda 3-inch cat-back exhaust",
+      "item": "steeda-cat-back-mustang-gt",
+      "why": "Both are full cat-back systems, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says this part does not need a California approval number.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-33158-B",
+  "price": null,
+  "product_url": "https://afepower.com/afe-power-49-33158-b-mach-force-xp-3-in-304-stainless-steel-cat-back-exhaust-system",
+  "power": [
+    {
+      "claim": "Up to +26 hp and +28 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-33158-b-mach-force-xp-3-in-304-stainless-steel-cat-back-exhaust-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-33158-b-mach-force-xp-3-in-304-stainless-steel-cat-back-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2024-2026 Mustang GT. Lists the coupe. Gives the pipe size and claimed gain."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

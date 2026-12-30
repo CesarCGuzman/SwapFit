@@ -1,0 +1,15 @@
+{
+  "slug": "chevrolet-corvette-c6",
+  "name": "Chevrolet Corvette (C6)",
+  "summary": "The 2005-2013 Corvette. The Grand Sport, Z06 and ZR1 have wider bodies and tires.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C6)",
+      "type": "reference",
+      "title": "Wikipedia: Chevrolet Corvette (C6)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2005-2013 Corvette, with the engine and years of each version."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

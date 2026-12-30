@@ -1,0 +1,234 @@
+{
+  "slug": "ram-1500-dt",
+  "make": "Ram",
+  "model": "1500",
+  "vpic_models": [
+    "1500"
+  ],
+  "aliases": [
+    "Ram 1500"
+  ],
+  "name": "Fifth generation (DT), 2019-2024",
+  "code": "DT",
+  "platform": "ram-dt",
+  "years": [2019, 2024],
+  "market": "US",
+  "summary": "The full-size pickup with the 5.7L Hemi, before the new six-cylinder engines came for 2025.",
+  "engines": [
+    {
+      "slug": "3-6-v6",
+      "name": "3.6L V6"
+    },
+    {
+      "slug": "5-7-v8",
+      "name": "5.7L Hemi V8"
+    },
+    {
+      "slug": "6-2-supercharged",
+      "name": "6.2L supercharged V8 (TRX)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "tradesman",
+      "name": "Tradesman",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2019, 2024]
+        },
+        {
+          "engine": "5-7-v8",
+          "years": [2019, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "hfe",
+      "name": "HFE",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2019, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "big-horn",
+      "name": "Big Horn and Lone Star",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2019, 2024]
+        },
+        {
+          "engine": "5-7-v8",
+          "years": [2019, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "laramie",
+      "name": "Laramie",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2019, 2024]
+        },
+        {
+          "engine": "5-7-v8",
+          "years": [2019, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "rebel",
+      "name": "Rebel",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2019, 2024]
+        },
+        {
+          "engine": "5-7-v8",
+          "years": [2019, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "longhorn",
+      "name": "Laramie Longhorn and Limited Longhorn",
+      "offered": [
+        {
+          "engine": "5-7-v8",
+          "years": [2019, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "limited",
+      "name": "Limited",
+      "offered": [
+        {
+          "engine": "5-7-v8",
+          "years": [2019, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "trx",
+      "name": "TRX",
+      "offered": [
+        {
+          "engine": "6-2-supercharged",
+          "years": [2021, 2024]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "big-horn",
+        "laramie",
+        "tradesman"
+      ],
+      "years": [2019, 2024],
+      "size": "275/65R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "hfe",
+        "limited",
+        "longhorn"
+      ],
+      "years": [2019, 2024],
+      "size": "275/55R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "rebel"
+      ],
+      "years": [2019, 2024],
+      "size": "LT275/70R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "trx"
+      ],
+      "years": [2021, 2024],
+      "size": "LT325/65R18",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "The 2025 and newer trucks have other engines and are not listed yet.",
+    "The Ram 1500 Classic, an older design with five-lug wheels that was sold at the same time, is not listed. The diesel is not listed.",
+    "The site does not ask about the cab, bed length, air suspension or two- or four-wheel drive. Parts that differ say so in a note.",
+    "Many trucks came with optional larger wheels, so check the label on the door frame.",
+    "Load ratings of some factory tires are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ram_1500_(DT)",
+      "type": "reference",
+      "title": "Wikipedia: Ram 1500 (DT)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2019 and newer Ram 1500, its engines and versions."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ram_1500_TRX",
+      "type": "reference",
+      "title": "Wikipedia: Ram 1500 TRX",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2021-2024 TRX and its supercharged engine."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-ram-ram_pickup_1500-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Ram 1500 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-ram-ram_pickup_1500-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Ram 1500 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-ram-ram_pickup_1500-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Ram 1500 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-ram-ram_pickup_1500-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Ram 1500 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-ram-ram_pickup_1500-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Ram 1500 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-ram-ram_pickup_1500-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Ram 1500 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

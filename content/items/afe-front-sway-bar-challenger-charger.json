@@ -1,0 +1,87 @@
+{
+  "title": "aFe Control front sway bar (Challenger and Charger, 2015-2023)",
+  "slug": "afe-front-sway-bar-challenger-charger",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A stiffer front bar on its own.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "engines": [
+        "5-7-hemi",
+        "6-4-hemi",
+        "6-2-supercharged"
+      ]
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "engines": [
+        "5-7-hemi",
+        "6-4-hemi",
+        "6-2-supercharged"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "engines": [
+        "3-6-v6"
+      ],
+      "note": "The page does not mention all-wheel drive. If your car has it, ask aFe first."
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "engines": [
+        "3-6-v6"
+      ],
+      "note": "The page does not mention all-wheel drive. If your car has it, ask aFe first."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe front and rear sway bars",
+      "item": "afe-sway-bars-challenger-charger",
+      "why": "The set already includes a front bar."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "440-201001FL",
+  "price": {
+    "usd": 321.1,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-440-201001fl-afe-control-front-sway-bar",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-440-201001fl-afe-control-front-sway-bar",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2006-2023 Charger and Challenger."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (Shelby GT500, 2007-2014)",
+  "slug": "eibach-pro-kit-shelby-gt500",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the car about 0.7 to 1.8 in, depending on the version. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2007, 2014],
+      "trims": [
+        "gt500"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Sportline lowering springs (Shelby GT500, 2007-2014)",
+      "item": "eibach-sportline-shelby-gt500",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "35115.140",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/35115.140",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/35115.140",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2007-2010 Ford Mustang Shelby GT500 Convertible S197; 2007-2010 Ford Mustang Shelby GT500 Coupe S197; 2011-2012 Ford Mustang Shelby GT500 Coupe S197; 2013-2014 Ford Mustang Shelby GT500 Convertible S197 and 1 more versions."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

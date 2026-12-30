@@ -1,0 +1,88 @@
+{
+  "title": "Flyin' Miata Stage 4 brake kit (Miata, 2006-2015)",
+  "slug": "flyin-miata-stage-4-brakes-nc",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Six-piston Wilwood front calipers and four-piston rears, for less weight and a firmer pedal.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "You need a 3 mm spacer in front with factory 16 and 17-inch wheels, or 5 mm with 2013-2015 Club wheels. Use the printed template to check other wheels.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc",
+      "years": [2006, 2015]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Front wheel spacers, 3 mm or 5 mm",
+      "why": "Flyin' Miata says factory wheels need them to clear the calipers."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Little Big Brake Kit, front",
+      "item": "flyin-miata-little-big-brake-kit-front-nc",
+      "why": "Both replace the same brake parts, so choose one."
+    },
+    {
+      "name": "Four-piston rear brake kit",
+      "item": "flyin-miata-rear-brake-upgrade-nc",
+      "why": "Both replace the same brake parts, so choose one."
+    },
+    {
+      "name": "Stage 3 brake kit",
+      "item": "flyin-miata-stage-3-brakes-nc",
+      "why": "Both replace the same brake parts, so choose one."
+    },
+    {
+      "name": "Flyin' Miata stainless brake lines",
+      "item": "flyin-miata-brake-lines-nc",
+      "why": "This kit comes with its own lines. The lines for factory calipers are different."
+    },
+    {
+      "name": "Extended rear brake lines",
+      "item": "flyin-miata-rear-brake-lines-long-nc-nd",
+      "why": "This kit replaces the factory rear calipers these are made for."
+    },
+    {
+      "name": "Porterfield R4-S rear pads",
+      "item": "porterfield-r4s-rear-pads-nc-nd",
+      "why": "This kit replaces the factory rear calipers these are made for."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": [
+    "The parking brake is weaker than factory. It holds the car on a slight slope but not for handbrake turns."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": null,
+  "price": {
+    "usd": 2078,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/nc-stage-4-lbbk",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/nc-stage-4-lbbk",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2006-2015 Miata, with either roof. Lists the contents, rotor sizes, spacer sizes and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years.",
+  "last_reviewed": "2026-12-29"
+}

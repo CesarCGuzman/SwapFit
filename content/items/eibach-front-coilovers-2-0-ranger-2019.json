@@ -1,0 +1,61 @@
+{
+  "title": "Eibach Pro-Truck 2.0 front coilovers (Ranger, 2019-2023)",
+  "slug": "eibach-front-coilovers-2-0-ranger-2019",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two height-adjustable front coilovers. It sets the front 0 to 3.75 in higher.",
+  "fit_type": "direct",
+  "fit_notes": "On a Tremor, it raises the front by up to 2.25 in. Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-ranger-2019",
+      "years": [2019, 2023]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Truck Stage 2 coilover kit",
+      "item": "eibach-stage-2-lift-ranger-2019",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Truck Stage 2R coilover kit",
+      "item": "eibach-stage-2r-lift-ranger-2019",
+      "why": "Both replace the same suspension parts, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E86-35-048-01-20",
+  "price": {
+    "usd": 995.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E86-35-048-01-20",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E86-35-048-01-20",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2019-2023 Ranger 2.3L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

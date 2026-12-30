@@ -1,0 +1,91 @@
+{
+  "title": "aFe Pro Series transmission pan (F-150, 2021-2025)",
+  "slug": "afe-transmission-pan-f-150-2021",
+  "section": "mods",
+  "category": "drivetrain",
+  "summary": "A cast aluminum pan with cooling fins that holds about 2.3 more quarts of fluid.",
+  "fit_type": "direct",
+  "fit_notes": "It holds more fluid than the factory pan, so set the level as the install guide says.",
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2025],
+      "engines": [
+        "3-3-v6",
+        "2-7-ecoboost",
+        "5-0-v8",
+        "3-5-ecoboost",
+        "3-5-ecoboost-ho"
+      ],
+      "note": "Only for the 10R80 ten-speed automatic."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2026],
+      "engines": [
+        "3-5-powerboost"
+      ],
+      "note": "aFe does not name the PowerBoost hybrid."
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2025],
+      "engines": [
+        "2-3-ecoboost",
+        "3-0-ecoboost"
+      ],
+      "note": "aFe names the 10R60 and 10R80 transmissions but not this model."
+    },
+    {
+      "generation": "ford-bronco-6",
+      "years": [2021, 2025],
+      "note": "aFe names the 10R60 and 10R80 transmissions but not this model."
+    },
+    {
+      "generation": "ford-ranger-2019",
+      "years": [2019, 2023],
+      "note": "aFe names the 10R60 and 10R80 transmissions but not this model."
+    },
+    {
+      "generation": "ford-ranger-2024",
+      "years": [2024, 2025],
+      "note": "aFe names the 10R60 and 10R80 transmissions but not this model."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "46-71330B",
+  "price": {
+    "usd": 362.9,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-71330b-afe-power-pro-series-transmission-pan-black-w-machined-fins",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-71330b-afe-power-pro-series-transmission-pan-black-w-machined-fins",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2017-2025 Ford trucks and SUVs with the 10R60 or 10R80 transmission."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

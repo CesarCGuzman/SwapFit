@@ -1,0 +1,68 @@
+{
+  "title": "Mishimoto intercooler pipe kit (F-150 3.5L EcoBoost, 2017-2020)",
+  "slug": "mishimoto-intercooler-pipes-f-150-3-5-2017",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Metal pipes in place of the plastic and rubber ones.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2017, 2020],
+      "engines": [
+        "3-5-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2017, 2020],
+      "engines": [
+        "3-5-ecoboost-ho"
+      ],
+      "note": "The page does not clearly name the high-output engine."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto intercooler and pipe kit",
+      "item": "mishimoto-intercooler-kit-f-150-3-5-2017",
+      "why": "The kit already includes the pipes."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMICP-F35T-17KWBK",
+  "price": {
+    "usd": 836.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/intercooler-pipe-kit-black-fits-ford-f-150-3-5l-ecoboost-2017-2021.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/intercooler-pipe-kit-black-fits-ford-f-150-3-5l-ecoboost-2017-2021.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2017-2020 F-150 3.5L EcoBoost."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the truck and years.",
+  "last_reviewed": "2026-12-29"
+}

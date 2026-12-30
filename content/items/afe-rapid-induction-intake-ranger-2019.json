@@ -1,0 +1,56 @@
+{
+  "title": "aFe Rapid Induction cold air intake (Ranger, 2019-2023)",
+  "slug": "afe-rapid-induction-intake-ranger-2019",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A cold air intake with an oiled washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-ranger-2019",
+      "years": [2019, 2023]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "52-10001R",
+  "price": {
+    "usd": 312.65,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-52-10001r-rapid-induction-cold-air-intake-system-w-pro-5r-filter",
+  "power": [
+    {
+      "claim": "Up to +5 hp and +5 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-52-10001r-rapid-induction-cold-air-intake-system-w-pro-5r-filter"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-52-10001r-rapid-induction-cold-air-intake-system-w-pro-5r-filter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2019-2023 Ranger 2.3L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

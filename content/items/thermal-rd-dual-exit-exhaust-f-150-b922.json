@@ -1,0 +1,75 @@
+{
+  "title": "Thermal R&D 3 in dual exit cat-back (F-150 5.0L SuperCab 6.5 ft and SuperCrew 5.5 ft, 2021-2025)",
+  "slug": "thermal-rd-dual-exit-exhaust-f-150-b922",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "Stainless steel exhaust made to avoid a drone on the highway.",
+  "fit_type": "direct",
+  "fit_notes": "It does not fit trucks with a gas particulate filter. Check the emissions sticker under the hood.",
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2025],
+      "engines": [
+        "5-0-v8"
+      ],
+      "note": "Only the SuperCab with the 6.5 ft bed and SuperCrew with the 5.5 ft bed."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Ford Performance Touring cat-back exhaust",
+      "item": "ford-performance-touring-exhaust-f-150-2021",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "AWE 0FG dual split rear exhaust",
+      "item": "awe-0fg-dual-split-exhaust-f-150-2021",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "Ford Performance Sport cat-back exhaust",
+      "item": "ford-performance-sport-exhaust-f-150-2021",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "Thermal R&D 3 in cat-back exhaust",
+      "item": "thermal-rd-cat-back-f-150-5-0-b922",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "Thermal R&D",
+  "part_number": "B922-C926-S",
+  "price": {
+    "usd": 1349.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/thermal-rd-b922-c926-s-f-150-5-0l-scab-6-5-screw-5-5-3in-catback-exhaust-dual-exit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/thermal-rd-b922-c926-s-f-150-5-0l-scab-6-5-screw-5-5-3in-catback-exhaust-dual-exit",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021-2025 F-150 5.0L SuperCab with the 6.5 ft bed and SuperCrew with the 5.5 ft bed. Says it does not fit trucks with a gas particulate filter."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

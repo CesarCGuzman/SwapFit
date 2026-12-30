@@ -1,0 +1,73 @@
+{
+  "title": "aFe Magnum Force Stage-2 cold air intake (Wrangler and Gladiator 3.6L, 2018-2026)",
+  "slug": "afe-stage-2-intake-wrangler-3-6",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "An open intake with an oiled washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2018, 2026],
+      "engines": [
+        "3-6-v6"
+      ]
+    },
+    {
+      "generation": "jeep-gladiator-jt",
+      "years": [2020, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Magnum Force Stage-2 XP cold air intake",
+      "item": "afe-stage-2-xp-intake-wrangler-3-6",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "aFe Momentum GT cold air intake",
+      "item": "afe-momentum-intake-wrangler-3-6",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "aFe Quantum cold air intake",
+      "item": "afe-quantum-intake-wrangler-3-6",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "54-13078R",
+  "price": {
+    "usd": 338.4,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-54-13078r-magnum-force-stage-2-cold-air-intake-system-w-pro-5r-filter",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-54-13078r-magnum-force-stage-2-cold-air-intake-system-w-pro-5r-filter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2018-2027 Wrangler and the 2020-2027 Gladiator 3.6L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

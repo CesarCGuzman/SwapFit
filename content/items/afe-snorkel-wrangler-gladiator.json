@@ -1,0 +1,73 @@
+{
+  "title": "aFe snorkel (Wrangler 2018-2026, Gladiator 2020-2026)",
+  "slug": "afe-snorkel-wrangler-gladiator",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Raises the air intake for dust and water crossings. No cutting or drilling.",
+  "fit_type": "direct",
+  "fit_notes": "It does not work with full replacement intakes.",
+  "fits": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2018, 2026],
+      "engines": [
+        "3-6-v6",
+        "2-0-turbo"
+      ]
+    },
+    {
+      "generation": "jeep-gladiator-jt",
+      "years": [2020, 2026],
+      "trims": [
+        "sport",
+        "willys",
+        "overland",
+        "high-altitude",
+        "rubicon"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "jeep-gladiator-jt",
+      "trims": [
+        "mojave"
+      ],
+      "note": "The Mojave has a taller hood and its own snorkel."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "55-21001",
+  "price": {
+    "usd": 572.25,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-55-21001-dynamic-air-scoop-snorkel",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-55-21001-dynamic-air-scoop-snorkel",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2018-2027 Wrangler and Gladiator with four-cylinder and V6 gas engines. Says it works only with the factory or aFe Super Stock intake."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

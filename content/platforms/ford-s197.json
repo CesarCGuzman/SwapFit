@@ -1,0 +1,15 @@
+{
+  "slug": "ford-s197",
+  "name": "Ford Mustang, fifth generation (S197)",
+  "summary": "The 2005-2014 Mustang with a solid rear axle. All engines changed for 2011, except in the Shelby.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(fifth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Ford Mustang, fifth generation",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2005-2014 Mustang, its engines and special versions."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

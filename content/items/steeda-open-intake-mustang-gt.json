@@ -1,0 +1,90 @@
+{
+  "title": "Steeda MaxFlow open cold air intake (Mustang GT, 2015-2022)",
+  "slug": "steeda-open-intake-mustang-gt",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "An open-filter intake for the V8. It needs a tune.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2022],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "gt-50-years"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-mustang-s550",
+      "trims": [
+        "bullitt"
+      ],
+      "note": "The text says it does not fit the Bullitt, though the page lists it as a trim."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2023, 2023],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "The title says 2015-2023, but the fitment list stops at 2022."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "A tune written for this intake",
+      "why": "Steeda says the car must be tuned for it."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda MaxFlow closed cold air intake",
+      "item": "steeda-closed-intake-mustang-gt",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "Steeda says it is not approved for sale in California or in states that need a California approval number.",
+    "street_legal": "Steeda sells it for off-road use only."
+  },
+  "safety_critical": false,
+  "brand": "Steeda",
+  "part_number": "555-3228",
+  "price": {
+    "usd": 375.96,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-3228-s550-open-cold-air-intake",
+  "power": [
+    {
+      "claim": "Over 30 hp and 23 lb-ft at the wheels, with a tune",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.steeda.com/steeda-555-3228-s550-open-cold-air-intake"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-3228-s550-open-cold-air-intake",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2022 Mustang GT. Says a custom tune is required and that it is not approved for California. The fitment list includes the Bullitt, but the text says it does not fit."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

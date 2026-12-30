@@ -1,0 +1,79 @@
+{
+  "title": "Steeda two-piece Brembo big brake kit (Mustang, 2015-2023)",
+  "slug": "steeda-brembo-big-brake-kit-s550",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Performance Pack front calipers with lighter two-piece rotors for all four wheels.",
+  "fit_type": "direct",
+  "fit_notes": "The kit uses 15-inch rotors, so check that your wheels clear them before you order.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "gt-50-years"
+      ],
+      "note": "For the GT without the Performance Pack."
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ],
+      "note": "Only with the EcoBoost Performance Pack, or its rear calipers."
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-mustang-s550",
+      "trims": [
+        "v6"
+      ],
+      "note": "Steeda says it needs GT or EcoBoost Performance Pack rear calipers first."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda 6-piston Brembo front brake kit",
+      "item": "steeda-brembo-front-kit-mustang",
+      "why": "This kit already includes the front brakes."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-6035",
+  "price": {
+    "usd": 3324.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-6035-s550-brembo-big-brake-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-6035-s550-brembo-big-brake-kit",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2023 Mustang GT and EcoBoost. Says V6 and standard EcoBoost cars need different rear calipers first."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

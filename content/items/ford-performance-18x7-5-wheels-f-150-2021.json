@@ -1,0 +1,112 @@
+{
+  "title": "Ford Performance Tremor wheels, 18 x 7.5 (F-150, 2021-2022)",
+  "slug": "ford-performance-18x7-5-wheels-f-150-2021",
+  "section": "wheels-tires",
+  "category": "wheels",
+  "summary": "A matte gray set of four with tire pressure sensors.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2022],
+      "trims": [
+        "xl",
+        "stx",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited",
+        "tremor"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-f-150-14",
+      "trims": [
+        "raptor",
+        "raptor-r"
+      ],
+      "note": "The store does not name the Raptor."
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2023, 2023],
+      "trims": [
+        "xl",
+        "stx",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited",
+        "tremor"
+      ],
+      "note": "The fitment list stops at 2022."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "18-inch tires",
+      "why": "Tires are not included. They must meet the load rating on the sticker in the driver's door."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "front": {
+    "wheel": {
+      "diameter_in": 18,
+      "width_in": 7.5,
+      "offset_mm": null,
+      "bolt_pattern": "6x135",
+      "center_bore_mm": null
+    },
+    "tire": {
+      "size": null,
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "rear": {
+    "wheel": {
+      "diameter_in": 18,
+      "width_in": 7.5,
+      "offset_mm": null,
+      "bolt_pattern": "6x135",
+      "center_bore_mm": null
+    },
+    "tire": {
+      "size": null,
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "suspension_height": null,
+  "rubbing": null,
+  "spacers": null,
+  "brake_clearance": null,
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ford-performance-m-1007k-1875g-f-150-tremor-package-matte-gray-wheels",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title says 2015-2023 and the fitment list says 2015-2022."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

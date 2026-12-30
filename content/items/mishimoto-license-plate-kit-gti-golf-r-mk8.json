@@ -1,0 +1,55 @@
+{
+  "title": "Mishimoto license plate relocation kit (GTI and Golf R, 2022-2026)",
+  "slug": "mishimoto-license-plate-kit-gti-golf-r-mk8",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "Moves the front plate to the tow hook mount, so nothing is drilled.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "volkswagen-gti-mk8",
+      "years": [2022, 2026],
+      "note": "The page address says 2022."
+    },
+    {
+      "generation": "volkswagen-golf-r-mk8",
+      "years": [2022, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMLP-MK8-22",
+  "price": {
+    "usd": 82.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/volkswagen/golf-r/p/MMLP-MK8-22/license-plate-relocation-kit-volkswagen-gti-mk8-2022.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/volkswagen/golf-r/p/MMLP-MK8-22/license-plate-relocation-kit-volkswagen-gti-mk8-2022.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the Golf R in its title and the Mk8 GTI, 2022, in its web address."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

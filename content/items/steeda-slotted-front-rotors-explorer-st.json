@@ -1,0 +1,73 @@
+{
+  "title": "Steeda slotted front rotors (Explorer ST, 2020-2025)",
+  "slug": "steeda-slotted-front-rotors-explorer-st",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Factory rotors that Steeda cuts slots into.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2025],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2026, 2026],
+      "trims": [
+        "st"
+      ],
+      "note": "The fitment list stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda slotted rotors, front and rear",
+      "item": "steeda-slotted-rotors-explorer-st",
+      "why": "The full set already includes these."
+    },
+    {
+      "name": "EBC USR slotted rotors",
+      "item": "ebc-usr-front-rotors-explorer-st",
+      "why": "Both replace the same rotors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-6052",
+  "price": {
+    "usd": 413.2,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-6052-explorer-st-slotted-front-rotor-set",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-6052-explorer-st-slotted-front-rotor-set",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2025 Explorer ST."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Mishimoto air intake (STI, 2015-2017)",
+  "slug": "mishimoto-intake-sti-2015",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger intake and filter for the 2.5-liter STI.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "subaru-wrx-va",
+      "years": [2015, 2017],
+      "engines": [
+        "2-5-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-759-3 lists it for 2015-2018 cars. Check with Mishimoto for other years.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMAI-STI-15WBK",
+  "price": {
+    "usd": 368.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMAI-STI-15WBK/performance-air-intake-black-fits-subaru-sti-2015-2017.html",
+  "power": [
+    {
+      "claim": "Up to +20 hp and +18 lb-ft at the wheels",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMAI-STI-15WBK/performance-air-intake-black-fits-subaru-sti-2015-2017.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMAI-STI-15WBK/performance-air-intake-black-fits-subaru-sti-2015-2017.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2017 STI."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759-3.pdf",
+      "type": "reference",
+      "title": "California approval D-759-3",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for 2015-2018 cars."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Flyin' Miata V-Maxx XXtreme Track Pack coilovers (NB Miata)",
+  "slug": "flyin-miata-xxtreme-track-coilovers-nb",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A stiffer version of the XXtreme coilovers, for cars used mostly on track.",
+  "fit_type": "direct",
+  "fit_notes": "Stiff for daily driving. You reuse your factory upper shock mounts.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata V-Maxx Classic coilovers",
+      "item": "flyin-miata-v-maxx-coilovers-nb",
+      "why": "Each one replaces the springs or shocks, so choose one."
+    },
+    {
+      "name": "Flyin' Miata V-Maxx XXtreme Sport coilovers",
+      "item": "flyin-miata-xxtreme-coilovers-nb",
+      "why": "Each one replaces the springs or shocks, so choose one."
+    },
+    {
+      "name": "Fox coilovers",
+      "item": "fox-coilovers-nb-miata",
+      "why": "Each one replaces the springs or shocks, so choose one."
+    },
+    {
+      "name": "Flyin' Miata Stage 1 suspension",
+      "item": "flyin-miata-stage-1-suspension-nb",
+      "why": "Each one replaces the springs or shocks, so choose one."
+    },
+    {
+      "name": "Flyin' Miata lowering springs",
+      "item": "flyin-miata-springs-nb",
+      "why": "Each one replaces the springs or shocks, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": null,
+  "price": null,
+  "product_url": "https://flyinmiata.com/products/fm-v-maxx-xxtreme-coilovers-track-pack",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/fm-v-maxx-xxtreme-coilovers-track-pack",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the spring rates, recommended ride height, contents and warranty."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years and the Mazdaspeed.",
+  "last_reviewed": "2026-12-29"
+}

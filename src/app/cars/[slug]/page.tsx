@@ -1,3 +1,4 @@
+import { asset } from "@/lib/base-path";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -5,6 +6,7 @@ import { BuildList } from "@/components/build-list";
 import { HubItems } from "@/components/hub-items";
 import { Sources } from "@/components/sources";
 import { getBuildsFor, getGeneration, getGenerations, getItemsFor, getPlatform, getSiblings } from "@/lib/data";
+import { forList, forPicker } from "@/lib/slim";
 import { carName, yearRange } from "@/lib/labels";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -32,7 +34,7 @@ export default async function CarPage({ params }: Props) {
     <>
       <div className={g.photo ? "bg-[#15191c] text-white md:grid md:grid-cols-2" : ""}>
         {g.photo && (
-          <img src={g.photo.file} srcSet={`${g.photo.file.replace(".webp", "-sm.webp")} 900w, ${g.photo.file} ${g.photo.width}w`} sizes="(min-width: 768px) 50vw, 100vw"
+          <img src={asset(g.photo.file)} srcSet={`${asset(g.photo.file.replace(".webp", "-sm.webp"))} 900w, ${asset(g.photo.file)} ${g.photo.width}w`} sizes="(min-width: 768px) 50vw, 100vw"
             alt={g.photo.alt} width={g.photo.width} height={g.photo.height} fetchPriority="high"
             className="h-80 w-full object-cover object-[50%_52%] md:order-2 md:h-[34rem]" />
         )}
@@ -42,12 +44,12 @@ export default async function CarPage({ params }: Props) {
           <p className="mt-4 max-w-prose text-lg">{g.summary}</p>
           {siblings.length > 0 && (
             <p className="mt-4 max-w-prose">Shares the {platform?.name} platform with {siblings.map((s, i) => (
-              <span key={s.slug}>{i > 0 && (i === siblings.length - 1 ? " and " : ", ")}<Link href={`/cars/${s.slug}/`} className="underline">{s.make} {s.model}</Link></span>
+              <span key={s.slug}>{i > 0 && (i === siblings.length - 1 ? " and " : ", ")}<Link href={`/cars/${s.slug}/`} className="underline">{carName(s)}</Link></span>
             ))}. A shared platform does not mean every part swaps over.</p>
           )}
         </div>
       </div>
-      <HubItems g={g} items={items} />
+      <HubItems g={forPicker(g)} items={items.map(forList)} />
       {builds.length > 0 && <section aria-labelledby="builds" className="wrap mt-14"><h2 id="builds">Builds</h2><BuildList builds={builds} cars={[g]} /></section>}
       <div className="wrap mt-16 grid gap-12 md:grid-cols-2">
         {g.gaps.length > 0 && (

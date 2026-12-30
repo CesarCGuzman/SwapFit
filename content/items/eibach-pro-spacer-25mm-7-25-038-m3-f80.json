@@ -1,0 +1,99 @@
+{
+  "title": "Eibach Pro-Spacer wheel spacers, 25 mm pair, 5x120 (M3, M4, M2)",
+  "slug": "eibach-pro-spacer-25mm-7-25-038-m3-f80",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two spacers that move a pair of wheels 25 mm outward each.",
+  "fit_type": "direct",
+  "fit_notes": "Made for a 5x120 bolt pattern and a 72.5 mm hub. Ask Eibach which wheel bolts come in the kit. Wheels that already sit further out than the factory ones may rub.",
+  "fits": [
+    {
+      "generation": "bmw-m3-f80",
+      "years": [2015, 2018],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "bmw-m4-f82",
+      "years": [2015, 2020],
+      "trims": [
+        "coupe",
+        "convertible"
+      ]
+    },
+    {
+      "generation": "bmw-m2-f87",
+      "years": [2016, 2021]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "bmw-m3-f80",
+      "years": [2018, 2018],
+      "trims": [
+        "cs"
+      ],
+      "note": "Eibach does not name the CS."
+    },
+    {
+      "generation": "bmw-m4-f82",
+      "years": [2016, 2020],
+      "trims": [
+        "cs",
+        "gts"
+      ],
+      "note": "Eibach does not name the CS or GTS."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Spacer, 10 mm",
+      "item": "eibach-pro-spacer-10mm-2-10-004-m3-e46",
+      "why": "Do not stack spacers on the same wheel."
+    },
+    {
+      "name": "Eibach Pro-Spacer, 15 mm",
+      "item": "eibach-pro-spacer-15mm-2-15-001-m3-e46",
+      "why": "Do not stack spacers on the same wheel."
+    },
+    {
+      "name": "Eibach Pro-Spacer, 20 mm",
+      "item": "eibach-pro-spacer-20mm-2-20-020-m3-e46",
+      "why": "Do not stack spacers on the same wheel."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "S90-7-25-038",
+  "price": {
+    "usd": 220.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/S90-7-25-038",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/S90-7-25-038",
+      "type": "manufacturer",
+      "title": "Eibach: Pro-Spacer product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the part for these cars. Gives the bolt pattern, hub size and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the part number for every car shown.",
+  "last_reviewed": "2026-12-29"
+}

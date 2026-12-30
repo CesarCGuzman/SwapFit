@@ -1,0 +1,74 @@
+{
+  "title": "Eibach rear sway bar (Corvette C8, 2020-2026)",
+  "slug": "eibach-rear-sway-bar-corvette-c8",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A 32 mm rear bar for less lean in corners.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "chevrolet-corvette-c8",
+      "years": [2020, 2026],
+      "trims": [
+        "stingray"
+      ],
+      "note": "Eibach splits this car by coupe or convertible, Z51 package and nose lift. Check your version on its site."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "chevrolet-corvette-c8",
+      "years": [2024, 2026],
+      "trims": [
+        "e-ray"
+      ],
+      "note": "Eibach does not name the E-Ray."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Control front and rear sway bars (Corvette C8, 2020-2026)",
+      "item": "afe-sway-bars-corvette-c8",
+      "why": "Both include a rear bar, so choose one."
+    },
+    {
+      "name": "aFe Control rear sway bar (Corvette C8, 2020-2026)",
+      "item": "afe-rear-sway-bar-corvette-c8",
+      "why": "Both include a rear bar, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E40-23-036-01-01",
+  "price": {
+    "usd": 299.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E40-23-036-01-01",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E40-23-036-01-01",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2020-2026 Chevrolet Corvette Stingray Convertible 6.2L V8 RWD C8 | NON Z51, NO NOSE LIFT, W/ MAGNERIDE; 2020-2026 Chevrolet Corvette Stingray Coupe 6.2L V8 RWD C8 | NON Z51, W/ NOSE LIFT, NON MAGNERIDE; 2020-2026 Chevrolet Corvette Stingray Coupe 6.2L V8 RWD C8 | Z51, NO NOSE LIFT, W/ MAGNERIDE; 2020-2026 Chevrolet Corvette Stingray Coupe 6.2L V8 RWD C8 | Z51, W/ NOSE LIFT, NON MAGNERIDE."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

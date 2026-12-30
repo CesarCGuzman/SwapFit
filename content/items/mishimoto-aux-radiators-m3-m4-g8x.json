@@ -1,0 +1,70 @@
+{
+  "title": "Mishimoto auxiliary radiators, pair (M3 and M4 2021-2026, M2 2023-2026)",
+  "slug": "mishimoto-aux-radiators-m3-m4-g8x",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Larger versions of the two side radiators.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "bmw-m3-g80",
+      "years": [2021, 2026]
+    },
+    {
+      "generation": "bmw-m4-g82",
+      "years": [2021, 2026]
+    },
+    {
+      "generation": "bmw-m2-g87",
+      "years": [2023, 2026],
+      "trims": [
+        "base"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "bmw-m2-g87",
+      "years": [2026, 2026],
+      "trims": [
+        "cs"
+      ],
+      "note": "The page names the M2 and not the CS."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRAD-G80-21A",
+  "price": {
+    "usd": 649.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/bmw/p/MMRAD-G80-21A/performance-auxiliary-radiators-bmw-g8x-m3-m4-2021.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/bmw/p/MMRAD-G80-21A/performance-auxiliary-radiators-bmw-g8x-m3-m4-2021.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021 and newer M3 and M4. Also names the M2 (G87)."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

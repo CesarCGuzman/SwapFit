@@ -1,0 +1,217 @@
+{
+  "slug": "nissan-z-rz34",
+  "make": "Nissan",
+  "model": "Z",
+  "vpic_models": [
+    "Nissan Z"
+  ],
+  "aliases": [
+    "400Z"
+  ],
+  "name": "Z (RZ34)",
+  "code": "RZ34",
+  "platform": "nissan-rz34",
+  "years": [2023, 2026],
+  "market": "US",
+  "summary": "A rear-wheel-drive two-seat coupe with a twin-turbo V6.",
+  "engines": [
+    {
+      "slug": "3-0-twin-turbo",
+      "name": "3.0L twin-turbo V6 (VR30DDTT)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "sport",
+      "name": "Sport",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2023, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "performance",
+      "name": "Performance",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2023, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "proto-spec",
+      "name": "Proto Spec",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2023, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "nismo",
+      "name": "NISMO",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2024, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "proto-spec"
+      ],
+      "years": [2023, 2023],
+      "size": "255/40R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "proto-spec"
+      ],
+      "years": [2023, 2023],
+      "size": "275/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "performance"
+      ],
+      "years": [2023, 2024],
+      "size": "255/40R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "performance"
+      ],
+      "years": [2023, 2024],
+      "size": "275/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "sport"
+      ],
+      "years": [2023, 2024],
+      "size": "245/45R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "nismo"
+      ],
+      "years": [2024, 2024],
+      "size": "255/40R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "nismo"
+      ],
+      "years": [2024, 2024],
+      "size": "285/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "performance"
+      ],
+      "years": [2025, 2026],
+      "size": "255/40R19",
+      "load_index": 96,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "performance"
+      ],
+      "years": [2025, 2026],
+      "size": "275/35R19",
+      "load_index": 96,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "sport"
+      ],
+      "years": [2025, 2026],
+      "size": "245/45R18",
+      "load_index": 96
+    },
+    {
+      "trims": [
+        "nismo"
+      ],
+      "years": [2026, 2026],
+      "size": "255/40R19",
+      "load_index": 100,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "nismo"
+      ],
+      "years": [2026, 2026],
+      "size": "285/35R19",
+      "load_index": 103,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "The list we used shows only a front tire for the 2025 NISMO, so we leave it blank.",
+    "The Heritage Edition is not listed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Z_(RZ34)",
+      "type": "reference",
+      "title": "Wikipedia: Nissan Z (RZ34)",
+      "checked": "2026-12-29",
+      "summary": "Covers the Z since the 2023 model year, its engine and versions."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-nissan-z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Nissan Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-nissan-z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Nissan Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-nissan-z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Nissan Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-nissan-z-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 Nissan Z tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

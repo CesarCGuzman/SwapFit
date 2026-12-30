@@ -1,0 +1,88 @@
+{
+  "title": "Flyin' Miata Stage 1 brake kit (Miata, 1994-2002, standard brakes)",
+  "slug": "flyin-miata-stage-1-brakes-nb-standard",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "New rotors, pads and stainless lines for cars with 10-inch front rotors.",
+  "fit_type": "direct",
+  "fit_notes": "Your front rotors must be 10.0 inches across. Flyin' Miata says the kit fits all factory Miata wheels.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1994, 1997]
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2000]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1993],
+      "note": "Made for 1994 and later cars, which have larger brakes."
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2004, 2005],
+      "note": "All 2004-2005 cars have the larger Sport brakes."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2001, 2002],
+      "note": "2001-2002 cars came with either size. Measure your front rotors first."
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2003, 2003],
+      "note": "One Flyin' Miata page says all 2003 US cars have Sport brakes, and another says only some do. Measure your front rotors first."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata stainless brake lines",
+      "item": "flyin-miata-brake-lines-nb",
+      "why": "This kit already includes them."
+    },
+    {
+      "name": "Flyin' Miata Little Big Brake Kit",
+      "item": "flyin-miata-little-big-brake-kit-nb",
+      "why": "That kit uses different front calipers, pads and lines."
+    },
+    {
+      "name": "Stage 1 kit for Sport brakes",
+      "item": "flyin-miata-stage-1-brakes-nb-sport",
+      "why": "Each kit is for a different rotor size."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": null,
+  "price": null,
+  "product_url": "https://flyinmiata.com/products/1994-02-stage-1-performance-brake-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/1994-02-stage-1-performance-brake-kit",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names 1994-2002 cars with standard brakes, and rules out the Sport brakes. Gives the rotor size and contents."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells the kit lists these years and explains how to tell the brakes apart.",
+  "last_reviewed": "2026-12-29"
+}

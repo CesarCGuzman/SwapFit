@@ -1,0 +1,110 @@
+{
+  "title": "Whipple Crusher intake and tune (F-150 5.0L, 2021-2026)",
+  "slug": "whipple-crusher-induction-f-150-5-0-2021",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A large cold air intake sold with a tuning device.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2026],
+      "engines": [
+        "5-0-v8"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Ford Performance calibration",
+      "item": "ford-performance-calibration-f-150-raptor-2021",
+      "why": "A car can use one tune at a time."
+    },
+    {
+      "name": "Ford Performance calibration",
+      "item": "ford-performance-calibration-f-150-raptor-2024",
+      "why": "A car can use one tune at a time."
+    },
+    {
+      "name": "5 Star custom tunes with device",
+      "item": "five-star-tune-f-150-rapr-5-2-23-26",
+      "why": "A car can use one tune at a time."
+    },
+    {
+      "name": "5 Star custom tunes with device",
+      "item": "five-star-tune-f-150-rap-3-5-21-26",
+      "why": "A car can use one tune at a time."
+    },
+    {
+      "name": "5 Star custom tunes with device",
+      "item": "five-star-tune-f-150-5-0-21-26",
+      "why": "A car can use one tune at a time."
+    },
+    {
+      "name": "aFe Rapid Induction cold air intake",
+      "item": "afe-rapid-induction-intake-raptor-2021",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "S&B cold air intake for the Whipple 3.8L supercharger",
+      "item": "sb-intake-raptor-r-whipple",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "Corsa closed box intake",
+      "item": "corsa-closed-box-intake-f-150-5-0-2021",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "aFe Momentum XP cold air intake",
+      "item": "afe-momentum-xp-intake-raptor-2021",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "aFe Momentum GT cold air intake",
+      "item": "afe-momentum-intake-f-150-5-0-2021",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "The store says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Whipple",
+  "part_number": "91-70010",
+  "price": {
+    "usd": 1499.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/whipple-91-70010-f-150-5-0l-crusher-induction-system-hp-tuners-mpvi3-tuning",
+  "power": [
+    {
+      "claim": "up to +25 hp at the wheels",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.steeda.com/whipple-91-70010-f-150-5-0l-crusher-induction-system-hp-tuners-mpvi3-tuning"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/whipple-91-70010-f-150-5-0l-crusher-induction-system-hp-tuners-mpvi3-tuning",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021-2026 F-150 5.0L. Says it is not approved for California."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

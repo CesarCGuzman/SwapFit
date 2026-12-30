@@ -1,0 +1,70 @@
+{
+  "title": "aFe MACH Force-Xp 3-inch axle-back without mufflers (Camaro SS, 2016-2024)",
+  "slug": "afe-mach-force-3-in-no-muffler-axle-back-camaro-ss-2016",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless axle-back exhaust. You must cut the factory exhaust.",
+  "fit_type": "needs-modification",
+  "fit_notes": "You must cut the factory exhaust.",
+  "fits": [
+    {
+      "generation": "chevrolet-camaro-gen-6",
+      "years": [2016, 2024],
+      "trims": [
+        "ss"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe 2.5-inch axle-back",
+      "item": "afe-mach-force-2-5-in-axle-back-camaro-ss-2016",
+      "why": "Both replace the exhaust, so choose one."
+    },
+    {
+      "name": "aFe 3-inch axle-back",
+      "item": "afe-mach-force-3-in-axle-back-camaro-ss-2016",
+      "why": "Both replace the exhaust, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-44119NM-B",
+  "price": {
+    "usd": 900.9,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-44119nm-b-mach-force-xp-3-409-stainless-steel-axle-back-exhaust-system-no-mufflers",
+  "power": [
+    {
+      "claim": "+5 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-44119nm-b-mach-force-xp-3-409-stainless-steel-axle-back-exhaust-system-no-mufflers"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-44119nm-b-mach-force-xp-3-409-stainless-steel-axle-back-exhaust-system-no-mufflers",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2024 Camaro SS. Says you must cut the factory exhaust."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

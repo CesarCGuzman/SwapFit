@@ -1,0 +1,65 @@
+{
+  "title": "aFe Momentum GT cold air intake (Camaro SS, 2013-2015)",
+  "slug": "afe-momentum-intake-camaro-ss-2013",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A sealed-box intake with an oiled washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "chevrolet-camaro-gen-5",
+      "years": [2013, 2015],
+      "trims": [
+        "ss"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Stage-2 cold air intake",
+      "item": "afe-stage-2-intake-camaro-ss-2010",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "54-74204",
+  "price": {
+    "usd": 359.1,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-54-74204-momentum-gt-pro-5r-cold-air-intake-system",
+  "power": [
+    {
+      "claim": "Up to +27 hp and +24 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-54-74204-momentum-gt-pro-5r-cold-air-intake-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-54-74204-momentum-gt-pro-5r-cold-air-intake-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2013-2015 Camaro SS 6.2L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

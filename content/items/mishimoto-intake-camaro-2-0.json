@@ -1,0 +1,66 @@
+{
+  "title": "Mishimoto air intake (Camaro 2.0T, 2016-2023)",
+  "slug": "mishimoto-intake-camaro-2-0",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger intake and filter. Mishimoto says it needs no tune.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "chevrolet-camaro-gen-6",
+      "years": [2016, 2023],
+      "engines": [
+        "2-0-turbo"
+      ],
+      "note": "The page says 2016 and newer."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Momentum GT intake",
+      "item": "afe-momentum-intake-camaro-2-0",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMAI-CAM4-16BK",
+  "price": {
+    "usd": 403.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/chevrolet/camaro/p/MMAI-CAM4-16BK/performance-air-intake-fits-chevrolet-camaro-2-0t-2016-black.html",
+  "power": [
+    {
+      "claim": "Up to +18 whp and +22 wtq",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.mishimoto.com/fits/chevrolet/camaro/p/MMAI-CAM4-16BK/performance-air-intake-fits-chevrolet-camaro-2-0t-2016-black.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/chevrolet/camaro/p/MMAI-CAM4-16BK/performance-air-intake-fits-chevrolet-camaro-2-0t-2016-black.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016 and newer Camaro 2.0T."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

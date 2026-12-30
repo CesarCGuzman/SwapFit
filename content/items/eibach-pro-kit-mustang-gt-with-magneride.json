@@ -1,0 +1,71 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (Mustang GT with MagneRide, 2018-2023)",
+  "slug": "eibach-pro-kit-mustang-gt-with-magneride",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the front about 1.2 in and the rear about 0.8 in. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2018, 2023],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "Only for cars with MagneRide."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2019, 2023],
+      "trims": [
+        "bullitt",
+        "mach-1"
+      ],
+      "note": "Eibach does not name the Bullitt or Mach 1."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Sportline lowering springs (Mustang GT, 2015-2023)",
+      "item": "eibach-sportline-mustang-gt",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-35-029-07-22",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E10-35-029-07-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E10-35-029-07-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2018-2023 Ford Mustang GT Coupe S550 | Magnetic Ride Shocks Only."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

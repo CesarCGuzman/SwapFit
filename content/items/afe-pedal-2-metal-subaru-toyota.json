@@ -1,0 +1,138 @@
+{
+  "title": "aFe Pedal 2 Metal throttle module (WRX, BRZ, FR-S, 86 and GR86)",
+  "slug": "afe-pedal-2-metal-subaru-toyota",
+  "section": "mods",
+  "category": "electronics",
+  "summary": "Changes how fast the throttle reacts to your foot. It does not add power.",
+  "fit_type": "direct",
+  "fit_notes": "You change modes with a phone app. Start with a mild mode, because the car reacts faster than you are used to.",
+  "fits": [
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [
+        2012,
+        2014
+      ],
+      "trims": [
+        "base",
+        "premium",
+        "limited"
+      ]
+    },
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [
+        2013,
+        2014
+      ],
+      "trims": [
+        "sti",
+        "sti-limited"
+      ]
+    },
+    {
+      "generation": "subaru-wrx-va",
+      "years": [
+        2015,
+        2021
+      ]
+    },
+    {
+      "generation": "subaru-wrx-vb",
+      "years": [
+        2022,
+        2026
+      ]
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [
+        2013,
+        2020
+      ]
+    },
+    {
+      "generation": "subaru-brz-zd8",
+      "years": [
+        2022,
+        2026
+      ]
+    },
+    {
+      "generation": "scion-fr-s-zn6",
+      "years": [
+        2013,
+        2016
+      ]
+    },
+    {
+      "generation": "toyota-86-zn6",
+      "years": [
+        2017,
+        2020
+      ]
+    },
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [
+        2022,
+        2026
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [
+        2012,
+        2012
+      ],
+      "trims": [
+        "sti",
+        "sti-limited"
+      ],
+      "note": "aFe lists the STI from 2013."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it has no California approval.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-20017",
+  "price": {
+    "usd": 281.4,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-20017-pedal-2-metal-throttle-enhancer",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-20017-pedal-2-metal-throttle-enhancer",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Gives the part number and price, and says it plugs into the factory connectors."
+    },
+    {
+      "url": "https://blog.afepower.com/pedal-2-metal-throttle-enhancer-for-various-honda-acura-mazda-nissan-and-subaru/",
+      "type": "manufacturer",
+      "title": "aFe Power: Pedal 2 Metal application list",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2012-2026 WRX, the 2013-2021 STI, the 2013-2026 BRZ, the 2013-2016 FR-S, the 2017-2020 86 and the 2022-2026 GR86."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's list names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

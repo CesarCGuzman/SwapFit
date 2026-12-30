@@ -1,0 +1,126 @@
+{
+  "slug": "infiniti-g37-v36",
+  "make": "Infiniti",
+  "model": "G37",
+  "vpic_models": [
+    "G37"
+  ],
+  "aliases": [],
+  "name": "G37 (V36)",
+  "code": "V36",
+  "platform": "infiniti-v36",
+  "years": [2008, 2013],
+  "market": "US",
+  "summary": "A luxury sport car with the same V6 as the 370Z. The sedan and coupe were also sold with all-wheel drive.",
+  "engines": [
+    {
+      "slug": "3-7-v6",
+      "name": "3.7L V6 (VQ37VHR)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "coupe",
+      "name": "Coupe (base and Journey)",
+      "offered": [
+        {
+          "engine": "3-7-v6",
+          "years": [2008, 2013]
+        }
+      ]
+    },
+    {
+      "slug": "sport-coupe",
+      "name": "Sport coupe",
+      "offered": [
+        {
+          "engine": "3-7-v6",
+          "years": [2008, 2013]
+        }
+      ]
+    },
+    {
+      "slug": "sedan",
+      "name": "Sedan",
+      "offered": [
+        {
+          "engine": "3-7-v6",
+          "years": [2009, 2013]
+        }
+      ]
+    },
+    {
+      "slug": "convertible",
+      "name": "Convertible",
+      "offered": [
+        {
+          "engine": "3-7-v6",
+          "years": [2009, 2013]
+        }
+      ]
+    },
+    {
+      "slug": "ipl-coupe",
+      "name": "IPL coupe",
+      "offered": [
+        {
+          "engine": "3-7-v6",
+          "years": [2011, 2013]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "coupe"
+      ],
+      "years": [2008, 2008],
+      "size": "225/50R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sport-coupe"
+      ],
+      "years": [2008, 2008],
+      "size": "225/45R19",
+      "load_index": 94,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "sport-coupe"
+      ],
+      "years": [2008, 2008],
+      "size": "245/40R19",
+      "load_index": 94,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "We confirmed factory tire sizes for the 2008 coupe only.",
+    "The site does not ask about all-wheel drive (G37x). Parts that differ say so in a note.",
+    "We have not confirmed the exact US years of the IPL coupe.",
+    "Load ratings of some factory tires are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Infiniti_G37",
+      "type": "reference",
+      "title": "Wikipedia: Infiniti G line",
+      "checked": "2026-12-29",
+      "summary": "Covers the G37 sedan, coupe and convertible, their engine and years."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2008-infiniti-g37-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2008 Infiniti G37 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

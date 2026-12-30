@@ -1,0 +1,57 @@
+{
+  "title": "Mishimoto front-mount intercooler kit (WRX, 2022-2026)",
+  "slug": "mishimoto-front-mount-wrx-2022",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Moves the intercooler to the front of the car.",
+  "fit_type": "needs-modification",
+  "fit_notes": "You must cut the factory air box, or buy the version that includes an intake.",
+  "fits": [
+    {
+      "generation": "subaru-wrx-vb",
+      "years": [2022, 2026],
+      "note": "The page says 2022 and newer."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMINT-WRX-22BKBK",
+  "price": {
+    "usd": 1399.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMINT-WRX-22BKBK/front-mount-intercooler-kit-black-black-fits-subaru-wrx-2022.html",
+  "power": [
+    {
+      "claim": "Up to +12 hp and +11.8 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMINT-WRX-22BKBK/front-mount-intercooler-kit-black-black-fits-subaru-wrx-2022.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMINT-WRX-22BKBK/front-mount-intercooler-kit-black-black-fits-subaru-wrx-2022.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2022 and newer WRX. Says the factory air box must be cut to fit."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

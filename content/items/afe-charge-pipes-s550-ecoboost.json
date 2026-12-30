@@ -1,0 +1,60 @@
+{
+  "title": "aFe BladeRunner charge pipes (Mustang EcoBoost, 2015-2023)",
+  "slug": "afe-charge-pipes-s550-ecoboost",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Aluminum pipes that replace the factory ones between the turbo and the engine.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-20254-B",
+  "price": {
+    "usd": 422.72,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-20254-b-bladerunner-intercooler-tubes-hot-and-cold-side",
+  "power": [
+    {
+      "claim": "Up to +33 hp and +29 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-46-20254-b-bladerunner-intercooler-tubes-hot-and-cold-side"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-20254-b-bladerunner-intercooler-tubes-hot-and-cold-side",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2023 Mustang EcoBoost. Gives the claimed gain, price and California restriction."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

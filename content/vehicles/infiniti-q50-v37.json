@@ -1,0 +1,315 @@
+{
+  "slug": "infiniti-q50-v37",
+  "make": "Infiniti",
+  "model": "Q50",
+  "vpic_models": [
+    "Q50"
+  ],
+  "aliases": [],
+  "name": "Turbo cars (V37)",
+  "code": "V37",
+  "platform": "infiniti-v37",
+  "years": [2016, 2024],
+  "market": "US",
+  "summary": "The sedan after its 2016 update, which brought the turbo engines. Red Sport cars have the stronger version of the V6.",
+  "engines": [
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4 (M274)"
+    },
+    {
+      "slug": "3-0-twin-turbo",
+      "name": "3.0L twin-turbo V6 (VR30DDTT)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "2.0t",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2016, 2017]
+        }
+      ]
+    },
+    {
+      "slug": "premium",
+      "name": "Premium",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2016, 2017]
+        },
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2016, 2017]
+        }
+      ]
+    },
+    {
+      "slug": "sport",
+      "name": "Sport",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2017, 2017]
+        },
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2017, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "pure",
+      "name": "Pure",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2018, 2019]
+        },
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2020, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "luxe",
+      "name": "Luxe",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2018, 2018]
+        },
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2018, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "signature",
+      "name": "Signature Edition",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2017, 2017]
+        },
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2019, 2019]
+        },
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2021, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "edition-30",
+      "name": "Edition 30",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2020, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "sensory",
+      "name": "Sensory",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2021, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "red-sport-400",
+      "name": "Red Sport 400",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2016, 2024]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base",
+        "premium"
+      ],
+      "years": [2016, 2017],
+      "size": "225/55R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "red-sport-400"
+      ],
+      "years": [2016, 2024],
+      "size": "245/40R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "red-sport-400"
+      ],
+      "years": [2016, 2024],
+      "size": "265/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "signature"
+      ],
+      "years": [2017, 2017],
+      "size": "225/55R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sport"
+      ],
+      "years": [2017, 2020],
+      "size": "245/40R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "luxe"
+      ],
+      "years": [2018, 2024],
+      "size": "225/50R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "signature"
+      ],
+      "years": [2019, 2019],
+      "size": "245/40R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "pure"
+      ],
+      "years": [2019, 2021],
+      "size": "225/55R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "edition-30"
+      ],
+      "years": [2020, 2020],
+      "size": "245/40R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "signature"
+      ],
+      "years": [2021, 2021],
+      "size": "245/40R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sensory"
+      ],
+      "years": [2021, 2024],
+      "size": "245/40R19",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "2014 and 2015 cars have other engines and are not covered yet. The 2016-2018 hybrid is not listed either.",
+    "The 2016 Sport is not listed because our source does not say which engine it has.",
+    "All-wheel-drive Red Sport cars came with 245/40R19 tires all round.",
+    "The site does not ask whether your car has all-wheel drive. Springs and exhausts can differ.",
+    "Load ratings of the factory tires are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Infiniti_Q50",
+      "type": "reference",
+      "title": "Wikipedia: Infiniti Q50",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2014-2024 Q50, its engines and the 2016 update."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-infiniti-q50-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Infiniti Q50 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-infiniti-q50-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Infiniti Q50 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-infiniti-q50-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Infiniti Q50 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-infiniti-q50-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Infiniti Q50 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-infiniti-q50-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Infiniti Q50 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-infiniti-q50-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Infiniti Q50 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-infiniti-q50-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Infiniti Q50 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-infiniti-q50-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Infiniti Q50 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-infiniti-q50-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Infiniti Q50 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

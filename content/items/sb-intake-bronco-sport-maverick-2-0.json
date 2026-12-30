@@ -1,0 +1,80 @@
+{
+  "title": "S&B cold air intake (Bronco Sport and Maverick 2.0L, 2021-2024)",
+  "slug": "sb-intake-bronco-sport-maverick-2-0",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A large filter in a sealed box.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2024],
+      "engines": [
+        "2-0-ecoboost"
+      ]
+    },
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2024],
+      "engines": [
+        "2-0-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2025, 2025],
+      "engines": [
+        "2-0-ecoboost"
+      ],
+      "note": "The fitment list includes 2025, but the title stops at 2024."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Momentum GT cold air intake",
+      "item": "afe-momentum-intake-bronco-sport-2-0",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "K&N intake",
+      "item": "kn-intake-maverick-2-0",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "The store says it is approved for California. Ask for the approval number.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "S&B",
+  "part_number": "75-5161",
+  "price": {
+    "usd": 399.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/sb-75-5161-bronco-sport-maverick-ecoboost-cold-air-intake",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/sb-75-5161-bronco-sport-maverick-ecoboost-cold-air-intake",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021-2024 Bronco Sport and Maverick 2.0L. Says it is approved for California."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,85 @@
+{
+  "title": "Hawk Talon front rotors, mid-size brakes (Mustang GT and EcoBoost Performance Pack, 2015-2023)",
+  "slug": "hawk-talon-front-rotors-mid-size-brakes-mustang-s550-352-f",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Drilled and slotted rotors, sold as a pair.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ],
+      "note": "EcoBoost: only with the Performance Pack."
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "GT: only without the Performance Pack."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "DBA 4000 Series HD front rotor, 352 mm",
+      "item": "dba-4000-series-hd-front-rotor-352-mm-mustang-s550-352-f",
+      "why": "Both replace the same rotors, so choose one."
+    },
+    {
+      "name": "DBA 4000 Series XS front rotor, 352 mm",
+      "item": "dba-4000-series-xs-front-rotor-352-mm-mustang-s550-352-f",
+      "why": "Both replace the same rotors, so choose one."
+    },
+    {
+      "name": "EBC RK front rotors, mid-size brakes",
+      "item": "ebc-rk-front-rotors-mid-size-brakes-mustang-s550-352-f",
+      "why": "Both replace the same rotors, so choose one."
+    },
+    {
+      "name": "EBC BSD slotted front rotors, mid-size brakes",
+      "item": "ebc-bsd-slotted-front-rotors-mid-size-brakes-mustang-s550-352-f",
+      "why": "Both replace the same rotors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Hawk",
+  "part_number": "HTC5384",
+  "price": {
+    "usd": 493.59,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/hawk-htc5384-s550-front-talon-brake-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/hawk-htc5384-s550-front-talon-brake-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title names the 2015-2023 EcoBoost Performance Pack and base GT."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

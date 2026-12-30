@@ -1,0 +1,61 @@
+{
+  "title": "Flyin' Miata door bushings (Miata, 1990-2026)",
+  "slug": "flyin-miata-door-bushings",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "Stiffer door blocks that help tie the body together.",
+  "fit_type": "direct",
+  "fit_notes": "Some owners of 2024 and newer cars report squeaks. The doors must line up well first.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na"
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb"
+    },
+    {
+      "generation": "mazda-mx-5-miata-nc"
+    },
+    {
+      "generation": "mazda-mx-5-miata-nd"
+    },
+    {
+      "generation": "fiat-124-spider-2017"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Flyin' Miata",
+  "part_number": "21-97110",
+  "price": {
+    "usd": 19.99,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/door-bushings",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/door-bushings",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists every Miata from 1990 to 2026 and the Fiat 124."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

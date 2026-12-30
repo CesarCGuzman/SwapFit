@@ -1,0 +1,59 @@
+{
+  "title": "EBC Greenstuff front brake pads (Explorer 3.5L EcoBoost, 2013-2019)",
+  "slug": "ebc-greenstuff-front-pads-explorer-3-5t",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Street pads with less dust than factory pads.",
+  "fit_type": "direct",
+  "fit_notes": "Measure your front rotors first. This Explorer came with 325 mm standard or 352 mm heavy-duty front brakes.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u502",
+      "years": [2013, 2019],
+      "engines": [
+        "3-5-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "EBC Yellowstuff front brake pads",
+      "item": "ebc-yellowstuff-front-pads-explorer-3-5t",
+      "why": "Both replace the same brake pads, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC",
+  "part_number": "DP61886",
+  "price": {
+    "usd": 116.47,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-dp61886-explorer-front-greenstuff-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-dp61886-explorer-front-greenstuff-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2013-2019 Explorer 3.5L EcoBoost with four-wheel drive."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

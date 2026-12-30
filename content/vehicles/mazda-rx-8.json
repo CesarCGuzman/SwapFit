@@ -1,0 +1,191 @@
+{
+  "slug": "mazda-rx-8",
+  "make": "Mazda",
+  "model": "RX-8",
+  "vpic_models": [
+    "RX-8"
+  ],
+  "aliases": [],
+  "name": "RX-8 (SE3P)",
+  "code": "SE3P",
+  "platform": "mazda-se3p",
+  "years": [2004, 2011],
+  "market": "US",
+  "summary": "A rear-wheel-drive four-seat coupe with small rear doors and a rotary engine.",
+  "engines": [
+    {
+      "slug": "1-3-rotary",
+      "name": "1.3L rotary (Renesis)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "RX-8 (all 2004-2006 versions)",
+      "offered": [
+        {
+          "engine": "1-3-rotary",
+          "years": [2004, 2006]
+        }
+      ]
+    },
+    {
+      "slug": "sport",
+      "name": "Sport",
+      "offered": [
+        {
+          "engine": "1-3-rotary",
+          "years": [2007, 2011]
+        }
+      ]
+    },
+    {
+      "slug": "touring",
+      "name": "Touring",
+      "offered": [
+        {
+          "engine": "1-3-rotary",
+          "years": [2007, 2009]
+        }
+      ]
+    },
+    {
+      "slug": "grand-touring",
+      "name": "Grand Touring",
+      "offered": [
+        {
+          "engine": "1-3-rotary",
+          "years": [2007, 2011]
+        }
+      ]
+    },
+    {
+      "slug": "r3",
+      "name": "R3",
+      "offered": [
+        {
+          "engine": "1-3-rotary",
+          "years": [2009, 2011]
+        }
+      ]
+    },
+    {
+      "slug": "40th-anniversary",
+      "name": "40th Anniversary Edition",
+      "offered": [
+        {
+          "engine": "1-3-rotary",
+          "years": [2008, 2008]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "touring"
+      ],
+      "years": [2007, 2009],
+      "size": "225/45R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "grand-touring"
+      ],
+      "years": [2007, 2011],
+      "size": "225/45R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "40th-anniversary"
+      ],
+      "years": [2008, 2008],
+      "size": "225/45R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "r3"
+      ],
+      "years": [2009, 2011],
+      "size": "225/40R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sport"
+      ],
+      "years": [2009, 2011],
+      "size": "225/45R18",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "Some automatic cars through 2008 came with 16-inch wheels and 225/55R16 tires. We leave the size blank where the versions differ.",
+    "The factory tire size is not confirmed for 2004.",
+    "Load ratings of some factory tires are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_RX-8",
+      "type": "reference",
+      "title": "Wikipedia: Mazda RX-8",
+      "checked": "2026-12-29",
+      "summary": "Covers the car, its rotary engine and the versions sold."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2005-mazda-rx-8-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2005 Mazda RX-8 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2006-mazda-rx-8-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2006 Mazda RX-8 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2007-mazda-rx-8-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2007 Mazda RX-8 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2008-mazda-rx-8-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2008 Mazda RX-8 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2009-mazda-rx-8-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2009 Mazda RX-8 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2010-mazda-rx-8-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2010 Mazda RX-8 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2011-mazda-rx-8-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2011 Mazda RX-8 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

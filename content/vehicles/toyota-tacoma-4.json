@@ -1,0 +1,188 @@
+{
+  "slug": "toyota-tacoma-4",
+  "make": "Toyota",
+  "model": "Tacoma",
+  "vpic_models": [
+    "Tacoma"
+  ],
+  "aliases": [],
+  "name": "Fourth generation (N400)",
+  "code": "N400",
+  "platform": "toyota-n400",
+  "years": [2024, 2026],
+  "market": "US",
+  "summary": "The current midsize pickup. All versions have a 2.4L turbo engine, and some add a hybrid motor.",
+  "engines": [
+    {
+      "slug": "2-4-turbo",
+      "name": "2.4L turbo I4"
+    },
+    {
+      "slug": "2-4-turbo-hybrid",
+      "name": "2.4L turbo hybrid (i-Force Max)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "sr",
+      "name": "SR",
+      "offered": [
+        {
+          "engine": "2-4-turbo",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "sr5",
+      "name": "SR5",
+      "offered": [
+        {
+          "engine": "2-4-turbo",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "trd-prerunner",
+      "name": "TRD PreRunner",
+      "offered": [
+        {
+          "engine": "2-4-turbo",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "trd-sport",
+      "name": "TRD Sport",
+      "offered": [
+        {
+          "engine": "2-4-turbo",
+          "years": [2024, 2026]
+        },
+        {
+          "engine": "2-4-turbo-hybrid",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "trd-off-road",
+      "name": "TRD Off-Road",
+      "offered": [
+        {
+          "engine": "2-4-turbo",
+          "years": [2024, 2026]
+        },
+        {
+          "engine": "2-4-turbo-hybrid",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "limited",
+      "name": "Limited",
+      "offered": [
+        {
+          "engine": "2-4-turbo",
+          "years": [2024, 2026]
+        },
+        {
+          "engine": "2-4-turbo-hybrid",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "trd-pro",
+      "name": "TRD Pro",
+      "offered": [
+        {
+          "engine": "2-4-turbo-hybrid",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "trailhunter",
+      "name": "Trailhunter",
+      "offered": [
+        {
+          "engine": "2-4-turbo-hybrid",
+          "years": [2024, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "limited",
+        "trd-sport"
+      ],
+      "years": [2024, 2025],
+      "size": "265/65R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sr",
+        "sr5"
+      ],
+      "years": [2024, 2025],
+      "size": "245/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "trailhunter",
+        "trd-pro"
+      ],
+      "years": [2024, 2025],
+      "size": "265/70R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "trd-off-road",
+        "trd-prerunner"
+      ],
+      "years": [2024, 2025],
+      "size": "265/70R17",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "The hybrid TRD Off-Road has 18-inch wheels, so its tire size differs from the one shown.",
+    "The site does not ask about the cab, manual transmission or two- or four-wheel drive. Parts that differ say so in a note.",
+    "Load ratings of some factory tires are not confirmed.",
+    "Tire sizes for 2026 are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Tacoma",
+      "type": "reference",
+      "title": "Wikipedia: Toyota Tacoma",
+      "checked": "2026-12-29",
+      "summary": "Covers every Tacoma, with the engines, versions and years of each generation."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-toyota-tacoma-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Toyota Tacoma tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-toyota-tacoma-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Toyota Tacoma tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

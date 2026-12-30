@@ -1,0 +1,75 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (Camaro SS 2010-2015, Camaro ZL1 2012-2015)",
+  "slug": "eibach-pro-kit-camaro-ss-camaro-zl1-2010",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the car about 0.3 to 1.2 in, depending on the version. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "chevrolet-camaro-gen-5",
+      "years": [2010, 2015],
+      "trims": [
+        "ss"
+      ]
+    },
+    {
+      "generation": "chevrolet-camaro-gen-5",
+      "years": [2012, 2015],
+      "trims": [
+        "zl1"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "chevrolet-camaro-gen-5",
+      "years": [2014, 2015],
+      "trims": [
+        "z28"
+      ],
+      "note": "Eibach does not name the Z/28."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Control lowering springs",
+      "item": "afe-lowering-springs-camaro-gen-5",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "38144.140",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/38144.140",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/38144.140",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2010-2011 Chevrolet Camaro SS Coupe; 2012-2012 Chevrolet Camaro SS Convertible; 2012-2015 Chevrolet Camaro SS Coupe; 2012-2015 Chevrolet Camaro ZL1 Coupe and 2 more versions."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

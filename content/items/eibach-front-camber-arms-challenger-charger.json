@@ -1,0 +1,148 @@
+{
+  "title": "Eibach front camber arms (Challenger, Charger 2015-2023)",
+  "slug": "eibach-front-camber-arms-challenger-charger",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Arms that let an alignment shop adjust front camber by up to 2 degrees and caster by up to 1.5 degrees either way.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment set after fitting.",
+  "fits": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "trims": [
+        "sxt",
+        "gt"
+      ],
+      "note": "Eibach does not mention all-wheel drive. If your car has it, ask first."
+    },
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "trims": [
+        "rt",
+        "scat-pack",
+        "srt-hellcat"
+      ]
+    },
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2018],
+      "trims": [
+        "srt-392"
+      ]
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "trims": [
+        "se",
+        "sxt",
+        "gt"
+      ],
+      "note": "For rear-wheel drive only."
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "trims": [
+        "rt"
+      ],
+      "note": "For rear-wheel drive cars without self-leveling suspension."
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "trims": [
+        "scat-pack",
+        "srt-hellcat"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2017, 2018],
+      "trims": [
+        "ta"
+      ],
+      "note": "Eibach does not name the T/A."
+    },
+    {
+      "generation": "dodge-challenger",
+      "years": [2017, 2018],
+      "trims": [
+        "ta-392"
+      ],
+      "note": "Eibach does not name the T/A 392."
+    },
+    {
+      "generation": "dodge-challenger",
+      "years": [2019, 2023],
+      "trims": [
+        "srt-hellcat-redeye",
+        "srt-super-stock"
+      ],
+      "note": "Eibach does not name the Redeye or Super Stock."
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2017, 2018],
+      "trims": [
+        "daytona"
+      ],
+      "note": "Eibach does not name the Daytona."
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2018],
+      "trims": [
+        "srt-392",
+        "daytona-392"
+      ],
+      "note": "Eibach does not name the SRT 392 or Daytona 392."
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2021, 2023],
+      "trims": [
+        "srt-hellcat-redeye"
+      ],
+      "note": "Eibach does not name the Redeye."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "5.66045K",
+  "price": {
+    "usd": 586.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/5.66045K",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/5.66045K",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2015-2024 Dodge Challenger 3.6L V6; 2015-2024 Dodge Challenger R/T; 2015-2024 Dodge Challenger Scat Pack; 2015-2024 Dodge Challenger SRT 392 and 5 more versions."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Mishimoto oil cooler (WRX, 2008-2014)",
+  "slug": "mishimoto-oil-cooler-wrx-2008",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Extra engine oil cooling for hard driving.",
+  "fit_type": "direct",
+  "fit_notes": "The oil flows through the cooler all the time. In cold weather, the version with a thermostat warms up faster.",
+  "fits": [
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2008, 2014],
+      "trims": [
+        "base",
+        "premium",
+        "limited"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMOC-WRX-08BK",
+  "price": {
+    "usd": 593.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/subaru/p/MMOC-WRX-08BK/oil-cooler-kit-black-fits-subaru-wrx-2008-2014.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/subaru/p/MMOC-WRX-08BK/oil-cooler-kit-black-fits-subaru-wrx-2008-2014.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2008-2014 Subaru WRX."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,79 @@
+{
+  "title": "AWE Touring 3-inch cat-back exhaust (Explorer ST, 2020-2026)",
+  "slug": "awe-touring-cat-back-explorer-st",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless system with resonators made to cancel drone.",
+  "fit_type": "direct",
+  "fit_notes": "It does not fit cars with a gasoline particulate filter (GPF). Check the emissions sticker under the hood first.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "platinum",
+        "king-ranch",
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "The page lists only the ST, though this trim has the same engine."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Thermal R&D 3-inch cat-back exhaust",
+      "item": "thermal-rd-3in-catback-explorer-st",
+      "why": "Both are full cat-back systems, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "AWE",
+  "part_number": "3015-42625",
+  "price": {
+    "usd": 1895,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/awe-3015-42625-explorer-st-touring-edition-3in-cat-back-exhaust-chrome-silver-tips",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/awe-3015-42625-explorer-st-touring-edition-3in-cat-back-exhaust-chrome-silver-tips",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2026 Explorer ST."
+    },
+    {
+      "url": "https://www.steeda.com/awe-3015-43625-explorer-st-touring-edition-3in-cat-back-exhaust-quad-diamond-black-tips",
+      "type": "retailer",
+      "title": "Steeda page for the version with black tips",
+      "checked": "2026-12-29",
+      "summary": "Says it does not fit Explorers with a GPF."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

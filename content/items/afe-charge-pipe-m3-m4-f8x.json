@@ -1,0 +1,60 @@
+{
+  "title": "aFe BladeRunner hot charge pipe (M3 2015-2018, M4 2015-2020)",
+  "slug": "afe-charge-pipe-m3-m4-f8x",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "An aluminum pipe between the turbos and the intercooler.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "bmw-m3-f80",
+      "years": [2015, 2018]
+    },
+    {
+      "generation": "bmw-m4-f82",
+      "years": [2015, 2020]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-20198-B",
+  "price": {
+    "usd": 637.32,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-20198-b-bladerunner-2-1-2-intercooler-tube-hot-side",
+  "power": [
+    {
+      "claim": "Up to +18 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-46-20198-b-bladerunner-2-1-2-intercooler-tube-hot-side"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-20198-b-bladerunner-2-1-2-intercooler-tube-hot-side",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2018 M3 and 2015-2020 M4."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "honda-civic-9",
+  "name": "Honda Civic, ninth generation",
+  "summary": "The 2012-2015 Civic. The Si has a 2.4L engine.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_(ninth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Honda Civic, ninth generation",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2012-2015 Civic, its engines and versions."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

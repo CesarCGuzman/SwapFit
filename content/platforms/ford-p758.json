@@ -1,0 +1,15 @@
+{
+  "slug": "ford-p758",
+  "name": "Ford Maverick (P758)",
+  "summary": "The compact Maverick pickup, built on front-wheel-drive car parts.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Maverick_(2022)",
+      "type": "reference",
+      "title": "Wikipedia: Ford Maverick",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2022 and newer Maverick, its engines, versions and drive types."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

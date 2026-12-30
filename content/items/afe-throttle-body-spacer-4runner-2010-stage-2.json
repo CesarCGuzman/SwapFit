@@ -1,0 +1,72 @@
+{
+  "title": "aFe throttle body spacer, aFe intake (4Runner V6, 2010-2024)",
+  "slug": "afe-throttle-body-spacer-4runner-2010-stage-2",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A metal ring behind the throttle body that swirls the air. Gains from parts like this are small.",
+  "fit_type": "direct",
+  "fit_notes": "Made for aFe intakes numbered 76009 or 76010.",
+  "fits": [
+    {
+      "generation": "toyota-4runner-5",
+      "years": [2010, 2024],
+      "engines": [
+        "4-0-v6"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe throttle body spacer, factory intake",
+      "item": "afe-throttle-body-spacer-4runner-2010",
+      "why": "Both fit in the same place, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-550-42 lists it for 2003-2019 4Runners. Check with aFe for 2020-2024.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-38011",
+  "price": {
+    "usd": 128.57,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-38011-silver-bullet-throttle-body-spacer",
+  "power": [
+    {
+      "claim": "+6 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-46-38011-silver-bullet-throttle-body-spacer"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-38011-silver-bullet-throttle-body-spacer",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 4Runner 4.0L. Says it works with aFe 76009 and 76010 intakes."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-42.pdf",
+      "type": "reference",
+      "title": "California approval D-550-42",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for 2003-2019 4Runners."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

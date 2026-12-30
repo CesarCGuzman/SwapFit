@@ -1,0 +1,60 @@
+{
+  "title": "AWE Touring cat-back exhaust (Mustang GT, 2018-2023)",
+  "slug": "awe-touring-cat-back-mustang-gt-2018",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless system with four tips.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2018, 2023],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda cat-back exhaust",
+      "item": "steeda-cat-back-mustang-gt",
+      "why": "Both are full cat-back systems, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "AWE",
+  "part_number": "3015-42102",
+  "price": {
+    "usd": 2155,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/awe-tuning-3015-42102-s550-cat-back",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/awe-tuning-3015-42102-s550-cat-back",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title names the 2018-2023 Mustang GT with quad tips."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Eibach front sway bar (Accord, 2018-2022)",
+  "slug": "eibach-front-sway-bar-accord",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A 28 mm front bar for less lean in corners. The front bar has 3 settings.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-accord-10",
+      "years": [2018, 2022],
+      "engines": [
+        "1-5-turbo",
+        "2-0-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E40-40-038-01-10",
+  "price": {
+    "usd": 299.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E40-40-038-01-10",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E40-40-038-01-10",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2018-2022 Honda Accord Sedan 1.5L Turbo; 2018-2022 Honda Accord Sedan 2.0L Turbo; 2018-2022 Honda Accord Touring 2.0L Turbo."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

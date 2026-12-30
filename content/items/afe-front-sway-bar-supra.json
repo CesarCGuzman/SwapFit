@@ -1,0 +1,59 @@
+{
+  "title": "aFe Control front sway bar (GR Supra 3.0, 2020-2026)",
+  "slug": "afe-front-sway-bar-supra",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A stiffer front bar for less lean in corners.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-gr-supra-j29",
+      "years": [2020, 2026],
+      "engines": [
+        "3-0-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": [
+    {
+      "name": "aFe Control rear sway bar",
+      "item": "afe-rear-sway-bar-supra",
+      "why": "aFe also sells the two as a set."
+    }
+  ],
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "440-721001FL",
+  "price": {
+    "usd": 311.6,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-440-721001fl-afe-control-front-sway-bar",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-440-721001fl-afe-control-front-sway-bar",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2026 GR Supra 3.0L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

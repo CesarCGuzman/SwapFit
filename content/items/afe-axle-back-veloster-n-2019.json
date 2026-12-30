@@ -1,0 +1,63 @@
+{
+  "title": "aFe Takeda axle-back exhaust with black tips (Veloster N without Performance Package, 2019-2020)",
+  "slug": "afe-axle-back-veloster-n-2019",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "Replaces only the rear section. Sold as overstock while it lasts.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "hyundai-veloster-n",
+      "years": [2019, 2020],
+      "note": "Only for cars without the Performance Package."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Takeda cat-back exhaust",
+      "item": "afe-cat-back-veloster-n-2019",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-37009-B",
+  "price": {
+    "usd": 790.63,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-37009-b-takeda-st-3-304-stainless-steel-axle-back-exhaust-system",
+  "power": [
+    {
+      "claim": "Up to +8 hp and +9 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-37009-b-takeda-st-3-304-stainless-steel-axle-back-exhaust-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-37009-b-takeda-st-3-304-stainless-steel-axle-back-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2019-2020 Veloster N without the Performance Package."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

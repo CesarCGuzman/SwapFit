@@ -1,0 +1,60 @@
+{
+  "title": "Diode Dynamics hitch-mounted reverse lights (Maverick, 2022-2024)",
+  "slug": "diode-dynamics-reverse-light-kit-maverick",
+  "section": "mods",
+  "category": "lighting",
+  "summary": "A bright LED reverse light that sits in the hitch receiver.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2024],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Hitch receiver with an open back",
+      "why": "The wiring runs through it."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Diode Dynamics",
+  "part_number": "DD7766",
+  "price": {
+    "usd": 139.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/diode-dynamics-maverick-c1-sport-hitch-mount-led-pod-reverse-light-kit-2022-2024",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/diode-dynamics-maverick-c1-sport-hitch-mount-led-pod-reverse-light-kit-2022-2024",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2022-2024 Maverick."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

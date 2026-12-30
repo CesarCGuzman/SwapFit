@@ -1,0 +1,53 @@
+{
+  "title": "Steeda oil separator, passenger side (Maverick 2.0L, 2025-2026)",
+  "slug": "steeda-oil-separator-maverick-2025",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Catches oil vapor before it goes back into the engine.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-maverick",
+      "years": [2025, 2026],
+      "engines": [
+        "2-0-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "The store says it is not approved for California or for states that need a California approval number.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Steeda",
+  "part_number": "555-3736",
+  "price": {
+    "usd": 249.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-3736-maverick-2-0l-premium-passenger-side-oil-separator",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-3736-maverick-2-0l-premium-passenger-side-oil-separator",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2025-2026 Maverick 2.0L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

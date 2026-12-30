@@ -1,0 +1,50 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (Elantra N, 2022-2026)",
+  "slug": "eibach-pro-kit-elantra-n",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the front about 0.5 in and the rear about 0.6 in. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "hyundai-elantra-n",
+      "years": [2022, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-42-060-01-22",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E10-42-060-01-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E10-42-060-01-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2022-2026 Hyundai ELANTRA N Sedan FWD."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

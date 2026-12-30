@@ -1,0 +1,96 @@
+{
+  "title": "Eibach Pro-Lift HD rear springs, 1,000 lb (Ram 1500 5.7L Crew Cab four-wheel drive, 2019-2024)",
+  "slug": "eibach-rear-hd-springs-1000-ram-1500-4wd",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Stiffer rear springs for extra weight. The rear sits about 1 in higher with 1,000 lb on board.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Made for a truck that always carries about 1,000 lb. Without a load, the rear sits too high and rides badly.",
+  "fits": [
+    {
+      "generation": "ram-1500-dt",
+      "years": [2019, 2024],
+      "trims": [
+        "tradesman",
+        "big-horn",
+        "laramie",
+        "longhorn",
+        "limited",
+        "rebel"
+      ],
+      "engines": [
+        "5-7-v8"
+      ],
+      "note": "Crew Cab with four-wheel drive only. Not for trucks with air suspension."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ram-1500-dt",
+      "years": [2019, 2024],
+      "engines": [
+        "3-6-v6"
+      ],
+      "note": "Eibach does not list the 3.6L."
+    },
+    {
+      "generation": "ram-1500-dt",
+      "years": [2021, 2024],
+      "trims": [
+        "trx"
+      ],
+      "note": "Eibach does not list the TRX for this part."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "Eibach Pro-Truck Sport rear shocks",
+      "why": "Eibach says these springs work only with its Pro-Truck shocks.",
+      "item": "eibach-rear-shock-ram-1500"
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Lift rear springs",
+      "item": "eibach-rear-lift-springs-ram-1500-4wd",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Lift HD rear springs, 500 lb",
+      "item": "eibach-rear-hd-springs-500-ram-1500-4wd",
+      "why": "Both replace the same suspension parts, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E30-27-011-05-02",
+  "price": {
+    "usd": 295.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E30-27-011-05-02",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E30-27-011-05-02",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2019-2024 Ram 1500 5.7L Crew Cab with four-wheel drive, and the Rebel."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

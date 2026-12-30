@@ -1,0 +1,61 @@
+{
+  "title": "aFe wheel spacers, 2 in (Ram 1500, 2019-2024)",
+  "slug": "afe-wheel-spacers-2-in-ram-1500",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Move each wheel outward 2 in.",
+  "fit_type": "direct",
+  "fit_notes": "They move the wheels outward, so check for rubbing.",
+  "fits": [
+    {
+      "generation": "ram-1500-dt",
+      "years": [2019, 2024]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto wheel spacers, 1.5 in",
+      "item": "mishimoto-wheel-spacers-38-ram-1500",
+      "why": "Both fit in the same place, so choose one."
+    },
+    {
+      "name": "aFe wheel spacers, 1.5 in",
+      "item": "afe-wheel-spacers-1-5-in-ram-1500",
+      "why": "Both fit in the same place, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "610-20T002-B",
+  "price": {
+    "usd": 136.8,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-610-20t002-b-afe-control-forged-aluminum-wheel-spacers",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-610-20t002-b-afe-control-forged-aluminum-wheel-spacers",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2019-2026 Ram 1500 with 6x5.5 in wheels and a 77.8 mm hub."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "aFe throttle body spacer (Miata, 2016-2026)",
+  "slug": "afe-throttle-body-spacer-nd-miata",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A small spacer behind the throttle. The claimed gain is small.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-30001",
+  "price": {
+    "usd": 128.57,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-30001-silver-bullet-throttle-body-spacer",
+  "power": [
+    {
+      "claim": "Up to +3 hp and +5 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-46-30001-silver-bullet-throttle-body-spacer"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-30001-silver-bullet-throttle-body-spacer",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2026 Miata with the 2.0L engine. Gives the claimed gain, price and California restriction."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

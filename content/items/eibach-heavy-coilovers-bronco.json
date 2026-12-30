@@ -1,0 +1,75 @@
+{
+  "title": "Eibach Pro-Truck 2.0 coilovers for extra weight (Bronco, 2021-2026)",
+  "slug": "eibach-heavy-coilovers-bronco",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Coilovers for cars that carry about 150 lb more in front and 500 lb more in the rear, such as a steel bumper and gear.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting. Two-door cars rise slightly more.",
+  "fits": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2021, 2026],
+      "engines": [
+        "2-3-ecoboost",
+        "2-7-ecoboost"
+      ],
+      "note": "Only for cars with added weight. Eibach measured the lift with the weight on board."
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2022, 2026],
+      "trims": [
+        "raptor"
+      ],
+      "note": "Eibach has separate springs for the Raptor."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Truck Stage 1 lift",
+      "item": "eibach-stage-1-lift-bronco",
+      "why": "Both replace the springs and shocks, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Truck 2.0 coilovers",
+      "item": "eibach-coilovers-bronco",
+      "why": "Both replace the springs and shocks, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E86-35-056-05-22",
+  "price": {
+    "usd": 1990.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E86-35-056-05-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E86-35-056-05-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2026 Bronco 2.3L and 2.7L by factory suspension type."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

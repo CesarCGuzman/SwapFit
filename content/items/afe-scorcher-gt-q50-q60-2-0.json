@@ -1,0 +1,66 @@
+{
+  "title": "aFe Scorcher GT power module (Q50 2016-2019, Q60 2017-2018, 2.0t)",
+  "slug": "afe-scorcher-gt-q50-q60-2-0",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A plug-in box that changes sensor signals for more power.",
+  "fit_type": "direct",
+  "fit_notes": "aFe advises against using this module with any other tuner or module.",
+  "fits": [
+    {
+      "generation": "infiniti-q50-v37",
+      "years": [2016, 2019],
+      "engines": [
+        "2-0-turbo"
+      ]
+    },
+    {
+      "generation": "infiniti-q60-v37",
+      "years": [2017, 2018],
+      "engines": [
+        "2-0-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-46105",
+  "price": {
+    "usd": 402.37,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-46105-scorcher-gt-power-module",
+  "power": [
+    {
+      "claim": "Up to +33 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-77-46105-scorcher-gt-power-module"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-46105-scorcher-gt-power-module",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2019 Q50 and Q60 with the 2.0L turbo engine."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

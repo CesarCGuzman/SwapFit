@@ -1,0 +1,59 @@
+{
+  "title": "aFe Takeda 3.5-inch cat-back exhaust (GR Supra 3.0, 2020-2026)",
+  "slug": "afe-3-5-cat-back-supra-3-0",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A large stainless system that aFe says is 26 pounds lighter than the factory one.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-gr-supra-j29",
+      "years": [2020, 2026],
+      "engines": [
+        "3-0-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Takeda cat-back exhaust with valves",
+      "item": "afe-cat-back-supra-3-0",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-36045-H",
+  "price": {
+    "usd": 1445.4,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-36045-h-takeda-3-1-2-304-stainless-steel-cat-back-exhaust-system",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-36045-h-takeda-3-1-2-304-stainless-steel-cat-back-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2026 GR Supra 3.0L and says it saves 26 pounds."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

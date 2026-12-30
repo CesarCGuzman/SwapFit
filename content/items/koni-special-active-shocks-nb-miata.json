@@ -1,0 +1,76 @@
+{
+  "title": "Koni Special Active shocks (Miata, 1999-2005)",
+  "slug": "koni-special-active-shocks-nb-miata",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Shocks that adjust themselves for comfort and good handling. Bump stops are included.",
+  "fit_type": "direct",
+  "fit_notes": "Not for stiff performance springs. Get the wheels aligned after you fit it.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "trims": [
+        "base",
+        "ls",
+        "se",
+        "10th-anniversary",
+        "shinsen",
+        "club-sport"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "trims": [
+        "mazdaspeed"
+      ],
+      "note": "The fitment line does not name the Mazdaspeed."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Fox coilovers",
+      "item": "fox-coilovers-nb-miata",
+      "why": "Both replace the shocks, so choose one."
+    },
+    {
+      "name": "Koni Sport shocks",
+      "item": "koni-sport-shocks-nb-miata",
+      "why": "Both replace the shocks, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Koni",
+  "part_number": "13-57220",
+  "price": {
+    "usd": 899,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/koni-special-active-shock-set-1999-2005",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/koni-special-active-shock-set-1999-2005",
+      "type": "retailer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 1999-2005 Miata. Says they do not suit stiff springs."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only the store's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

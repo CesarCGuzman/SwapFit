@@ -1,0 +1,15 @@
+{
+  "slug": "toyota-gr-corolla",
+  "name": "GR Corolla",
+  "summary": "The all-wheel-drive GR Corolla. The regular Corolla has a different engine and drivetrain, so do not assume parts swap over.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_GR_Corolla",
+      "type": "reference",
+      "title": "Wikipedia: Toyota GR Corolla",
+      "checked": "2026-12-29",
+      "summary": "Covers the GR Corolla, its three-cylinder turbo engine, all-wheel drive and editions."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

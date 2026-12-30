@@ -1,0 +1,64 @@
+{
+  "title": "Eibach Pro-Lift rear springs (4Runner TRD Pro, 2023-2024)",
+  "slug": "eibach-pro-lift-rear-4runner-trd-pro",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two taller rear springs that work with the factory shocks. Raises the rear about 1 in.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "toyota-4runner-5",
+      "years": [2023, 2024],
+      "trims": [
+        "trd-pro"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Lift raising springs, 1.4 in front and 1 in rear",
+      "item": "eibach-pro-lift-1-4-in-4runner-trd-pro",
+      "why": "The kit already includes these."
+    },
+    {
+      "name": "Eibach Pro-Lift raising springs, 2.5 in front and 1 in rear",
+      "item": "eibach-pro-lift-2-5-in-4runner-trd-pro",
+      "why": "The kit already includes these."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E30-82-071-03-02",
+  "price": {
+    "usd": 275.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E30-82-071-03-02",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E30-82-071-03-02",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2023-2024 4Runner TRD Pro."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

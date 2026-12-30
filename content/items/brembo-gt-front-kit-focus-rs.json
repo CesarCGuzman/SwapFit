@@ -1,0 +1,50 @@
+{
+  "title": "Brembo GT front brake kit, 380 mm (Focus RS, 2016-2018)",
+  "slug": "brembo-gt-front-kit-focus-rs",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Six-piston calipers with larger 2-piece rotors.",
+  "fit_type": "direct",
+  "fit_notes": "Check that your wheels clear the larger brakes before you order.",
+  "fits": [
+    {
+      "generation": "ford-focus-rs",
+      "years": [2016, 2018]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Brembo",
+  "part_number": "1M1.9049A2",
+  "price": {
+    "usd": 4895.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/brembo-1m1-9049a2-focus-rs-front-6-piston-gt-big-brake-kit-m6-calipers-2-pc-380x32-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/brembo-1m1-9049a2-focus-rs-front-6-piston-gt-big-brake-kit-m6-calipers-2-pc-380x32-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2018 Focus RS."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

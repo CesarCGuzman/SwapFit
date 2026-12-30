@@ -1,0 +1,63 @@
+{
+  "title": "Eibach Pro-Lift front springs (Ranger four-wheel drive, 2019-2023)",
+  "slug": "eibach-front-lift-springs-ranger-4wd-2019",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two taller front springs. Raises the front about 3 in.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-ranger-2019",
+      "years": [2019, 2023],
+      "note": "Four-wheel drive only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Eibach Pro-Truck Sport front shocks",
+      "why": "Eibach says these springs work only with its Pro-Truck shocks.",
+      "item": "eibach-front-shock-ranger-2019"
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Truck Stage 1 lift kit",
+      "item": "eibach-stage-1-lift-ranger-4wd-2019",
+      "why": "The kit already includes these."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E30-35-048-01-20",
+  "price": {
+    "usd": 295.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E30-35-048-01-20",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E30-35-048-01-20",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2019-2023 Ranger 2.3L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

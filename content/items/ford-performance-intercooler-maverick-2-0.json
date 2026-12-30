@@ -1,0 +1,65 @@
+{
+  "title": "Ford Performance intercooler by Mishimoto (Maverick 2.0L, 2022-2025)",
+  "slug": "ford-performance-intercooler-maverick-2-0",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger bar-and-plate intercooler that Mishimoto made with Ford.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2025],
+      "engines": [
+        "2-0-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-maverick",
+      "years": [2026, 2026],
+      "engines": [
+        "2-0-ecoboost"
+      ],
+      "note": "The approval stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-759-32 lists it for the 2022-2025 Maverick 2.0L.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Ford Performance",
+  "part_number": "M-6K775-MAVU",
+  "price": null,
+  "product_url": "https://www.mishimoto.com/ford-maverick-2022",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/ford-maverick-2022",
+      "type": "manufacturer",
+      "title": "Ford Performance: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2022 and newer Maverick. Says the core is 58.8% larger than the factory one and that Ford sells it."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759-32.pdf",
+      "type": "reference",
+      "title": "California approval D-759-32",
+      "checked": "2026-12-29",
+      "summary": "Lists this part number for the 2022-2025 Maverick 2.0L, including the Lobo."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car, and the California approval lists the part number and years.",
+  "last_reviewed": "2026-12-29"
+}

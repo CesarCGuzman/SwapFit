@@ -1,0 +1,53 @@
+{
+  "title": "Mishimoto aluminum fan shroud kit (Civic Si, 2006-2011)",
+  "slug": "mishimoto-fan-shroud-civic-si-8",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "An aluminum shroud with electric fans.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-8",
+      "years": [2006, 2011],
+      "trims": [
+        "si"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMFS-CIV-06SI",
+  "price": {
+    "usd": 255.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/honda/civic/2009/p/MMFS-CIV-06SI/mishimoto-honda-civic-si-aluminum-fan-shroud-kit-06.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/honda/civic/2009/p/MMFS-CIV-06SI/mishimoto-honda-civic-si-aluminum-fan-shroud-kit-06.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2006-2011 Civic Si."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

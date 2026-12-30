@@ -1,0 +1,49 @@
+{
+  "title": "IL Motorsports center X brace (Miata, 2006-2015)",
+  "slug": "il-motorsports-center-brace-nc",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "An X-shaped brace under the middle of the car.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "IL Motorsports",
+  "part_number": "13-69110",
+  "price": {
+    "usd": 159,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/x-brace-for-nc",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/x-brace-for-nc",
+      "type": "retailer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2006-2015 Miata. Says it fits manual and automatic cars."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only the store's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

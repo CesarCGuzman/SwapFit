@@ -1,0 +1,61 @@
+{
+  "title": "DBA 4000 Series HD rear rotor, 300 mm (Mustang, 2005-2014)",
+  "slug": "dba-4000-series-hd-rear-rotor-300-mm-mustang-s197-r",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "A plain rotor made to take more heat. The price is for one.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2005, 2014],
+      "trims": [
+        "v6",
+        "gt"
+      ],
+      "note": "Only cars with the base brakes."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Hawk Talon rear rotors",
+      "item": "hawk-talon-rear-rotors-mustang-s197-r",
+      "why": "Both replace the same rotors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "DBA",
+  "part_number": "DBA42114",
+  "price": {
+    "usd": 166.7,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/dba-dba42114-mustang-base-rear-4000-series-hd-brake-rotor-300mm",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/dba-dba42114-mustang-base-rear-4000-series-hd-brake-rotor-300mm",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2005-2014 Mustang with base brakes."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Mishimoto transmission cooler (Tacoma, 2024-2026)",
+  "slug": "mishimoto-transmission-cooler-tacoma-2024",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A larger cooler for the automatic transmission fluid.",
+  "fit_type": "needs-modification",
+  "fit_notes": "You have to trim the radiator duct on the passenger side a little.",
+  "fits": [
+    {
+      "generation": "toyota-tacoma-4",
+      "years": [2024, 2026],
+      "note": "Only for the automatic transmission."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMTC-TAC-24",
+  "price": {
+    "usd": 446.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/toyota/p/MMTC-TAC-24/transmission-cooler-toyota-tacoma-2024.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/toyota/p/MMTC-TAC-24/transmission-cooler-toyota-tacoma-2024.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2024 and newer Tacoma."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

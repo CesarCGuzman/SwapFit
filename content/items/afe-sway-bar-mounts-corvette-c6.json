@@ -1,0 +1,50 @@
+{
+  "title": "aFe Control sway bar pillow blocks (Corvette C6, 2005-2013)",
+  "slug": "afe-sway-bar-mounts-corvette-c6",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Stronger mounts for the sway bars. They also fit the C5.",
+  "fit_type": "direct",
+  "fit_notes": "Ask aFe if they fit the factory bars or only its own.",
+  "fits": [
+    {
+      "generation": "chevrolet-corvette-c6",
+      "years": [2005, 2013]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "440-401006-N",
+  "price": {
+    "usd": 475.0,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-440-401006-n-afe-control-pfadt-series-racing-sway-bar-pillow-blocks",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-440-401006-n-afe-control-pfadt-series-racing-sway-bar-pillow-blocks",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 1997-2013 Corvette (C5 and C6)."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,59 @@
+{
+  "title": "aFe Rapid Induction cold air intake (F-150 3.3L, 2018-2020)",
+  "slug": "afe-rapid-induction-intake-f-150-3-3-2018",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A high-flow filter in a sealed box that draws cooler air.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2018, 2020],
+      "engines": [
+        "3-3-v6"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "54-13019R",
+  "price": {
+    "usd": 304.2,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-54-13019r-rapid-induction-cold-air-intake-system",
+  "power": [
+    {
+      "claim": "+6 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-54-13019r-rapid-induction-cold-air-intake-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-54-13019r-rapid-induction-cold-air-intake-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2018-2020 F-150 3.3L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

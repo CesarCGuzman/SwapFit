@@ -1,0 +1,59 @@
+{
+  "title": "Flyin' Miata adjustable end links, pair (Miata, 1999-2026)",
+  "slug": "flyin-miata-end-links-nb",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Adjustable links with ball joints that last longer than rod ends. One pair does one sway bar.",
+  "fit_type": "direct",
+  "fit_notes": "Buy two pairs for the whole car on 1999-2015 cars.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005]
+    },
+    {
+      "generation": "mazda-mx-5-miata-nc",
+      "years": [2006, 2015]
+    },
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026],
+      "note": "Front only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "13-99050 NBC_FR NDF",
+  "price": {
+    "usd": 69.99,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/nb-and-nc-end-link",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/nb-and-nc-end-link",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1999-2005, 2006-2015 and 2016-2026 Miata. Gives the adjustment range and price, and says which ends of each car they fit."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years.",
+  "last_reviewed": "2026-12-29"
+}

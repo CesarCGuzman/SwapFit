@@ -1,0 +1,76 @@
+{
+  "title": "Hawk DTC-30 front brake pads (Mustang GT Performance Pack, 2015-2021)",
+  "slug": "hawk-dtc-30-front-brake-pads-mustang-s550-380-f",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Track pads for hard, repeated stops.",
+  "fit_type": "direct",
+  "fit_notes": "Made for the track. Ask Hawk before you use them on the street.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2021],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "Only cars with the Performance Pack."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2022, 2023],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "The title says 2015-2023, but the fitment list stops at 2021."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "DBA SP front brake pads, 380 mm",
+      "item": "dba-sp-front-brake-pads-380-mm-mustang-s550-380-f",
+      "why": "Both are the same set of pads, so choose one."
+    },
+    {
+      "name": "EBC Yellowstuff front brake pads",
+      "item": "ebc-yellowstuff-front-brake-pads-mustang-s550-380-f",
+      "why": "Both are the same set of pads, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Hawk",
+  "part_number": "HB805W.615",
+  "price": {
+    "usd": 250.19,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/hawk-hb805w-615-s550-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/hawk-hb805w-615-s550-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title names the 2015-2023 GT Performance Pack. The fitment list covers 2015-2021."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

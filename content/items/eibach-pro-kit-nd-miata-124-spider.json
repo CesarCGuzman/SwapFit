@@ -1,0 +1,58 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (ND Miata 2016-2026, 124 Spider 2017-2020)",
+  "slug": "eibach-pro-kit-nd-miata-124-spider",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the car about 0.6 to 1.0 in, depending on the version. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "fiat-124-spider-2017",
+      "years": [2017, 2020]
+    },
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026]
+    },
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2017, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-55-019-01-22",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E10-55-019-01-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E10-55-019-01-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2016-2020 Fiat 124 Spider Base; 2016-2027 Mazda MX-5 Miata ND; 2017-2027 Mazda MX-5 Miata RF ND."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

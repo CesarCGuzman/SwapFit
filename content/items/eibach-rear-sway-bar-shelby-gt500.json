@@ -1,0 +1,53 @@
+{
+  "title": "Eibach rear sway bar (Shelby GT500, 2007-2010)",
+  "slug": "eibach-rear-sway-bar-shelby-gt500",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A 24 mm rear bar for less lean in corners. The rear bar is not adjustable.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2007, 2010],
+      "trims": [
+        "gt500"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "35115.312",
+  "price": {
+    "usd": 299.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/35115.312",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/35115.312",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2007-2010 Ford Mustang Shelby GT500 Convertible S197; 2007-2010 Ford Mustang Shelby GT500 Coupe S197."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Eibach Pro-Kit Special Edition lowering springs (Corvette C8, 2020-2026)",
+  "slug": "eibach-pro-kit-special-edition-corvette-c8",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the car about 0.6 to 1.1 in, depending on the version.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "chevrolet-corvette-c8",
+      "years": [2020, 2026],
+      "trims": [
+        "stingray"
+      ],
+      "note": "Eibach splits this car by coupe or convertible, Z51 package and nose lift. Check your version on its site."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "chevrolet-corvette-c8",
+      "years": [2024, 2026],
+      "trims": [
+        "e-ray"
+      ],
+      "note": "Eibach does not name the E-Ray."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-23-036-01-22",
+  "price": {
+    "usd": 499.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E10-23-036-01-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E10-23-036-01-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2020-2026 Chevrolet Corvette Stingray Convertible 6.2L V8 RWD C8 | NON Z51, NO NOSE LIFT, W/ MAGNERIDE; 2020-2026 Chevrolet Corvette Stingray Convertible 6.2L V8 RWD C8 | Z51, W/ NOSE LIFT, W/ MAGNERIDE; 2020-2026 Chevrolet Corvette Stingray Coupe 6.2L V8 RWD C8 | NON Z51, NO NOSE LIFT, NON MAGNERIDE; 2020-2026 Chevrolet Corvette Stingray Coupe 6.2L V8 RWD C8 | NON Z51, W/ NOSE LIFT, NON MAGNERIDE and 2 more versions."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

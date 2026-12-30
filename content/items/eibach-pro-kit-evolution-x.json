@@ -1,0 +1,64 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (Evolution X, 2008-2015)",
+  "slug": "eibach-pro-kit-evolution-x",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the car about 1.0 to 1.6 in, depending on the version. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "mitsubishi-lancer-evolution-x",
+      "years": [2008, 2015],
+      "trims": [
+        "gsr",
+        "mr"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "mitsubishi-lancer-evolution-x",
+      "years": [2010, 2015],
+      "trims": [
+        "se",
+        "final-edition"
+      ],
+      "note": "Eibach names only the GSR and MR."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "6049.140",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/6049.140",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/6049.140",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2008-2015 Mitsubishi Lancer Evolution GSR; 2008-2015 Mitsubishi Lancer Evolution MR."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

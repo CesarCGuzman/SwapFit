@@ -1,0 +1,88 @@
+{
+  "title": "Ford Performance cold spark plugs (F-150 EcoBoost, 2015-2024)",
+  "slug": "ford-performance-cold-plugs-f-150-ecoboost",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "Colder spark plugs for engines with more boost or a tune.",
+  "fit_type": "direct",
+  "fit_notes": "They are for modified engines. A stock engine does not need them.",
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "engines": [
+        "2-7-ecoboost"
+      ]
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2024],
+      "engines": [
+        "2-7-ecoboost"
+      ]
+    },
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "engines": [
+        "3-5-ecoboost"
+      ]
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2021],
+      "engines": [
+        "3-5-ecoboost"
+      ]
+    },
+    {
+      "generation": "ford-f-150-13",
+      "years": [2017, 2020],
+      "trims": [
+        "raptor"
+      ]
+    },
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2021],
+      "trims": [
+        "raptor"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Ford Performance",
+  "part_number": "M-12405-35T",
+  "price": {
+    "usd": 63.75,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ford-performance-m-12405-35t-f150-cold-spark-plug-set-ecoboost",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ford-performance-m-12405-35t-f150-cold-spark-plug-set-ecoboost",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2024 F-150 2.7L, the 2011-2021 3.5L EcoBoost and the 2017-2021 Raptor."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Steeda Stop the Hop kit (Explorer ST, 2020-2025)",
+  "slug": "steeda-stop-the-hop-explorer-st",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A set of rear suspension parts that reduce wheel hop on hard launches.",
+  "fit_type": "direct",
+  "fit_notes": "Check the part number on your rear subframe first. Steeda says it fits MB5Z-5035-J and MB5Z-5035-G, does not fit MB5Z-5035-F, and is not sure about MB5Z-5035-B.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2025],
+      "trims": [
+        "st",
+        "platinum",
+        "king-ranch"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "Only with the right subframe part number."
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "xlt"
+      ],
+      "note": "Steeda says it does not work with the 2.3L XLT all-wheel-drive differential."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2026, 2026],
+      "trims": [
+        "st"
+      ],
+      "note": "The page title goes further, but its fitment list stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda subframe bushing support kit",
+      "item": "steeda-subframe-support-explorer-st",
+      "why": "Ask Steeda whether the kit already includes these. Both treat the same subframe mounts."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-4470",
+  "price": {
+    "usd": 784.9,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-4470-explorer-stop-the-hop-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-4470-explorer-stop-the-hop-kit",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the ST, Platinum and King Ranch, and the subframe part numbers it fits."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

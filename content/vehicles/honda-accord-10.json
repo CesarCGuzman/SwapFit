@@ -1,0 +1,185 @@
+{
+  "slug": "honda-accord-10",
+  "make": "Honda",
+  "model": "Accord",
+  "vpic_models": [
+    "Accord"
+  ],
+  "aliases": [],
+  "name": "Accord (tenth generation)",
+  "code": null,
+  "platform": "honda-accord-10",
+  "years": [2018, 2022],
+  "market": "US",
+  "summary": "A midsize sedan with a 1.5L turbo engine or a 2.0L turbo related to the one in the Civic Type R.",
+  "engines": [
+    {
+      "slug": "1-5-turbo",
+      "name": "1.5L turbo I4"
+    },
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "lx",
+      "name": "LX",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2018, 2022]
+        }
+      ]
+    },
+    {
+      "slug": "sport",
+      "name": "Sport",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2018, 2022]
+        },
+        {
+          "engine": "2-0-turbo",
+          "years": [2018, 2022]
+        }
+      ]
+    },
+    {
+      "slug": "ex",
+      "name": "EX",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2018, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "ex-l",
+      "name": "EX-L",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2018, 2022]
+        },
+        {
+          "engine": "2-0-turbo",
+          "years": [2018, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "sport-se",
+      "name": "Sport Special Edition",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2021, 2022]
+        }
+      ]
+    },
+    {
+      "slug": "touring",
+      "name": "Touring",
+      "offered": [
+        {
+          "engine": "1-5-turbo",
+          "years": [2018, 2018]
+        },
+        {
+          "engine": "2-0-turbo",
+          "years": [2018, 2022]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "ex"
+      ],
+      "years": [2018, 2020],
+      "size": "225/50R17",
+      "load_index": 94
+    },
+    {
+      "trims": [
+        "ex-l",
+        "lx"
+      ],
+      "years": [2018, 2022],
+      "size": "225/50R17",
+      "load_index": 94
+    },
+    {
+      "trims": [
+        "sport",
+        "touring"
+      ],
+      "years": [2018, 2022],
+      "size": "235/40R19",
+      "load_index": 96
+    },
+    {
+      "trims": [
+        "sport-se"
+      ],
+      "years": [2021, 2022],
+      "size": "235/40R19",
+      "load_index": 96
+    }
+  ],
+  "gaps": [
+    "The hybrid is not listed. It has another engine and gearbox.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Accord_(tenth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Honda Accord",
+      "checked": "2026-12-29",
+      "summary": "Covers every Accord. The tenth generation was sold in the US from 2018 to 2022."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-honda-accord-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Honda Accord tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-honda-accord-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Honda Accord tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-honda-accord-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Honda Accord tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-honda-accord-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Honda Accord tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-honda-accord-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Honda Accord tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

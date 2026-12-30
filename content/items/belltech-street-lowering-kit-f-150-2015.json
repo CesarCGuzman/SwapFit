@@ -1,0 +1,58 @@
+{
+  "title": "Belltech lowering kit (F-150, 2015-2020)",
+  "slug": "belltech-street-lowering-kit-f-150-2015",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Adjustable front struts, rear parts and shocks. The front goes from 1 in higher to 3 in lower, and the rear 4 in lower.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Belltech",
+  "part_number": "1001SP",
+  "price": {
+    "usd": 972.9,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/belltech-1001sp-f-150-lowering-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/belltech-1001sp-f-150-lowering-kit",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2020 F-150 with two- and four-wheel drive."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

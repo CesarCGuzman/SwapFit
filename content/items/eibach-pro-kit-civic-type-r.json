@@ -1,0 +1,66 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (Civic Type R, 2017-2021)",
+  "slug": "eibach-pro-kit-civic-type-r",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the front about 0.6 in and the rear about 0.7 in. Made to work with the factory shocks.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "honda-civic-10",
+      "years": [2017, 2021],
+      "trims": [
+        "type-r",
+        "type-r-limited"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Eibach rear camber arms, part 5.67476K",
+      "item": "eibach-rear-camber-arms-civic",
+      "why": "Eibach says you need them to set the rear wheels straight after lowering."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Sportline lowering springs (Civic Type R, 2017-2021)",
+      "item": "eibach-sportline-civic-type-r",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-40-036-03-22",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E10-40-036-03-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E10-40-036-03-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2017-2021 Honda Civic Type R."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

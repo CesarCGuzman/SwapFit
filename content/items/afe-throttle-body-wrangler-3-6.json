@@ -1,0 +1,70 @@
+{
+  "title": "aFe 78 mm throttle body (Wrangler, Gladiator and Ram 1500 3.6L)",
+  "slug": "afe-throttle-body-wrangler-3-6",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger throttle body.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2018, 2026],
+      "engines": [
+        "3-6-v6"
+      ]
+    },
+    {
+      "generation": "jeep-gladiator-jt",
+      "years": [2020, 2026]
+    },
+    {
+      "generation": "ram-1500-dt",
+      "years": [2019, 2024],
+      "engines": [
+        "3-6-v6"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-39119",
+  "price": {
+    "usd": 394.25,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-39119-afe-power-78mm-throttle-body",
+  "power": [
+    {
+      "claim": "Up to +8 hp and +7 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-46-39119-afe-power-78mm-throttle-body"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-39119-afe-power-78mm-throttle-body",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2018-2026 Wrangler and Gladiator 3.6L. Says it needs no tune. Also names the 2019-2026 Ram 1500 3.6L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

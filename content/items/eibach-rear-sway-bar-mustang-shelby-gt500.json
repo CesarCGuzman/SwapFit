@@ -1,0 +1,84 @@
+{
+  "title": "Eibach rear sway bar (Mustang 2005-2014, Shelby GT500 2007-2014)",
+  "slug": "eibach-rear-sway-bar-mustang-shelby-gt500",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A 25 mm rear bar for less lean in corners. The rear bar has 3 settings.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2005, 2014],
+      "trims": [
+        "v6",
+        "gt"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2007, 2014],
+      "trims": [
+        "gt500"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2012, 2013],
+      "trims": [
+        "boss-302"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach rear sway bar (Mustang V6, Mustang GT 2005-2010)",
+      "item": "eibach-rear-sway-bar-mustang-v6-mustang-gt",
+      "why": "Both include a rear bar, so choose one."
+    },
+    {
+      "name": "Eibach rear sway bar (Shelby GT500, 2007-2010)",
+      "item": "eibach-rear-sway-bar-shelby-gt500",
+      "why": "Both include a rear bar, so choose one."
+    },
+    {
+      "name": "Eibach rear sway bar (Shelby GT500, Mustang 2011-2014)",
+      "item": "eibach-rear-sway-bar-shelby-gt500-mustang",
+      "why": "Both include a rear bar, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "35129.312",
+  "price": {
+    "usd": 299.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/35129.312",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/35129.312",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2005-2010 Ford Mustang Convertible 4.6L S197; 2005-2009 Ford Mustang Convertible 6 Cyl. S197; 2005-2010 Ford Mustang Coupe 4.6L S197; 2005-2009 Ford Mustang Coupe 6 Cyl. S197 and 12 more versions."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

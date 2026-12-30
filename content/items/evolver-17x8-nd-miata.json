@@ -1,0 +1,110 @@
+{
+  "title": "Flyin' Miata Evolver 17 x 8 wheels (Miata, 2016-2026)",
+  "slug": "evolver-17x8-nd-miata",
+  "section": "wheels-tires",
+  "category": "wheels",
+  "summary": "A light five-spoke wheel that also clears the factory Brembo brakes.",
+  "fit_type": "direct",
+  "fit_notes": "Each wheel is rated for 1,213 lb (550 kg). Factory lug nuts work, but your socket must be less than 29 mm wide. The factory tire pressure sensors fit.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026]
+    },
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1997],
+      "note": "Needs a 5 to 10 mm spacer."
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005],
+      "trims": [
+        "base",
+        "ls",
+        "se",
+        "10th-anniversary",
+        "shinsen",
+        "club-sport"
+      ],
+      "note": "Needs a 5 to 10 mm spacer."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2004, 2005],
+      "trims": [
+        "mazdaspeed"
+      ],
+      "note": "The page lists the 1999-2005 Miata but leaves out the Mazdaspeed. Ask Flyin' Miata first."
+    },
+    {
+      "generation": "fiat-124-spider-2017",
+      "years": [2017, 2020],
+      "note": "The page lists the 2016-2026 Miata but leaves out the Fiat. Ask Flyin' Miata first."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "17-inch tires",
+      "why": "Tires are not included. They must meet the load rating on the sticker in the driver's door."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "front": {
+    "wheel": {
+      "diameter_in": 17,
+      "width_in": 8,
+      "offset_mm": 45,
+      "bolt_pattern": "4x100",
+      "center_bore_mm": 67.1
+    },
+    "tire": {
+      "size": "225/45R17",
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "rear": {
+    "wheel": {
+      "diameter_in": 17,
+      "width_in": 8,
+      "offset_mm": 45,
+      "bolt_pattern": "4x100",
+      "center_bore_mm": 67.1
+    },
+    "tire": {
+      "size": "225/45R17",
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "suspension_height": null,
+  "rubbing": "225/45R17 and 235/40R17 fit under unmodified fenders. Very wide 235 tires can lightly touch the front control arm at full lock.",
+  "spacers": "None needed on 2016-2026 cars. Older cars need a 5 to 10 mm spacer. Flyin' Miata recommends stronger studs with any spacer over 3 mm.",
+  "brake_clearance": "Clears the factory brakes, including the Brembos, and Flyin' Miata's own kits.",
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/wheel-17-x-8-nd-evolver",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2026 Miata and RF, and older cars with spacers. Gives the size, offset, load rating, and tire and clearance advice."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that has these wheels made for it lists these years.",
+  "last_reviewed": "2026-12-29"
+}

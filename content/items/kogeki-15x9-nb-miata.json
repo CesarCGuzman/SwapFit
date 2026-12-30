@@ -1,5 +1,5 @@
 {
-  "title": "Kogeki 15 x 9 wheels (NB Miata)",
+  "title": "Kogeki 15 x 9 wheels (Miata, 1990-2005)",
   "slug": "kogeki-15x9-nb-miata",
   "section": "wheels-tires",
   "category": "wheels",
@@ -7,6 +7,10 @@
   "fit_type": "needs-extra-parts",
   "fit_notes": "Each wheel is rated for 1,213 lb (550 kg). Factory lug nuts work, but many 21 mm impact sockets are too wide.",
   "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1997]
+    },
     {
       "generation": "mazda-mx-5-miata-nb",
       "years": [1999, 2005]
@@ -64,7 +68,7 @@
     }
   },
   "suspension_height": "Does not fit with factory-diameter springs. Needs springs 2.5 inches wide or smaller.",
-  "rubbing": "225/45R15 fits under unmodified fenders. 245/40R15 may need the fender edges rolled slightly.",
+  "rubbing": "225/45R15 fits under unmodified fenders. 245/40R15 may need the fender edges rolled slightly. Flyin' Miata says the 1990-1997 fenders are tighter, so even 225/45R15 needs the fenders rolled.",
   "spacers": "Spacers change the clearance. Flyin' Miata recommends stronger studs if you use them.",
   "brake_clearance": "Made to clear the factory brakes and Flyin' Miata's own kits. Check any other kit with their printable template.",
   "sources": [
@@ -73,7 +77,7 @@
       "type": "manufacturer",
       "title": "Flyin' Miata: product page",
       "checked": "2026-12-29",
-      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the wheel size, offset, center bore, load rating, and tire and clearance advice."
+      "summary": "Names the 1990-1997 and 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the wheel size, offset, center bore, load rating, and tire and clearance advice."
     }
   ],
   "confidence": "verified",

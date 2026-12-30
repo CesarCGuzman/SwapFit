@@ -1,0 +1,56 @@
+{
+  "title": "aFe Takeda cat-back exhaust, black tips (Miata, 2016-2026)",
+  "slug": "afe-takeda-catback-nd-miata",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless exhaust that replaces everything behind the catalytic converter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says this part does not need a California approval number.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-37005-B",
+  "price": {
+    "usd": 944.1,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-37005-b-takeda-2-1-2-to-2-1-4-304-stainless-steel-cat-back-exhaust-system",
+  "power": [
+    {
+      "claim": "Up to +4 hp and +6 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-37005-b-takeda-2-1-2-to-2-1-4-304-stainless-steel-cat-back-exhaust-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-37005-b-takeda-2-1-2-to-2-1-4-304-stainless-steel-cat-back-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2026 Miata with the 2.0L engine. Gives the pipe size, claimed gain and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

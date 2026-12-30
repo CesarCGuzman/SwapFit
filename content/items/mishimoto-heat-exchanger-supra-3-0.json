@@ -1,0 +1,54 @@
+{
+  "title": "Mishimoto heat exchanger (GR Supra 3.0, 2020-2026)",
+  "slug": "mishimoto-heat-exchanger-supra-3-0",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A larger cooler for the water that cools the intake air.",
+  "fit_type": "needs-modification",
+  "fit_notes": "You must remove the factory transmission cooler tabs. The kit adds new ones.",
+  "fits": [
+    {
+      "generation": "toyota-gr-supra-j29",
+      "years": [2020, 2026],
+      "engines": [
+        "3-0-turbo"
+      ],
+      "note": "The page names the GR Supra 3.0L but gives no years."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHE-SUP-20",
+  "price": {
+    "usd": 699.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/toyota/gr-supra/p/MMHE-SUP-20/toyota-gr-supra-30l-performance-heat-exchanger-2020.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/toyota/gr-supra/p/MMHE-SUP-20/toyota-gr-supra-30l-performance-heat-exchanger-2020.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the GR Supra 3.0L. Says you must remove the factory transmission cooler tabs."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

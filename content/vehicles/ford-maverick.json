@@ -1,0 +1,170 @@
+{
+  "slug": "ford-maverick",
+  "make": "Ford",
+  "model": "Maverick",
+  "vpic_models": [
+    "Maverick"
+  ],
+  "aliases": [],
+  "name": "First generation",
+  "code": "P758",
+  "platform": "ford-p758",
+  "years": [2022, 2026],
+  "market": "US",
+  "summary": "A compact pickup with a hybrid or a turbo engine. The Tremor and Lobo became their own versions for 2025.",
+  "engines": [
+    {
+      "slug": "2-5-hybrid",
+      "name": "2.5L hybrid"
+    },
+    {
+      "slug": "2-0-ecoboost",
+      "name": "2.0L EcoBoost I4"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "xl",
+      "name": "XL",
+      "offered": [
+        {
+          "engine": "2-5-hybrid",
+          "years": [2022, 2026]
+        },
+        {
+          "engine": "2-0-ecoboost",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "xlt",
+      "name": "XLT",
+      "offered": [
+        {
+          "engine": "2-5-hybrid",
+          "years": [2022, 2026]
+        },
+        {
+          "engine": "2-0-ecoboost",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "lariat",
+      "name": "Lariat",
+      "offered": [
+        {
+          "engine": "2-5-hybrid",
+          "years": [2022, 2026]
+        },
+        {
+          "engine": "2-0-ecoboost",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "tremor",
+      "name": "Tremor",
+      "offered": [
+        {
+          "engine": "2-0-ecoboost",
+          "years": [2025, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "lobo",
+      "name": "Lobo",
+      "offered": [
+        {
+          "engine": "2-0-ecoboost",
+          "years": [2025, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "lariat"
+      ],
+      "years": [2022, 2023],
+      "size": "225/60R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "xl",
+        "xlt"
+      ],
+      "years": [2022, 2025],
+      "size": "225/65R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "lobo"
+      ],
+      "years": [2025, 2025],
+      "size": "225/55R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "tremor"
+      ],
+      "years": [2025, 2025],
+      "size": "235/65R17",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "For 2023 and 2024, the Tremor was an option package on the XLT and Lariat, not its own version.",
+    "Sources disagree about the 2024 and 2025 Lariat tire size.",
+    "The site does not ask about front- or all-wheel drive. Parts that differ say so in a note.",
+    "Load ratings of some factory tires are not confirmed.",
+    "Tire sizes for 2026 are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Maverick_(2022)",
+      "type": "reference",
+      "title": "Wikipedia: Ford Maverick",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2022 and newer Maverick, its engines, versions and drive types."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-ford-maverick-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Ford Maverick tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-ford-maverick-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Ford Maverick tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-ford-maverick-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Ford Maverick tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-ford-maverick-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Ford Maverick tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

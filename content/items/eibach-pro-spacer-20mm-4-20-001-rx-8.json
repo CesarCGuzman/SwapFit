@@ -1,0 +1,102 @@
+{
+  "title": "Eibach Pro-Spacer wheel spacers, 20 mm pair, 5x114.3 (RX-8, Mazda3)",
+  "slug": "eibach-pro-spacer-20mm-4-20-001-rx-8",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two spacers that move a pair of wheels 20 mm outward each.",
+  "fit_type": "direct",
+  "fit_notes": "Made for a 5x114.3 bolt pattern and a 67 mm hub. Only works with wheels that have pockets in the back to clear the factory studs. Not for steel wheels. Wheels that already sit further out than the factory ones may rub.",
+  "fits": [
+    {
+      "generation": "mazda-rx-8",
+      "years": [2004, 2011],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "mazda-3-bp",
+      "years": [2019, 2026],
+      "trims": [
+        "2-5-s"
+      ]
+    },
+    {
+      "generation": "mazda-3-bp",
+      "years": [2021, 2026],
+      "trims": [
+        "turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "mazda-rx-8",
+      "trims": [
+        "sport",
+        "touring",
+        "grand-touring",
+        "r3",
+        "40th-anniversary"
+      ],
+      "note": "Eibach lists only the \"Base\" car."
+    },
+    {
+      "generation": "mazda-3-bp",
+      "trims": [
+        "2-0"
+      ],
+      "note": "Eibach does not name the 2.0L."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Spacer, 15 mm",
+      "item": "eibach-pro-spacer-15mm-4-15-002-rx-8",
+      "why": "Do not stack spacers on the same wheel."
+    },
+    {
+      "name": "Eibach Pro-Spacer, 25 mm",
+      "item": "eibach-pro-spacer-25mm-4-25-016-nc-miata",
+      "why": "Do not stack spacers on the same wheel."
+    },
+    {
+      "name": "Eibach Pro-Spacer, 30 mm",
+      "item": "eibach-pro-spacer-30mm-4-30-015-nc-miata",
+      "why": "Do not stack spacers on the same wheel."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "S90-4-20-001",
+  "price": {
+    "usd": 210.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/S90-4-20-001",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/S90-4-20-001",
+      "type": "manufacturer",
+      "title": "Eibach: Pro-Spacer product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the part for these cars. Gives the bolt pattern, hub size and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the part number for every car shown.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "ford-t6-bronco",
+  "name": "Ford Bronco, sixth generation",
+  "summary": "The off-road SUV since 2021, sold with two or four doors. The Raptor has its own engine, axles and suspension.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Bronco",
+      "type": "reference",
+      "title": "Wikipedia: Ford Bronco",
+      "checked": "2026-12-29",
+      "summary": "Covers every Bronco, including the one sold since 2021, its engines and trims."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

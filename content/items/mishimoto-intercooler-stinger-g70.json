@@ -1,0 +1,88 @@
+{
+  "title": "Mishimoto intercooler kit (Stinger GT and G70 3.3T)",
+  "slug": "mishimoto-intercooler-stinger-g70",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger intercooler with new charge pipes.",
+  "fit_type": "needs-modification",
+  "fit_notes": "You have to permanently cut the front air guide, Kia part 29135-J5000.",
+  "fits": [
+    {
+      "generation": "kia-stinger",
+      "years": [2018, 2023],
+      "trims": [
+        "gt"
+      ]
+    },
+    {
+      "generation": "genesis-g70",
+      "years": [2019, 2025],
+      "trims": [
+        "3-3t"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "genesis-g70",
+      "years": [2026, 2026],
+      "trims": [
+        "3-3t"
+      ],
+      "note": "The car list stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe hot and cold charge pipes",
+      "item": "afe-charge-pipes-stinger-gt",
+      "why": "The kit already includes charge pipes."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-759-24 lists it for the 2018-2023 Stinger 3.3L.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMINT-STNGR-18BK",
+  "price": {
+    "usd": 1499.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/genesis/p/MMINT-STNGR-18BK/performance-intercooler-kit-fits-kia-stinger-gt-3-3t-2018-black.html",
+  "power": [
+    {
+      "claim": "Up to +8 whp and +8 lb-ft on the factory tune",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.mishimoto.com/fits/genesis/p/MMINT-STNGR-18BK/performance-intercooler-kit-fits-kia-stinger-gt-3-3t-2018-black.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/genesis/p/MMINT-STNGR-18BK/performance-intercooler-kit-fits-kia-stinger-gt-3-3t-2018-black.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the Genesis 3.3T in the title and the Stinger in the text. Its car list names the 2019-2025 G70."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759-24.pdf",
+      "type": "reference",
+      "title": "California approval D-759-24",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2018-2023 Stinger 3.3L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

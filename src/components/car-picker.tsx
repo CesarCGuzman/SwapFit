@@ -1,4 +1,5 @@
 "use client";
+import { asset } from "@/lib/base-path";
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { modelChoices, type Covered } from "@/lib/picker";
@@ -16,7 +17,7 @@ export function CarPicker({ covered, lastYear }: { covered: Covered[]; lastYear:
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
-    fetch("/data/vehicles/index.json")
+    fetch(asset("/data/vehicles/index.json"))
       .then((r) => (r.ok ? r.json() : Promise.reject()))
       .then(setListedMakes, () => setFailed(true));
   }, []);
@@ -24,7 +25,7 @@ export function CarPicker({ covered, lastYear }: { covered: Covered[]; lastYear:
   const file = listedMakes.find((m) => m.name === make)?.slug;
   useEffect(() => {
     if (!file || files[file]) return;
-    fetch(`/data/vehicles/${file}.json`)
+    fetch(asset(`/data/vehicles/${file}.json`))
       .then((r) => (r.ok ? r.json() : Promise.reject()))
       .then((d) => setFiles((f) => ({ ...f, [file]: d })), () => setFailed(true));
   }, [file, files]);

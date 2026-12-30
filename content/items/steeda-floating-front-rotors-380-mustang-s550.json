@@ -1,0 +1,75 @@
+{
+  "title": "Steeda 2-piece front rotors, 380 mm (Mustang GT Performance Pack, 2015-2023)",
+  "slug": "steeda-floating-front-rotors-380-mustang-s550",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Rotors with an aluminum center that resist cracking.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "Only cars with the 380 mm front rotors from the Performance Pack."
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2019, 2020],
+      "trims": [
+        "bullitt"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2021, 2023],
+      "trims": [
+        "mach-1"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda 2-piece rotor set",
+      "item": "steeda-two-piece-rotors-s550",
+      "why": "Both replace the same rotors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-6032",
+  "price": {
+    "usd": 1012.46,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-performance-pack-front-brake-rotor-s550-555-6032",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-performance-pack-front-brake-rotor-s550-555-6032",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2023 GT with the Performance Pack, Bullitt and Mach 1."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

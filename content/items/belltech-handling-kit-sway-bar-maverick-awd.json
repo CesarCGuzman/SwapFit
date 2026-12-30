@@ -1,0 +1,78 @@
+{
+  "title": "Belltech handling kit with rear sway bar (Maverick all-wheel drive, 2022-2026)",
+  "slug": "belltech-handling-kit-sway-bar-maverick-awd",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Front coilovers, adjustable rear springs and a stiffer rear sway bar. Lowers the front 2 to 4 inches and the rear 3 to 5.",
+  "fit_type": "direct",
+  "fit_notes": "Get an alignment after fitting.",
+  "fits": [
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2026],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ],
+      "engines": [
+        "2-0-ecoboost"
+      ],
+      "note": "Only trucks with all-wheel drive."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-maverick",
+      "years": [2025, 2026],
+      "trims": [
+        "tremor",
+        "lobo"
+      ],
+      "engines": [
+        "2-0-ecoboost"
+      ],
+      "note": "The page does not name this version, and its suspension differs."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Belltech handling kit with rear shocks",
+      "item": "belltech-handling-kit-coilovers-dampers-maverick-awd",
+      "why": "Both replace the springs and front struts, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Belltech",
+  "part_number": "352080HK",
+  "price": {
+    "usd": 1590.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/belltech-352080hk-maverick-bronco-sport-awd-performance-handling-kit-w-front-coilovers-rear-swaybar",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/belltech-352080hk-maverick-bronco-sport-awd-performance-handling-kit-w-front-coilovers-rear-swaybar",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2022-2026 Maverick all-wheel drive."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

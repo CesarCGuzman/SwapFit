@@ -1,0 +1,71 @@
+{
+  "title": "aFe throttle body spacer (FR-S, 86, first BRZ)",
+  "slug": "afe-throttle-body-spacer-fr-s-86-brz",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A spacer that goes behind the throttle body. The claimed gain is small.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "scion-fr-s-zn6",
+      "years": [2013, 2016]
+    },
+    {
+      "generation": "toyota-86-zn6",
+      "years": [2017, 2020]
+    },
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [2013, 2020]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-550-42 covers the 2013-2016 FR-S, 2013-2019 BRZ and 2017-2019 Toyota 86. It does not name 2020 cars.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-38009",
+  "price": {
+    "usd": 128.57,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-38009-silver-bullet-throttle-body-spacer",
+  "power": [
+    {
+      "claim": "Up to +5 hp and +4 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-46-38009-silver-bullet-throttle-body-spacer"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-38009-silver-bullet-throttle-body-spacer",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the cars, years and engine. Gives the claimed gain and price."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-42.pdf",
+      "type": "reference",
+      "title": "California Air Resources Board: approval D-550-42",
+      "checked": "2026-12-29",
+      "summary": "The state approval lists part 46-38009 for these cars, through 2019."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names all three cars and the years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Mishimoto 25 mm wheel spacers, pair (BRZ, 2013-2020)",
+  "slug": "mishimoto-25-mm-spacers-brz-2013",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two bolt-on spacers that push each wheel out 25 mm.",
+  "fit_type": "direct",
+  "fit_notes": "The factory studs may need trimming so they do not touch the wheel. Tighten the spacer nuts to the torque in the maker's instructions.",
+  "fits": [
+    {
+      "generation": "subaru-brz-zc6",
+      "years": [2013, 2020]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto 15 mm wheel spacers, pair",
+      "item": "mishimoto-15-mm-spacers-brz-2013",
+      "why": "Never stack two spacers on one wheel."
+    },
+    {
+      "name": "Mishimoto 20 mm wheel spacers, pair",
+      "item": "mishimoto-20-mm-spacers-brz-2013",
+      "why": "Never stack two spacers on one wheel."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Mishimoto",
+  "part_number": "MMWS-008-250BK",
+  "price": {
+    "usd": 166.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/mishimoto-5x100-wheel-spacers-subaru-brz-2013-2020-25mm.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/mishimoto-5x100-wheel-spacers-subaru-brz-2013-2020-25mm.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2012-2020 BRZ. Says the factory studs may need trimming."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

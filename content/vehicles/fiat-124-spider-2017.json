@@ -1,0 +1,173 @@
+{
+  "slug": "fiat-124-spider-2017",
+  "make": "Fiat",
+  "model": "124 Spider",
+  "vpic_models": [
+    "124 Spider"
+  ],
+  "aliases": [
+    "124",
+    "Abarth 124",
+    "Fiata"
+  ],
+  "name": "Modern 124 Spider",
+  "code": null,
+  "platform": "mazda-nd",
+  "years": [2017, 2020],
+  "market": "US",
+  "summary": "A roadster built by Mazda on the 2016 and later Miata platform, with a 1.4L turbo engine from Fiat. Many Miata chassis parts fit it, but engine parts do not.",
+  "engines": [
+    {
+      "slug": "1-4-turbo",
+      "name": "1.4L I4 turbo"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "classica",
+      "name": "Classica",
+      "offered": [
+        {
+          "engine": "1-4-turbo",
+          "years": [2017, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "lusso",
+      "name": "Lusso",
+      "offered": [
+        {
+          "engine": "1-4-turbo",
+          "years": [2017, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "abarth",
+      "name": "Abarth",
+      "offered": [
+        {
+          "engine": "1-4-turbo",
+          "years": [2017, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "prima-edizione-lusso",
+      "name": "Prima Edizione Lusso",
+      "offered": [
+        {
+          "engine": "1-4-turbo",
+          "years": [2017, 2017]
+        }
+      ]
+    },
+    {
+      "slug": "red-top-edition",
+      "name": "Red Top Edition",
+      "offered": [
+        {
+          "engine": "1-4-turbo",
+          "years": [2018, 2019]
+        }
+      ]
+    },
+    {
+      "slug": "urbana-edition",
+      "name": "Urbana Edition",
+      "offered": [
+        {
+          "engine": "1-4-turbo",
+          "years": [2019, 2020]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "classica"
+      ],
+      "years": [2017, 2020],
+      "size": "195/50R16",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "abarth",
+        "lusso"
+      ],
+      "years": [2017, 2020],
+      "size": "205/45R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "prima-edizione-lusso"
+      ],
+      "years": [2017, 2017],
+      "size": "205/45R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "red-top-edition"
+      ],
+      "years": [2018, 2019],
+      "size": "205/45R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "urbana-edition"
+      ],
+      "years": [2019, 2020],
+      "size": "205/45R17",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "Factory tire load ratings are not confirmed. The 16-inch rating iSeeCars gives does not match that tire size, so we left it out.",
+    "The optional Brembo front brakes change which wheels fit. Check your own brakes before you buy wheels."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+      "type": "reference",
+      "title": "Wikipedia: Fiat 124 Spider (2016)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2017-2020 US cars, the 1.4L turbo engine, and what they share with the 2016 and later Miata."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-fiat-124_spider-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Fiat 124 Spider tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-fiat-124_spider-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Fiat 124 Spider tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-fiat-124_spider-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Fiat 124 Spider tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-fiat-124_spider-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Fiat 124 Spider tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

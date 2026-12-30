@@ -2,22 +2,26 @@
   "section": "swaps",
   "does_not_fit": [
     {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1993],
+      "note": "The brackets are made for calipers from 1994-2002 cars."
+    },
+    {
       "generation": "mazda-mx-5-miata-nb",
-      "years": [
-        2003,
-        2005
-      ],
-      "note": "US cars from 2003 on already have these rotors."
+      "years": [2004, 2005],
+      "note": "These cars already have these rotors."
     }
   ],
   "unconfirmed": [
     {
       "generation": "mazda-mx-5-miata-nb",
-      "years": [
-        2001,
-        2002
-      ],
+      "years": [2001, 2002],
       "note": "Works only if your car has the smaller brakes. If it left the factory with 16-inch wheels and Bilstein shocks, it already has these rotors."
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2003, 2003],
+      "note": "One Flyin' Miata page says all 2003 US cars already have these rotors, and another says only some do. Measure yours first."
     }
   ],
   "recommended_parts": [
@@ -50,11 +54,12 @@
   "fit_notes": "Measure first. The larger rotors are about 11 inches across, and the smaller ones about 10.",
   "fits": [
     {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1994, 1997]
+    },
+    {
       "generation": "mazda-mx-5-miata-nb",
-      "years": [
-        1999,
-        2000
-      ]
+      "years": [1999, 2000]
     }
   ],
   "required_parts": [

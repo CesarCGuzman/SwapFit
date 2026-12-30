@@ -1,0 +1,15 @@
+{
+  "slug": "nissan-rz34",
+  "name": "Nissan Z (RZ34)",
+  "summary": "The twin-turbo Z since 2023. It grew out of the 370Z chassis, but do not assume 370Z parts fit.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Z_(RZ34)",
+      "type": "reference",
+      "title": "Wikipedia: Nissan Z (RZ34)",
+      "checked": "2026-12-29",
+      "summary": "Covers the Z since the 2023 model year, its engine and versions."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

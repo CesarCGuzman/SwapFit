@@ -1,5 +1,5 @@
 "use client";
-import { checkFit, isRelevant } from "@/lib/fitment";
+import { carsFor, checkFit } from "@/lib/fitment";
 import { CONFIDENCE_LABEL, carName, isWeak } from "@/lib/labels";
 import type { Generation, Item } from "@/lib/schema";
 import { ConfidenceMark, FitMark } from "./marks";
@@ -10,7 +10,7 @@ import { VersionPicker, validSelection } from "./version-picker";
 /** The big answer at the top of a part page, for the visitor's own car. */
 export function MyFit({ item, cars }: { item: Item; cars: Generation[] }) {
   const mine = useMyCar();
-  const g = cars.find((c) => c.slug === mine?.car) ?? cars.find((c) => isRelevant(item, c)) ?? cars[0];
+  const g = cars.find((c) => c.slug === mine?.car) ?? carsFor(item, cars)[0] ?? cars[0];
   const sel = validSelection(g, mine?.car === g.slug ? mine : null);
   const fit = checkFit(item, g, sel);
   const trim = g.trims.find((t) => t.slug === sel.trim)?.name;

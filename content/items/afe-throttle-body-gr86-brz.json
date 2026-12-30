@@ -1,0 +1,71 @@
+{
+  "title": "aFe 76 mm throttle body (GR86, BRZ)",
+  "slug": "afe-throttle-body-gr86-brz",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger throttle body for the 2.4L cars that plugs into the factory wiring. aFe says it needs no tune.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2022, 2025]
+    },
+    {
+      "generation": "subaru-brz-zd8",
+      "years": [2022, 2025]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "toyota-gr86-zn8",
+      "years": [2026, 2026],
+      "note": "aFe lists this part up to 2025."
+    },
+    {
+      "generation": "subaru-brz-zd8",
+      "years": [2026, 2026],
+      "note": "aFe lists this part up to 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": [
+    {
+      "name": "aFe Takeda Momentum cold air intake",
+      "item": "afe-takeda-intake-gr86-brz",
+      "why": "aFe recommends using an aFe cold air intake with it."
+    }
+  ],
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not CARB exempt and cannot be used on a vehicle registered in California.",
+    "street_legal": "Not legal on California-registered vehicles, according to aFe."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-39104",
+  "price": {
+    "usd": 341.05,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-39104-afe-power-76mm-throttle-body",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-39104-afe-power-76mm-throttle-body",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2022-2025 GR86 and BRZ with the 2.4L engine, recommends an aFe intake with it, and gives the price and the California restriction."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer names both cars, the years and the engine.",
+  "last_reviewed": "2026-12-29"
+}

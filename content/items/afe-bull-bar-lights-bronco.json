@@ -1,0 +1,70 @@
+{
+  "title": "aFe Terra Guard bull bar with RIGID lights (Bronco with modular bumper, 2021-2026)",
+  "slug": "afe-bull-bar-lights-bronco",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "The same steel bar with off-road lights.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2021, 2026],
+      "engines": [
+        "2-3-ecoboost",
+        "2-7-ecoboost"
+      ],
+      "note": "Only for the modular (steel) front bumper."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2022, 2026],
+      "trims": [
+        "raptor"
+      ],
+      "note": "aFe shows it on its Raptor list, but the product page does not name the Raptor."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe bull bar without lights",
+      "item": "afe-bull-bar-bronco",
+      "why": "Both go in the same place, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Many states do not allow off-road lights to be on while driving on public roads."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "79-27023L",
+  "price": {
+    "usd": 2375.0,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-79-27023l-terra-guard-bull-bar-with-rigid-lights",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-79-27023l-terra-guard-bull-bar-with-rigid-lights",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2026 Bronco and says it fits modular front bumpers only."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

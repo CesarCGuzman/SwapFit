@@ -1,0 +1,65 @@
+{
+  "title": "aFe Mach Force-Xp axle-back exhaust (Mustang V6, 2005-2009)",
+  "slug": "afe-axle-back-mustang-v6-2005",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "Replaces only the rear section.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2005, 2009],
+      "trims": [
+        "v6"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe cat-back exhaust",
+      "item": "afe-cat-back-mustang-v6-2005",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-43048",
+  "price": {
+    "usd": 511.2,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-43048-mach-force-xp-2-1-2-409-stainless-steel-axle-back-exhaust-system",
+  "power": [
+    {
+      "claim": "Up to +9 hp and +11 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-43048-mach-force-xp-2-1-2-409-stainless-steel-axle-back-exhaust-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-43048-mach-force-xp-2-1-2-409-stainless-steel-axle-back-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2005-2009 Mustang 4.0L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

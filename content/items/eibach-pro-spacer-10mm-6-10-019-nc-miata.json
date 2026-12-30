@@ -1,0 +1,82 @@
+{
+  "title": "Eibach Pro-Spacer wheel spacers, 10 mm pair, 5x114.3 (NC Miata, Stinger)",
+  "slug": "eibach-pro-spacer-10mm-6-10-019-nc-miata",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two spacers that move a pair of wheels 10 mm outward each.",
+  "fit_type": "direct",
+  "fit_notes": "Made for a 5x114.3 bolt pattern and a 67 mm hub. The factory studs must be replaced. Longer ones are included. Measure the knurl on your factory studs before you order. Wheels that already sit further out than the factory ones may rub.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc",
+      "years": [2006, 2015]
+    },
+    {
+      "generation": "kia-stinger",
+      "years": [2018, 2023],
+      "trims": [
+        "gt"
+      ]
+    },
+    {
+      "generation": "kia-stinger",
+      "years": [2018, 2023],
+      "trims": [
+        "base",
+        "gt-line"
+      ],
+      "note": "Eibach lists rear-wheel drive only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Spacer, 15 mm",
+      "item": "eibach-pro-spacer-15mm-4-15-002-rx-8",
+      "why": "Do not stack spacers on the same wheel."
+    },
+    {
+      "name": "Eibach Pro-Spacer, 25 mm",
+      "item": "eibach-pro-spacer-25mm-4-25-016-nc-miata",
+      "why": "Do not stack spacers on the same wheel."
+    },
+    {
+      "name": "Eibach Pro-Spacer, 30 mm",
+      "item": "eibach-pro-spacer-30mm-4-30-015-nc-miata",
+      "why": "Do not stack spacers on the same wheel."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "S90-6-10-019",
+  "price": {
+    "usd": 175.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/S90-6-10-019",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/S90-6-10-019",
+      "type": "manufacturer",
+      "title": "Eibach: Pro-Spacer product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the part for these cars. Gives the bolt pattern, hub size and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the part number for every car shown.",
+  "last_reviewed": "2026-12-29"
+}

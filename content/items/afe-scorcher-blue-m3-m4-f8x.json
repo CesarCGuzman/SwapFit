@@ -1,0 +1,71 @@
+{
+  "title": "aFe Scorcher Blue power module (M3, M4 and M2 Competition, 2015-2021)",
+  "slug": "afe-scorcher-blue-m3-m4-f8x",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A plug-in box that raises boost and is set from your phone.",
+  "fit_type": "direct",
+  "fit_notes": "aFe says not to use it with any other tuner.",
+  "fits": [
+    {
+      "generation": "bmw-m3-f80"
+    },
+    {
+      "generation": "bmw-m4-f82"
+    },
+    {
+      "generation": "bmw-m2-f87",
+      "years": [2019, 2021],
+      "trims": [
+        "competition"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Scorcher GT module",
+      "item": "afe-scorcher-gt-m3-m4-f8x",
+      "why": "Both raise boost, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it has no California approval.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-86310",
+  "price": {
+    "usd": 610.05,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-86310-scorcher-blue-bluetooth-power-module",
+  "power": [
+    {
+      "claim": "+59 hp and +65 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-77-86310-scorcher-blue-bluetooth-power-module"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-86310-scorcher-blue-bluetooth-power-module",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2020 M3 and M4 and the 2019-2021 M2 Competition. Says it has no California approval."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

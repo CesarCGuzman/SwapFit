@@ -1,0 +1,60 @@
+{
+  "title": "aFe Sprint Booster throttle controller (Wrangler, 2018-2026)",
+  "slug": "afe-sprint-booster-wrangler",
+  "section": "mods",
+  "category": "electronics",
+  "summary": "It changes how fast the throttle reacts. It does not add power.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2018, 2026],
+      "engines": [
+        "2-0-turbo",
+        "3-6-v6"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Pedal 2 Metal module",
+      "item": "afe-pedal-2-metal-jeep-ram",
+      "why": "Both change the throttle signal, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it has no California approval.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-16205",
+  "price": {
+    "usd": 329.7,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-16205-sprint-booster-power-converter",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-16205-sprint-booster-power-converter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2018-2026 Wrangler JL 2.0L turbo and 3.6L V6. Says it has no California approval."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

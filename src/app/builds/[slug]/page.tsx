@@ -1,3 +1,4 @@
+import { asset } from "@/lib/base-path";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -25,7 +26,7 @@ export default async function BuildPage({ params }: Props) {
   const [hero, ...more] = b.photos;
   return (
     <article>
-      {hero && <div className="bg-[#15191c]"><img src={hero.file} srcSet={`${hero.file.replace(".webp", "-sm.webp")} 900w, ${hero.file} ${hero.width}w`} sizes="100vw"
+      {hero && <div className="bg-[#15191c]"><img src={asset(hero.file)} srcSet={`${asset(hero.file.replace(".webp", "-sm.webp"))} 900w, ${asset(hero.file)} ${hero.width}w`} sizes="100vw"
         alt={hero.alt} width={hero.width} height={hero.height} fetchPriority="high" className="h-[40vh] min-h-64 w-full object-cover object-[60%_85%] sm:h-[60vh]" /></div>}
       <div className="wrap py-10">
         <p><Link href={`/cars/${g.slug}/`} className="underline">{buildCar(b, g)}</Link>, {g.engines.find((e) => e.slug === b.engine)!.name}</p>
@@ -61,7 +62,7 @@ export default async function BuildPage({ params }: Props) {
             <p className="mt-3 text-sm text-soft">Last reviewed {longDate(b.last_reviewed)}</p>
             {b.photos.length > 0 && <p className="mt-1 text-sm text-soft">Photos: {[...new Set(b.photos.map((x) => x.credit))].join(", ")}</p>}
           </section>
-          {more.map((x) => <img key={x.file} src={x.file.replace(".webp", "-sm.webp")} alt={x.alt} width={x.width} height={x.height} loading="lazy" className="h-auto w-full" />)}
+          {more.map((x) => <img key={x.file} src={asset(x.file.replace(".webp", "-sm.webp"))} alt={x.alt} width={x.width} height={x.height} loading="lazy" className="h-auto w-full" />)}
         </div>
       </div>
     </article>

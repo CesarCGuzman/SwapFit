@@ -1,0 +1,15 @@
+{
+  "slug": "honda-civic-10",
+  "name": "Honda Civic, tenth generation",
+  "summary": "The 2016-2021 Civic. The Si and Type R use different engines, brakes or suspension parts.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_(tenth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Honda Civic (tenth generation)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2016-2021 Civic, its body styles and engines, and the Si and Type R."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Mishimoto intake hose (Civic Si, 2012-2015)",
+  "slug": "mishimoto-induction-hose-civic-si-9",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A silicone hose in place of the ribbed factory one.",
+  "fit_type": "direct",
+  "fit_notes": "It works only with the factory air box.",
+  "fits": [
+    {
+      "generation": "honda-civic-9",
+      "years": [2012, 2015],
+      "trims": [
+        "si"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "honda-civic-9",
+      "trims": [
+        "ex",
+        "lx",
+        "hybrid"
+      ],
+      "note": "Mishimoto says it does not fit."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Takeda intake",
+      "item": "afe-takeda-momentum-intake-civic-si-9",
+      "why": "The hose works only with the factory air box."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-CIV-12SIIHBL",
+  "price": {
+    "usd": 81.5,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/silicone-induction-hose-blue-fits-honda-civic-si-2012-2015.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/silicone-induction-hose-blue-fits-honda-civic-si-2012-2015.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2012-2015 Civic Si. Says it works only with the factory air box."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

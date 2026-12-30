@@ -1,0 +1,60 @@
+{
+  "title": "aFe 3.35-inch supercharger pulley with hub (Challenger and Charger Hellcat, 2015-2023)",
+  "slug": "afe-supercharger-pulley-hellcat",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A smaller pulley spins the supercharger faster for more boost.",
+  "fit_type": "direct",
+  "fit_notes": "aFe says removing the factory pulley needs special tools. It also sells sizes from 3.10 down to 2.50 inches. Its \"no tuning required\" note is only on this one.",
+  "fits": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "engines": [
+        "6-2-supercharged"
+      ]
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "engines": [
+        "6-2-supercharged"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "shop",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "79-10005",
+  "price": {
+    "usd": 283.1,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-79-10005-power-pulley",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-79-10005-power-pulley",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2023 Hellcat, says this size needs no tuning, and recommends a shop."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

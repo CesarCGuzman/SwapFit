@@ -1,0 +1,92 @@
+{
+  "title": "Flyin' Miata Stage 4 big brake kit (Miata, 1990-2005)",
+  "slug": "flyin-miata-stage-4-brakes-nb",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Four-piston Wilwood calipers and larger rotors, front and rear, for street and track use.",
+  "fit_type": "direct",
+  "fit_notes": "Print Flyin' Miata's template to check that your wheels clear the calipers. Choose which kind of parking brake you want.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1997]
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata Little Big Brake Kit, front",
+      "item": "flyin-miata-little-big-brake-kit-nb",
+      "why": "Both change the same brakes, so choose one."
+    },
+    {
+      "name": "Flyin' Miata Little Big Brake Kit, four wheels",
+      "item": "flyin-miata-four-wheel-little-big-brake-kit-nb",
+      "why": "Both change the same brakes, so choose one."
+    },
+    {
+      "name": "Flyin' Miata Stage 1 brake kit, standard brakes",
+      "item": "flyin-miata-stage-1-brakes-nb-standard",
+      "why": "Both change the same brakes, so choose one."
+    },
+    {
+      "name": "Flyin' Miata Stage 1 brake kit, Sport brakes",
+      "item": "flyin-miata-stage-1-brakes-nb-sport",
+      "why": "Both change the same brakes, so choose one."
+    },
+    {
+      "name": "Flyin' Miata Stage 3 big brake kit",
+      "item": "flyin-miata-stage-3-brakes-nb",
+      "why": "Both change the same brakes, so choose one."
+    },
+    {
+      "name": "Flyin' Miata Stage 5 big brake kit",
+      "item": "flyin-miata-stage-5-brakes-nb",
+      "why": "Both change the same brakes, so choose one."
+    },
+    {
+      "name": "Flyin' Miata stainless brake lines",
+      "item": "flyin-miata-brake-lines-nb",
+      "why": "Both change the same brakes, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": [
+    "The built-in parking brake is not very strong. A version with a separate parking brake caliper costs more."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": null,
+  "price": {
+    "usd": 2737,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/na-nb-stage-4-big-brake-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/na-nb-stage-4-big-brake-kit",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1990-1997 and 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the contents, parking brake choices and starting price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years and the Mazdaspeed.",
+  "last_reviewed": "2026-12-29"
+}

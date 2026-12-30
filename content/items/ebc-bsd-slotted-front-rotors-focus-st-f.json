@@ -1,0 +1,61 @@
+{
+  "title": "EBC BSD slotted front rotors (Focus ST, 2013-2018)",
+  "slug": "ebc-bsd-slotted-front-rotors-focus-st-f",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Rotors with overlapping slots that work in both directions.",
+  "fit_type": "direct",
+  "fit_notes": "Ford fitted larger front rotors later on. Measure yours before you order.",
+  "fits": [
+    {
+      "generation": "ford-focus-st",
+      "years": [2013, 2018]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "DBA 4000 Series XS front rotor, 320 mm",
+      "item": "dba-4000-series-xs-front-rotor-320-mm-focus-st-f",
+      "why": "Both replace the same rotors, so choose one."
+    },
+    {
+      "name": "EBC GD Sport front rotors",
+      "item": "ebc-gd-sport-front-rotors-focus-st-f",
+      "why": "Both replace the same rotors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC",
+  "part_number": "BSD7706",
+  "price": {
+    "usd": 429.64,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-bsd7706-focus-st-front-bsd-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-bsd7706-focus-st-front-bsd-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2013-2018 Focus ST."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

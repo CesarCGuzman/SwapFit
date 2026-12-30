@@ -1,0 +1,100 @@
+{
+  "title": "EBC BSD slotted front rotors, large brakes (Mustang GT Performance Pack, Bullitt and Mach 1)",
+  "slug": "ebc-bsd-slotted-front-rotors-large-brakes-mustang-s550-380-f",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Rotors with overlapping slots that work in both directions.",
+  "fit_type": "direct",
+  "fit_notes": "EBC sells three front rotor sizes for this car. Measure yours before you order.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "GT: only with the Performance Pack."
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2019, 2020],
+      "trims": [
+        "bullitt"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2021, 2023],
+      "trims": [
+        "mach-1"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ],
+      "note": "The title names it, but other pages give this rotor size to the GT."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "DBA 4000 Series T3 front rotor, 380 mm",
+      "item": "dba-4000-series-t3-front-rotor-380-mm-mustang-s550-380-f",
+      "why": "Both replace the same rotors, so choose one."
+    },
+    {
+      "name": "DBA 4000 Series XS front rotor, 380 mm",
+      "item": "dba-4000-series-xs-front-rotor-380-mm-mustang-s550-380-f",
+      "why": "Both replace the same rotors, so choose one."
+    },
+    {
+      "name": "DBA 5000 Series front rotor, 380 mm",
+      "item": "dba-5000-series-front-rotor-380-mm-mustang-s550-380-f",
+      "why": "Both replace the same rotors, so choose one."
+    },
+    {
+      "name": "EBC RK front rotors, large brakes",
+      "item": "ebc-rk-front-rotors-large-brakes-mustang-s550-380-f",
+      "why": "Both replace the same rotors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC",
+  "part_number": "BSD7694",
+  "price": {
+    "usd": 575.62,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-bsd7694-mustang-front-bsd-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-bsd7694-mustang-front-bsd-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The fitment list includes the GT, Bullitt and Mach 1, 2015-2023. The title says EcoBoost with the Performance Pack."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

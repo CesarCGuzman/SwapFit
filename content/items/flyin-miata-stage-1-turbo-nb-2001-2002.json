@@ -1,0 +1,92 @@
+{
+  "title": "Flyin' Miata Stage 1 turbo kit (NB Miata, 2001-2002)",
+  "slug": "flyin-miata-stage-1-turbo-nb-2001-2002",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A complete turbo kit for cars that did not come with a turbo. You also need a new clutch.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "This is for cars with their original engine. Installing the oil drain means drilling and tapping.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2001, 2002],
+      "trims": [
+        "base",
+        "ls",
+        "se",
+        "10th-anniversary",
+        "shinsen",
+        "club-sport"
+      ],
+      "note": "Best on manual cars. Automatics need a modified downpipe and are not recommended."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Upgraded clutch",
+      "why": "Flyin' Miata says you will need a new clutch with this kit."
+    },
+    {
+      "name": "Aluminum washer bottle relocation kit",
+      "why": "Needed if your car has ABS."
+    }
+  ],
+  "recommended_parts": [
+    {
+      "name": "Flyin' Miata Level 1 clutch",
+      "item": "flyin-miata-clutch-level-1-nb",
+      "why": "A clutch from the same company, rated for turbo cars."
+    },
+    {
+      "name": "Flyin' Miata crossflow radiator",
+      "item": "flyin-miata-crossflow-radiator-nb",
+      "why": "The kit needs a radiator upgrade for track use or hot climates."
+    }
+  ],
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "Legal in California under approval D-601-3, which names this kit and these years.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Flyin' Miata",
+  "part_number": "22-14200",
+  "price": {
+    "usd": 4866.99,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/flyin-miata-stage-1-turbo-system-2001-02",
+  "power": [
+    {
+      "claim": "About 200 hp at the rear wheels, against 115 hp stock",
+      "basis": "manufacturer-claim",
+      "source_url": "https://flyinmiata.com/products/flyin-miata-stage-1-turbo-system-2001-02"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/flyin-miata-stage-1-turbo-system-2001-02",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2001-2002 Miata. Gives the California approval number, expected power, the extra parts needed and the starting price."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-601-3.pdf",
+      "type": "reference",
+      "title": "California Air Resources Board: approval D-601-3",
+      "checked": "2026-12-29",
+      "summary": "The state approval lists kit 22-14200 for the 2001-2002 Miata. Limits boost to 8 psi."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that makes the kit lists these years.",
+  "last_reviewed": "2026-12-29"
+}

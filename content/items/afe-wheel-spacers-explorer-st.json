@@ -1,0 +1,53 @@
+{
+  "title": "aFe Control 1.25-inch wheel spacers (Explorer ST, 2020-2026)",
+  "slug": "afe-wheel-spacers-explorer-st",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A pair of spacers that move the wheels outward by 1.25 inches (32 mm).",
+  "fit_type": "direct",
+  "fit_notes": "They push each wheel out 32 mm, the same as lowering the offset by 32. With wider aftermarket wheels the tires may rub or stick out past the fenders.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says this part does not need a California approval number.",
+    "street_legal": "Some states limit how far tires can stick out past the fenders."
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "610-304001-B",
+  "price": {
+    "usd": 136.8,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-610-304001-b-afe-control-billet-aluminum-wheelspacers",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-610-304001-b-afe-control-billet-aluminum-wheelspacers",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020-2026 Explorer ST. Gives the thickness, bolt pattern and hub size, and says studs and lug nuts are included."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and version.",
+  "last_reviewed": "2026-12-29"
+}

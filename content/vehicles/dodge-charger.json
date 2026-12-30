@@ -1,0 +1,316 @@
+{
+  "slug": "dodge-charger",
+  "make": "Dodge",
+  "model": "Charger",
+  "vpic_models": [
+    "Charger"
+  ],
+  "aliases": [],
+  "name": "Since the 2015 update",
+  "code": "LD",
+  "platform": "chrysler-lx-ld",
+  "years": [2015, 2023],
+  "market": "US",
+  "summary": "The four-door muscle sedan after its 2015 update. It shares its engines with the Challenger.",
+  "engines": [
+    {
+      "slug": "3-6-v6",
+      "name": "3.6L V6 (Pentastar)"
+    },
+    {
+      "slug": "5-7-hemi",
+      "name": "5.7L HEMI V8"
+    },
+    {
+      "slug": "6-4-hemi",
+      "name": "6.4L HEMI V8 (392)"
+    },
+    {
+      "slug": "6-2-supercharged",
+      "name": "6.2L supercharged HEMI V8"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "se",
+      "name": "SE",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2015, 2017]
+        }
+      ]
+    },
+    {
+      "slug": "sxt",
+      "name": "SXT",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2015, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "gt",
+      "name": "GT",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2018, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "rt",
+      "name": "R/T",
+      "offered": [
+        {
+          "engine": "5-7-hemi",
+          "years": [2015, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "daytona",
+      "name": "Daytona",
+      "offered": [
+        {
+          "engine": "5-7-hemi",
+          "years": [2017, 2018]
+        }
+      ]
+    },
+    {
+      "slug": "scat-pack",
+      "name": "Scat Pack",
+      "offered": [
+        {
+          "engine": "6-4-hemi",
+          "years": [2015, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "srt-392",
+      "name": "SRT 392",
+      "offered": [
+        {
+          "engine": "6-4-hemi",
+          "years": [2015, 2018]
+        }
+      ]
+    },
+    {
+      "slug": "daytona-392",
+      "name": "Daytona 392",
+      "offered": [
+        {
+          "engine": "6-4-hemi",
+          "years": [2017, 2018]
+        }
+      ]
+    },
+    {
+      "slug": "srt-hellcat",
+      "name": "SRT Hellcat",
+      "offered": [
+        {
+          "engine": "6-2-supercharged",
+          "years": [2015, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "srt-hellcat-redeye",
+      "name": "SRT Hellcat Redeye",
+      "offered": [
+        {
+          "engine": "6-2-supercharged",
+          "years": [2021, 2023]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "se"
+      ],
+      "years": [2015, 2017],
+      "size": "215/65R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sxt"
+      ],
+      "years": [2015, 2017],
+      "size": "235/55R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "srt-392"
+      ],
+      "years": [2015, 2018],
+      "size": "275/40R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "srt-hellcat"
+      ],
+      "years": [2015, 2019],
+      "size": "275/40R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "rt",
+        "scat-pack"
+      ],
+      "years": [2015, 2023],
+      "size": "245/45R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "daytona"
+      ],
+      "years": [2017, 2018],
+      "size": "245/45R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "daytona-392"
+      ],
+      "years": [2017, 2018],
+      "size": "275/40R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "gt"
+      ],
+      "years": [2018, 2018],
+      "size": "235/55R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sxt"
+      ],
+      "years": [2018, 2023],
+      "size": "215/65R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "gt"
+      ],
+      "years": [2019, 2023],
+      "size": "245/45R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "srt-hellcat"
+      ],
+      "years": [2020, 2020],
+      "size": "305/35R20",
+      "load_index": 107
+    },
+    {
+      "trims": [
+        "srt-hellcat",
+        "srt-hellcat-redeye"
+      ],
+      "years": [2021, 2023],
+      "size": "305/35R20",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "Scat Pack Widebody cars came with 305/35R20 tires all round, not the size shown.",
+    "Most all-wheel-drive cars came with 235/55R19 tires. The site does not ask whether your car has all-wheel drive.",
+    "Police cars are not listed. They have other wheels, brakes and suspension.",
+    "Some makers list parts for 2024. The last model year with these engines was 2023.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Charger_(2005)",
+      "type": "reference",
+      "title": "Wikipedia: Dodge Charger (2005-2023)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2011-2023 Charger and the end of production in 2023."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-dodge-charger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Dodge Charger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-dodge-charger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Dodge Charger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-dodge-charger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Dodge Charger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-dodge-charger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Dodge Charger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-dodge-charger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Dodge Charger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-dodge-charger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Dodge Charger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-dodge-charger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Dodge Charger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-dodge-charger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Dodge Charger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-dodge-charger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Dodge Charger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

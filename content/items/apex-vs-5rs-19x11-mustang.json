@@ -1,0 +1,121 @@
+{
+  "title": "Apex VS-5RS wheels, 19 x 11 (Mustang, 2015-2026)",
+  "slug": "apex-vs-5rs-19x11-mustang",
+  "section": "wheels-tires",
+  "category": "wheels",
+  "summary": "A forged wheel that weighs 20.4 lb. Sold one at a time.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Check brake clearance first if your car has the Performance Pack. The store does not give a tire size.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "v6",
+        "gt",
+        "gt-premium"
+      ],
+      "note": "Check brake clearance first if your car has the Performance Pack."
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium"
+      ],
+      "note": "Check brake clearance first if your car has the Performance Pack."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "trims": [
+        "gt350",
+        "gt350r",
+        "gt500",
+        "mach-1",
+        "bullitt"
+      ],
+      "note": "The store lists every Mustang, but this version has larger brakes. Ask Apex first."
+    },
+    {
+      "generation": "ford-mustang-s197",
+      "note": "The store lists the 2005-2014 Mustang too, but its rear axle leaves different room. Ask Apex first."
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "trims": [
+        "dark-horse",
+        "dark-horse-sc"
+      ],
+      "note": "The store lists every Mustang, but this version has larger brakes. Ask Apex first."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "19-inch tires",
+      "why": "Tires are not included. They must meet the load rating on the sticker in the driver's door."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "front": {
+    "wheel": {
+      "diameter_in": 19,
+      "width_in": 11,
+      "offset_mm": 52,
+      "bolt_pattern": "5x114.3",
+      "center_bore_mm": 70.5
+    },
+    "tire": {
+      "size": null,
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "rear": {
+    "wheel": {
+      "diameter_in": 19,
+      "width_in": 11,
+      "offset_mm": 52,
+      "bolt_pattern": "5x114.3",
+      "center_bore_mm": 70.5
+    },
+    "tire": {
+      "size": null,
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "suspension_height": null,
+  "rubbing": null,
+  "spacers": null,
+  "brake_clearance": null,
+  "sources": [
+    {
+      "url": "https://www.steeda.com/apex-vs5rs1911et52-51143-705-an-mustang-wheel",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Gives the size and offset and weight, and lists the 2005-2026 Mustang."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,93 @@
+{
+  "title": "Whipple performance tune EB-8265 (Explorer and Aviator, 2020-2024)",
+  "slug": "whipple-tune-explorer-aviator",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "An engine tune with a California approval that covers cars through 2024.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2024],
+      "engines": [
+        "2-3-ecoboost"
+      ]
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2024],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "The California approval covers this engine, but the store sells only the 2.3L version. Ask Whipple."
+    },
+    {
+      "generation": "lincoln-aviator-u611",
+      "years": [2020, 2024],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "The California approval covers this engine, but the store sells only the Explorer 2.3L version. Ask Whipple."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2025, 2026],
+      "note": "The store title says 2020-2026, but the approval stops at 2024."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda tune",
+      "item": "steeda-tune-explorer-3-0",
+      "why": "A car can run only one tune at a time."
+    },
+    {
+      "name": "aFe Scorcher Blue module",
+      "item": "afe-scorcher-blue-explorer-st-2020-2024",
+      "why": "aFe advises against using its module with a tune."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-231-122 covers it on 2020-2024 cars.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Whipple",
+  "part_number": "EB-8265",
+  "price": {
+    "usd": 950.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/whipple-eb-8265-2-3-explorer-i4-ecoboost-50-state-legal-performance-tune",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/whipple-eb-8265-2-3-explorer-i4-ecoboost-50-state-legal-performance-tune",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Sells the 2.3L Explorer version and says California approved it for 2020-2024 cars."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-231-122.pdf",
+      "type": "reference",
+      "title": "California approval D-231-122",
+      "checked": "2026-12-29",
+      "summary": "Lists part EB-8265 for the 2020-2024 Explorer 2.3L and 3.0L and the 2020-2024 Aviator 3.0L."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "A store and the California approval document name these cars. We could not read a page from Whipple.",
+  "last_reviewed": "2026-12-29"
+}

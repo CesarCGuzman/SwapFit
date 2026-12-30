@@ -1,0 +1,63 @@
+{
+  "title": "aFe Silver Bullet throttle body spacer (350Z, 2003-2006)",
+  "slug": "afe-throttle-body-spacer-350z",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A plate between the throttle body and the manifold.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "nissan-350z-z33",
+      "years": [2003, 2006]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-550-40 lists it for the 2003-2006 350Z.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-36008",
+  "price": {
+    "usd": 128.57,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-36008-silver-bullet-throttle-body-spacer",
+  "power": [
+    {
+      "claim": "Up to +8 hp and +11 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-46-36008-silver-bullet-throttle-body-spacer"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-36008-silver-bullet-throttle-body-spacer",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 3.5L VQ35DE engine."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-40.pdf",
+      "type": "reference",
+      "title": "California approval D-550-40",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2003-2006 350Z."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,65 @@
+{
+  "title": "aFe Takeda Momentum cold air intake (Stinger 2.5L, 2022-2023)",
+  "slug": "afe-momentum-intake-stinger-2-5",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A sealed-box intake with an oiled washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "kia-stinger",
+      "years": [2022, 2023],
+      "trims": [
+        "gt-line"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Stage-2 cold air intake",
+      "item": "afe-stage-2-intake-stinger-2-5",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "56-70060R",
+  "price": {
+    "usd": 369.0,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-56-70060r-takeda-momentum-cold-air-intake-system-w-pro-5r-filter",
+  "power": [
+    {
+      "claim": "Up to +12 hp and +14 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-56-70060r-takeda-momentum-cold-air-intake-system-w-pro-5r-filter"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-56-70060r-takeda-momentum-cold-air-intake-system-w-pro-5r-filter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2022-2023 Stinger 2.5L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

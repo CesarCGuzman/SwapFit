@@ -1,0 +1,15 @@
+{
+  "slug": "toyota-n280",
+  "name": "Toyota 4Runner, fifth generation (N280)",
+  "summary": "The 2010-2024 4Runner, with a separate frame and a solid rear axle.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_4Runner",
+      "type": "reference",
+      "title": "Wikipedia: Toyota 4Runner",
+      "checked": "2026-12-29",
+      "summary": "Covers every 4Runner, with the engines, versions and years of each generation."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Eibach rear camber arms (WRX, 2002-2007)",
+  "slug": "eibach-rear-camber-arms-wrx",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Arms that let an alignment shop adjust rear camber and toe by up to 1.5 degrees either way.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment set after fitting.",
+  "fits": [
+    {
+      "generation": "subaru-wrx-gd-gg",
+      "years": [2002, 2007],
+      "trims": [
+        "wrx-wagon"
+      ]
+    },
+    {
+      "generation": "subaru-wrx-gd-gg",
+      "years": [2004, 2007],
+      "trims": [
+        "wrx-sedan"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "subaru-wrx-gd-gg",
+      "years": [2002, 2003],
+      "trims": [
+        "wrx-sedan"
+      ],
+      "note": "For these years, Eibach lists the wagon only."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "5.67640K",
+  "price": {
+    "usd": 699.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/5.67640K",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/5.67640K",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2002-2003 Subaru Impreza WRX Wagon; 2004-2007 Subaru Impreza WRX Sedan; 2004-2007 Subaru Impreza WRX Wagon."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

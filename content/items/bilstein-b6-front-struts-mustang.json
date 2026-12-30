@@ -1,0 +1,66 @@
+{
+  "title": "Bilstein B6 front strut (Mustang, 2015-2023)",
+  "slug": "bilstein-b6-front-struts-mustang",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A firmer strut. Sold one at a time.",
+  "fit_type": "direct",
+  "fit_notes": "The price is for one. You need two. Cars with MagneRide need shocks made for it. Ask before you order.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "v6",
+        "gt",
+        "gt-premium",
+        "bullitt",
+        "gt350"
+      ],
+      "note": "Order two."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda coilovers",
+      "item": "steeda-coilovers-mustang",
+      "why": "Coilovers replace the same parts."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Bilstein",
+  "part_number": "35-253600",
+  "price": {
+    "usd": 335,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/bilstein-35-253600-s550-b6-front-strut",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/bilstein-35-253600-s550-b6-front-strut",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2023 V6, EcoBoost, GT, GT350 and Bullitt. The price is for one strut."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Eibach All-Terrain lift kit (Wrangler Sport four-door, 2018-2026)",
+  "slug": "eibach-all-terrain-lift-wrangler-sport",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Four shocks and four taller springs. Raises the front about 4 in and the rear about 3 in.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [2018, 2026],
+      "trims": [
+        "sport"
+      ],
+      "note": "Four-door only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Adjustable track bar",
+      "why": "Eibach says the kit needs it."
+    },
+    {
+      "name": "Bump stop spacers",
+      "why": "Eibach says the kit needs them."
+    },
+    {
+      "name": "Longer brake lines or relocation brackets",
+      "why": "Eibach says the factory brake lines are too short for the lift."
+    },
+    {
+      "name": "Longer sway bar end links",
+      "why": "Eibach says you need them with the lift."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E80-51-023-06-22",
+  "price": {
+    "usd": 699.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E80-51-023-06-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E80-51-023-06-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2018-2027 Wrangler Sport four-door."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

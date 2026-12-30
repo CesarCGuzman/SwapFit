@@ -1,0 +1,110 @@
+{
+  "title": "Eibach front camber bolts (Maverick and Bronco Sport)",
+  "slug": "eibach-front-camber-bolts-maverick",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Bolts that let an alignment shop adjust front camber by up to 1.75 degrees either way.",
+  "fit_type": "direct",
+  "fit_notes": "Eibach says you need them if you raise the truck. Get the wheel alignment set after fitting.",
+  "fits": [
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2026],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2023],
+      "trims": [
+        "base"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2026],
+      "trims": [
+        "big-bend",
+        "outer-banks"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2023, 2026],
+      "trims": [
+        "heritage"
+      ]
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2026],
+      "trims": [
+        "badlands"
+      ],
+      "note": "Not with the Sasquatch package."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-maverick",
+      "years": [2025, 2026],
+      "trims": [
+        "lobo"
+      ],
+      "note": "Eibach does not name the Lobo."
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2024, 2025],
+      "trims": [
+        "free-wheeling"
+      ],
+      "note": "Eibach does not name this version."
+    },
+    {
+      "generation": "ford-bronco-sport",
+      "trims": [
+        "first-edition",
+        "heritage-limited"
+      ],
+      "note": "Eibach names only the Badlands with this engine."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "5.81315K",
+  "price": {
+    "usd": 29.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/5.81315K",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/5.81315K",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2022-2027 Maverick 2.0L and hybrid. Says they are advised for lowering and needed for a lift. Also lists the Bronco Sport."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

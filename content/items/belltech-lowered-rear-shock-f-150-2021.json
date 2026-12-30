@@ -1,0 +1,80 @@
+{
+  "title": "Belltech rear shock for lowered trucks, one (F-150, 2021-2024)",
+  "slug": "belltech-lowered-rear-shock-f-150-2021",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "One rear shock for a truck that sits lower than factory.",
+  "fit_type": "direct",
+  "fit_notes": "Replace both sides together.",
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2024],
+      "trims": [
+        "xl",
+        "stx",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Bilstein B8 5160 rear shock, one",
+      "item": "bilstein-5160-rear-shock-f-150-4wd-2015",
+      "why": "Both replace the same shocks, so choose one."
+    },
+    {
+      "name": "Bilstein B8 8100 rear shock, one",
+      "item": "bilstein-8100-rear-shock-f-150-4wd-2015",
+      "why": "Both replace the same shocks, so choose one."
+    },
+    {
+      "name": "Bilstein B8 8100 adjustable rear shock, one",
+      "item": "bilstein-8100-dsa-rear-shock-f-150-4wd-2015",
+      "why": "Both replace the same shocks, so choose one."
+    },
+    {
+      "name": "Bilstein B8 5100 rear shock, 0 to 2 in lift, one",
+      "item": "bilstein-5100-rear-shock-f-150-4wd-2015",
+      "why": "Both replace the same shocks, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Belltech",
+  "part_number": "2512JJ",
+  "price": {
+    "usd": 79.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/belltech-2512jj-f150-performance-rear-shock",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/belltech-2512jj-f150-performance-rear-shock",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title says 2021 and newer. The fitment list says 2021-2024."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

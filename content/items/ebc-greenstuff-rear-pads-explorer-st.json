@@ -1,0 +1,76 @@
+{
+  "title": "EBC Greenstuff rear brake pads (Explorer ST)",
+  "slug": "ebc-greenstuff-rear-pads-explorer-st",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Street pads meant to make less dust than the factory ones.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2022],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2023, 2026],
+      "trims": [
+        "st"
+      ],
+      "note": "The page title goes further, but its fitment list stops at 2022."
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "platinum",
+        "king-ranch"
+      ],
+      "note": "The page lists these trims too, but another brake maker says only the ST has the larger brakes."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "EBC Yellowstuff rear brake pads",
+      "item": "ebc-yellowstuff-rear-pads-explorer-st",
+      "why": "Both are rear pads, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC Brakes",
+  "part_number": "DP63120",
+  "price": {
+    "usd": 147.11,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-dp63120-explorer-rear-greenstuff-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-dp63120-explorer-rear-greenstuff-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title says 2020-2026, but the fitment list stops at 2022."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

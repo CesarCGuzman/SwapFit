@@ -1,0 +1,50 @@
+{
+  "title": "Mishimoto license plate relocation bracket (Tacoma, 2016-2023)",
+  "slug": "mishimoto-license-plate-mount-tacoma-2016",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "Moves the front license plate to the side.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-tacoma-3",
+      "years": [2016, 2023]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Plate rules vary by state. Check that yours allows an off-center plate."
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMLP-TAC-16",
+  "price": {
+    "usd": 104.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/toyota/p/MMLP-TAC-16/license-plate-relocation-bracket-toyota-tacoma-2016-2023.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/toyota/p/MMLP-TAC-16/license-plate-relocation-bracket-toyota-tacoma-2016-2023.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2023 Tacoma."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

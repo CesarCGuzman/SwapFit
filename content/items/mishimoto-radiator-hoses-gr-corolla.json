@@ -1,0 +1,51 @@
+{
+  "title": "Mishimoto silicone radiator hoses (GR Corolla manual, 2023-2026)",
+  "slug": "mishimoto-radiator-hoses-gr-corolla",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Reinforced hoses that replace the factory rubber ones.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-gr-corolla",
+      "years": [2023, 2026],
+      "note": "Manual cars only. The page says 2023 and newer."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-GRC-23BK",
+  "price": {
+    "usd": 159.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/toyota/gr-corolla/p/MMHOSE-GRC-23BK/silicone-radiator-hose-kit-fits-toyota-gr-corolla-2023-black.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/toyota/gr-corolla/p/MMHOSE-GRC-23BK/silicone-radiator-hose-kit-fits-toyota-gr-corolla-2023-black.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2023 and newer GR Corolla, manual only."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

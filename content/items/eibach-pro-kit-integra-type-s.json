@@ -1,0 +1,59 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (Integra Type S, 2024-2026)",
+  "slug": "eibach-pro-kit-integra-type-s",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the front about 1.0 in and the rear about 0.8 in. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "acura-integra-5",
+      "years": [2024, 2026],
+      "trims": [
+        "type-s"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Sportline lowering springs (Integra Type S, 2024-2026)",
+      "item": "eibach-sportline-integra-type-s",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-201-006-02-22",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E10-201-006-02-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E10-201-006-02-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2023-2026 Acura Integra Type S FWD."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

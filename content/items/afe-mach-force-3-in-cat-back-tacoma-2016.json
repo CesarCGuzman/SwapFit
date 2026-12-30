@@ -1,0 +1,80 @@
+{
+  "title": "aFe Mach Force-Xp 3 in cat-back exhaust (Tacoma V6, 2016-2023)",
+  "slug": "afe-mach-force-3-in-cat-back-tacoma-2016",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A 3 in stainless system with a black tip.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-tacoma-3",
+      "years": [2016, 2023],
+      "engines": [
+        "3-5-v6"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Rock Basher cat-back exhaust",
+      "item": "afe-rock-basher-cat-back-tacoma-2016",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "aFe Apollo GT cat-back exhaust",
+      "item": "afe-apollo-cat-back-tacoma-2016",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "aFe Mach Force-Xp cat-back exhaust",
+      "item": "afe-mach-force-cat-back-tacoma-2016",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "aFe Mach Force-Xp Hi-Tuck cat-back exhaust",
+      "item": "afe-mach-force-hi-tuck-cat-back-tacoma-2016",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-46026-B",
+  "price": {
+    "usd": 857.7,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/mach-force-xp-3-cat-back-stainless-steel-cat-back-exhaust-system-1-1-1",
+  "power": [
+    {
+      "claim": "Up to +9 hp and +10 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/mach-force-xp-3-cat-back-stainless-steel-cat-back-exhaust-system-1-1-1"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/mach-force-xp-3-cat-back-stainless-steel-cat-back-exhaust-system-1-1-1",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2023 Tacoma 3.5L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

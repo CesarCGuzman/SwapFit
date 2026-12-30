@@ -1,0 +1,75 @@
+{
+  "title": "BC Racing BR coilovers (Mustang, 2015-2025)",
+  "slug": "bc-racing-br-coilovers-mustang",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Height-adjustable coilovers that also let you set how firm the ride is.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "v6",
+        "gt",
+        "gt-premium",
+        "bullitt",
+        "gt350"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2025],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda coilovers",
+      "item": "steeda-coilovers-mustang",
+      "why": "Coilovers replace the same parts."
+    }
+  ],
+  "difficulty": "shop",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "BC Racing",
+  "part_number": "E-32-BR",
+  "price": {
+    "usd": 1195,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/bc-racing-e-32-br-s550-coilover-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/bc-racing-e-32-br-s550-coilover-kit",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2025 Mustang V6, EcoBoost, GT, Bullitt and GT350."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

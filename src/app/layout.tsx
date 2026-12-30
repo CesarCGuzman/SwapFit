@@ -16,6 +16,7 @@ export const metadata: Metadata = {
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${body.variable} ${head.variable}`}>
+      {process.env.NEXT_PUBLIC_PREVIEW && <head><meta name="robots" content="noindex" /></head>}
       <body className="flex min-h-dvh flex-col font-sans">
         <a href="#main" className="sr-only focus:not-sr-only focus:p-3">Skip to content</a>
         <header className="bg-[#15191c] text-white">

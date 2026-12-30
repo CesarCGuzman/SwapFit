@@ -1,0 +1,59 @@
+{
+  "title": "aFe Momentum GT cold air intake (Bronco 2.3L, 2025-2026)",
+  "slug": "afe-momentum-intake-bronco-2-3-late",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A sealed-box intake with an oiled washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2025, 2026],
+      "engines": [
+        "2-3-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "50-70148R",
+  "price": {
+    "usd": 456.75,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-50-70148r-momentum-gt-cold-air-intake-system-w-pro-5r-filter",
+  "power": [
+    {
+      "claim": "Up to +8 hp and +12 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-50-70148r-momentum-gt-cold-air-intake-system-w-pro-5r-filter"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-50-70148r-momentum-gt-cold-air-intake-system-w-pro-5r-filter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2025-2027 Bronco 2.3L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,68 @@
+{
+  "title": "EBC Yellowstuff front brake pads (Explorer ST)",
+  "slug": "ebc-yellowstuff-front-pads-explorer-st",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Pads with more bite for fast street driving and towing.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2025],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2026, 2026],
+      "trims": [
+        "st"
+      ],
+      "note": "The page title goes further, but its fitment list stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "EBC Greenstuff front brake pads",
+      "item": "ebc-greenstuff-front-pads-explorer-st",
+      "why": "Both are front pads, so choose one."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC Brakes",
+  "part_number": "DP43118R",
+  "price": {
+    "usd": 195.31,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-dp43118r-explorer-st-yellowstuff-front-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-dp43118r-explorer-st-yellowstuff-front-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2025 Explorer ST."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

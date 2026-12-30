@@ -1,0 +1,93 @@
+{
+  "title": "S&B cold air intake (Explorer and Aviator 3.0L, 2020-2026)",
+  "slug": "sb-intake-explorer-3-0",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A closed box intake. Sold with an oiled or a dry filter at the same price.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "trims": [
+        "st"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ]
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2021, 2024],
+      "trims": [
+        "king-ranch"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ]
+    },
+    {
+      "generation": "lincoln-aviator-u611",
+      "years": [2020, 2025],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "The page names the Aviator without years."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "trims": [
+        "platinum",
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "The fitment list does not name this trim."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "K&N intake",
+      "item": "kn-intake-explorer-3-0",
+      "why": "Both replace the same intake, so choose one."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "The store says it has no California approval and cannot be sold there.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "S&B",
+  "part_number": "75-5174",
+  "price": {
+    "usd": 449.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/s-b-filters-75-5174-explorer-3liter-cold-air-intake-oiled",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/s-b-filters-75-5174-explorer-3liter-cold-air-intake-oiled",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2026 ST and King Ranch 3.0L. Says it has no California approval. Also names the Aviator, without years."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

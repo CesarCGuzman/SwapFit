@@ -1,0 +1,65 @@
+{
+  "title": "DBA SP rear brake pads (Mustang GT Performance Pack, 2015-2019)",
+  "slug": "dba-sp-rear-brake-pads-mustang-s550-330-r",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Street pads with more bite than the factory ones.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2019],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "Only cars with the Performance Pack."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2020, 2023],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "The fitment list stops at 2019."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "DBA",
+  "part_number": "DB9022SP",
+  "price": {
+    "usd": 93.34,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/dba-db9022sp-mustang-gt-pp-rear-sp-performance-brake-pads-380mm-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/dba-db9022sp-mustang-gt-pp-rear-sp-performance-brake-pads-380mm-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title names the 2015-2019 GT with the Performance Pack."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

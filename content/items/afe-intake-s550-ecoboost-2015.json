@@ -1,0 +1,67 @@
+{
+  "title": "aFe Momentum GT intake (Mustang EcoBoost, 2015-2017)",
+  "slug": "afe-intake-s550-ecoboost-2015",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A sealed intake box with a washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2017],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-550-31 covers this intake on the 2015 and 2016 Mustang 2.3L. The list does not name 2017.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "54-73201",
+  "price": {
+    "usd": 359.1,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-54-73201-momentum-pro-5r-cold-air-intake-system",
+  "power": [
+    {
+      "claim": "Up to +13 hp and +16 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-54-73201-momentum-pro-5r-cold-air-intake-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-54-73201-momentum-pro-5r-cold-air-intake-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2017 Mustang EcoBoost. Gives the claimed gain and California approval D-550-31."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-31.pdf",
+      "type": "reference",
+      "title": "California approval D-550-31",
+      "checked": "2026-12-29",
+      "summary": "Lists part 54-73201 for the 2015 and 2016 Mustang with the 2.3L turbo."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

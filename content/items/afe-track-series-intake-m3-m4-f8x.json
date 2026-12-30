@@ -1,0 +1,82 @@
+{
+  "title": "aFe Track Series carbon fiber cold air intake (M3 2015-2018, M4 2015-2020, M2 Competition 2019-2021)",
+  "slug": "afe-track-series-intake-m3-m4-f8x",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "An open intake with carbon fiber parts and oiled washable filters.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "bmw-m3-f80",
+      "years": [2015, 2018]
+    },
+    {
+      "generation": "bmw-m4-f82",
+      "years": [2015, 2020]
+    },
+    {
+      "generation": "bmw-m2-f87",
+      "years": [2019, 2021],
+      "trims": [
+        "competition"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "bmw-m2-f87",
+      "years": [2020, 2020],
+      "trims": [
+        "cs"
+      ],
+      "note": "The page names only the M2 Competition."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Stage-2 intake",
+      "item": "afe-stage-2-intake-m3-m4-f8x",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "57-10006R",
+  "price": {
+    "usd": 1204.6,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-57-10006r-track-series-carbon-fiber-cold-air-intake-system-w-pro-5r-filters",
+  "power": [
+    {
+      "claim": "Up to +25 hp and +23 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-57-10006r-track-series-carbon-fiber-cold-air-intake-system-w-pro-5r-filters"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-57-10006r-track-series-carbon-fiber-cold-air-intake-system-w-pro-5r-filters",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2018 M3 and 2015-2020 M4. Also lists the 2019-2021 M2 Competition."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

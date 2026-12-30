@@ -1,0 +1,103 @@
+{
+  "title": "aFe Pedal 2 Metal throttle module (Civic and Accord)",
+  "slug": "afe-pedal-2-metal-civic-accord",
+  "section": "mods",
+  "category": "electronics",
+  "summary": "Changes how fast the throttle reacts to your foot. It does not add power.",
+  "fit_type": "direct",
+  "fit_notes": "You change modes with a phone app. Start with a mild mode, because the car reacts faster than you are used to.",
+  "fits": [
+    {
+      "generation": "honda-civic-10",
+      "years": [
+        2016,
+        2021
+      ]
+    },
+    {
+      "generation": "honda-civic-11",
+      "years": [
+        2022,
+        2025
+      ],
+      "engines": [
+        "1-5-turbo",
+        "2-0"
+      ]
+    },
+    {
+      "generation": "honda-civic-11",
+      "years": [
+        2023,
+        2026
+      ],
+      "trims": [
+        "type-r"
+      ]
+    },
+    {
+      "generation": "honda-accord-10",
+      "years": [
+        2018,
+        2022
+      ],
+      "engines": [
+        "1-5-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "honda-accord-10",
+      "years": [
+        2018,
+        2022
+      ],
+      "engines": [
+        "2-0-turbo"
+      ],
+      "note": "aFe lists only the 1.5L."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it has no California approval.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-20013",
+  "price": {
+    "usd": 281.4,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-20013-pedal-2-metal-throttle-enhancer",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-20013-pedal-2-metal-throttle-enhancer",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Gives the part number and price, and says it plugs into the factory connectors."
+    },
+    {
+      "url": "https://blog.afepower.com/pedal-2-metal-throttle-enhancer-for-various-honda-acura-mazda-nissan-and-subaru/",
+      "type": "manufacturer",
+      "title": "aFe Power: Pedal 2 Metal application list",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2025 Civic, the 2017-2026 Civic Type R and the 2018-2025 Accord 1.5L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's list names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

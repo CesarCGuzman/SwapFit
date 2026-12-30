@@ -1,0 +1,90 @@
+{
+  "title": "Mishimoto license plate relocation kit (F-150, 2015-2022)",
+  "slug": "mishimoto-license-plate-mount-f-150-2021",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "Moves the front license plate to the side.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2022],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited",
+        "tremor"
+      ]
+    },
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2024, 2025],
+      "trims": [
+        "tremor",
+        "raptor"
+      ],
+      "note": "Mishimoto says it does not fit."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2017, 2020],
+      "trims": [
+        "raptor"
+      ],
+      "note": "Mishimoto does not name the 2017-2020 Raptor."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Plate rules vary by state. Check that yours allows an off-center plate."
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMLP-F150-15",
+  "price": {
+    "usd": 104.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/ford/f-150/2022/p/MMLP-F150-15/license-plate-relocation-ford-f-150.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/ford/f-150/2022/p/MMLP-F150-15/license-plate-relocation-ford-f-150.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Its list of trucks runs from 2015 to 2022. Says it does not fit the 2024-2025 Tremor and Raptor. The 2015-2020 trucks are included."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

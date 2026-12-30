@@ -1,0 +1,81 @@
+{
+  "title": "aFe Twisted Steel ceramic-coated long tube headers (Corvette C8, 2020-2026)",
+  "slug": "afe-coated-headers-corvette-c8",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "Stainless headers with a coating that keeps heat in.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "chevrolet-corvette-c8",
+      "years": [2020, 2026],
+      "trims": [
+        "stingray"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "chevrolet-corvette-c8",
+      "years": [2024, 2026],
+      "trims": [
+        "e-ray"
+      ],
+      "note": "aFe says it does not fit the E-Ray."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe headers with a raw finish",
+      "item": "afe-long-tube-headers-corvette-c8",
+      "why": "Both replace the same headers, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-550-49 lists it for the 2020-2021 Corvette 6.2L. Check with aFe for other years.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "48-34148-T",
+  "price": {
+    "usd": 2337.95,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-48-34148-t-twisted-steel-304-stainless-steel-headers-titanium-ceramic-coated",
+  "power": [
+    {
+      "claim": "Up to +17 hp and +24 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-48-34148-t-twisted-steel-304-stainless-steel-headers-titanium-ceramic-coated"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-48-34148-t-twisted-steel-304-stainless-steel-headers-titanium-ceramic-coated",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2026 Corvette 6.2L, recommends it for convertibles and says it does not fit the E-Ray."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-49.pdf",
+      "type": "reference",
+      "title": "California approval D-550-49",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2020-2021 Corvette 6.2L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,244 @@
+{
+  "slug": "mazda-mx-5-miata-nd",
+  "make": "Mazda",
+  "model": "MX-5 Miata",
+  "vpic_models": [
+    "MX-5"
+  ],
+  "aliases": [
+    "Miata",
+    "ND Miata",
+    "ND2",
+    "ND3",
+    "Miata RF"
+  ],
+  "name": "Fourth generation (ND)",
+  "code": "ND",
+  "platform": "mazda-nd",
+  "years": [2016, 2026],
+  "market": "US",
+  "summary": "The lightest Miata since the first one, with a 2.0L engine that gained power in 2019. The RF, sold from 2017, has a power folding roof panel.",
+  "engines": [
+    {
+      "slug": "2-0",
+      "name": "2.0L I4"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "sport",
+      "name": "Sport",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2016, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "club",
+      "name": "Club",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2016, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "grand-touring",
+      "name": "Grand Touring",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2016, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "gt-s",
+      "name": "GT-S",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2019, 2019]
+        }
+      ]
+    },
+    {
+      "slug": "30th-anniversary",
+      "name": "30th Anniversary Edition",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2019, 2019]
+        }
+      ]
+    },
+    {
+      "slug": "100th-anniversary",
+      "name": "100th Anniversary Special Edition",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2020, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "35th-anniversary",
+      "name": "35th Anniversary Edition",
+      "offered": [
+        {
+          "engine": "2-0",
+          "years": [2025, 2025]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "sport"
+      ],
+      "years": [2016, 2016],
+      "size": "195/50R16",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "club",
+        "grand-touring"
+      ],
+      "years": [2016, 2016],
+      "size": "205/45R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sport"
+      ],
+      "years": [2017, 2026],
+      "size": "195/50R16",
+      "load_index": 84
+    },
+    {
+      "trims": [
+        "club",
+        "grand-touring"
+      ],
+      "years": [2017, 2026],
+      "size": "205/45R17",
+      "load_index": 84
+    },
+    {
+      "trims": [
+        "100th-anniversary"
+      ],
+      "years": [2020, 2020],
+      "size": "205/45R17",
+      "load_index": 84
+    },
+    {
+      "trims": [
+        "35th-anniversary"
+      ],
+      "years": [2025, 2025],
+      "size": "205/45R17",
+      "load_index": 84
+    }
+  ],
+  "gaps": [
+    "The site does not yet ask whether your car is a soft top or an RF. Parts that differ say so in a note.",
+    "Factory tire size is not confirmed for the 2019 30th Anniversary Edition or GT-S. iSeeCars gives a 16-inch size for the 30th Anniversary, which needs a Mazda source.",
+    "The optional Brembo front brakes change which wheels fit. Check your own brakes before you buy wheels."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(ND)",
+      "type": "reference",
+      "title": "Wikipedia: Mazda MX-5 (ND)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2016-on MX-5, the RF, the 2019 engine change to 181 hp, the US trims and the anniversary cars."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-mazda-mx__5_miata-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Mazda MX-5 Miata tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-mazda-mx__5_miata-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Mazda MX-5 Miata tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-mazda-mx__5_miata-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Mazda MX-5 Miata tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-mazda-mx__5_miata-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Mazda MX-5 Miata tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-mazda-mx__5_miata-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Mazda MX-5 Miata tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-mazda-mx__5_miata-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Mazda MX-5 Miata tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-mazda-mx__5_miata-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Mazda MX-5 Miata tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-mazda-mx__5_miata-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Mazda MX-5 Miata tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-mazda-mx__5_miata-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Mazda MX-5 Miata tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-mazda-mx__5_miata-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Mazda MX-5 Miata tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-mazda-mx__5_miata-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 Mazda MX-5 Miata tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

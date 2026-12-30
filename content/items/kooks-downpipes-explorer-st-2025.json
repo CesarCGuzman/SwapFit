@@ -1,0 +1,68 @@
+{
+  "title": "Kooks downpipes with catalytic converters (Explorer ST, 2025-2026)",
+  "slug": "kooks-downpipes-explorer-st-2025",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "Replacement pipes with high-flow catalytic converters, between the turbos and the exhaust.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2025, 2026],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "platinum",
+        "king-ranch",
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "The page lists only the ST, though this trim has the same engine."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": [
+    "Kooks does not promise that the check engine light will stay off."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": "The store says it is not approved for California or for states that need a California approval number.",
+    "street_legal": "The store sells it for off-road use only."
+  },
+  "safety_critical": false,
+  "brand": "Kooks",
+  "part_number": "15123300",
+  "price": {
+    "usd": 1588.48,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/kooks-15123300-explorer-st-ss-green-catted-downpipes",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/kooks-15123300-explorer-st-ss-green-catted-downpipes",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2025-2026 ST. Suggests oxygen sensor spacers and does not promise to keep the check engine light off."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

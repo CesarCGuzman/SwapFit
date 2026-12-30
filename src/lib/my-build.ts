@@ -1,6 +1,7 @@
 import { checkFit, type FitResult, type Selection } from "./fitment";
 import { isWeak, usd } from "./labels";
-import type { Generation, Item } from "./schema";
+import type { Generation } from "./schema";
+import type { PlanItem } from "./slim";
 
 /** "plan" is still to buy. "have" is bought or already on the car. */
 export type PartStatus = "plan" | "have";
@@ -24,7 +25,7 @@ export function withPart(b: SavedBuilds | null, car: string, part: string, statu
 }
 
 export type Alert = { level: "stop" | "check"; text: string };
-export type BuildPart = { item: Item; status: PartStatus; fit: FitResult; alerts: Alert[] };
+export type BuildPart = { item: PlanItem; status: PartStatus; fit: FitResult; alerts: Alert[] };
 export type Review = {
   parts: BuildPart[];
   /** Things other parts call for that are not in the build. */
@@ -35,12 +36,12 @@ export type Review = {
 };
 
 const ENGINE_BOUND = ["intake-intercooler", "exhaust", "tuning", "cooling"];
-const isEngineSwap = (i: Item) => i.section === "swaps" && i.category === "engine";
+const isEngineSwap = (i: PlanItem) => i.section === "swaps" && i.category === "engine";
 
-export function reviewBuild(saved: Record<string, PartStatus>, items: Item[], g: Generation, sel: Selection): Review {
+export function reviewBuild(saved: Record<string, PartStatus>, items: PlanItem[], g: Generation, sel: Selection): Review {
   const chosen = items.filter((i) => Object.hasOwn(saved, i.slug));
   const swaps = chosen.filter(isEngineSwap);
-  const names = (list: Item[]) => list.map((i) => i.title).join(" and ");
+  const names = (list: PlanItem[]) => list.map((i) => i.title).join(" and ");
 
   const parts = chosen.map((item): BuildPart => {
     const fit = checkFit(item, g, sel);

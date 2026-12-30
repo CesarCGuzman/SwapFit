@@ -1,0 +1,200 @@
+{
+  "slug": "subaru-wrx-vb",
+  "make": "Subaru",
+  "model": "WRX",
+  "vpic_models": [
+    "WRX"
+  ],
+  "aliases": [
+    "WRX"
+  ],
+  "name": "Second generation (VB)",
+  "code": "VB",
+  "platform": "subaru-vb",
+  "years": [2022, 2026],
+  "market": "US",
+  "summary": "The current WRX, with a larger 2.4-liter turbo engine. There is no STI version.",
+  "engines": [
+    {
+      "slug": "2-4-turbo",
+      "name": "2.4L turbo flat-4 (FA24)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "Base",
+      "offered": [
+        {
+          "engine": "2-4-turbo",
+          "years": [2022, 2024]
+        },
+        {
+          "engine": "2-4-turbo",
+          "years": [2026, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "premium",
+      "name": "Premium",
+      "offered": [
+        {
+          "engine": "2-4-turbo",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "limited",
+      "name": "Limited",
+      "offered": [
+        {
+          "engine": "2-4-turbo",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "gt",
+      "name": "GT",
+      "offered": [
+        {
+          "engine": "2-4-turbo",
+          "years": [2022, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "tr",
+      "name": "TR",
+      "offered": [
+        {
+          "engine": "2-4-turbo",
+          "years": [2024, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "ts",
+      "name": "tS",
+      "offered": [
+        {
+          "engine": "2-4-turbo",
+          "years": [2025, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "series-yellow",
+      "name": "Series.Yellow",
+      "offered": [
+        {
+          "engine": "2-4-turbo",
+          "years": [2026, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2022, 2024],
+      "size": "235/45R17",
+      "load_index": 97
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2026, 2026],
+      "size": "245/40R18",
+      "load_index": 97
+    },
+    {
+      "trims": [
+        "premium",
+        "limited",
+        "gt"
+      ],
+      "years": [2022, 2026],
+      "size": "245/40R18",
+      "load_index": 97
+    },
+    {
+      "trims": [
+        "tr"
+      ],
+      "years": [2024, 2024],
+      "size": "245/35R19",
+      "load_index": 93
+    },
+    {
+      "trims": [
+        "ts"
+      ],
+      "years": [2025, 2026],
+      "size": "245/35R19",
+      "load_index": 93
+    },
+    {
+      "trims": [
+        "series-yellow"
+      ],
+      "years": [2026, 2026],
+      "size": "245/35R19",
+      "load_index": 93
+    }
+  ],
+  "gaps": [
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_WRX",
+      "type": "reference",
+      "title": "Wikipedia: Subaru WRX",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2015-2021 WRX and WRX STI (code VA) and the 2022 and later WRX (code VB), with their engines and years."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-subaru-wrx-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Subaru WRX tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-subaru-wrx-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Subaru WRX tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-subaru-wrx-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Subaru WRX tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-subaru-wrx-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Subaru WRX tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-subaru-wrx-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 Subaru WRX tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,92 @@
+{
+  "title": "MBRP Pro Series cat-back exhaust, carbon tips (Explorer ST)",
+  "slug": "mbrp-catback-explorer-st",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A 2.5-inch stainless exhaust with four carbon fiber tips and an aggressive sound.",
+  "fit_type": "direct",
+  "fit_notes": "The web address shows part number S52052CF, but the page says S52053CF. Check the number before you order.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "king-ranch",
+        "platinum",
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "The store names only the ST, even though this trim can have the same engine."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe cat-back exhaust",
+      "item": "afe-catback-explorer-st",
+      "why": "Both replace the rear of the exhaust, so choose one."
+    },
+    {
+      "name": "Borla ATAK cat-back exhaust",
+      "item": "borla-atak-catback-explorer-st-aviator",
+      "why": "Both replace the rear of the exhaust, so choose one."
+    },
+    {
+      "name": "Thermal R&D 3-inch cat-back exhaust",
+      "item": "thermal-rd-3in-catback-explorer-st",
+      "why": "Both replace the rear of the exhaust, so choose one."
+    },
+    {
+      "name": "Borla S-Type cat-back exhaust",
+      "item": "borla-s-type-catback-explorer-st",
+      "why": "Both replace the rear of the exhaust, so choose one."
+    },
+    {
+      "name": "MRT axle-back exhaust",
+      "item": "mrt-axle-back-explorer",
+      "why": "Both replace the rear of the exhaust, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "MBRP",
+  "part_number": "S52053CF",
+  "price": {
+    "usd": 1549.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/mbrp-s52052cf-explorer-st-pro-series-cat-back",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/mbrp-s52052cf-explorer-st-pro-series-cat-back",
+      "type": "retailer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020-2026 Explorer ST. Gives the pipe size, material, volume and price."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

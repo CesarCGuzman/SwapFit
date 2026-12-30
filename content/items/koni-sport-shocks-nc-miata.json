@@ -1,0 +1,60 @@
+{
+  "title": "Koni Sport shocks (Miata, 2006-2015)",
+  "slug": "koni-sport-shocks-nc-miata",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Adjustable shocks that work with factory or stiffer springs. Bump stops are included.",
+  "fit_type": "direct",
+  "fit_notes": "You must drill two washers larger for the thicker shock shaft. Get the wheels aligned after you fit it.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Fox coilovers",
+      "item": "fox-coilovers-nc-miata",
+      "why": "Both replace the shocks, so choose one."
+    },
+    {
+      "name": "Stage 1 suspension",
+      "item": "flyin-miata-stage-1-suspension-nc",
+      "why": "The Stage 1 kit already includes shocks."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Koni",
+  "part_number": "13-58058",
+  "price": {
+    "usd": 1249,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/nc-koni-sport",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/nc-koni-sport",
+      "type": "retailer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2006-2015 Miata."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only the store's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

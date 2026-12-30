@@ -1,0 +1,59 @@
+{
+  "title": "aFe Scorcher GT power module (Ram 1500 5.7L, 2019-2024)",
+  "slug": "afe-scorcher-gt-ram-1500-5-7",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A plug-in box that changes engine sensor signals to add power.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ram-1500-dt",
+      "years": [2019, 2024],
+      "engines": [
+        "5-7-v8"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-42014",
+  "price": {
+    "usd": 357.97,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-42014-scorcher-gt-power-module",
+  "power": [
+    {
+      "claim": "+12 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-77-42014-scorcher-gt-power-module"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-42014-scorcher-gt-power-module",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2011-2026 Dodge, Jeep and Ram vehicles with the 5.7L and 6.4L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

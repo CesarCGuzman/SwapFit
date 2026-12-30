@@ -1,0 +1,56 @@
+{
+  "title": "aFe washable air filter for US cars (M3 V8, 2008-2009)",
+  "slug": "afe-panel-filter-m3-e9x-2008",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A reusable filter for the factory air box.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "bmw-m3-e9x",
+      "years": [2008, 2009]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe washable air filter for 2008-2013",
+      "item": "afe-panel-filter-m3-e9x",
+      "why": "Both replace the same part, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "10-10116",
+  "price": {
+    "usd": 105.4,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-10-10116-magnum-flow-pro-5r-air-filter",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-10-10116-magnum-flow-pro-5r-air-filter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Says it fits only the 2008-2009 US M3."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

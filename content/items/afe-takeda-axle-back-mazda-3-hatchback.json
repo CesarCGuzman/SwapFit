@@ -1,0 +1,68 @@
+{
+  "title": "aFe Takeda axle-back exhaust (Mazda3 hatchback, 2019-2026)",
+  "slug": "afe-takeda-axle-back-mazda-3-hatchback",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A 2.5 in stainless rear section with black tips.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-3-bp",
+      "years": [2019, 2026],
+      "trims": [
+        "2-5-s"
+      ],
+      "note": "Only for the hatchback."
+    },
+    {
+      "generation": "mazda-3-bp",
+      "years": [2021, 2026],
+      "trims": [
+        "turbo"
+      ],
+      "note": "Only for the hatchback."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-37023-B",
+  "price": {
+    "usd": 857.7,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-37023-b-takeda-2-1-2-in-304-stainless-steel-axle-back-exhaust-system-w-black-tip",
+  "power": [
+    {
+      "claim": "Up to +7 hp and +10 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-37023-b-takeda-2-1-2-in-304-stainless-steel-axle-back-exhaust-system-w-black-tip"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-37023-b-takeda-2-1-2-in-304-stainless-steel-axle-back-exhaust-system-w-black-tip",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2019-2026 Mazda3 hatchback 2.5L and 2.5L turbo."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Flyin' Miata Cannon rear subframe brace (Miata, 1990-2005)",
+  "slug": "flyin-miata-rear-subframe-brace-na-nb",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A brace that ties the rear subframe together.",
+  "fit_type": "direct",
+  "fit_notes": "The brace must come off for each alignment.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1991]
+    },
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1992, 1997],
+      "note": "You must cut off a factory bracket."
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "13-69000",
+  "price": {
+    "usd": 159,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/flyin-miata-cannon-rear-subframe-brace",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/flyin-miata-cannon-rear-subframe-brace",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 1990-1997 and 1999-2005 Miata, including the 2004-2005 Mazdaspeed. Says 1992-1997 cars need a bracket cut off."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

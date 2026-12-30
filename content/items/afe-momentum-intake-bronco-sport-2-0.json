@@ -1,0 +1,68 @@
+{
+  "title": "aFe Momentum GT cold air intake (Bronco Sport 2.0L, 2021-2024)",
+  "slug": "afe-momentum-intake-bronco-sport-2-0",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A high-flow filter in a sealed box that draws cooler air.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2024],
+      "engines": [
+        "2-0-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2025, 2026],
+      "engines": [
+        "2-0-ecoboost"
+      ],
+      "note": "aFe stops at 2024."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "50-70079R",
+  "price": {
+    "usd": 359.1,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-50-70079r-momentum-gt-cold-air-intake-system-w-pro-5r-filter",
+  "power": [
+    {
+      "claim": "+16 hp",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-50-70079r-momentum-gt-cold-air-intake-system-w-pro-5r-filter"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-50-70079r-momentum-gt-cold-air-intake-system-w-pro-5r-filter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2024 Bronco Sport 2.0L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

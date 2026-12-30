@@ -1,0 +1,56 @@
+{
+  "title": "aFe Scorcher power module (Focus ST, 2013-2014)",
+  "slug": "afe-scorcher-focus-st-2013",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A plug-in box that raises boost without rewriting the factory computer.",
+  "fit_type": "direct",
+  "fit_notes": "2015-2018 cars use part 77-43022.",
+  "fits": [
+    {
+      "generation": "ford-focus-st",
+      "years": [2013, 2014]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-43010",
+  "price": {
+    "usd": 275.65,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-43010-scorcher-module",
+  "power": [
+    {
+      "claim": "Up to +30 hp and +51 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-77-43010-scorcher-module"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-43010-scorcher-module",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2013-2014 Focus ST."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

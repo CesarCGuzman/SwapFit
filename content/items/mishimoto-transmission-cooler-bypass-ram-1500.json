@@ -1,0 +1,60 @@
+{
+  "title": "Mishimoto transmission cooler bypass (Ram 1500 3.6L and 5.7L, 2019-2024)",
+  "slug": "mishimoto-transmission-cooler-bypass-ram-1500",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Lets you leave the factory cooler in place, so you do not have to open the air conditioning system.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ram-1500-dt",
+      "years": [2019, 2024],
+      "engines": [
+        "3-6-v6",
+        "5-7-v8"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Mishimoto transmission cooler",
+      "item": "mishimoto-transmission-cooler-ram-1500",
+      "why": "The bypass is made for use with this cooler."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMTC-RAM15-19LK",
+  "price": {
+    "usd": 24.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/transmission-cooler-bypass-ram-1500-3-6-5-7l-2019.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/transmission-cooler-bypass-ram-1500-3-6-5-7l-2019.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2019 and newer Ram 1500 with the 3.6L or 5.7L. Says it works with the Mishimoto transmission cooler."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the truck and years.",
+  "last_reviewed": "2026-12-29"
+}

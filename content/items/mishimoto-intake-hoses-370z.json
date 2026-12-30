@@ -1,0 +1,56 @@
+{
+  "title": "Mishimoto silicone intake hoses (370Z, 2009-2011)",
+  "slug": "mishimoto-intake-hoses-370z",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Silicone replacements for the factory intake hoses.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "nissan-370z-z34",
+      "years": [2009, 2011]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "nissan-370z-z34",
+      "years": [2012, 2020],
+      "note": "The page address stops at 2011."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-370Z-09AIBK",
+  "price": {
+    "usd": 152.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/nissan/370z/p/MMHOSE-370Z-09AIBK/silicone-air-intake-hose-kit-black-fits-nissan-370z-2009-2011.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/nissan/370z/p/MMHOSE-370Z-09AIBK/silicone-air-intake-hose-kit-black-fits-nissan-370z-2009-2011.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 370Z. Its web address gives 2009-2011."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

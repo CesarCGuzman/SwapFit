@@ -1,0 +1,332 @@
+{
+  "slug": "dodge-challenger",
+  "make": "Dodge",
+  "model": "Challenger",
+  "vpic_models": [
+    "Challenger"
+  ],
+  "aliases": [],
+  "name": "Since the 2015 update",
+  "code": "LC",
+  "platform": "chrysler-lx-ld",
+  "years": [2015, 2023],
+  "market": "US",
+  "summary": "The two-door muscle car after its 2015 update. It came with a V6, two HEMI V8s or a supercharged HEMI V8.",
+  "engines": [
+    {
+      "slug": "3-6-v6",
+      "name": "3.6L V6 (Pentastar)"
+    },
+    {
+      "slug": "5-7-hemi",
+      "name": "5.7L HEMI V8"
+    },
+    {
+      "slug": "6-4-hemi",
+      "name": "6.4L HEMI V8 (392)"
+    },
+    {
+      "slug": "6-2-supercharged",
+      "name": "6.2L supercharged HEMI V8"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "sxt",
+      "name": "SXT",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2015, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "gt",
+      "name": "GT",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2017, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "rt",
+      "name": "R/T",
+      "offered": [
+        {
+          "engine": "5-7-hemi",
+          "years": [2015, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "ta",
+      "name": "T/A",
+      "offered": [
+        {
+          "engine": "5-7-hemi",
+          "years": [2017, 2018]
+        }
+      ]
+    },
+    {
+      "slug": "scat-pack",
+      "name": "R/T Scat Pack",
+      "offered": [
+        {
+          "engine": "6-4-hemi",
+          "years": [2015, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "srt-392",
+      "name": "SRT 392",
+      "offered": [
+        {
+          "engine": "6-4-hemi",
+          "years": [2015, 2018]
+        }
+      ]
+    },
+    {
+      "slug": "ta-392",
+      "name": "T/A 392",
+      "offered": [
+        {
+          "engine": "6-4-hemi",
+          "years": [2017, 2018]
+        }
+      ]
+    },
+    {
+      "slug": "srt-hellcat",
+      "name": "SRT Hellcat",
+      "offered": [
+        {
+          "engine": "6-2-supercharged",
+          "years": [2015, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "srt-hellcat-redeye",
+      "name": "SRT Hellcat Redeye",
+      "offered": [
+        {
+          "engine": "6-2-supercharged",
+          "years": [2019, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "srt-super-stock",
+      "name": "SRT Super Stock",
+      "offered": [
+        {
+          "engine": "6-2-supercharged",
+          "years": [2020, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "srt-demon",
+      "name": "SRT Demon",
+      "offered": [
+        {
+          "engine": "6-2-supercharged",
+          "years": [2018, 2018]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "rt"
+      ],
+      "years": [2015, 2015],
+      "size": "235/55R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "srt-392"
+      ],
+      "years": [2015, 2018],
+      "size": "275/40R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "scat-pack"
+      ],
+      "years": [2015, 2023],
+      "size": "245/45R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "srt-hellcat"
+      ],
+      "years": [2015, 2023],
+      "size": "275/40R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sxt"
+      ],
+      "years": [2015, 2023],
+      "size": "235/55R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "rt"
+      ],
+      "years": [2016, 2023],
+      "size": "245/45R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "gt"
+      ],
+      "years": [2017, 2018],
+      "size": "235/55R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "ta"
+      ],
+      "years": [2017, 2018],
+      "size": "245/45R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "ta-392"
+      ],
+      "years": [2017, 2018],
+      "size": "275/40R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "srt-demon"
+      ],
+      "years": [2018, 2018],
+      "size": "315/40R18",
+      "load_index": 102
+    },
+    {
+      "trims": [
+        "gt"
+      ],
+      "years": [2019, 2023],
+      "size": "245/45R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "srt-hellcat-redeye"
+      ],
+      "years": [2019, 2023],
+      "size": "275/40R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "srt-super-stock"
+      ],
+      "years": [2020, 2023],
+      "size": "315/40R18",
+      "load_index": 102
+    }
+  ],
+  "gaps": [
+    "Widebody versions came with 305/35R20 tires all round, not the size shown.",
+    "All-wheel-drive SXT cars came with 235/55R19 tires. The site does not ask whether your car has all-wheel drive.",
+    "The 2023 SRT Demon 170 is not listed.",
+    "Some makers list parts for 2024. The last model year was 2023.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Challenger_(2008)",
+      "type": "reference",
+      "title": "Wikipedia: Dodge Challenger (2008-2023)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2008-2023 Challenger, its engines, versions and yearly changes."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-dodge-challenger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Dodge Challenger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-dodge-challenger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Dodge Challenger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-dodge-challenger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Dodge Challenger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-dodge-challenger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Dodge Challenger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-dodge-challenger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Dodge Challenger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-dodge-challenger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Dodge Challenger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-dodge-challenger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Dodge Challenger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-dodge-challenger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Dodge Challenger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-dodge-challenger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Dodge Challenger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Mishimoto Pro cat-back exhaust, quad tip (Camaro 2.0T, 2016-2023)",
+  "slug": "mishimoto-cat-back-quad-camaro-2-0",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "The same Pro system with two black tips per side.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "chevrolet-camaro-gen-6",
+      "years": [2016, 2023],
+      "engines": [
+        "2-0-turbo"
+      ],
+      "note": "The page says 2016-2024. Our sources end the four-cylinder car at 2023."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto Pro cat-back, dual tip",
+      "item": "mishimoto-cat-back-dual-camaro-2-0",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMEXH-CAM4-16QTPBK",
+  "price": {
+    "usd": 1385.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/chevrolet/camaro/p/MMEXH-CAM4-16QTPBK/quad-tip-pro-cat-back-exhaust-black-fits-chevrolet-camaro-2-0t-2016-2024.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/chevrolet/camaro/p/MMEXH-CAM4-16QTPBK/quad-tip-pro-cat-back-exhaust-black-fits-chevrolet-camaro-2-0t-2016-2024.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2024 Camaro 2.0T."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

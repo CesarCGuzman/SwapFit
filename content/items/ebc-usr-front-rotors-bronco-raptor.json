@@ -1,0 +1,68 @@
+{
+  "title": "EBC USR slotted front rotors, pair (Bronco Raptor, 2022-2024)",
+  "slug": "ebc-usr-front-rotors-bronco-raptor",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Slotted rotors for street use.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2022, 2024],
+      "trims": [
+        "raptor"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2025, 2026],
+      "trims": [
+        "raptor"
+      ],
+      "note": "The fitment list stops at 2024."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "EBC RK plain front rotors, pair",
+      "item": "ebc-rk-front-rotors-bronco-raptor",
+      "why": "Both replace the same rotors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC Brakes",
+  "part_number": "USR7842",
+  "price": {
+    "usd": 465.55,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-usr7842-bronco-front-usr-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-usr7842-bronco-front-usr-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2022-2024 Bronco Raptor, along with F-150 versions."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

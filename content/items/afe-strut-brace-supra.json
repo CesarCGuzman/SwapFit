@@ -1,0 +1,60 @@
+{
+  "title": "aFe Control front strut brace (GR Supra, 2020-2026)",
+  "slug": "afe-strut-brace-supra",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A brace that ties the front suspension towers together.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-gr-supra-j29",
+      "years": [2020, 2026],
+      "engines": [
+        "3-0-turbo"
+      ]
+    },
+    {
+      "generation": "toyota-gr-supra-j29",
+      "years": [2021, 2024],
+      "engines": [
+        "2-0-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "450-721003-L",
+  "price": {
+    "usd": 248.9,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-450-721003-l-afe-control-front-strut-brace-blue",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-450-721003-l-afe-control-front-strut-brace-blue",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2026 GR Supra with either engine."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

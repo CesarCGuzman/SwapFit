@@ -1,0 +1,148 @@
+{
+  "title": "Eibach camber bolts, 14 mm (Mustang 2005-2014, WRX and STI 2004-2014, Evolution X, Civic 2006-2011)",
+  "slug": "eibach-front-camber-bolts-wrx-wrx-sti",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Bolts that let an alignment shop adjust camber by up to 1.75 degrees either way.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment set after fitting.",
+  "fits": [
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2008, 2014],
+      "trims": [
+        "base",
+        "premium",
+        "limited"
+      ]
+    },
+    {
+      "generation": "subaru-wrx-gr-gv",
+      "years": [2008, 2014],
+      "trims": [
+        "sti",
+        "sti-limited",
+        "sti-special-edition"
+      ],
+      "note": "Eibach lists the hatchback for all these years, but the sedan only for 2011-2012."
+    },
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2005, 2014],
+      "trims": [
+        "v6",
+        "gt"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2007, 2014],
+      "trims": [
+        "gt500"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2012, 2013],
+      "trims": [
+        "boss-302"
+      ]
+    },
+    {
+      "generation": "mitsubishi-lancer-evolution-x",
+      "years": [2008, 2015],
+      "trims": [
+        "gsr",
+        "mr"
+      ]
+    },
+    {
+      "generation": "subaru-wrx-gd-gg",
+      "years": [2004, 2007],
+      "trims": [
+        "wrx-sedan",
+        "wrx-wagon",
+        "sti"
+      ],
+      "note": "On these cars, the bolts adjust the rear wheels."
+    },
+    {
+      "generation": "honda-civic-8",
+      "years": [2006, 2011],
+      "trims": [
+        "dx",
+        "lx",
+        "ex",
+        "gx",
+        "si"
+      ]
+    },
+    {
+      "generation": "honda-civic-8",
+      "years": [2008, 2011],
+      "trims": [
+        "ex-l"
+      ]
+    },
+    {
+      "generation": "honda-civic-8",
+      "years": [2009, 2011],
+      "trims": [
+        "lx-s"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "mitsubishi-lancer-evolution-x",
+      "years": [2010, 2015],
+      "trims": [
+        "se",
+        "final-edition"
+      ],
+      "note": "Eibach names only the GSR and MR."
+    },
+    {
+      "generation": "honda-civic-8",
+      "years": [2006, 2011],
+      "trims": [
+        "hybrid"
+      ],
+      "note": "Eibach leaves out the hybrid."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "5.81260K",
+  "price": {
+    "usd": 29.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/5.81260K",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/5.81260K",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2008-2014 Subaru Impreza WRX; 2008-2014 Subaru Impreza WRX STI Wagon. Also lists the WRX, WRX STI 2004-2007, Mustang 2005-2014, Shelby GT500 2007-2014, Evolution X 2008-2015. Also lists the 2006-2011 Civic."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

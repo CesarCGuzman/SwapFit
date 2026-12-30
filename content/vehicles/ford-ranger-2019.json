@@ -1,0 +1,130 @@
+{
+  "slug": "ford-ranger-2019",
+  "make": "Ford",
+  "model": "Ranger",
+  "vpic_models": [
+    "Ranger"
+  ],
+  "aliases": [],
+  "name": "2019-2023",
+  "code": "P375",
+  "platform": "ford-t6-p375",
+  "years": [2019, 2023],
+  "market": "US",
+  "summary": "The midsize pickup that brought the name back to the US for 2019.",
+  "engines": [
+    {
+      "slug": "2-3-ecoboost",
+      "name": "2.3L EcoBoost I4"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "xl",
+      "name": "XL",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2019, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "xlt",
+      "name": "XLT",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2019, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "lariat",
+      "name": "Lariat",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2019, 2023]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "lariat"
+      ],
+      "years": [2019, 2023],
+      "size": "265/60R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "xl"
+      ],
+      "years": [2019, 2023],
+      "size": "255/70R16",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "xlt"
+      ],
+      "years": [2019, 2023],
+      "size": "255/65R17",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "The site does not ask about two- or four-wheel drive or the Tremor package. Parts that differ say so in a note.",
+    "Load ratings of some factory tires are not confirmed.",
+    "Option packages can come with other tire sizes."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Ranger_(T6)",
+      "type": "reference",
+      "title": "Wikipedia: Ford Ranger (T6)",
+      "checked": "2026-12-29",
+      "summary": "Covers the Ranger sold in the US from 2019 to 2023 and since 2024, with engines and versions."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-ford-ranger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Ford Ranger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-ford-ranger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Ford Ranger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-ford-ranger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Ford Ranger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-ford-ranger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Ford Ranger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-ford-ranger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Ford Ranger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

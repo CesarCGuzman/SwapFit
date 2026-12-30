@@ -1,0 +1,56 @@
+{
+  "title": "Mishimoto aluminum radiator (Corvette C6, 2005-2013)",
+  "slug": "mishimoto-radiator-corvette-c6",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "An aluminum radiator with built-in oil and automatic transmission coolers.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "chevrolet-corvette-c6",
+      "years": [2005, 2013]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe BladeRunner radiator",
+      "item": "afe-radiator-corvette-c6",
+      "why": "Both replace the same part, so choose one."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRAD-C6-05",
+  "price": {
+    "usd": 749.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/chevrolet/p/MMRAD-C6-05/chevrolet-corvette-performance-aluminum-radiator-2005-2013.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/chevrolet/p/MMRAD-C6-05/chevrolet-corvette-performance-aluminum-radiator-2005-2013.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2005-2013 Corvette C6."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

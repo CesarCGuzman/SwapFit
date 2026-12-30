@@ -1,0 +1,85 @@
+{
+  "title": "Mishimoto Power Pack (Tacoma, 2024-2026)",
+  "slug": "mishimoto-power-pack-tacoma-2024",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "An intake, an intercooler and charge pipes sold together.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-tacoma-4",
+      "years": [2024, 2026],
+      "trims": [
+        "sr",
+        "sr5",
+        "trd-prerunner",
+        "trd-sport",
+        "trd-off-road",
+        "limited",
+        "trd-pro"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "toyota-tacoma-4",
+      "years": [2024, 2026],
+      "trims": [
+        "trailhunter"
+      ],
+      "note": "Mishimoto says it does not fit."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto air intake",
+      "item": "mishimoto-intake-tacoma-2024",
+      "why": "The pack already includes one."
+    },
+    {
+      "name": "Mishimoto intercooler with pipes",
+      "item": "mishimoto-intercooler-kit-tacoma-2024",
+      "why": "The pack already includes one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMBPP-TAC-24",
+  "price": {
+    "usd": 1696.85,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/toyota/p/MMBPP-TAC-24/power-pack-2024-toyota-tacoma.html",
+  "power": [
+    {
+      "claim": "Up to 21 hp and 19 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.mishimoto.com/fits/toyota/p/MMBPP-TAC-24/power-pack-2024-toyota-tacoma.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/toyota/p/MMBPP-TAC-24/power-pack-2024-toyota-tacoma.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2024 and newer Tacoma. Says it does not fit the Trailhunter."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,62 @@
+{
+  "title": "EBC Yellowstuff front brake pads (Bronco Sport 1.5L, 2021-2024)",
+  "slug": "ebc-yellowstuff-front-pads-bronco-sport-1-5",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Pads with strong bite for hard street use.",
+  "fit_type": "direct",
+  "fit_notes": "Follow the break-in steps that come with the pads.",
+  "fits": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2021, 2024],
+      "engines": [
+        "1-5-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-sport",
+      "years": [2025, 2026],
+      "engines": [
+        "1-5-ecoboost"
+      ],
+      "note": "The title says 2021 and newer, but the fitment list stops at 2024."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC",
+  "part_number": "DP42372R",
+  "price": {
+    "usd": 157.22,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-dp42372r-bronco-sport-front-yellowstuff-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-dp42372r-bronco-sport-front-yellowstuff-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021 and newer Bronco Sport 1.5L. The fitment list stops at 2024."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

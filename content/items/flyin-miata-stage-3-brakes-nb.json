@@ -1,0 +1,102 @@
+{
+  "title": "Flyin' Miata Stage 3 big brake kit (Miata, 1994-2002)",
+  "slug": "flyin-miata-stage-3-brakes-nb",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Four-piston Wilwood front calipers and larger rotors. Keeps the factory rear calipers and parking brake.",
+  "fit_type": "direct",
+  "fit_notes": "Tell the shop whether your car has standard or Sport brakes, because the rear parts differ. Print their template to check that your wheels clear the calipers.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1994, 1997]
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2002]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1993],
+      "note": "Made for 1994 and later cars, which have larger brakes."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [2003, 2005],
+      "note": "The fitment line stops at 2002, but the text describes 2003-2005 cars too. Ask before buying."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata Little Big Brake Kit, front",
+      "item": "flyin-miata-little-big-brake-kit-nb",
+      "why": "Both change the same brakes, so choose one."
+    },
+    {
+      "name": "Flyin' Miata Little Big Brake Kit, four wheels",
+      "item": "flyin-miata-four-wheel-little-big-brake-kit-nb",
+      "why": "Both change the same brakes, so choose one."
+    },
+    {
+      "name": "Flyin' Miata Stage 1 brake kit, standard brakes",
+      "item": "flyin-miata-stage-1-brakes-nb-standard",
+      "why": "Both change the same brakes, so choose one."
+    },
+    {
+      "name": "Flyin' Miata Stage 1 brake kit, Sport brakes",
+      "item": "flyin-miata-stage-1-brakes-nb-sport",
+      "why": "Both change the same brakes, so choose one."
+    },
+    {
+      "name": "Flyin' Miata Stage 4 big brake kit",
+      "item": "flyin-miata-stage-4-brakes-nb",
+      "why": "Both change the same brakes, so choose one."
+    },
+    {
+      "name": "Flyin' Miata Stage 5 big brake kit",
+      "item": "flyin-miata-stage-5-brakes-nb",
+      "why": "Both change the same brakes, so choose one."
+    },
+    {
+      "name": "Flyin' Miata stainless brake lines",
+      "item": "flyin-miata-brake-lines-nb",
+      "why": "Both change the same brakes, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": null,
+  "price": {
+    "usd": 2157,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/flyin-miata-big-brake-kit-for-na-nb",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/flyin-miata-big-brake-kit-for-na-nb",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names 1994-2002 cars in its fitment line, and also describes parts for later Sport cars. Gives the contents and starting price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells the kit lists these years.",
+  "last_reviewed": "2026-12-29"
+}

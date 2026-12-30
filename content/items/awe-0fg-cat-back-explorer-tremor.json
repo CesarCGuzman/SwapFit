@@ -1,0 +1,56 @@
+{
+  "title": "AWE 0FG cat-back (Explorer Tremor 3.0L, 2026)",
+  "slug": "awe-0fg-cat-back-explorer-tremor",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A 3-inch stainless system with tips tucked up for more ground clearance.",
+  "fit_type": "direct",
+  "fit_notes": "Some late-2026 cars have a gasoline particulate filter (GPF) that may change the fit. Check yours first.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2026, 2026],
+      "trims": [
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "AWE",
+  "part_number": "3015-28625",
+  "price": {
+    "usd": 1895.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/awe-3015-28625-explorer-tremor-3-0l-0fg-3in-stainless-steel-catback-exhaust",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/awe-3015-28625-explorer-tremor-3-0l-0fg-3in-stainless-steel-catback-exhaust",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Made for the 2026 Explorer Tremor 3.0L. Warns about late-2026 cars with a particulate filter."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

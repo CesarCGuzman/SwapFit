@@ -1,0 +1,77 @@
+{
+  "title": "G-Loc front brake pads (Mustang GT with Brembos, Boss 302 and GT500, 2007-2014)",
+  "slug": "g-loc-front-brake-pads-mustang-s197-brembo-f",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Track and performance pads, sold in several compounds.",
+  "fit_type": "direct",
+  "fit_notes": "G-Loc sells several compounds. Ask which one suits street driving before you order.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2011, 2014],
+      "trims": [
+        "gt"
+      ],
+      "note": "GT: only with the Brembo brakes."
+    },
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2012, 2013],
+      "trims": [
+        "boss-302"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2007, 2012],
+      "trims": [
+        "gt500"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2013, 2014],
+      "trims": [
+        "gt500"
+      ],
+      "note": "This car has six-piston calipers that need a different pad."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "G-Loc",
+  "part_number": "GP1001",
+  "price": {
+    "usd": 220.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/g-loc-gp1001-mustang-brembo-front-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/g-loc-gp1001-mustang-brembo-front-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the GT with Brembos, Boss 302 and GT500. Says it does not fit the six-piston 2013-2014 GT500."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

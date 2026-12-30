@@ -1,0 +1,81 @@
+{
+  "title": "aFe BladeRunner engine coolant tank (Challenger and Charger V6 and 5.7L, 2015-2023)",
+  "slug": "afe-coolant-tank-challenger-charger",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A welded aluminum tank that replaces the plastic one.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "engines": [
+        "3-6-v6",
+        "5-7-hemi"
+      ]
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "engines": [
+        "3-6-v6",
+        "5-7-hemi"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "engines": [
+        "6-4-hemi",
+        "6-2-supercharged"
+      ],
+      "note": "aFe sells another tank, 46-51001, for this engine."
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "engines": [
+        "6-4-hemi",
+        "6-2-supercharged"
+      ],
+      "note": "aFe sells another tank, 46-51001, for this engine."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-51003",
+  "price": {
+    "usd": 418.0,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-51003-bladerunner-gt-series-engine-coolant-expansion-tank",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-51003-bladerunner-gt-series-engine-coolant-expansion-tank",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2011-2023 Charger and Challenger with V6 and V8 engines."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Ford Performance Bullitt brake kit (Mustang GT and EcoBoost, 2015-2021)",
+  "slug": "ford-performance-bullitt-brakes-mustang-s550",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Red six-piston front Brembo calipers and single-piston rear calipers.",
+  "fit_type": "direct",
+  "fit_notes": "Check that your wheels clear the larger brakes before you order.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2021],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2022, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium"
+      ],
+      "note": "The title includes these years, but the fitment list stops at 2021."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda Brembo big brake kit",
+      "item": "steeda-brembo-big-brake-kit-s550",
+      "why": "Both replace the front calipers and rotors, so choose one."
+    },
+    {
+      "name": "Steeda Bullitt front brake kit",
+      "item": "steeda-bullitt-front-kit-mustang",
+      "why": "Both replace the front calipers and rotors, so choose one."
+    },
+    {
+      "name": "Ford Performance GT350R kit",
+      "item": "ford-performance-gt350r-brakes-mustang-s550",
+      "why": "Both replace the front calipers and rotors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Ford Performance",
+  "part_number": "M-2300-BUL",
+  "price": {
+    "usd": 2386.86,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ford-performance-m-2300-bul-s550-bullitt-brake-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ford-performance-m-2300-bul-s550-bullitt-brake-kit",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title says 2015-2023 and the fitment list says 2015-2021. The text names the EcoBoost and GT."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

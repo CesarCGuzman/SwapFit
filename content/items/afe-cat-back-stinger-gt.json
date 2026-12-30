@@ -1,0 +1,68 @@
+{
+  "title": "aFe Gemini XV cat-back exhaust (Stinger GT, 2018-2021)",
+  "slug": "afe-cat-back-stinger-gt",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless system with a valve that opens for more sound.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "kia-stinger",
+      "years": [2018, 2021],
+      "trims": [
+        "gt"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "kia-stinger",
+      "years": [2022, 2023],
+      "trims": [
+        "gt"
+      ],
+      "note": "The page stops at 2021."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-37025",
+  "price": {
+    "usd": 2112.3,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-37025-gemini-xv-2-1-2-in-304-stainless-steel-cat-back-exhaust-system-w-cut-out",
+  "power": [
+    {
+      "claim": "Up to +11 hp and +10 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-37025-gemini-xv-2-1-2-in-304-stainless-steel-cat-back-exhaust-system-w-cut-out"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-37025-gemini-xv-2-1-2-in-304-stainless-steel-cat-back-exhaust-system-w-cut-out",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2018-2021 Stinger 3.3L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

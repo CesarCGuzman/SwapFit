@@ -1,0 +1,86 @@
+{
+  "title": "QA1 lowering kit, double adjustable (F-150 two-wheel drive, 2021-2025)",
+  "slug": "qa1-double-adjustable-lowering-kit-f-150-2wd-2021",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Height-adjustable front coilovers and rear lowering parts. Lowers the front 1 to 3 in and the rear 3.5 to 5.5 in.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2025],
+      "trims": [
+        "xl",
+        "stx",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "note": "Two-wheel drive only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Belltech Street Performance front strut, one",
+      "item": "belltech-lowering-strut-f-150-2wd-2021",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Belltech Trail Performance leveling strut, one",
+      "item": "belltech-leveling-strut-f-150-4wd-2021",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Bilstein B8 5100 front strut, one",
+      "item": "bilstein-5100-front-strut-f-150-4wd-2021",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "QA1 lowering kit, single adjustable",
+      "item": "qa1-single-adjustable-lowering-kit-f-150-2wd-2021",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "QA1 lowering kit, single adjustable",
+      "item": "qa1-single-adjustable-lowering-kit-f-150-4wd-2021",
+      "why": "Both replace the same suspension parts, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "QA1",
+  "part_number": "LK02-FF03",
+  "price": {
+    "usd": 2619.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/qa1-lk02-ff03-f-150-2wd-3-5-lowering-kit-double-adjustable-coilovers",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/qa1-lk02-ff03-f-150-2wd-3-5-lowering-kit-double-adjustable-coilovers",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021-2025 F-150 with two-wheel drive."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

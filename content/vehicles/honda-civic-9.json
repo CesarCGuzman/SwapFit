@@ -1,0 +1,250 @@
+{
+  "slug": "honda-civic-9",
+  "make": "Honda",
+  "model": "Civic",
+  "vpic_models": [
+    "Civic"
+  ],
+  "aliases": [],
+  "name": "Ninth generation",
+  "code": null,
+  "platform": "honda-civic-9",
+  "years": [2012, 2015],
+  "market": "US",
+  "summary": "The Civic sold as a sedan and coupe from 2012 to 2015, with a larger engine in the Si.",
+  "engines": [
+    {
+      "slug": "1-8-i4",
+      "name": "1.8L I4 (R18)"
+    },
+    {
+      "slug": "2-4-i4",
+      "name": "2.4L I4 (Si, K24)"
+    },
+    {
+      "slug": "1-5-hybrid",
+      "name": "1.5L hybrid"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "dx",
+      "name": "DX",
+      "offered": [
+        {
+          "engine": "1-8-i4",
+          "years": [2012, 2012]
+        }
+      ]
+    },
+    {
+      "slug": "lx",
+      "name": "LX",
+      "offered": [
+        {
+          "engine": "1-8-i4",
+          "years": [2012, 2015]
+        }
+      ]
+    },
+    {
+      "slug": "hf",
+      "name": "HF",
+      "offered": [
+        {
+          "engine": "1-8-i4",
+          "years": [2012, 2015]
+        }
+      ]
+    },
+    {
+      "slug": "se",
+      "name": "SE",
+      "offered": [
+        {
+          "engine": "1-8-i4",
+          "years": [2015, 2015]
+        }
+      ]
+    },
+    {
+      "slug": "ex",
+      "name": "EX",
+      "offered": [
+        {
+          "engine": "1-8-i4",
+          "years": [2012, 2015]
+        }
+      ]
+    },
+    {
+      "slug": "ex-l",
+      "name": "EX-L",
+      "offered": [
+        {
+          "engine": "1-8-i4",
+          "years": [2012, 2015]
+        }
+      ]
+    },
+    {
+      "slug": "natural-gas",
+      "name": "Natural Gas",
+      "offered": [
+        {
+          "engine": "1-8-i4",
+          "years": [2012, 2015]
+        }
+      ]
+    },
+    {
+      "slug": "hybrid",
+      "name": "Hybrid",
+      "offered": [
+        {
+          "engine": "1-5-hybrid",
+          "years": [2012, 2015]
+        }
+      ]
+    },
+    {
+      "slug": "si",
+      "name": "Si",
+      "offered": [
+        {
+          "engine": "2-4-i4",
+          "years": [2012, 2015]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "dx"
+      ],
+      "years": [2012, 2012],
+      "size": "195/65R15",
+      "load_index": 89
+    },
+    {
+      "trims": [
+        "ex-l"
+      ],
+      "years": [2012, 2013],
+      "size": "205/55R16",
+      "load_index": 89
+    },
+    {
+      "trims": [
+        "lx"
+      ],
+      "years": [2012, 2013],
+      "size": "195/65R15",
+      "load_index": 89
+    },
+    {
+      "trims": [
+        "si"
+      ],
+      "years": [2012, 2013],
+      "size": "215/45R17",
+      "load_index": 87
+    },
+    {
+      "trims": [
+        "ex"
+      ],
+      "years": [2012, 2014],
+      "size": "205/55R16",
+      "load_index": 89
+    },
+    {
+      "trims": [
+        "hf",
+        "hybrid"
+      ],
+      "years": [2012, 2014],
+      "size": "195/65R15",
+      "load_index": 89
+    },
+    {
+      "trims": [
+        "natural-gas"
+      ],
+      "years": [2012, 2015],
+      "size": "195/65R15",
+      "load_index": 89
+    },
+    {
+      "trims": [
+        "si"
+      ],
+      "years": [2014, 2015],
+      "size": "225/40R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "ex"
+      ],
+      "years": [2015, 2015],
+      "size": "205/55R16",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "hf",
+        "hybrid"
+      ],
+      "years": [2015, 2015],
+      "size": "195/65R15",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "For 2014 and 2015, the LX and EX-L sedan and coupe have different tire sizes, so check the label on the door frame.",
+    "The Si was also sold with summer tires in the same size.",
+    "The site does not ask about sedan or coupe. Parts that differ say so in a note.",
+    "Load ratings of some factory tires are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_(ninth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Honda Civic, ninth generation",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2012-2015 Civic, its engines and versions."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2012-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2012 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2013-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2013 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2014-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2014 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-honda-civic-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Honda Civic tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

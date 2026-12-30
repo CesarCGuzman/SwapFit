@@ -1,0 +1,60 @@
+{
+  "title": "Steeda clutch supply hose (Mustang, 2015-2023)",
+  "slug": "steeda-clutch-hose-s550",
+  "section": "mods",
+  "category": "drivetrain",
+  "summary": "Replaces the factory line between the brake fluid reservoir and the clutch.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "v6",
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium",
+        "gt-50-years",
+        "bullitt"
+      ],
+      "note": "Manual only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-7035",
+  "price": {
+    "usd": 15.98,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-7035-s550-clutch-hose",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-7035-s550-clutch-hose",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2023 Mustang V6, EcoBoost, GT and Bullitt. Says the factory line does not seal well."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

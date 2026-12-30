@@ -1,0 +1,371 @@
+{
+  "slug": "toyota-gr-supra-j29",
+  "make": "Toyota",
+  "model": "GR Supra",
+  "vpic_models": [
+    "Supra"
+  ],
+  "aliases": [
+    "Supra"
+  ],
+  "name": "Fifth generation (A90)",
+  "code": "A90",
+  "platform": "toyota-gr-supra",
+  "years": [2020, 2026],
+  "market": "US",
+  "summary": "The return of the Supra, developed with BMW. Most cars have a six-cylinder turbo engine. A four-cylinder was sold for 2021-2024.",
+  "engines": [
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4 (B48)"
+    },
+    {
+      "slug": "3-0-turbo",
+      "name": "3.0L turbo I6 (B58)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "2-0",
+      "name": "2.0",
+      "offered": [
+        {
+          "engine": "2-0-turbo",
+          "years": [2021, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "3-0",
+      "name": "3.0",
+      "offered": [
+        {
+          "engine": "3-0-turbo",
+          "years": [2020, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "3-0-premium",
+      "name": "3.0 Premium",
+      "offered": [
+        {
+          "engine": "3-0-turbo",
+          "years": [2020, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "launch-edition",
+      "name": "Launch Edition",
+      "offered": [
+        {
+          "engine": "3-0-turbo",
+          "years": [2020, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "a91",
+      "name": "A91 Edition",
+      "offered": [
+        {
+          "engine": "3-0-turbo",
+          "years": [2021, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "a91-cf",
+      "name": "A91-CF Edition",
+      "offered": [
+        {
+          "engine": "3-0-turbo",
+          "years": [2022, 2022]
+        }
+      ]
+    },
+    {
+      "slug": "a91-mt",
+      "name": "A91-MT Edition",
+      "offered": [
+        {
+          "engine": "3-0-turbo",
+          "years": [2023, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "45th-anniversary",
+      "name": "45th Anniversary Edition",
+      "offered": [
+        {
+          "engine": "3-0-turbo",
+          "years": [2024, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "mkv-final-edition",
+      "name": "MkV Final Edition",
+      "offered": [
+        {
+          "engine": "3-0-turbo",
+          "years": [2026, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "launch-edition"
+      ],
+      "years": [2020, 2020],
+      "size": "255/35R19",
+      "load_index": 96,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "launch-edition"
+      ],
+      "years": [2020, 2020],
+      "size": "275/35R19",
+      "load_index": 100,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "3-0",
+        "3-0-premium"
+      ],
+      "years": [2020, 2021],
+      "size": "255/35R19",
+      "load_index": 96,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "3-0",
+        "3-0-premium"
+      ],
+      "years": [2020, 2021],
+      "size": "275/35R19",
+      "load_index": 100,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "a91"
+      ],
+      "years": [2021, 2021],
+      "size": "255/35R19",
+      "load_index": 96,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "a91"
+      ],
+      "years": [2021, 2021],
+      "size": "275/35R19",
+      "load_index": 100,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "2-0"
+      ],
+      "years": [2021, 2024],
+      "size": "255/40R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "2-0"
+      ],
+      "years": [2021, 2024],
+      "size": "275/40R18",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "a91-cf"
+      ],
+      "years": [2022, 2022],
+      "size": "255/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "a91-cf"
+      ],
+      "years": [2022, 2022],
+      "size": "275/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "3-0",
+        "3-0-premium"
+      ],
+      "years": [2022, 2024],
+      "size": "255/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "3-0",
+        "3-0-premium"
+      ],
+      "years": [2022, 2024],
+      "size": "275/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "a91-mt"
+      ],
+      "years": [2023, 2023],
+      "size": "255/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "a91-mt"
+      ],
+      "years": [2023, 2023],
+      "size": "275/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "45th-anniversary"
+      ],
+      "years": [2024, 2024],
+      "size": "255/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "45th-anniversary"
+      ],
+      "years": [2024, 2024],
+      "size": "275/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "3-0",
+        "3-0-premium"
+      ],
+      "years": [2025, 2026],
+      "size": "255/35R19",
+      "load_index": 96,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "3-0",
+        "3-0-premium"
+      ],
+      "years": [2025, 2026],
+      "size": "275/35R19",
+      "load_index": 100,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "mkv-final-edition"
+      ],
+      "years": [2026, 2026],
+      "size": "255/35R19",
+      "load_index": 96,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "mkv-final-edition"
+      ],
+      "years": [2026, 2026],
+      "size": "275/35R19",
+      "load_index": 100,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "Tire load ratings for 2022-2024 cars are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Supra",
+      "type": "reference",
+      "title": "Wikipedia: Toyota Supra",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2020-2026 GR Supra, its shared design with the BMW Z4, its engines and its special editions."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-toyota-gr_supra-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Toyota GR Supra tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-toyota-gr_supra-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Toyota GR Supra tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-toyota-gr_supra-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Toyota GR Supra tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-toyota-gr_supra-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Toyota GR Supra tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-toyota-gr_supra-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Toyota GR Supra tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-toyota-gr_supra-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Toyota GR Supra tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-toyota-gr_supra-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 Toyota GR Supra tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

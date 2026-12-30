@@ -1,0 +1,15 @@
+{
+  "slug": "toyota-gr-supra",
+  "name": "GR Supra",
+  "summary": "The rear-wheel-drive chassis Toyota developed with BMW. The BMW Z4 (G29) shares it, but do not assume parts swap over.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Supra",
+      "type": "reference",
+      "title": "Wikipedia: Toyota Supra",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2020-2026 GR Supra, its shared design with the BMW Z4, its engines and its special editions."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

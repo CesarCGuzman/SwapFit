@@ -1,0 +1,66 @@
+{
+  "title": "Mishimoto top-mount intercooler (WRX, 2015-2021)",
+  "slug": "mishimoto-top-mount-wrx-2015",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger intercooler in the factory spot on top of the engine.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "subaru-wrx-va",
+      "years": [2015, 2021],
+      "engines": [
+        "2-0-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto front-mount intercooler kit",
+      "item": "mishimoto-front-mount-wrx-2015",
+      "why": "A car uses one intercooler, so choose one."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-759 lists it for the 2015-2016 WRX, under the family number MMTMIC-WRX-15. Check with Mishimoto for other years.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMTMIC-WRX-15XBK",
+  "price": {
+    "usd": 665.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMTMIC-WRX-15XBK/race-top-mount-intercooler-kit-fits-subaru-wrx-2015-black.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMTMIC-WRX-15XBK/race-top-mount-intercooler-kit-fits-subaru-wrx-2015-black.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2021 WRX."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759.pdf",
+      "type": "reference",
+      "title": "California approval D-759",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2015-2016 WRX, under the family number MMTMIC-WRX-15."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

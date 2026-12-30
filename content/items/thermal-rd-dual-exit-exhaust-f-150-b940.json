@@ -1,0 +1,80 @@
+{
+  "title": "Thermal R&D 3 in dual exit cat-back (F-150 5.0L Single Cab 6.5 ft, 2015-2020)",
+  "slug": "thermal-rd-dual-exit-exhaust-f-150-b940",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "Stainless steel exhaust made to avoid a drone on the highway.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "engines": [
+        "5-0-v8"
+      ],
+      "note": "Only the Single Cab with the 6.5 ft bed."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Mach Force-Xp 304 stainless cat-back exhaust",
+      "item": "afe-mach-force-304-cat-back-raptor-2017",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "Corsa Sport cat-back exhaust",
+      "item": "corsa-sport-cat-back-f-150-5-0-2015",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "aFe Rebel cat-back exhaust",
+      "item": "afe-rebel-cat-back-raptor-2017",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "Ford Performance Touring exhaust",
+      "item": "ford-performance-touring-exhaust-f-150-5-0-2015",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    },
+    {
+      "name": "Thermal R&D 3 in single exit cat-back",
+      "item": "thermal-rd-single-exit-exhaust-f-150-b940",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "Thermal R&D",
+  "part_number": "B940-C926-S",
+  "price": {
+    "usd": 1349.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/thermal-rd-b940-c926-s-f-150-5-0l-rcsb-3in-catback-exhaust-dual-exit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/thermal-rd-b940-c926-s-f-150-5-0l-rcsb-3in-catback-exhaust-dual-exit",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2020 F-150 5.0L Single Cab with the 6.5 ft bed."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

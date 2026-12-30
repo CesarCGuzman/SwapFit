@@ -1,0 +1,386 @@
+{
+  "slug": "ford-mustang-s550",
+  "make": "Ford",
+  "model": "Mustang",
+  "vpic_models": [
+    "Mustang"
+  ],
+  "aliases": [
+    "Mustang",
+    "Shelby GT350",
+    "Shelby GT500",
+    "Bullitt"
+  ],
+  "name": "Sixth generation (S550)",
+  "code": "S550",
+  "platform": "ford-s550-s650",
+  "years": [2015, 2023],
+  "market": "US",
+  "summary": "The first Mustang with independent rear suspension on every version. Sold with four-cylinder turbo, V6 and V8 engines.",
+  "engines": [
+    {
+      "slug": "2-3-ecoboost",
+      "name": "2.3L EcoBoost I4 turbo"
+    },
+    {
+      "slug": "3-7",
+      "name": "3.7L V6"
+    },
+    {
+      "slug": "5-0",
+      "name": "5.0L V8 (Coyote)"
+    },
+    {
+      "slug": "5-2",
+      "name": "5.2L V8 (Voodoo)"
+    },
+    {
+      "slug": "5-2-supercharged",
+      "name": "5.2L supercharged V8 (Predator)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "ecoboost",
+      "name": "EcoBoost",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2015, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "ecoboost-premium",
+      "name": "EcoBoost Premium",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2015, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "v6",
+      "name": "V6",
+      "offered": [
+        {
+          "engine": "3-7",
+          "years": [2015, 2017]
+        }
+      ]
+    },
+    {
+      "slug": "gt",
+      "name": "GT",
+      "offered": [
+        {
+          "engine": "5-0",
+          "years": [2015, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "gt-premium",
+      "name": "GT Premium",
+      "offered": [
+        {
+          "engine": "5-0",
+          "years": [2015, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "gt-50-years",
+      "name": "GT 50 Years Limited Edition",
+      "offered": [
+        {
+          "engine": "5-0",
+          "years": [2015, 2015]
+        }
+      ]
+    },
+    {
+      "slug": "bullitt",
+      "name": "Bullitt",
+      "offered": [
+        {
+          "engine": "5-0",
+          "years": [2019, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "mach-1",
+      "name": "Mach 1",
+      "offered": [
+        {
+          "engine": "5-0",
+          "years": [2021, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "gt350",
+      "name": "Shelby GT350",
+      "offered": [
+        {
+          "engine": "5-2",
+          "years": [2015, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "gt350r",
+      "name": "Shelby GT350R",
+      "offered": [
+        {
+          "engine": "5-2",
+          "years": [2015, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "gt500",
+      "name": "Shelby GT500",
+      "offered": [
+        {
+          "engine": "5-2-supercharged",
+          "years": [2020, 2022]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "ecoboost"
+      ],
+      "years": [2015, 2015],
+      "size": "235/55R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "gt-50-years"
+      ],
+      "years": [2015, 2015],
+      "size": "255/40R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "gt-50-years"
+      ],
+      "years": [2015, 2015],
+      "size": "275/40R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "v6"
+      ],
+      "years": [2015, 2017],
+      "size": "235/55R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "ecoboost-premium",
+        "gt",
+        "gt-premium"
+      ],
+      "years": [2015, 2023],
+      "size": "235/50R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "ecoboost"
+      ],
+      "years": [2016, 2017],
+      "size": "235/50R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "gt350"
+      ],
+      "years": [2016, 2020],
+      "size": "295/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "gt350"
+      ],
+      "years": [2016, 2020],
+      "size": "305/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "gt350r"
+      ],
+      "years": [2016, 2020],
+      "size": "305/30R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "gt350r"
+      ],
+      "years": [2016, 2020],
+      "size": "315/30R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "ecoboost"
+      ],
+      "years": [2018, 2023],
+      "size": "235/55R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "bullitt"
+      ],
+      "years": [2019, 2020],
+      "size": "255/40R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "bullitt"
+      ],
+      "years": [2019, 2020],
+      "size": "275/40R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "gt500"
+      ],
+      "years": [2020, 2022],
+      "size": "295/30R20",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "gt500"
+      ],
+      "years": [2020, 2022],
+      "size": "305/30R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "mach-1"
+      ],
+      "years": [2021, 2023],
+      "size": "255/40R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "mach-1"
+      ],
+      "years": [2021, 2023],
+      "size": "275/40R19",
+      "load_index": null,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "The optional Performance Pack has different tires, brakes and springs. The site does not ask about it yet, so read the notes on brake and wheel parts.",
+    "The site does not ask whether your car is a fastback or a convertible. Parts that differ say so in a note.",
+    "Factory tire load ratings are not confirmed.",
+    "Tire sizes for the few 2015 Shelby GT350 cars are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(sixth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Ford Mustang (sixth generation)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2015-2023 Mustang (code S550), its engines, the V6 ending in 2017, and the Shelby, Bullitt and Mach 1 years."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-ford-mustang-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Ford Mustang tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

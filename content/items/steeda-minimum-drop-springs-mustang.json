@@ -1,0 +1,88 @@
+{
+  "title": "Steeda minimum drop springs (Mustang, 2015-2026)",
+  "slug": "steeda-minimum-drop-springs-mustang",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lower the car only a little, for bumpy roads or steep driveways.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "v6",
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium",
+        "gt-50-years",
+        "bullitt"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s650",
+      "trims": [
+        "dark-horse"
+      ],
+      "note": "Steeda does not recommend them for the Dark Horse."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Control lowering springs (GT)",
+      "item": "afe-springs-mustang-gt",
+      "why": "Both are lowering springs, so choose one."
+    },
+    {
+      "name": "aFe Control lowering springs (EcoBoost and V6)",
+      "item": "afe-springs-mustang-ecoboost-v6",
+      "why": "Both are lowering springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-8223",
+  "price": {
+    "usd": 327.96,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-8223-s550-minimum-drop-lowering-springs",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-8223-s550-minimum-drop-lowering-springs",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2026 Mustang V6, EcoBoost, GT and Bullitt. Gives a 0.75-inch front and 0.375-inch rear drop for the 2024 and later coupe."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

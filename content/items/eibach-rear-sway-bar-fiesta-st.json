@@ -1,0 +1,50 @@
+{
+  "title": "Eibach rear sway bar (Fiesta ST, 2014-2019)",
+  "slug": "eibach-rear-sway-bar-fiesta-st",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A 21 mm rear bar for less lean in corners.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-fiesta-st",
+      "years": [2014, 2019]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "35143.312",
+  "price": {
+    "usd": 269.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/35143.312",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/35143.312",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2014-2019 Ford Fiesta ST."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

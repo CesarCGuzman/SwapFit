@@ -1,0 +1,82 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (Civic, 2022-2026)",
+  "slug": "eibach-pro-kit-civic-2022",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the car about 1.0 to 1.3 in, depending on the version. Made to work with the factory shocks.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "honda-civic-11",
+      "years": [2022, 2024],
+      "trims": [
+        "ex-sedan",
+        "touring-sedan",
+        "ex-l-hatch",
+        "sport-touring-hatch"
+      ]
+    },
+    {
+      "generation": "honda-civic-11",
+      "years": [2022, 2026],
+      "trims": [
+        "lx-sedan",
+        "sport-sedan",
+        "lx-hatch",
+        "sport-hatch"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "honda-civic-11",
+      "years": [2025, 2026],
+      "trims": [
+        "hybrid-sedan",
+        "hybrid-hatch"
+      ],
+      "note": "Eibach does not name the hybrids."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "Eibach rear camber arms, part 5.67476K",
+      "item": "eibach-rear-camber-arms-civic",
+      "why": "Eibach says you need them to set the rear wheels straight after lowering."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E10-40-043-01-22",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E10-40-043-01-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E10-40-043-01-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2022-2027 Honda Civic EX, TOURING, EX-L, SPORT TOURING Hatchback 1.5L Turbo FWD FE1; 2022-2027 Honda Civic EX, TOURING, EX-L, SPORT TOURING Sedan 1.5L Turbo FWD FE1; 2022-2027 Honda Civic LX/ SPORT Hatchback 2.0L FWD FE/FL; 2022-2027 Honda Civic LX/ SPORT Sedan 2.0L FWD FE/FL."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

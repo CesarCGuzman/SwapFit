@@ -1,0 +1,87 @@
+{
+  "title": "Steeda MagneRide lowering springs (Mustang, 2015-2026)",
+  "slug": "steeda-magneride-springs-mustang",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowering springs made for cars with MagneRide shocks.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium",
+        "gt-50-years",
+        "mach-1",
+        "gt350",
+        "gt350r"
+      ],
+      "note": "Only with MagneRide shocks."
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium",
+        "dark-horse"
+      ],
+      "note": "Only with MagneRide shocks."
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-mustang-s550",
+      "trims": [
+        "gt500"
+      ],
+      "note": "The page lists the GT500, but the text says to use Steeda 555-8244."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda minimum drop springs",
+      "item": "steeda-minimum-drop-springs-mustang",
+      "why": "Both are lowering springs, so choose one."
+    }
+  ],
+  "difficulty": "hard",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-8242",
+  "price": {
+    "usd": 379.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-8242-s550-magneride-sport-lowering-springs",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-8242-s550-magneride-sport-lowering-springs",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2026 Mustang EcoBoost, GT, Mach 1, Shelby GT350 and Dark Horse. Lists the GT500 as a trim, but the text says to use a different part on it."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

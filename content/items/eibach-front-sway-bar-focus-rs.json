@@ -1,0 +1,50 @@
+{
+  "title": "Eibach front sway bar (Focus RS, 2016-2018)",
+  "slug": "eibach-front-sway-bar-focus-rs",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A 29 mm front bar for less lean in corners. The front bar is not adjustable.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-focus-rs",
+      "years": [2016, 2018]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E40-35-023-02-10",
+  "price": {
+    "usd": 279.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E40-35-023-02-10",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E40-35-023-02-10",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2016-2019 Ford Focus RS."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

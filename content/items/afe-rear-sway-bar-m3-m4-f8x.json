@@ -1,0 +1,64 @@
+{
+  "title": "aFe Control rear sway bar (M3 2015-2018, M4 2015-2020, M2 2016-2021)",
+  "slug": "afe-rear-sway-bar-m3-m4-f8x",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A stiffer rear bar on its own.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "bmw-m3-f80",
+      "years": [2015, 2018]
+    },
+    {
+      "generation": "bmw-m4-f82",
+      "years": [2015, 2020]
+    },
+    {
+      "generation": "bmw-m2-f87",
+      "years": [2016, 2021]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe front and rear sway bars",
+      "item": "afe-sway-bars-m3-m4-f8x",
+      "why": "The set already includes a rear bar."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "440-503001RN",
+  "price": {
+    "usd": 389.5,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-440-503001rn-afe-control-rear-sway-bar",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-440-503001rn-afe-control-rear-sway-bar",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2018 M3 and 2015-2020 M4. Also lists the 2016-2021 M2."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

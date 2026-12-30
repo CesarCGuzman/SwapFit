@@ -1,0 +1,69 @@
+{
+  "title": "EBC Yellowstuff front brake pads (Mustang GT500, 2013-2014)",
+  "slug": "ebc-yellowstuff-front-brake-pads-mustang-s197-gt500-2013-f",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Pads with more bite for fast street driving and towing.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2013, 2014],
+      "trims": [
+        "gt500"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "G-Loc front brake pads",
+      "item": "g-loc-front-brake-pads-mustang-s197-gt500-2013-f",
+      "why": "Both are the same set of pads, so choose one."
+    },
+    {
+      "name": "Hawk HPS 5.0 front brake pads",
+      "item": "hawk-hps-5-0-front-brake-pads-mustang-s197-gt500-2013-f",
+      "why": "Both are the same set of pads, so choose one."
+    },
+    {
+      "name": "Hawk Performance Ceramic front brake pads",
+      "item": "hawk-performance-ceramic-front-brake-pads-mustang-s197-gt500-2013-f",
+      "why": "Both are the same set of pads, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC",
+  "part_number": "DP43013R",
+  "price": {
+    "usd": 302.55,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-dp43013r-mustang-front-yellowstuff-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-dp43013r-mustang-front-yellowstuff-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2013-2014 GT500."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

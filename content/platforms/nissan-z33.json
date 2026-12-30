@@ -1,0 +1,15 @@
+{
+  "slug": "nissan-z33",
+  "name": "Nissan 350Z (Z33)",
+  "summary": "The two-seater sold from 2003 to 2009. It got a new engine for 2007, and many parts depend on it.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_350Z",
+      "type": "reference",
+      "title": "Wikipedia: Nissan 350Z",
+      "checked": "2026-12-29",
+      "summary": "Covers the car, the engine change for 2007 and the NISMO version."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

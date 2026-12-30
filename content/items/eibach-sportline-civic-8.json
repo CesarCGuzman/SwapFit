@@ -1,0 +1,86 @@
+{
+  "title": "Eibach Sportline lowering springs (Civic, 2006-2011)",
+  "slug": "eibach-sportline-civic-8",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lower the car about 1.4 in. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "honda-civic-8",
+      "years": [2006, 2011],
+      "trims": [
+        "dx",
+        "lx",
+        "ex",
+        "gx",
+        "si"
+      ]
+    },
+    {
+      "generation": "honda-civic-8",
+      "years": [2008, 2011],
+      "trims": [
+        "ex-l"
+      ]
+    },
+    {
+      "generation": "honda-civic-8",
+      "years": [2009, 2011],
+      "trims": [
+        "lx-s"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "honda-civic-8",
+      "years": [2006, 2011],
+      "trims": [
+        "hybrid"
+      ],
+      "note": "Eibach leaves out the hybrid."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Kit lowering springs",
+      "item": "eibach-pro-kit-civic-8",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "4.3140",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/4.3140",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/4.3140",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2006-2011 Civic and Civic Si. Leaves out the hybrid."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Mishimoto aluminum radiator (S2000, 2000-2009)",
+  "slug": "mishimoto-radiator-s2000",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A thicker aluminum radiator.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-s2000-ap",
+      "years": [2000, 2009]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRAD-S2K-00",
+  "price": {
+    "usd": 399.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/honda/p/MMRAD-S2K-00/honda-s2000-aluminum-radiator-performance-00-05.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/honda/p/MMRAD-S2K-00/honda-s2000-aluminum-radiator-performance-00-05.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2000-2009 S2000."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

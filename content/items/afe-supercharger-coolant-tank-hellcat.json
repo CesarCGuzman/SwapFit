@@ -1,0 +1,60 @@
+{
+  "title": "aFe BladeRunner supercharger coolant tank (Challenger and Charger 6.2L, 2015-2023)",
+  "slug": "afe-supercharger-coolant-tank-hellcat",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A welded aluminum tank for the supercharger cooling system.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "engines": [
+        "6-2-supercharged"
+      ]
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "engines": [
+        "6-2-supercharged"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-51002",
+  "price": {
+    "usd": 266.0,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-51002-bladerunner-gt-series-supercharger-coolant-expansion-tank",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-51002-bladerunner-gt-series-supercharger-coolant-expansion-tank",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2023 Charger and Challenger Hellcat with the 6.2L engine."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

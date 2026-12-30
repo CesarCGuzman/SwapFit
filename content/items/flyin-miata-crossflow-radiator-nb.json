@@ -1,0 +1,74 @@
+{
+  "title": "Flyin' Miata crossflow radiator (Miata, 1990-2005)",
+  "slug": "flyin-miata-crossflow-radiator-nb",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A radiator that moves coolant side to side for better cooling. NB cars need extra brackets.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "Not for automatic cars unless you add a separate transmission cooler. It may not fit with every intake, so ask first.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1997],
+      "note": "Reuses your factory radiator mounts."
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "Flyin' Miata upper bracket kit",
+      "why": "Needed on every NB."
+    },
+    {
+      "name": "NB fan bracket kit",
+      "why": "Needed if you keep the factory fans, whose shroud must also be modified."
+    },
+    {
+      "name": "Crossflow upper radiator hose",
+      "why": "Needed unless you have a coolant reroute."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto aluminum radiator",
+      "item": "mishimoto-radiator-nb-miata",
+      "why": "A car has one radiator."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Flyin' Miata",
+  "part_number": "09-10000 1990-05",
+  "price": {
+    "usd": 499,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/flyin-miata-crossflow-radiator",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/flyin-miata-crossflow-radiator",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1990-1997 and 1999-2005 Miata and the 2004-2005 Mazdaspeed. Lists the brackets and hose an NB needs, the automatic limit and the price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years and the Mazdaspeed.",
+  "last_reviewed": "2026-12-29"
+}

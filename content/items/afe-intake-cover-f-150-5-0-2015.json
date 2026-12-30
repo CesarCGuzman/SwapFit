@@ -1,0 +1,59 @@
+{
+  "title": "aFe intake cover (F-150 5.0L, 2015-2020)",
+  "slug": "afe-intake-cover-f-150-5-0-2015",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A lid for the aFe Rapid Induction intake. It makes the intake quieter and harder to notice.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2020],
+      "engines": [
+        "5-0-v8"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "aFe Rapid Induction intake",
+      "item": "afe-rapid-induction-intake-f-150-5-0-2015",
+      "why": "The cover fits only this intake."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "54-12748-B",
+  "price": {
+    "usd": 45.32,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-54-12748-b-magnum-force-stage-2-intake-system-cover",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-54-12748-b-magnum-force-stage-2-intake-system-cover",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Says it fits aFe intakes 54-12742 and 51-12742."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "mazda-bp",
+  "name": "Mazda3, fourth generation (BP)",
+  "summary": "The Mazda3 since 2019, with a simple twist-beam rear axle.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda3",
+      "type": "reference",
+      "title": "Wikipedia: Mazda3",
+      "checked": "2026-12-29",
+      "summary": "Covers every Mazda3, with the engines and years of each generation."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

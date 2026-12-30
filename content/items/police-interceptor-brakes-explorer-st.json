@@ -1,0 +1,172 @@
+{
+  "title": "Police Interceptor brake swap (Explorer ST with standard brakes)",
+  "slug": "police-interceptor-brakes-explorer-st",
+  "section": "swaps",
+  "category": "brakes",
+  "summary": "Puts the larger front and rear brakes from the 2020+ Police Interceptor Utility on an ST that came with the standard brakes. The owner says they match the ST's Street Pack brakes, but unpainted.",
+  "fit_type": "needs-modification",
+  "fit_notes": "The front splash shields bolt on. The rear ones had to be trimmed, because fitting them whole means removing the hub.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2020],
+      "trims": [
+        "st"
+      ],
+      "note": "Based on one 2020 ST with standard brakes. STs with the Street Pack should already have these brakes."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2021, 2026],
+      "trims": [
+        "st"
+      ],
+      "note": "The only install we found is on a 2020 ST. Compare part numbers for your year first."
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "platinum"
+      ],
+      "note": "A 2022 Platinum owner was collecting parts for this swap, but had not reported fitting them."
+    },
+    {
+      "generation": "lincoln-aviator-u611",
+      "note": "Aviator owners have asked about this swap, but we found no report of anyone finishing it."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "Front and rear calipers with their brackets",
+      "why": "The standard brackets do not hold the larger calipers."
+    },
+    {
+      "name": "Front caliper bolts from the Police Interceptor",
+      "why": "The owner says they are larger than the standard ones."
+    },
+    {
+      "name": "Rotors and pads for the Police Interceptor or Street Pack brakes",
+      "why": "The standard ones are a different size."
+    },
+    {
+      "name": "Matching splash shields",
+      "why": "The owner saw no good way to cut the standard shields to fit."
+    },
+    {
+      "name": "Fresh DOT 4 brake fluid",
+      "why": "The system has to be refilled and bled."
+    }
+  ],
+  "recommended_parts": [
+    {
+      "name": "FORScan, a Ford diagnostic program",
+      "why": "The owner says it made bleeding and calibrating the brakes easier."
+    }
+  ],
+  "conflicts": null,
+  "difficulty": "shop",
+  "tools": null,
+  "known_problems": [
+    "The ABS showed faults until the new calipers were filled with fluid.",
+    "The electric parking brake motors have to be moved over if you buy new rear calipers.",
+    "Used police calipers are unpainted, so the owner painted them.",
+    "Another member says several brake fasteners are meant to be replaced, not reused. This owner reused most of the originals. Check the Ford workshop manual."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "donors": [
+    "2020-2024 Ford Police Interceptor Utility"
+  ],
+  "oem_part_numbers": [
+    {
+      "number": "L1MZ2K004N",
+      "part": "front right splash shield",
+      "source_url": "https://www.explorerst.org/threads/did-standard-st-brake-conversion-to-piu-brakes.9040/"
+    },
+    {
+      "number": "L1MZ2K005N",
+      "part": "front left splash shield",
+      "source_url": "https://www.explorerst.org/threads/did-standard-st-brake-conversion-to-piu-brakes.9040/"
+    },
+    {
+      "number": "L1MZ2C028A",
+      "part": "rear right splash shield",
+      "source_url": "https://www.explorerst.org/threads/did-standard-st-brake-conversion-to-piu-brakes.9040/"
+    },
+    {
+      "number": "L1MZ2C028C",
+      "part": "rear left splash shield",
+      "source_url": "https://www.explorerst.org/threads/did-standard-st-brake-conversion-to-piu-brakes.9040/"
+    },
+    {
+      "number": "BRBF19",
+      "part": "front right caliper bracket (Motorcraft)",
+      "source_url": "https://www.explorerst.org/threads/did-standard-st-brake-conversion-to-piu-brakes.9040/"
+    },
+    {
+      "number": "BRBF18",
+      "part": "front left caliper bracket (Motorcraft)",
+      "source_url": "https://www.explorerst.org/threads/did-standard-st-brake-conversion-to-piu-brakes.9040/"
+    },
+    {
+      "number": "BRBCR62",
+      "part": "rear right caliper bracket (Motorcraft)",
+      "source_url": "https://www.explorerst.org/threads/did-standard-st-brake-conversion-to-piu-brakes.9040/"
+    },
+    {
+      "number": "BRBCR63",
+      "part": "rear left caliper bracket (Motorcraft)",
+      "source_url": "https://www.explorerst.org/threads/did-standard-st-brake-conversion-to-piu-brakes.9040/"
+    },
+    {
+      "number": "BRCF555",
+      "part": "front right caliper (Motorcraft)",
+      "source_url": "https://www.explorerst.org/threads/did-standard-st-brake-conversion-to-piu-brakes.9040/"
+    },
+    {
+      "number": "BRCF517",
+      "part": "front left caliper (Motorcraft)",
+      "source_url": "https://www.explorerst.org/threads/did-standard-st-brake-conversion-to-piu-brakes.9040/"
+    },
+    {
+      "number": "BRCF550",
+      "part": "rear right caliper (Motorcraft)",
+      "source_url": "https://www.explorerst.org/threads/did-standard-st-brake-conversion-to-piu-brakes.9040/"
+    },
+    {
+      "number": "BRCF551",
+      "part": "rear left caliper (Motorcraft)",
+      "source_url": "https://www.explorerst.org/threads/did-standard-st-brake-conversion-to-piu-brakes.9040/"
+    }
+  ],
+  "programming": "None reported. The owner used FORScan to help bleed and calibrate the brakes.",
+  "sources": [
+    {
+      "url": "https://www.explorerst.org/threads/did-standard-st-brake-conversion-to-piu-brakes.9040/",
+      "type": "owner",
+      "title": "Explorer ST Forum: standard ST to police brake conversion",
+      "checked": "2026-12-29",
+      "summary": "A 2020 ST owner fitted front and rear brakes from a wrecked police car, listed the part numbers, and reported no leaks or complaints after about 4,000 miles. The standard hoses and 20-inch wheels still worked.",
+      "owner": "explorerst-thread-9040",
+      "installed": true
+    },
+    {
+      "url": "https://www.explorerst.org/threads/upgrade-front-brake-system-from-345-to-363-with-ford-parts.9251/",
+      "type": "owner",
+      "title": "Explorer ST Forum: 345 mm to 363 mm brake question",
+      "checked": "2026-12-29",
+      "summary": "An Aviator owner asks whether the larger front brakes fit. Replies say you need the calipers, brackets and rotors together, but nobody there reports finishing it on an Aviator.",
+      "owner": "explorerst-thread-9251",
+      "installed": false
+    }
+  ],
+  "confidence": "reported",
+  "confidence_reason": "One owner did it and shared the parts used. The part numbers come from that post and have not been checked against a Ford catalog.",
+  "last_reviewed": "2026-12-29"
+}

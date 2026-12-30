@@ -1,0 +1,73 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (370Z, 2009-2020)",
+  "slug": "eibach-pro-kit-370z",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the car about 0.8 to 1.2 in, depending on the version. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "nissan-370z-z34",
+      "years": [2010, 2019],
+      "trims": [
+        "roadster-base",
+        "roadster-touring",
+        "roadster-sport"
+      ]
+    },
+    {
+      "generation": "nissan-370z-z34",
+      "years": [2009, 2020],
+      "trims": [
+        "base",
+        "touring",
+        "sport"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "nissan-370z-z34",
+      "years": [2009, 2020],
+      "trims": [
+        "nismo"
+      ],
+      "note": "Eibach does not name the NISMO."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "6393.140",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/6393.140",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/6393.140",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2010-2020 Nissan 370Z Convertible; 2009-2020 Nissan 370Z Coupe."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

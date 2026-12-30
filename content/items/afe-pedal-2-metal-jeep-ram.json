@@ -1,0 +1,87 @@
+{
+  "title": "aFe Pedal 2 Metal throttle module (Wrangler JL, Gladiator and Ram 1500)",
+  "slug": "afe-pedal-2-metal-jeep-ram",
+  "section": "mods",
+  "category": "electronics",
+  "summary": "Changes how fast the throttle reacts to your foot. It does not add power.",
+  "fit_type": "direct",
+  "fit_notes": "You change modes with a phone app. Start with a mild mode, because the car reacts faster than you are used to.",
+  "fits": [
+    {
+      "generation": "jeep-wrangler-jl",
+      "years": [
+        2018,
+        2025
+      ],
+      "engines": [
+        "3-6-v6"
+      ]
+    },
+    {
+      "generation": "jeep-gladiator-jt",
+      "years": [
+        2020,
+        2025
+      ]
+    },
+    {
+      "generation": "ram-1500-dt",
+      "years": [
+        2019,
+        2024
+      ],
+      "engines": [
+        "3-6-v6",
+        "5-7-v8"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Sprint Booster",
+      "item": "afe-sprint-booster-ram-1500",
+      "why": "Both plug into the gas pedal, so choose one."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it has no California approval.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-20005",
+  "price": {
+    "usd": 281.4,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-20005-pedal-2-metal-throttle-enhancer",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-20005-pedal-2-metal-throttle-enhancer",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Gives the part number and price, and says it plugs into the factory connectors."
+    },
+    {
+      "url": "https://blog.afepower.com/pedal-2-metal-throttle-enhancer-for-various-trucks-suvs/",
+      "type": "manufacturer",
+      "title": "aFe Power: Pedal 2 Metal application list",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2018-2025 Wrangler JL 3.6L, the 2020-2025 Gladiator 3.6L and the 2016-2024 Ram 1500 3.6L and 5.7L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's list names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Eibach Pro-Kit height adjusters (Corvette C7, 2014-2019)",
+  "slug": "eibach-pro-kit-corvette-c7",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Longer bolts and pads for the factory leaf springs. They lower the car by up to 2.5 in.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "chevrolet-corvette-c7",
+      "years": [2014, 2019],
+      "note": "Not for cars with the Z07 package."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Control lowering kit (Corvette C7, 2014-2019)",
+      "item": "afe-lowering-kit-corvette-c7",
+      "why": "Both lower the factory springs, so choose one."
+    },
+    {
+      "name": "aFe Control Featherlight coilovers (Corvette C7, 2014-2019)",
+      "item": "afe-coilovers-corvette-c7",
+      "why": "Coilovers replace the leaf springs that this kit lowers."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "38126.510",
+  "price": {
+    "usd": 160.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/38126.510",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/38126.510",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2014-2019 Corvette C7, says it is not a spring kit and does not fit the Z07 package."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

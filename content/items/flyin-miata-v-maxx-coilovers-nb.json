@@ -1,0 +1,56 @@
+{
+  "title": "Flyin' Miata V-Maxx Classic coilovers (NB Miata)",
+  "slug": "flyin-miata-v-maxx-coilovers-nb",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Height-adjustable springs and shocks for all four corners. The damping is fixed.",
+  "fit_type": "direct",
+  "fit_notes": "You reuse your factory upper shock mounts, and Flyin' Miata recommends only those.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata lowering springs",
+      "item": "flyin-miata-springs-nb",
+      "why": "The coilovers come with their own springs."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "13-16210 1999-05",
+  "price": {
+    "usd": 879,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/fm-nb2-v-maxx-classic-coil-overs",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/fm-nb2-v-maxx-classic-coil-overs",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the contents, spring rates, price and mounting advice."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years and the Mazdaspeed.",
+  "last_reviewed": "2026-12-29"
+}

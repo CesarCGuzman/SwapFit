@@ -1,0 +1,268 @@
+{
+  "slug": "jeep-wrangler-jl",
+  "make": "Jeep",
+  "model": "Wrangler",
+  "vpic_models": [
+    "Wrangler"
+  ],
+  "aliases": [
+    "JL"
+  ],
+  "name": "JL",
+  "code": "JL",
+  "platform": "jeep-jl",
+  "years": [2018, 2026],
+  "market": "US",
+  "summary": "The current off-road SUV with solid axles and a removable top.",
+  "engines": [
+    {
+      "slug": "3-6-v6",
+      "name": "3.6L V6"
+    },
+    {
+      "slug": "2-0-turbo",
+      "name": "2.0L turbo I4"
+    },
+    {
+      "slug": "2-0-turbo-4xe",
+      "name": "2.0L turbo plug-in hybrid (4xe)"
+    },
+    {
+      "slug": "6-4-v8",
+      "name": "6.4L V8 (392)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "sport",
+      "name": "Sport and Sport S",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2018, 2026]
+        },
+        {
+          "engine": "2-0-turbo",
+          "years": [2018, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "willys",
+      "name": "Willys",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2020, 2026]
+        },
+        {
+          "engine": "2-0-turbo",
+          "years": [2020, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "sahara",
+      "name": "Sahara",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2018, 2026]
+        },
+        {
+          "engine": "2-0-turbo",
+          "years": [2018, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "high-altitude",
+      "name": "High Altitude",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2021, 2023]
+        },
+        {
+          "engine": "2-0-turbo",
+          "years": [2021, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "rubicon",
+      "name": "Rubicon",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2018, 2026]
+        },
+        {
+          "engine": "2-0-turbo",
+          "years": [2018, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "392",
+      "name": "392 (Rubicon, Willys and Moab)",
+      "offered": [
+        {
+          "engine": "6-4-v8",
+          "years": [2021, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "4xe",
+      "name": "4xe (all versions)",
+      "offered": [
+        {
+          "engine": "2-0-turbo-4xe",
+          "years": [2021, 2025]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "rubicon"
+      ],
+      "years": [2018, 2025],
+      "size": "LT285/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sport"
+      ],
+      "years": [2018, 2025],
+      "size": "245/75R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "willys"
+      ],
+      "years": [2020, 2023],
+      "size": "LT255/75R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "392"
+      ],
+      "years": [2023, 2023],
+      "size": "LT285/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "high-altitude"
+      ],
+      "years": [2023, 2023],
+      "size": "275/55R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "sahara"
+      ],
+      "years": [2023, 2025],
+      "size": "255/70R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "392"
+      ],
+      "years": [2024, 2025],
+      "size": "LT315/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "willys"
+      ],
+      "years": [2024, 2025],
+      "size": "LT285/70R17",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "The 2020-2023 diesel is not listed.",
+    "Special editions are not listed as their own versions. Each one is based on a version shown here.",
+    "The site does not ask about two or four doors or the transmission. Parts that differ say so in a note.",
+    "Tire sizes of the 4xe differ by version, so check the label on the door frame.",
+    "Some factory tire sizes start with LT. These tires have a stiffer build than normal ones.",
+    "Load ratings of some factory tires are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL)",
+      "type": "reference",
+      "title": "Wikipedia: Jeep Wrangler (JL)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2018 and newer Wrangler, its engines and versions."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-jeep-wrangler-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Jeep Wrangler tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-jeep-wrangler-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Jeep Wrangler tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-jeep-wrangler-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Jeep Wrangler tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-jeep-wrangler-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Jeep Wrangler tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-jeep-wrangler-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Jeep Wrangler tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-jeep-wrangler-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Jeep Wrangler tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-jeep-wrangler-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Jeep Wrangler tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-jeep-wrangler-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Jeep Wrangler tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

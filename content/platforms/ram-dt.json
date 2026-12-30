@@ -1,0 +1,15 @@
+{
+  "slug": "ram-dt",
+  "name": "Ram 1500 (DT)",
+  "summary": "The Ram 1500 since 2019, with coil springs in the rear and six-lug wheels.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ram_1500_(DT)",
+      "type": "reference",
+      "title": "Wikipedia: Ram 1500 (DT)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2019 and newer Ram 1500, its engines and versions."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

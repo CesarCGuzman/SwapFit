@@ -1,0 +1,56 @@
+{
+  "title": "EBC Yellowstuff rear brake pads (Fiesta ST, 2014-2019)",
+  "slug": "ebc-yellowstuff-rear-pads-fiesta-st",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Pads with more bite for fast street driving and track days.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-fiesta-st",
+      "years": [2014, 2019]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "EBC Redstuff rear brake pads",
+      "item": "ebc-redstuff-rear-pads-fiesta-st",
+      "why": "Both are the same set of pads, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC Brakes",
+  "part_number": "DP41218R",
+  "price": {
+    "usd": 117.58,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-dp41218r-fiesta-rear-yellowstuff-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-dp41218r-fiesta-rear-yellowstuff-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title names the 2013-2019 Fiesta ST. The fitment list ends at 2018."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

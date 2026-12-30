@@ -1,0 +1,86 @@
+{
+  "title": "Belltech Performance Handling Kit (F-150 four-wheel drive, 2021-2024)",
+  "slug": "belltech-handling-kit-f-150-4wd-2021",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowering parts, shocks and sway bars sold together. Lowers the front up to 3.5 in and the rear 5.5 in.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2024],
+      "trims": [
+        "xl",
+        "stx",
+        "xlt",
+        "lariat",
+        "king-ranch",
+        "platinum",
+        "limited"
+      ],
+      "note": "Four-wheel drive only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Belltech coilover lowering kit",
+      "item": "belltech-coilover-lowering-kit-f-150-2wd-2021",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Belltech Performance Handling Kit",
+      "item": "belltech-handling-kit-f-150-2wd-2021",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Belltech lowering kit, 5.5 in rear",
+      "item": "belltech-lowering-kit-f-150-4wd-2021",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Belltech lowering kit, 7.5 in rear",
+      "item": "belltech-7-5-in-lowering-kit-f-150-4wd-2021",
+      "why": "Both replace the same suspension parts, so choose one."
+    },
+    {
+      "name": "Belltech coilover lowering kit",
+      "item": "belltech-coilover-lowering-kit-f-150-4wd-2021",
+      "why": "Both replace the same suspension parts, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Belltech",
+  "part_number": "1054HK",
+  "price": {
+    "usd": 2446.9,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/belltech-1054hk-f-150-handling-suspension-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/belltech-1054hk-f-150-handling-suspension-kit",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title says 2021 and newer. The fitment list says 2021-2024."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

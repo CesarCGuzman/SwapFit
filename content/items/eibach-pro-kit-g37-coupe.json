@@ -1,0 +1,71 @@
+{
+  "title": "Eibach Pro-Kit lowering springs (G37 coupe, 2008-2013)",
+  "slug": "eibach-pro-kit-g37-coupe",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the front about 1.2 in and the rear about 0.8 in. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2008, 2013],
+      "trims": [
+        "coupe",
+        "sport-coupe"
+      ],
+      "note": "Rear-wheel drive only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2009, 2013],
+      "trims": [
+        "convertible",
+        "ipl-coupe"
+      ],
+      "note": "Eibach does not name this version."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Kit lowering springs (G37x coupe, 2009-2013)",
+      "item": "eibach-pro-kit-g37x-coupe",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "6388.140",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/6388.140",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/6388.140",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2008-2013 Infiniti G37 Coupe RWD."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

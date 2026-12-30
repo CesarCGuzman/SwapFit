@@ -1,0 +1,49 @@
+{
+  "title": "Verus canards (Miata, 2016-2026)",
+  "slug": "verus-canards-nd",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "Small carbon fiber fins that add grip at the front.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Verus Engineering",
+  "part_number": "29-76040",
+  "price": {
+    "usd": 229,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/verus-canards-for-nd",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/verus-canards-for-nd",
+      "type": "retailer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2026 Miata and the 2017-2026 RF."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only the store's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

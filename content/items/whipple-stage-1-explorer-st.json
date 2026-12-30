@@ -1,0 +1,123 @@
+{
+  "title": "Whipple Stage 1 package, intercooler and tune (Explorer)",
+  "slug": "whipple-stage-1-explorer-st",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A larger intercooler and a tuning device sold together for the Explorer ST.",
+  "fit_type": "direct",
+  "fit_notes": "Needs 91 octane fuel or higher.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2024],
+      "trims": [
+        "st"
+      ]
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2024],
+      "engines": [
+        "2-3-ecoboost"
+      ],
+      "note": "Named in California's approval, not on the store page."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "king-ranch",
+        "platinum",
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "The store names only the ST, even though this trim can have the same engine."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Ford Performance calibration",
+      "item": "ford-performance-calibration-explorer",
+      "why": "Both change how the engine is tuned. Never combine them."
+    },
+    {
+      "name": "Steeda custom tune",
+      "item": "steeda-tune-explorer-3-0",
+      "why": "Both change how the engine is tuned. Never combine them."
+    },
+    {
+      "name": "aFe Scorcher Blue module, 2020-2024",
+      "item": "afe-scorcher-blue-explorer-st-2020-2024",
+      "why": "Both change how the engine is tuned. Never combine them."
+    },
+    {
+      "name": "aFe Scorcher Blue module, 2025-2026",
+      "item": "afe-scorcher-blue-explorer-st-2025-2026",
+      "why": "Both change how the engine is tuned. Never combine them."
+    },
+    {
+      "name": "Steeda ProFlow intercooler",
+      "item": "steeda-intercooler-explorer",
+      "why": "This package already includes an intercooler."
+    },
+    {
+      "name": "Whipple Mega Cooler intercooler",
+      "item": "whipple-intercooler-explorer",
+      "why": "This package already includes an intercooler."
+    },
+    {
+      "name": "Mishimoto front-mount intercooler",
+      "item": "mishimoto-intercooler-explorer-st",
+      "why": "This package already includes an intercooler."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-231-132 lists it for 2020-2024 cars.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Whipple",
+  "part_number": "EB-8170",
+  "price": {
+    "usd": 2199.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/whipple-explorer-st-stage-1-package",
+  "power": [
+    {
+      "claim": "+60 hp and +120 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.steeda.com/whipple-explorer-st-stage-1-package"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/whipple-explorer-st-stage-1-package",
+      "type": "retailer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020-2024 Explorer ST. Gives the claimed gain, fuel, California approval number and price."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-231-132.pdf",
+      "type": "reference",
+      "title": "California approval D-231-132",
+      "checked": "2026-12-29",
+      "summary": "Lists EB-8170 for the 2020-2024 Explorer 2.3L and 3.0L and the Police Interceptor Utility 3.0L. The Aviator has its own part number, EB-8175."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "A store page and California's approval document name these cars. We have not read a page from Whipple.",
+  "last_reviewed": "2026-12-29"
+}

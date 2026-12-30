@@ -1,0 +1,15 @@
+{
+  "slug": "jeep-jl",
+  "name": "Jeep Wrangler (JL)",
+  "summary": "The Wrangler since 2018, sold with two or four doors.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL)",
+      "type": "reference",
+      "title": "Wikipedia: Jeep Wrangler (JL)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2018 and newer Wrangler, its engines and versions."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

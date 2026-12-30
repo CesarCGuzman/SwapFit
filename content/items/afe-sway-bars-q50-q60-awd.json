@@ -1,0 +1,62 @@
+{
+  "title": "aFe Control front and rear sway bars, all-wheel drive (Q50 2016-2024, Q60 2017-2022, 3.0t)",
+  "slug": "afe-sway-bars-q50-q60-awd",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Stiffer bars for less lean in corners.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "infiniti-q50-v37",
+      "years": [2016, 2024],
+      "engines": [
+        "3-0-twin-turbo"
+      ],
+      "note": "Only for all-wheel drive."
+    },
+    {
+      "generation": "infiniti-q60-v37",
+      "years": [2017, 2022],
+      "engines": [
+        "3-0-twin-turbo"
+      ],
+      "note": "Only for all-wheel drive."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "440-711002-L",
+  "price": {
+    "usd": 551.95,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-440-711002-l-afe-control-sway-bar-set",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-440-711002-l-afe-control-sway-bar-set",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2024 Q50 and Q60 with the 3.0L twin-turbo V6."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

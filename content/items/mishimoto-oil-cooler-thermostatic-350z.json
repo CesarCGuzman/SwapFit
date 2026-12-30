@@ -1,0 +1,70 @@
+{
+  "title": "Mishimoto oil cooler kit with thermostat (350Z, 2003-2009)",
+  "slug": "mishimoto-oil-cooler-thermostatic-350z",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "The same kit with a thermostat that lets the oil warm up first.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "nissan-350z-z33",
+      "years": [2003, 2009],
+      "trims": [
+        "coupe",
+        "grand-touring",
+        "roadster"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "nissan-350z-z33",
+      "years": [2007, 2008],
+      "trims": [
+        "nismo"
+      ],
+      "note": "Mishimoto says it does not fit."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto oil cooler kit",
+      "item": "mishimoto-oil-cooler-350z",
+      "why": "Both replace the same part, so choose one."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMOC-350Z-03TBK",
+  "price": {
+    "usd": 599.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/nissan/p/MMOC-350Z-03TBK/oil-cooler-kit-black-thermostatic-fits-nissan-350z-2003-09.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/nissan/p/MMOC-350Z-03TBK/oil-cooler-kit-black-thermostatic-fits-nissan-350z-2003-09.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Mishimoto files it under the 2003-2009 350Z and says it does not fit the NISMO."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

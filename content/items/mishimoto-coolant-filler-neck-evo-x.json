@@ -1,0 +1,49 @@
+{
+  "title": "Mishimoto coolant filler neck (Lancer Evolution X, 2008-2015)",
+  "slug": "mishimoto-coolant-filler-neck-evo-x",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A metal filler neck in place of the factory part.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mitsubishi-lancer-evolution-x"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMFN-EVO-BK",
+  "price": {
+    "usd": 107.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/coolant-fill-inlet-mitsubishi-lancer-evo-x-2008-2015-black.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/coolant-fill-inlet-mitsubishi-lancer-evo-x-2008-2015-black.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2008-2015 Lancer Evolution X."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

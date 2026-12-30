@@ -1,0 +1,217 @@
+{
+  "slug": "chevrolet-camaro-gen-5",
+  "make": "Chevrolet",
+  "model": "Camaro",
+  "vpic_models": [
+    "Camaro"
+  ],
+  "aliases": [],
+  "name": "Fifth generation",
+  "code": null,
+  "platform": "gm-zeta-camaro",
+  "years": [2010, 2015],
+  "market": "US",
+  "summary": "The car that brought the name back for 2010, sold as a coupe and, from 2011, a convertible.",
+  "engines": [
+    {
+      "slug": "3-6-v6",
+      "name": "3.6L V6"
+    },
+    {
+      "slug": "6-2-v8",
+      "name": "6.2L V8 (LS3 or L99)"
+    },
+    {
+      "slug": "6-2-supercharged",
+      "name": "6.2L supercharged V8 (LSA)"
+    },
+    {
+      "slug": "7-0-v8",
+      "name": "7.0L V8 (LS7)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "ls",
+      "name": "LS",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2010, 2015]
+        }
+      ]
+    },
+    {
+      "slug": "1lt",
+      "name": "1LT",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2010, 2015]
+        }
+      ]
+    },
+    {
+      "slug": "2lt",
+      "name": "2LT",
+      "offered": [
+        {
+          "engine": "3-6-v6",
+          "years": [2010, 2015]
+        }
+      ]
+    },
+    {
+      "slug": "ss",
+      "name": "SS",
+      "offered": [
+        {
+          "engine": "6-2-v8",
+          "years": [2010, 2015]
+        }
+      ]
+    },
+    {
+      "slug": "zl1",
+      "name": "ZL1",
+      "offered": [
+        {
+          "engine": "6-2-supercharged",
+          "years": [2012, 2015]
+        }
+      ]
+    },
+    {
+      "slug": "z28",
+      "name": "Z/28",
+      "offered": [
+        {
+          "engine": "7-0-v8",
+          "years": [2014, 2015]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "1lt",
+        "ls"
+      ],
+      "years": [2010, 2015],
+      "size": "245/55R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "2lt"
+      ],
+      "years": [2010, 2015],
+      "size": "245/50R19",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "ss"
+      ],
+      "years": [2010, 2015],
+      "size": "245/45R20",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "ss"
+      ],
+      "years": [2010, 2015],
+      "size": "275/40R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "zl1"
+      ],
+      "years": [2012, 2015],
+      "size": "285/35R20",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "zl1"
+      ],
+      "years": [2012, 2015],
+      "size": "305/35R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "z28"
+      ],
+      "years": [2014, 2015],
+      "size": "305/30R19",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "Manual SS cars have the LS3 engine and automatics have the L99. The site does not ask which one you have.",
+    "The RS package came with larger wheels, so its tire sizes can differ.",
+    "Load ratings of some factory tires are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(fifth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Chevrolet Camaro, fifth generation",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2010-2015 Camaro, its engines by version and year."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2010-chevrolet-camaro-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2010 Chevrolet Camaro tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2011-chevrolet-camaro-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2011 Chevrolet Camaro tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2012-chevrolet-camaro-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2012 Chevrolet Camaro tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2013-chevrolet-camaro-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2013 Chevrolet Camaro tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2014-chevrolet-camaro-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2014 Chevrolet Camaro tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-chevrolet-camaro-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Chevrolet Camaro tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

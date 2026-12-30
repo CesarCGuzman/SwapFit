@@ -1,0 +1,15 @@
+{
+  "slug": "jeep-jt",
+  "name": "Jeep Gladiator (JT)",
+  "summary": "A four-door pickup built from the Wrangler JL.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jeep_Gladiator_(JT)",
+      "type": "reference",
+      "title": "Wikipedia: Jeep Gladiator (JT)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2020 and newer Gladiator, its engines and versions."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

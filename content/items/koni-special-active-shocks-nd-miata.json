@@ -1,0 +1,60 @@
+{
+  "title": "Koni Special Active shocks (Miata, 2016-2026)",
+  "slug": "koni-special-active-shocks-nd-miata",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Shocks that adjust themselves for comfort and good handling. Bump stops are included.",
+  "fit_type": "direct",
+  "fit_notes": "Not for stiff performance springs. Get the wheels aligned after you fit it.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Fox coilovers",
+      "item": "fox-coilovers-nd-miata",
+      "why": "Both replace the shocks, so choose one."
+    },
+    {
+      "name": "Koni Sport shocks",
+      "item": "koni-sport-shocks-nd-miata",
+      "why": "Both replace the shocks, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Koni",
+  "part_number": "13-57240",
+  "price": {
+    "usd": 1039,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/koni-special-active-shock-set-nd",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/koni-special-active-shock-set-nd",
+      "type": "retailer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2026 Miata. Says they do not suit stiff springs."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only the store's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

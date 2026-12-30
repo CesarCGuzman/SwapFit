@@ -1,0 +1,72 @@
+{
+  "title": "Flyin' Miata V-Maxx XXtreme Track Pack coilovers (Miata, 1990-1997)",
+  "slug": "flyin-miata-xxtreme-track-coilovers-na",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A stiffer version of the XXtreme coilovers, for cars used mostly on track.",
+  "fit_type": "direct",
+  "fit_notes": "Stiff for daily driving. Flyin' Miata says early cars should have some body bracing first.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1997]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": [
+    {
+      "name": "Flyin' Miata frame rail braces",
+      "item": "flyin-miata-frame-rails-nb",
+      "why": "Stiffens the body so these springs can work properly."
+    }
+  ],
+  "conflicts": [
+    {
+      "name": "Flyin' Miata lowering springs",
+      "item": "flyin-miata-springs-na",
+      "why": "Both replace the springs, so choose one set."
+    },
+    {
+      "name": "V-Maxx Classic coilovers",
+      "item": "flyin-miata-v-maxx-coilovers-na",
+      "why": "Both replace the springs, so choose one set."
+    },
+    {
+      "name": "V-Maxx XXtreme Sport coilovers",
+      "item": "flyin-miata-xxtreme-coilovers-na",
+      "why": "Both replace the springs, so choose one set."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "13-16250",
+  "price": {
+    "usd": 1268,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/v-maxx-xxtreme-track-na",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/v-maxx-xxtreme-track-na",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1990-1997 Miata. Gives the spring rates, price and warranty."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years.",
+  "last_reviewed": "2026-12-29"
+}

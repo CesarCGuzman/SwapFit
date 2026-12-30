@@ -1,0 +1,50 @@
+{
+  "title": "Verus sound tube delete (Miata manual, 2016-2026)",
+  "slug": "verus-sound-tube-delete-nd",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Removes the tube that carries intake noise into the cabin.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "note": "Manual cars only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "Not legal in California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Verus Engineering",
+  "part_number": "05-95020",
+  "price": {
+    "usd": 45.99,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/verus-sound-tube-delete",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/verus-sound-tube-delete",
+      "type": "retailer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2026 Miata and the 2017-2026 RF. Says manual cars have the sound tube, and that this cannot ship to California."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only the store's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

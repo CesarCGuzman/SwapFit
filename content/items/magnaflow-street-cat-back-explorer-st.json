@@ -1,0 +1,72 @@
+{
+  "title": "MagnaFlow Street cat-back exhaust (Explorer ST, 2020-2026)",
+  "slug": "magnaflow-street-cat-back-explorer-st",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A full stainless system behind the catalytic converters.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "platinum",
+        "king-ranch",
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "The page lists only the ST, though this trim has the same engine."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Thermal R&D 3-inch cat-back exhaust",
+      "item": "thermal-rd-3in-catback-explorer-st",
+      "why": "Both are full cat-back systems, so choose one."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "MagnaFlow",
+  "part_number": "19515",
+  "price": {
+    "usd": 2367,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/magnaflow-19515-explorer-catback-exhaust",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/magnaflow-19515-explorer-catback-exhaust",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2026 Explorer ST."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

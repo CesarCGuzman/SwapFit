@@ -1,0 +1,79 @@
+{
+  "title": "Steeda full-length jacking rails (Mustang fastback, 2015-2026)",
+  "slug": "steeda-jacking-rails-mustang",
+  "section": "mods",
+  "category": "exterior",
+  "summary": "Bolt-on rails that give you safe places to jack up the car.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium",
+        "gt-50-years",
+        "gt350",
+        "gt350r"
+      ],
+      "note": "Fastback only. It does not fit the convertible. Steeda sells 555-5207 for that car."
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium"
+      ],
+      "note": "Fastback only. Steeda says you also need its spacer kit. Performance Pack cars need the underbody panels trimmed."
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "dark-horse"
+      ],
+      "note": "Steeda says you also need its spacer kit, and the underbody panels trimmed or removed."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Steeda",
+  "part_number": "555-5212",
+  "price": {
+    "usd": 149.96,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-5212-s550-low-profile-jacking-rails",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-5212-s550-low-profile-jacking-rails",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2026 Mustang EcoBoost, GT, Shelby GT350 and Dark Horse. Says fastback only, and lists the extra steps for 2024 and later cars."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,219 @@
+{
+  "slug": "ford-bronco-sport",
+  "make": "Ford",
+  "model": "Bronco Sport",
+  "vpic_models": [
+    "Bronco Sport"
+  ],
+  "aliases": [],
+  "name": "First generation (CX430)",
+  "code": "CX430",
+  "platform": "ford-cx430",
+  "years": [2021, 2026],
+  "market": "US",
+  "summary": "A small all-wheel-drive SUV. Ford recalled 2021-2024 cars because a catalytic converter flaw can let exhaust fumes into the cabin, so check your VIN for open recalls.",
+  "engines": [
+    {
+      "slug": "1-5-ecoboost",
+      "name": "1.5L EcoBoost I3"
+    },
+    {
+      "slug": "2-0-ecoboost",
+      "name": "2.0L EcoBoost I4"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "Base",
+      "offered": [
+        {
+          "engine": "1-5-ecoboost",
+          "years": [2021, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "big-bend",
+      "name": "Big Bend",
+      "offered": [
+        {
+          "engine": "1-5-ecoboost",
+          "years": [2021, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "outer-banks",
+      "name": "Outer Banks",
+      "offered": [
+        {
+          "engine": "1-5-ecoboost",
+          "years": [2021, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "heritage",
+      "name": "Heritage",
+      "offered": [
+        {
+          "engine": "1-5-ecoboost",
+          "years": [2023, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "free-wheeling",
+      "name": "Free Wheeling",
+      "offered": [
+        {
+          "engine": "1-5-ecoboost",
+          "years": [2024, 2025]
+        }
+      ]
+    },
+    {
+      "slug": "badlands",
+      "name": "Badlands",
+      "offered": [
+        {
+          "engine": "2-0-ecoboost",
+          "years": [2021, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "first-edition",
+      "name": "First Edition",
+      "offered": [
+        {
+          "engine": "2-0-ecoboost",
+          "years": [2021, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "heritage-limited",
+      "name": "Heritage Limited",
+      "offered": [
+        {
+          "engine": "2-0-ecoboost",
+          "years": [2023, 2023]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "first-edition"
+      ],
+      "years": [2021, 2021],
+      "size": "235/65R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "badlands",
+        "base",
+        "big-bend"
+      ],
+      "years": [2021, 2023],
+      "size": "225/65R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "outer-banks"
+      ],
+      "years": [2021, 2026],
+      "size": "225/60R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "heritage",
+        "heritage-limited"
+      ],
+      "years": [2023, 2023],
+      "size": "225/65R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "free-wheeling"
+      ],
+      "years": [2024, 2025],
+      "size": "225/65R17",
+      "load_index": 102
+    },
+    {
+      "trims": [
+        "badlands",
+        "big-bend",
+        "heritage"
+      ],
+      "years": [2024, 2026],
+      "size": "225/65R17",
+      "load_index": 102
+    }
+  ],
+  "gaps": [
+    "Some cars came with option packages that have other tires, so check the label on the door frame.",
+    "Load ratings of some factory tires are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Bronco_Sport",
+      "type": "reference",
+      "title": "Wikipedia: Ford Bronco Sport",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2021 and newer Bronco Sport, its engines and versions, and the catalytic converter recall."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-ford-bronco_sport-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Ford Bronco Sport tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-ford-bronco_sport-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Ford Bronco Sport tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-ford-bronco_sport-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Ford Bronco Sport tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-ford-bronco_sport-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Ford Bronco Sport tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-ford-bronco_sport-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Ford Bronco Sport tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-ford-bronco_sport-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 Ford Bronco Sport tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

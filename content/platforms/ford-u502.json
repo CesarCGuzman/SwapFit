@@ -1,0 +1,15 @@
+{
+  "slug": "ford-u502",
+  "name": "Ford Explorer, fifth generation (U502)",
+  "summary": "The 2011-2019 Explorer, built on front-wheel-drive car parts. It shares little with the rear-wheel-drive model that came for 2020.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Explorer",
+      "type": "reference",
+      "title": "Wikipedia: Ford Explorer",
+      "checked": "2026-12-29",
+      "summary": "Covers every Explorer, with the engines, versions and years of each generation."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

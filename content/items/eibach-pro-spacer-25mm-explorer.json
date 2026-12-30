@@ -1,0 +1,136 @@
+{
+  "title": "Eibach Pro-Spacer wheel spacers, 25 mm pair, black (Explorer, Mustang)",
+  "slug": "eibach-pro-spacer-25mm-explorer",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two spacers that move a pair of wheels 25 mm outward each.",
+  "fit_type": "direct",
+  "fit_notes": "Made for a 5x114.3 bolt pattern and a 70.5 mm hub. Only works with wheels that have pockets in the back to clear the factory studs. Wheels that already sit further out than the factory ones may rub.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "engines": [
+        "2-3-ecoboost"
+      ]
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "trims": [
+        "st"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2017],
+      "trims": [
+        "v6"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "dark-horse"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "trims": [
+        "king-ranch",
+        "platinum",
+        "tremor"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ],
+      "note": "Eibach names only the ST, even though this trim can have the same engine."
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "engines": [
+        "3-3-hybrid"
+      ],
+      "note": "Eibach does not mention the hybrid."
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "trims": [
+        "gt-50-years",
+        "bullitt",
+        "mach-1",
+        "gt500"
+      ],
+      "note": "Eibach does not name this version."
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ],
+      "note": "Eibach does not name the EcoBoost."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Spacer wheel spacers, 15 mm pair (Explorer)",
+      "item": "eibach-pro-spacer-15mm-explorer",
+      "why": "Do not stack spacers on the same wheel."
+    },
+    {
+      "name": "Eibach Pro-Spacer wheel spacers, 20 mm pair (Explorer)",
+      "item": "eibach-pro-spacer-20mm-explorer",
+      "why": "Do not stack spacers on the same wheel."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "S90-4-25-063-B",
+  "price": {
+    "usd": 205,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/S90-4-25-063-B",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/S90-4-25-063-B",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2027 Explorer ST 3.0L and Explorer 2.3L, with rear-wheel or all-wheel drive, plus the 2015-2023 Mustang. Gives the bolt pattern, hub size and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the part number for these cars and engines.",
+  "last_reviewed": "2026-12-29"
+}

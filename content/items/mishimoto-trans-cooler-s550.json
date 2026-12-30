@@ -1,0 +1,57 @@
+{
+  "title": "Mishimoto transmission cooler (Mustang GT and V6 automatic, 2015-2017)",
+  "slug": "mishimoto-trans-cooler-s550",
+  "section": "mods",
+  "category": "drivetrain",
+  "summary": "A larger cooler for the automatic transmission.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2017],
+      "trims": [
+        "v6",
+        "gt",
+        "gt-premium",
+        "gt-50-years"
+      ],
+      "note": "Automatic only."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Mishimoto",
+  "part_number": "MMTC-MUS-15SL",
+  "price": {
+    "usd": 476.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/ford-mustang-transmission-cooler-2015.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/ford-mustang-transmission-cooler-2015.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2017 Mustang V6 and GT. Covers automatic cars only."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Mishimoto silicone radiator hoses (Civic Type R 2023-2026, Integra Type S)",
+  "slug": "mishimoto-radiator-hoses-type-r-2023",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Reinforced hoses that replace the factory rubber ones.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-11",
+      "years": [2023, 2026],
+      "engines": [
+        "2-0-turbo"
+      ]
+    },
+    {
+      "generation": "acura-integra-5",
+      "years": [2024, 2026],
+      "trims": [
+        "type-s"
+      ],
+      "note": "Mishimoto has the car in its fitment list, but the text names only the Civic."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-CTR-23BK",
+  "price": {
+    "usd": 189.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/honda/civic/p/MMHOSE-CTR-23BK/honda-civic-type-r-silicone-radiator-hose-kit-2023bk.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/honda/civic/p/MMHOSE-CTR-23BK/honda-civic-type-r-silicone-radiator-hose-kit-2023bk.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2023-2026 Civic Type R. Its car list also names the 2024-2026 Integra Type S."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

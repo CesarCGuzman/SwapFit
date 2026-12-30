@@ -1,0 +1,72 @@
+{
+  "title": "Steeda resonator-delete H-pipe (Mustang 5.0L, 2015-2026)",
+  "slug": "steeda-h-pipe-mustang-5-0",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "Replaces the middle resonator with an H-shaped pipe for a deeper sound.",
+  "fit_type": "needs-modification",
+  "fit_notes": "The factory pipes must be cut.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "gt-50-years",
+        "bullitt",
+        "mach-1"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "dark-horse"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda resonator-delete X-pipe",
+      "item": "steeda-x-pipe-mustang-5-0",
+      "why": "Both go in the same place, so choose one."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "Steeda",
+  "part_number": "555-3619",
+  "price": {
+    "usd": 299.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-3619-s550-h-pipe",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-3619-s550-h-pipe",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2026 Mustang GT, Bullitt, Mach 1 and Dark Horse. Says the factory pipes must be cut."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

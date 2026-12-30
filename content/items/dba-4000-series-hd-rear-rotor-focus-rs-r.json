@@ -1,0 +1,56 @@
+{
+  "title": "DBA 4000 Series HD rear rotor (Focus RS, 2017-2018)",
+  "slug": "dba-4000-series-hd-rear-rotor-focus-rs-r",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "A plain rotor made to take more heat. The price is for one.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-focus-rs",
+      "years": [2017, 2018]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-focus-rs",
+      "years": [2016, 2016],
+      "note": "The page starts at 2017."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "DBA",
+  "part_number": "DBA42969",
+  "price": {
+    "usd": 212.62,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/dba-dba42969-focus-rs-rear-4000-series-hd-brake-rotor",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/dba-dba42969-focus-rs-rear-4000-series-hd-brake-rotor",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2017-2018 Focus RS."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "bmw-m3-f80",
+  "make": "BMW",
+  "model": "M3",
+  "vpic_models": [
+    "M3"
+  ],
+  "aliases": [],
+  "name": "M3 (F80)",
+  "code": "F80",
+  "platform": "bmw-f80-f82",
+  "years": [2015, 2018],
+  "market": "US",
+  "summary": "The four-door M3 with a twin-turbo inline-six and rear-wheel drive.",
+  "engines": [
+    {
+      "slug": "3-0-twin-turbo",
+      "name": "3.0L twin-turbo inline-six (S55)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "M3",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2015, 2018]
+        }
+      ]
+    },
+    {
+      "slug": "cs",
+      "name": "M3 CS",
+      "offered": [
+        {
+          "engine": "3-0-twin-turbo",
+          "years": [2018, 2018]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2015, 2018],
+      "size": "255/40R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2015, 2018],
+      "size": "275/40R18",
+      "load_index": null,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "The site does not ask about the Competition Package, which came with 20-inch wheels and other springs.",
+    "The list we used shows the regular tire size for the 2018 M3 CS. We could not confirm it, so we leave it blank.",
+    "Load ratings of the factory tires are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M3",
+      "type": "reference",
+      "title": "Wikipedia: BMW M3",
+      "checked": "2026-12-29",
+      "summary": "Covers every M3, including the F80 sold from 2015 to 2018 in the US."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-bmw-m3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 BMW M3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-bmw-m3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 BMW M3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-bmw-m3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 BMW M3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-bmw-m3-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 BMW M3 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

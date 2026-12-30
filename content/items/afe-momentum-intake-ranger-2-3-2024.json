@@ -1,0 +1,68 @@
+{
+  "title": "aFe Momentum GT cold air intake (Ranger 2.3L, 2024)",
+  "slug": "afe-momentum-intake-ranger-2-3-2024",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A sealed-box intake with an oiled washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-ranger-2024",
+      "years": [2024, 2024],
+      "engines": [
+        "2-3-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-ranger-2024",
+      "years": [2025, 2026],
+      "engines": [
+        "2-3-ecoboost"
+      ],
+      "note": "aFe sells a different intake for 2025 and newer trucks."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "50-70122R",
+  "price": {
+    "usd": 378.0,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-50-70122r-momentum-gt-cold-air-intake-system-w-pro-5-r-filter",
+  "power": [
+    {
+      "claim": "Up to +15 hp and +16 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-50-70122r-momentum-gt-cold-air-intake-system-w-pro-5-r-filter"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-50-70122r-momentum-gt-cold-air-intake-system-w-pro-5-r-filter",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2024 Ranger 2.3L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

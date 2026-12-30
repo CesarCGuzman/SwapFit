@@ -1,0 +1,63 @@
+{
+  "title": "Mishimoto top-mount intercooler (WRX and STI, 2002-2007)",
+  "slug": "mishimoto-top-mount-intercooler-wrx-2002",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger intercooler in the factory spot on top of the engine.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "subaru-wrx-gd-gg",
+      "years": [2002, 2007]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-759 lists it for the 2002-2006 WRX and STI. The 2007 cars are not listed.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMTMIC-WRX-01BKBK",
+  "price": {
+    "usd": 749.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/subaru/p/MMTMIC-WRX-01BKBK/performance-top-mount-intercooler-kit-fits-subaru-wrx-sti-2002-2007-black-intercooler-black-hoses.html",
+  "power": [
+    {
+      "claim": "About +14 hp on a tuned 305 hp car",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.mishimoto.com/fits/subaru/p/MMTMIC-WRX-01BKBK/performance-top-mount-intercooler-kit-fits-subaru-wrx-sti-2002-2007-black-intercooler-black-hoses.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/subaru/p/MMTMIC-WRX-01BKBK/performance-top-mount-intercooler-kit-fits-subaru-wrx-sti-2002-2007-black-intercooler-black-hoses.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2002-2007 WRX and STI. Gives a limit of about 350 whp or 25 psi."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759.pdf",
+      "type": "reference",
+      "title": "California approval D-759",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2002-2006 WRX and STI."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

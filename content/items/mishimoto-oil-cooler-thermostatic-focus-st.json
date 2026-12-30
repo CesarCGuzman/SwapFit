@@ -1,0 +1,56 @@
+{
+  "title": "Mishimoto oil cooler with thermostat (Focus ST, 2013-2018)",
+  "slug": "mishimoto-oil-cooler-thermostatic-focus-st",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "An oil cooler that waits until the oil is warm.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-focus-st",
+      "years": [2013, 2018]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto oil cooler",
+      "item": "mishimoto-oil-cooler-focus-st",
+      "why": "Both add an oil cooler, so choose one."
+    }
+  ],
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMOC-FOST-13TBK",
+  "price": {
+    "usd": 709.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/oil-cooler-kit-black-thermostatic-fits-ford-focus-st-2013-2018.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/oil-cooler-kit-black-thermostatic-fits-ford-focus-st-2013-2018.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2013-2018 Focus ST."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

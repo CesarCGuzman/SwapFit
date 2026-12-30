@@ -1,0 +1,57 @@
+{
+  "title": "Mishimoto air intake (WRX, 2022-2026)",
+  "slug": "mishimoto-intake-wrx-2022",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger intake and filter for the current WRX.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "subaru-wrx-vb",
+      "years": [2022, 2026],
+      "note": "The page says 2022 and newer."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMAI-WRX-22MWBK",
+  "price": {
+    "usd": 444.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMAI-WRX-22MWBK/performance-air-intake-2022-subaru-wrx.html",
+  "power": [
+    {
+      "claim": "Up to +13.3 hp and +16.6 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMAI-WRX-22MWBK/performance-air-intake-2022-subaru-wrx.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMAI-WRX-22MWBK/performance-air-intake-2022-subaru-wrx.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2022 and newer WRX."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

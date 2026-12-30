@@ -1,0 +1,81 @@
+{
+  "title": "aFe Control lowering springs (Mustang EcoBoost and V6, 2015-2026)",
+  "slug": "afe-springs-mustang-ecoboost-v6",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lower the car about 1.1 inches in front and 1.25 inches in the rear.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "v6",
+        "ecoboost",
+        "ecoboost-premium"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-mustang-s550",
+      "trims": [
+        "gt",
+        "gt-premium",
+        "gt-50-years"
+      ],
+      "note": "aFe sells 410-301001-N for the GT."
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "aFe sells 410-301001-N for the GT."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "410-301002-N",
+  "price": {
+    "usd": 357.2,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-410-301002-n-afe-control-lowering-springs",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-410-301002-n-afe-control-lowering-springs",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2026 Mustang V6 and EcoBoost. Gives the drop and says it does not fit the GT."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

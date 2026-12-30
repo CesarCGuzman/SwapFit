@@ -1,0 +1,81 @@
+{
+  "title": "Flyin' Miata Stage 1 suspension, springs and Koni shocks (NB Miata)",
+  "slug": "flyin-miata-stage-1-suspension-nb",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Four lowering springs matched with four Koni Sport shocks.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Flyin' Miata V-Maxx Classic coilovers",
+      "item": "flyin-miata-v-maxx-coilovers-nb",
+      "why": "Each one replaces the springs or shocks, so choose one."
+    },
+    {
+      "name": "Flyin' Miata V-Maxx XXtreme coilovers",
+      "item": "flyin-miata-xxtreme-coilovers-nb",
+      "why": "Each one replaces the springs or shocks, so choose one."
+    },
+    {
+      "name": "Fox coilovers",
+      "item": "fox-coilovers-nb-miata",
+      "why": "Each one replaces the springs or shocks, so choose one."
+    },
+    {
+      "name": "Flyin' Miata lowering springs",
+      "item": "flyin-miata-springs-nb",
+      "why": "Each one replaces the springs or shocks, so choose one."
+    },
+    {
+      "name": "Kogeki 15 x 9 wheels",
+      "item": "kogeki-15x9-nb-miata",
+      "why": "Flyin' Miata says those wheels do not fit with its springs."
+    },
+    {
+      "name": "Evolver 15 x 9 wheels",
+      "item": "evolver-15x9-nb-miata",
+      "why": "Flyin' Miata says those wheels do not fit with its springs."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "13-16310NB",
+  "price": {
+    "usd": 1438,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/nb-stage-1-suspension-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/nb-stage-1-suspension-kit",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 1999-2005 Miata and the 2004-2005 Mazdaspeed. Gives the contents, spring rates, ride height and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that sells it under its own name lists these years and the Mazdaspeed.",
+  "last_reviewed": "2026-12-29"
+}

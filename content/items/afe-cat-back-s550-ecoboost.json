@@ -1,0 +1,60 @@
+{
+  "title": "aFe MACH Force-Xp cat-back exhaust (Mustang EcoBoost, 2015-2023)",
+  "slug": "afe-cat-back-s550-ecoboost",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A full stainless system with a 3-inch front section.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says this part does not need a California approval number.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-33084-B",
+  "price": {
+    "usd": 1314.9,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-33084-b-mach-force-xp-3-to-2-1-2-304-stainless-steel-cat-back-exhaust-system",
+  "power": [
+    {
+      "claim": "Up to +16 hp and +17 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-33084-b-mach-force-xp-3-to-2-1-2-304-stainless-steel-cat-back-exhaust-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-33084-b-mach-force-xp-3-to-2-1-2-304-stainless-steel-cat-back-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2023 Mustang EcoBoost. Gives the pipe sizes, claimed gain and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

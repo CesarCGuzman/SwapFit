@@ -1,0 +1,71 @@
+{
+  "title": "Mishimoto cat-back exhaust (WRX and STI, 2015-2021)",
+  "slug": "mishimoto-cat-back-wrx-sti-2015",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless system behind the catalytic converters.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "subaru-wrx-va",
+      "years": [2015, 2021],
+      "engines": [
+        "2-0-turbo"
+      ]
+    },
+    {
+      "generation": "subaru-wrx-va",
+      "years": [2015, 2021],
+      "engines": [
+        "2-5-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": [
+    {
+      "name": "A tune, if you also fit the Mishimoto intake",
+      "why": "Mishimoto advises it for the two together."
+    }
+  ],
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMEXH-WRX-15",
+  "price": {
+    "usd": 1326.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMEXH-WRX-15/subaru-wrx-sti-cat-back-exhaust-2015.html",
+  "power": [
+    {
+      "claim": "Up to +9 hp and +8 lb-ft at the wheels (2015 WRX with the CVT)",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMEXH-WRX-15/subaru-wrx-sti-cat-back-exhaust-2015.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/subaru/wrx/p/MMEXH-WRX-15/subaru-wrx-sti-cat-back-exhaust-2015.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2015-2021 WRX and STI. Suggests a retune if you also fit the Mishimoto intake."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

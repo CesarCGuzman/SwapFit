@@ -1,0 +1,268 @@
+{
+  "slug": "chevrolet-corvette-c7",
+  "make": "Chevrolet",
+  "model": "Corvette",
+  "vpic_models": [
+    "Corvette"
+  ],
+  "aliases": [],
+  "name": "Corvette C7",
+  "code": "C7",
+  "platform": "chevrolet-corvette-c7",
+  "years": [2014, 2019],
+  "market": "US",
+  "summary": "A front-engine, rear-wheel-drive V8 sports car, sold as a coupe and a convertible.",
+  "engines": [
+    {
+      "slug": "6-2-lt1",
+      "name": "6.2L V8 (LT1)"
+    },
+    {
+      "slug": "6-2-lt4",
+      "name": "6.2L supercharged V8 (LT4)"
+    },
+    {
+      "slug": "6-2-lt5",
+      "name": "6.2L supercharged V8 (LT5)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "stingray",
+      "name": "Stingray",
+      "offered": [
+        {
+          "engine": "6-2-lt1",
+          "years": [2014, 2019]
+        }
+      ]
+    },
+    {
+      "slug": "stingray-z51",
+      "name": "Stingray Z51",
+      "offered": [
+        {
+          "engine": "6-2-lt1",
+          "years": [2014, 2019]
+        }
+      ]
+    },
+    {
+      "slug": "grand-sport",
+      "name": "Grand Sport",
+      "offered": [
+        {
+          "engine": "6-2-lt1",
+          "years": [2017, 2019]
+        }
+      ]
+    },
+    {
+      "slug": "z06",
+      "name": "Z06",
+      "offered": [
+        {
+          "engine": "6-2-lt4",
+          "years": [2015, 2019]
+        }
+      ]
+    },
+    {
+      "slug": "zr1",
+      "name": "ZR1",
+      "offered": [
+        {
+          "engine": "6-2-lt5",
+          "years": [2019, 2019]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "stingray"
+      ],
+      "years": [2014, 2014],
+      "size": "245/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "stingray"
+      ],
+      "years": [2014, 2014],
+      "size": "285/30R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "stingray-z51"
+      ],
+      "years": [2014, 2019],
+      "size": "245/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "stingray-z51"
+      ],
+      "years": [2014, 2019],
+      "size": "285/30R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "stingray"
+      ],
+      "years": [2015, 2017],
+      "size": "245/40R18",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "stingray"
+      ],
+      "years": [2015, 2017],
+      "size": "285/35R19",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "z06"
+      ],
+      "years": [2015, 2019],
+      "size": "285/30R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "z06"
+      ],
+      "years": [2015, 2019],
+      "size": "335/25R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "grand-sport"
+      ],
+      "years": [2017, 2019],
+      "size": "285/30R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "grand-sport"
+      ],
+      "years": [2017, 2019],
+      "size": "335/25R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "stingray"
+      ],
+      "years": [2018, 2019],
+      "size": "245/35R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "stingray"
+      ],
+      "years": [2018, 2019],
+      "size": "285/30R20",
+      "load_index": null,
+      "axle": "rear"
+    },
+    {
+      "trims": [
+        "zr1"
+      ],
+      "years": [2019, 2019],
+      "size": "285/30R19",
+      "load_index": null,
+      "axle": "front"
+    },
+    {
+      "trims": [
+        "zr1"
+      ],
+      "years": [2019, 2019],
+      "size": "335/25R20",
+      "load_index": null,
+      "axle": "rear"
+    }
+  ],
+  "gaps": [
+    "The 2014 list shows larger wheels on the base coupe than on the convertible, which came with 245/40R18 and 285/35R19.",
+    "The site does not ask whether your car has Magnetic Ride Control. That matters for shocks and springs.",
+    "Load ratings of the factory tires are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C7)",
+      "type": "reference",
+      "title": "Wikipedia: Chevrolet Corvette (C7)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2014-2019 Corvette, its engines and versions."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2014-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2014 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-chevrolet-corvette-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Chevrolet Corvette tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Mishimoto cold-side intercooler pipe (Focus RS, 2016-2018)",
+  "slug": "mishimoto-cold-side-pipe-focus-rs",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger pipe from the intercooler to the engine.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-focus-rs",
+      "years": [2016, 2018]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMICP-RS-16CBK",
+  "price": {
+    "usd": 169.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/ford-focus-rs-cold-side-intercooler-pipe-2016.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/ford-focus-rs-cold-side-intercooler-pipe-2016.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2018 Focus RS."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

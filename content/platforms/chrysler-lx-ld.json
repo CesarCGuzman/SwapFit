@@ -1,0 +1,15 @@
+{
+  "slug": "chrysler-lx-ld",
+  "name": "Dodge Challenger and Charger (2015-2023)",
+  "summary": "The two cars share much of their chassis and the same engines, so many engine and suspension parts fit both. Exhausts can differ.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Challenger_(2008)",
+      "type": "reference",
+      "title": "Wikipedia: Dodge Challenger (2008-2023)",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2008-2023 Challenger, its engines, versions and yearly changes."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

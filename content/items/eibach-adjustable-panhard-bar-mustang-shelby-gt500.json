@@ -1,0 +1,68 @@
+{
+  "title": "Eibach adjustable Panhard bar (Mustang 2005-2014, Shelby GT500 2007-2014)",
+  "slug": "eibach-adjustable-panhard-bar-mustang-shelby-gt500",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A bar with adjustable length that centers the rear axle on a lowered car.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment set after fitting.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2005, 2014],
+      "trims": [
+        "v6",
+        "gt"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2007, 2014],
+      "trims": [
+        "gt500"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s197",
+      "years": [2012, 2013],
+      "trims": [
+        "boss-302"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "5.72045K",
+  "price": {
+    "usd": 315.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/5.72045K",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/5.72045K",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2005-2010 Ford Mustang Convertible 4.6L S197; 2005-2009 Ford Mustang Convertible 6 Cyl. S197; 2005-2010 Ford Mustang Coupe 4.6L S197; 2005-2009 Ford Mustang Coupe 6 Cyl. S197 and 12 more versions."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

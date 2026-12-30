@@ -1,0 +1,15 @@
+{
+  "slug": "subaru-vb",
+  "name": "Subaru VB",
+  "summary": "The current WRX body and 2.4-liter turbo engine. Do not assume parts from older cars fit.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_WRX",
+      "type": "reference",
+      "title": "Wikipedia: Subaru WRX",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2015-2021 WRX and WRX STI (code VA) and the 2022 and later WRX (code VB), with their engines and years."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

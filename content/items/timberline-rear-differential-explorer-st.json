@@ -1,0 +1,119 @@
+{
+  "title": "Timberline limited-slip rear differential (Explorer ST)",
+  "slug": "timberline-rear-differential-explorer-st",
+  "section": "swaps",
+  "category": "drivetrain",
+  "summary": "Replaces the ST's open rear differential with the complete limited-slip unit from the Explorer Timberline. The one owner report we found includes a fluid leak that came back.",
+  "fit_type": "needs-extra-parts",
+  "fit_notes": "The owner finished the swap, but fluid then came out of the vent hose. Read the known problems before buying.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2022, 2022],
+      "trims": [
+        "st"
+      ],
+      "note": "Based on one 2022 ST."
+    }
+  ],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2021],
+      "trims": [
+        "st"
+      ],
+      "note": "The only install we found is on a 2022 ST."
+    },
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2023, 2026],
+      "trims": [
+        "st"
+      ],
+      "note": "The only install we found is on a 2022 ST."
+    },
+    {
+      "generation": "lincoln-aviator-u611",
+      "note": "We found no report of this swap on an Aviator."
+    }
+  ],
+  "required_parts": [
+    {
+      "name": "Updated differential vent tube",
+      "why": "The owner needed one to deal with the fluid leak. The first replacement did not cure it, and the thread does not confirm that the second did."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "shop",
+  "tools": null,
+  "known_problems": [
+    "Fluid came out of the vent hose after the swap. A new vent tube seemed to fix it, then it leaked again after a long, fast drive.",
+    "The owner posted a Ford bulletin describing the same venting problem on 2021-2022 Timberlines.",
+    "Another member said a second owner was sent a wrong axle, so check axle part numbers before starting.",
+    "Check that the gear ratio matches your car. The rear ratio has to agree with the front on a four-wheel-drive car."
+  ],
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "donors": [
+    "Ford Explorer Timberline"
+  ],
+  "oem_part_numbers": [
+    {
+      "number": "M1MZ-4000-TB",
+      "part": "Timberline rear differential, given from memory by a forum member. A parts catalog lists it as replaced by S-616-C",
+      "source_url": "https://www.explorerst.org/threads/explorer-st-timberline-part-swap.2948/page-4"
+    },
+    {
+      "number": "S-616-C",
+      "part": "current number that replaces M1MZ-4000-TB",
+      "source_url": "https://www.fordpartsgiant.com/oem-2021-ford-explorer-differential.html"
+    },
+    {
+      "number": "L1MZ-4A058-A",
+      "part": "first vent tube tried, which leaked again",
+      "source_url": "https://www.explorerst.org/threads/explorer-st-timberline-part-swap.2948/page-4"
+    },
+    {
+      "number": "N1MZ-4A058-A",
+      "part": "updated vent tube, result not confirmed",
+      "source_url": "https://www.explorerst.org/threads/explorer-st-timberline-part-swap.2948/page-5"
+    }
+  ],
+  "programming": null,
+  "sources": [
+    {
+      "url": "https://www.explorerst.org/threads/explorer-st-timberline-part-swap.2948/page-4",
+      "type": "owner",
+      "title": "Explorer ST Forum: Timberline part swap, page 4",
+      "checked": "2026-12-29",
+      "summary": "A 2022 ST owner reports finishing the swap in October 2024, then fluid coming out of the vent. Other members say the ST and Aviator differentials are open and the Timberline's is limited-slip.",
+      "owner": "explorerst-thread-2948-2022-st",
+      "installed": true
+    },
+    {
+      "url": "https://www.explorerst.org/threads/explorer-st-timberline-part-swap.2948/page-5",
+      "type": "owner",
+      "title": "Explorer ST Forum: Timberline part swap, page 5",
+      "checked": "2026-12-29",
+      "summary": "The same owner says the leak returned and shows the updated vent tube, but does not confirm that it worked.",
+      "owner": "explorerst-thread-2948-2022-st",
+      "installed": true
+    },
+    {
+      "url": "https://www.fordpartsgiant.com/oem-2021-ford-explorer-differential.html",
+      "type": "retailer",
+      "title": "Ford Parts Giant: 2021 Explorer differentials",
+      "checked": "2026-12-29",
+      "summary": "Lists S-616-C as the replacement for M1MZ-4000-TB. It does not name the Timberline, the gear ratio or limited slip."
+    }
+  ],
+  "confidence": "reported",
+  "confidence_reason": "One owner did it, and the leak was not clearly solved. Neither Ford nor a parts maker says it fits the ST.",
+  "last_reviewed": "2026-12-29"
+}

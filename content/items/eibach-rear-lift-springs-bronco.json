@@ -1,0 +1,80 @@
+{
+  "title": "Eibach Pro-Lift rear springs (Bronco with HOSS 2.0 or 3.0, 2021-2026)",
+  "slug": "eibach-rear-lift-springs-bronco",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Raises the rear about 1.3 to 1.6 in.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting. Two-door cars rise slightly more.",
+  "fits": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2021, 2026],
+      "engines": [
+        "2-3-ecoboost",
+        "2-7-ecoboost"
+      ],
+      "note": "Only for cars with the factory HOSS 2.0 (Bilstein) or HOSS 3.0 (Fox) shocks. Not for HOSS 1.0."
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2022, 2026],
+      "trims": [
+        "raptor"
+      ],
+      "note": "Eibach has separate springs for the Raptor."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Lift springs, front and rear",
+      "item": "eibach-lift-springs-bronco",
+      "why": "The set already includes these springs."
+    },
+    {
+      "name": "Eibach Pro-Truck Stage 1 lift",
+      "item": "eibach-stage-1-lift-bronco",
+      "why": "Both replace the factory springs, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Truck 2.0 coilovers",
+      "item": "eibach-coilovers-bronco",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E30-35-056-01-02",
+  "price": {
+    "usd": 295.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E30-35-056-01-02",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E30-35-056-01-02",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2026 Bronco 2.3L and 2.7L with HOSS 2.0 or HOSS 3.0 suspension only."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Steeda MaxFlow closed cold air intake (Mustang GT, 2015-2023)",
+  "slug": "steeda-closed-intake-mustang-gt",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A sealed intake box for the V8. It needs a tune.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "gt-50-years"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "A tune written for this intake",
+      "why": "Steeda says the car must be tuned for it."
+    }
+  ],
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "Steeda says it is not approved for sale in California or in states that need a California approval number.",
+    "street_legal": "Steeda sells it for off-road use only."
+  },
+  "safety_critical": false,
+  "brand": "Steeda",
+  "part_number": "555-3220",
+  "price": {
+    "usd": 422.47,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-3220-s550-proflow-closed-cold-air-intake",
+  "power": [
+    {
+      "claim": "Up to 30 hp mid-range, with a tune",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.steeda.com/steeda-555-3220-s550-proflow-closed-cold-air-intake"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-3220-s550-proflow-closed-cold-air-intake",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2023 Mustang GT. Says a tune is required and that it is not approved for California."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

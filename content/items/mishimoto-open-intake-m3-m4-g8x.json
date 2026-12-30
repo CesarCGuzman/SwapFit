@@ -1,0 +1,76 @@
+{
+  "title": "Mishimoto open air intake (M3 and M4 2021-2026, M2 2023-2026)",
+  "slug": "mishimoto-open-intake-m3-m4-g8x",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "An open intake with a louder engine note.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "bmw-m3-g80",
+      "years": [2021, 2026]
+    },
+    {
+      "generation": "bmw-m4-g82",
+      "years": [2021, 2026]
+    },
+    {
+      "generation": "bmw-m2-g87",
+      "years": [2023, 2026],
+      "trims": [
+        "base"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "bmw-m2-g87",
+      "years": [2026, 2026],
+      "trims": [
+        "cs"
+      ],
+      "note": "The page names the M2 and not the CS."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Mishimoto sealed-box intake",
+      "item": "mishimoto-intake-m3-m4-g8x",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMAI-G80-21H",
+  "price": {
+    "usd": 741.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/bmw/p/MMAI-G80-21H/open-airbox-performance-intake-bmw-g8x-m3-m4-2021.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/bmw/p/MMAI-G80-21H/open-airbox-performance-intake-bmw-g8x-m3-m4-2021.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021 and newer M3 and M4. Also names the M2 (G87)."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

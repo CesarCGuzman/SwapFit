@@ -1,0 +1,276 @@
+{
+  "slug": "ford-f-150-13",
+  "make": "Ford",
+  "model": "F-150",
+  "vpic_models": [
+    "F-150",
+    "F150"
+  ],
+  "aliases": [],
+  "name": "Thirteenth generation",
+  "code": "P552",
+  "platform": "ford-p552",
+  "years": [2015, 2020],
+  "market": "US",
+  "summary": "The full-size pickup sold from 2015 to 2020, refreshed for 2018. The Raptor came back for 2017.",
+  "engines": [
+    {
+      "slug": "3-5-v6",
+      "name": "3.5L V6 (non-turbo)"
+    },
+    {
+      "slug": "3-3-v6",
+      "name": "3.3L V6"
+    },
+    {
+      "slug": "2-7-ecoboost",
+      "name": "2.7L EcoBoost V6"
+    },
+    {
+      "slug": "5-0-v8",
+      "name": "5.0L V8"
+    },
+    {
+      "slug": "3-5-ecoboost",
+      "name": "3.5L EcoBoost V6"
+    },
+    {
+      "slug": "3-5-ecoboost-ho",
+      "name": "3.5L high-output EcoBoost V6"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "xl",
+      "name": "XL",
+      "offered": [
+        {
+          "engine": "3-5-v6",
+          "years": [2015, 2017]
+        },
+        {
+          "engine": "3-3-v6",
+          "years": [2018, 2020]
+        },
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2015, 2020]
+        },
+        {
+          "engine": "5-0-v8",
+          "years": [2015, 2020]
+        },
+        {
+          "engine": "3-5-ecoboost",
+          "years": [2015, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "xlt",
+      "name": "XLT",
+      "offered": [
+        {
+          "engine": "3-5-v6",
+          "years": [2015, 2017]
+        },
+        {
+          "engine": "3-3-v6",
+          "years": [2018, 2020]
+        },
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2015, 2020]
+        },
+        {
+          "engine": "5-0-v8",
+          "years": [2015, 2020]
+        },
+        {
+          "engine": "3-5-ecoboost",
+          "years": [2015, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "lariat",
+      "name": "Lariat",
+      "offered": [
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2015, 2020]
+        },
+        {
+          "engine": "5-0-v8",
+          "years": [2015, 2020]
+        },
+        {
+          "engine": "3-5-ecoboost",
+          "years": [2015, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "king-ranch",
+      "name": "King Ranch",
+      "offered": [
+        {
+          "engine": "5-0-v8",
+          "years": [2015, 2020]
+        },
+        {
+          "engine": "3-5-ecoboost",
+          "years": [2015, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "platinum",
+      "name": "Platinum",
+      "offered": [
+        {
+          "engine": "5-0-v8",
+          "years": [2015, 2020]
+        },
+        {
+          "engine": "3-5-ecoboost",
+          "years": [2015, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "limited",
+      "name": "Limited",
+      "offered": [
+        {
+          "engine": "3-5-ecoboost",
+          "years": [2016, 2018]
+        },
+        {
+          "engine": "3-5-ecoboost-ho",
+          "years": [2019, 2020]
+        }
+      ]
+    },
+    {
+      "slug": "raptor",
+      "name": "Raptor",
+      "offered": [
+        {
+          "engine": "3-5-ecoboost-ho",
+          "years": [2017, 2020]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "platinum"
+      ],
+      "years": [2015, 2018],
+      "size": "275/55R20",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "limited"
+      ],
+      "years": [2016, 2018],
+      "size": "275/45R22",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "raptor"
+      ],
+      "years": [2017, 2018],
+      "size": "LT315/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "limited"
+      ],
+      "years": [2019, 2020],
+      "size": "275/45R22",
+      "load_index": 112
+    },
+    {
+      "trims": [
+        "platinum"
+      ],
+      "years": [2019, 2020],
+      "size": "275/55R20",
+      "load_index": 113
+    },
+    {
+      "trims": [
+        "raptor"
+      ],
+      "years": [2019, 2020],
+      "size": "LT315/70R17",
+      "load_index": 110
+    }
+  ],
+  "gaps": [
+    "XL and XLT trucks came with 245/70R17 or 265/70R17 tires. Lariat and King Ranch trucks came with 265/60R18 or 275/65R18. Check the label on the door frame.",
+    "The 2018-2020 diesel is not listed.",
+    "The 2.7L and 3.5L EcoBoost engines changed for 2018 and 2017, so parts often fit only the older or the newer one.",
+    "The site does not ask about the cab, bed length or two- or four-wheel drive. Parts that differ say so in a note.",
+    "Load ratings of some factory tires are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_F-Series_(thirteenth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Ford F-Series, thirteenth generation",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2015-2020 F-150, its engines by year and its versions."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2015-ford-f__150-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2015 Ford F-150 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2016-ford-f__150-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2016 Ford F-150 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2017-ford-f__150-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2017 Ford F-150 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2018-ford-f__150-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2018 Ford F-150 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2019-ford-f__150-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2019 Ford F-150 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-ford-f__150-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2020 Ford F-150 tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

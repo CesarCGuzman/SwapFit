@@ -1,0 +1,53 @@
+{
+  "title": "Mishimoto silicone radiator hoses (Civic Type R, 2017-2021)",
+  "slug": "mishimoto-radiator-hoses-type-r-2017",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Reinforced hoses that replace the factory rubber ones.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-10",
+      "years": [2017, 2021],
+      "engines": [
+        "2-0-turbo"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-CTR-17BK",
+  "price": {
+    "usd": 166.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/honda/civic/p/MMHOSE-CTR-17BK/silicone-radiator-hose-kit-black-fits-honda-civic-type-r-2017-2021.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/honda/civic/p/MMHOSE-CTR-17BK/silicone-radiator-hose-kit-black-fits-honda-civic-type-r-2017-2021.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2017-2021 Civic Type R."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

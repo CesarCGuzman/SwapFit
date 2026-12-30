@@ -1,0 +1,56 @@
+{
+  "title": "Mishimoto silicone radiator hoses (350Z, 2003-2006)",
+  "slug": "mishimoto-radiator-hoses-350z-2003",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Silicone hoses that replace the factory rubber ones.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "nissan-350z-z33",
+      "years": [2003, 2006]
+    }
+  ],
+  "does_not_fit": [
+    {
+      "generation": "nissan-350z-z33",
+      "years": [2007, 2009],
+      "note": "Mishimoto says it does not fit the newer engine."
+    }
+  ],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-350Z-03BK",
+  "price": {
+    "usd": 147.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/nissan/p/MMHOSE-350Z-03BK/silicone-radiator-hose-kit-black-fits-nissan-350z-2003-2006.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/nissan/p/MMHOSE-350Z-03BK/silicone-radiator-hose-kit-black-fits-nissan-350z-2003-2006.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Files it under the 2003-2006 350Z and says it does not fit the VQ35HR engine."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

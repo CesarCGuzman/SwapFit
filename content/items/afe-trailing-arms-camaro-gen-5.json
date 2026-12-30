@@ -1,0 +1,78 @@
+{
+  "title": "aFe Control rear trailing arms (Camaro, 2010-2015)",
+  "slug": "afe-trailing-arms-camaro-gen-5",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "The trailing arms from the same set.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "chevrolet-camaro-gen-5",
+      "years": [2010, 2015],
+      "trims": [
+        "ls",
+        "1lt",
+        "2lt"
+      ]
+    },
+    {
+      "generation": "chevrolet-camaro-gen-5",
+      "years": [2010, 2015],
+      "trims": [
+        "ss"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "chevrolet-camaro-gen-5",
+      "years": [2012, 2015],
+      "trims": [
+        "zl1",
+        "z28"
+      ],
+      "note": "aFe does not name this version."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe trailing arms and toe rods",
+      "item": "afe-trailing-arms-toe-rods-camaro-gen-5",
+      "why": "The set already includes them."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "aFe Power",
+  "part_number": "460-402002-A",
+  "price": {
+    "usd": 413.25,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-460-402002-a-afe-control-pfadt-series-rear-trailing-arms",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-460-402002-a-afe-control-pfadt-series-rear-trailing-arms",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2010-2015 Camaro."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,92 @@
+{
+  "title": "Steeda Ultimate Handling Package (Explorer, 2011-2019)",
+  "slug": "steeda-handling-package-explorer-2011",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowering springs, a rear sway bar, rear trailing arms and rear toe links sold together.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u502",
+      "years": [2011, 2019],
+      "trims": [
+        "base",
+        "xlt",
+        "limited",
+        "sport",
+        "platinum"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-explorer-u502",
+      "years": [2013, 2019],
+      "trims": [
+        "police"
+      ],
+      "note": "The store does not name the police version."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda lowering springs",
+      "item": "steeda-lowering-springs-explorer-2011",
+      "why": "The kit already includes these."
+    },
+    {
+      "name": "Steeda rear sway bar",
+      "item": "steeda-rear-sway-bar-explorer-2011",
+      "why": "The kit already includes these."
+    },
+    {
+      "name": "Steeda rear trailing arms",
+      "item": "steeda-rear-trailing-arms-explorer-2011",
+      "why": "The kit already includes these."
+    },
+    {
+      "name": "Steeda rear toe links",
+      "item": "steeda-rear-toe-links-explorer-2011",
+      "why": "The kit already includes these."
+    },
+    {
+      "name": "H&R Sport springs",
+      "item": "hr-sport-springs-explorer-2011",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-2137",
+  "price": {
+    "usd": 1165.46,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-2137-explorer-handling-package",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-2137-explorer-handling-package",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2011-2019 Explorer Base, XLT, Limited, Sport and Platinum."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

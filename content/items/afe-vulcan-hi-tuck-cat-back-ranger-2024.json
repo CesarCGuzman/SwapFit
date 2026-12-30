@@ -1,0 +1,65 @@
+{
+  "title": "aFe Vulcan Hi-Tuck cat-back exhaust (Ranger 2.3L, 2024-2026)",
+  "slug": "afe-vulcan-hi-tuck-cat-back-ranger-2024",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A stainless system that sits high for more ground clearance.",
+  "fit_type": "direct",
+  "fit_notes": "It does not fit trucks with the factory tow package.",
+  "fits": [
+    {
+      "generation": "ford-ranger-2024",
+      "years": [2024, 2026],
+      "engines": [
+        "2-3-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Vulcan cat-back exhaust",
+      "item": "afe-vulcan-cat-back-ranger-2024",
+      "why": "Both replace the same part of the exhaust, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-33149",
+  "price": {
+    "usd": 647.1,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-33149-vulcan-series-2-1-2-in-304-stainless-steel-cat-back-exhaust-system",
+  "power": [
+    {
+      "claim": "Up to +3 hp and +4 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-49-33149-vulcan-series-2-1-2-in-304-stainless-steel-cat-back-exhaust-system"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-33149-vulcan-series-2-1-2-in-304-stainless-steel-cat-back-exhaust-system",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2024-2026 Ranger 2.3L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "EBC GD Sport front rotors (Focus ST, 2013-2018)",
+  "slug": "ebc-gd-sport-front-rotors-focus-st-f",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Slotted and dimpled rotors for fast street driving.",
+  "fit_type": "direct",
+  "fit_notes": "Ford fitted larger front rotors later on. Measure yours before you order.",
+  "fits": [
+    {
+      "generation": "ford-focus-st",
+      "years": [2013, 2018]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "DBA 4000 Series XS front rotor, 320 mm",
+      "item": "dba-4000-series-xs-front-rotor-320-mm-focus-st-f",
+      "why": "Both replace the same rotors, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "EBC",
+  "part_number": "GD7706",
+  "price": {
+    "usd": 390.57,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ebc-gd7706-focus-st-front-gd-sport-rotors",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ebc-gd7706-focus-st-front-gd-sport-rotors",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2013-2018 Focus ST."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

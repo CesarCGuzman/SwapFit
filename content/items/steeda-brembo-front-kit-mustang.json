@@ -1,0 +1,68 @@
+{
+  "title": "Steeda 6-piston Brembo front brake kit, black (Mustang, 2015-2025)",
+  "slug": "steeda-brembo-front-kit-mustang",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "The front brakes from the Performance Pack GT, with 15-inch rotors.",
+  "fit_type": "direct",
+  "fit_notes": "The kit uses 15-inch rotors, so check that your wheels clear them before you order.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "trims": [
+        "v6",
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium",
+        "gt-50-years"
+      ]
+    },
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2025],
+      "trims": [
+        "ecoboost",
+        "ecoboost-premium",
+        "gt",
+        "gt-premium"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Steeda",
+  "part_number": "555-6030",
+  "price": {
+    "usd": 1590.75,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/steeda-555-6030-s550-brembo-pp-front-brake-upgrade-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/steeda-555-6030-s550-brembo-pp-front-brake-upgrade-kit",
+      "type": "manufacturer",
+      "title": "Steeda: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2025 Mustang V6, EcoBoost and GT. Describes the 15-inch rotors and six-piston calipers. Also lists the Dark Horse."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

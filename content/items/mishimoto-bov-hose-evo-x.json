@@ -1,0 +1,50 @@
+{
+  "title": "Mishimoto silicone blow-off valve return hose (Evolution X, 2008-2015)",
+  "slug": "mishimoto-bov-hose-evo-x",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Replaces the factory rubber hose.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mitsubishi-lancer-evolution-x",
+      "years": [2008, 2015]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMHOSE-EVO-XBOVBK",
+  "price": {
+    "usd": 166.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/mitsubishi/p/MMHOSE-EVO-XBOVBK/silicone-bov-return-hose-black-fits-mitsubishi-lancer-evolution-x-2008-2015.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/mitsubishi/p/MMHOSE-EVO-XBOVBK/silicone-bov-return-hose-black-fits-mitsubishi-lancer-evolution-x-2008-2015.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2008-2015 Lancer Evolution X."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

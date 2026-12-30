@@ -1,0 +1,80 @@
+{
+  "title": "Corsa closed box intake (F-150 3.5L EcoBoost and Raptor, 2021-2025)",
+  "slug": "corsa-closed-box-intake-f-150-3-5-2021",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A filter in a sealed box.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-14",
+      "years": [2021, 2025],
+      "engines": [
+        "3-5-ecoboost",
+        "3-5-ecoboost-ho"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Track Series carbon fiber cold air intake",
+      "item": "afe-track-series-intake-raptor-2021",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "aFe Rapid Induction cold air intake",
+      "item": "afe-rapid-induction-intake-raptor-2021",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "aFe Rapid Induction cold air intake",
+      "item": "afe-rapid-induction-intake-f-150-3-5-2021",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "aFe Momentum XP cold air intake",
+      "item": "afe-momentum-xp-intake-raptor-2021",
+      "why": "Both replace the factory intake, so choose one."
+    },
+    {
+      "name": "S&B cold air intake, dry filter",
+      "item": "sb-intake-f-150-ecoboost-2018-dry",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Corsa",
+  "part_number": "49135",
+  "price": {
+    "usd": 435.99,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/corsa-49135-corsa-f-150-3-5l-raptor-closed-box-cold-air-intake-oiled-filter",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/corsa-49135-corsa-f-150-3-5l-raptor-closed-box-cold-air-intake-oiled-filter",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2021-2025 F-150 3.5L EcoBoost and Raptor. Says it needs no tune."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

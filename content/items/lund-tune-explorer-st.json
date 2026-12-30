@@ -1,0 +1,64 @@
+{
+  "title": "Lund Racing custom tune with device (Explorer ST, 2020-2023)",
+  "slug": "lund-tune-explorer-st",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A remote tune sold together with the device that loads it.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2023],
+      "trims": [
+        "st"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Whipple performance tune",
+      "item": "whipple-tune-explorer-aviator",
+      "why": "A car can run only one tune at a time."
+    },
+    {
+      "name": "aFe Scorcher Blue module",
+      "item": "afe-scorcher-blue-explorer-st-2020-2024",
+      "why": "aFe advises against using its module with a tune."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "The store says it is not approved for California or for states that need a California approval number.",
+    "street_legal": "The store sells it for off-road use only."
+  },
+  "safety_critical": false,
+  "brand": "Lund Racing",
+  "part_number": "LR-20-22-EXP-ST-LRX-BUNDLE",
+  "price": {
+    "usd": 724,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/lund-racing-lr-20-22-exp-st-lrx-bundle-explorer-st-custom-tune-lrx-device",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/lund-racing-lr-20-22-exp-st-lrx-bundle-explorer-st-custom-tune-lrx-device",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020-2023 ST and sells it for off-road use only."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

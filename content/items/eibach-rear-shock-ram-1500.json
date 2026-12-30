@@ -1,0 +1,100 @@
+{
+  "title": "Eibach Pro-Truck Sport rear shock, one (Ram 1500 5.7L, 2019-2024)",
+  "slug": "eibach-rear-shock-ram-1500",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "One rear shock for a truck at factory height or up to 1.5 in higher.",
+  "fit_type": "direct",
+  "fit_notes": "If your truck has coolant lines at the rear axle, you also need Eibach kit HK86-27-011-07-01 to protect them.",
+  "fits": [
+    {
+      "generation": "ram-1500-dt",
+      "years": [2019, 2024],
+      "trims": [
+        "tradesman",
+        "big-horn",
+        "laramie",
+        "longhorn",
+        "limited",
+        "rebel"
+      ],
+      "engines": [
+        "5-7-v8"
+      ],
+      "note": "Eibach lists the Crew Cab for four-wheel drive. Not for trucks with air suspension."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ram-1500-dt",
+      "years": [2019, 2024],
+      "engines": [
+        "3-6-v6"
+      ],
+      "note": "Eibach does not list the 3.6L."
+    },
+    {
+      "generation": "ram-1500-dt",
+      "years": [2021, 2024],
+      "trims": [
+        "trx"
+      ],
+      "note": "Eibach does not list the TRX for this part."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach Pro-Truck Stage 1 lift kit",
+      "item": "eibach-stage-1-lift-ram-1500-2wd",
+      "why": "The kit already includes these."
+    },
+    {
+      "name": "Eibach Pro-Truck Stage 1 lift kit",
+      "item": "eibach-stage-1-lift-ram-1500-4wd",
+      "why": "The kit already includes these."
+    },
+    {
+      "name": "Eibach Pro-Truck Stage 2 coilover kit",
+      "item": "eibach-stage-2-lift-ram-1500-2wd",
+      "why": "The kit already includes these."
+    },
+    {
+      "name": "Eibach Pro-Truck Stage 2 coilover kit",
+      "item": "eibach-stage-2-lift-ram-1500-4wd",
+      "why": "The kit already includes these."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E60-27-011-03-01",
+  "price": {
+    "usd": 149.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E60-27-011-03-01",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E60-27-011-03-01",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2019-2024 Ram 1500 5.7L with two- and four-wheel drive, and the Rebel."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the truck, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

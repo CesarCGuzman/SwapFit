@@ -1,0 +1,56 @@
+{
+  "title": "BC Racing BR coilovers (Maverick front-wheel drive, 2022-2025)",
+  "slug": "bc-racing-br-coilovers-maverick-fwd",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Height-adjustable coilovers with front camber plates.",
+  "fit_type": "direct",
+  "fit_notes": "Get an alignment after fitting.",
+  "fits": [
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2025],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ],
+      "note": "Only trucks with front-wheel drive."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "BC Racing",
+  "part_number": "E-45-BR",
+  "price": {
+    "usd": 1195.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/bc-racing-e-45-br-maverick-fwd-coilovers-br-series",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/bc-racing-e-45-br-maverick-fwd-coilovers-br-series",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Says it fits only the front-wheel-drive Maverick."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

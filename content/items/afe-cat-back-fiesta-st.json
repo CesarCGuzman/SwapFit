@@ -1,0 +1,50 @@
+{
+  "title": "aFe Takeda cat-back exhaust with black tips (Fiesta ST, 2014-2019)",
+  "slug": "afe-cat-back-fiesta-st",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A 2.5-inch stainless system behind the catalytic converter.",
+  "fit_type": "direct",
+  "fit_notes": "aFe says some cutting may be needed.",
+  "fits": [
+    {
+      "generation": "ford-fiesta-st",
+      "years": [2014, 2019]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says a California approval number is not needed for this part.",
+    "street_legal": "Exhaust noise limits vary by state and city."
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "49-33140-B",
+  "price": {
+    "usd": 819.9,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-49-33140-b-takeda-2-1-2-in-304-stainless-steel-cat-back-exhaust-system-w-black-tip",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-49-33140-b-takeda-2-1-2-in-304-stainless-steel-cat-back-exhaust-system-w-black-tip",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2014-2019 Fiesta ST and says some cutting may be needed."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

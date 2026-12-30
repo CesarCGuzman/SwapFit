@@ -1,0 +1,68 @@
+{
+  "title": "Mishimoto aluminum coolant tank (Challenger and Charger 6.4L and 6.2L, 2015-2023)",
+  "slug": "mishimoto-coolant-tank-challenger-charger-srt",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Replaces the plastic tank, which can crack with age.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "dodge-challenger",
+      "years": [2015, 2023],
+      "engines": [
+        "6-4-hemi",
+        "6-2-supercharged"
+      ]
+    },
+    {
+      "generation": "dodge-charger",
+      "years": [2015, 2023],
+      "engines": [
+        "6-4-hemi",
+        "6-2-supercharged"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe BladeRunner coolant tank",
+      "item": "afe-coolant-tank-challenger-charger-srt",
+      "why": "Both replace the same tank, so choose one."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMRT-SRT-15BK",
+  "price": {
+    "usd": 430.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/dodge/p/MMRT-SRT-15BK/aluminum-expansion-tank-dodge-charger-challenger-6-4l-6-2l-hellcat-micro-wrinkle-black.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/dodge/p/MMRT-SRT-15BK/aluminum-expansion-tank-dodge-charger-challenger-6-4l-6-2l-hellcat-micro-wrinkle-black.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2023 Charger and Challenger with the 6.4L and 6.2L engines."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

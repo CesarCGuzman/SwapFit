@@ -1,0 +1,70 @@
+{
+  "title": "G-Loc rear brake pads (Mustang GT350, 2016-2020)",
+  "slug": "g-loc-rear-brake-pads-mustang-gt350-r",
+  "section": "mods",
+  "category": "brakes",
+  "summary": "Track and performance pads, sold in several compounds.",
+  "fit_type": "direct",
+  "fit_notes": "G-Loc sells several compounds. Ask which one suits street driving before you order.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2016, 2020],
+      "trims": [
+        "gt350",
+        "gt350r"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "EBC Yellowstuff rear brake pads",
+      "item": "ebc-yellowstuff-rear-brake-pads-mustang-gt350-r",
+      "why": "Both are the same set of pads, so choose one."
+    },
+    {
+      "name": "Hawk HPS 5.0 rear brake pads",
+      "item": "hawk-hps-5-0-rear-brake-pads-mustang-gt350-r",
+      "why": "Both are the same set of pads, so choose one."
+    },
+    {
+      "name": "Hawk Performance Ceramic rear brake pads",
+      "item": "hawk-performance-ceramic-rear-brake-pads-mustang-gt350-r",
+      "why": "Both are the same set of pads, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "G-Loc",
+  "part_number": "GP1854",
+  "price": {
+    "usd": 192.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/g-loc-gp1854-mustang-gt350-rear-brake-pads",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/g-loc-gp1854-mustang-gt350-rear-brake-pads",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "The title names the 2016-2020 GT350."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

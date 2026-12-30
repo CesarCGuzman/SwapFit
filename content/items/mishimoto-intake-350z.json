@@ -1,0 +1,69 @@
+{
+  "title": "Mishimoto cold air intake (350Z, 2003-2006)",
+  "slug": "mishimoto-intake-350z",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "An open intake with an oiled washable filter.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "nissan-350z-z33",
+      "years": [2003, 2006]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "aFe Stage-2 cold air intake",
+      "item": "afe-stage-2-intake-350z-2003",
+      "why": "Both replace the factory intake, so choose one."
+    }
+  ],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-759-1 lists it for the 2003-2006 350Z.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMAI-350Z-03H",
+  "price": {
+    "usd": 249.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/nissan/p/MMAI-350Z-03H/nissan-350z-performance-air-intake-03-06.html",
+  "power": [
+    {
+      "claim": "Up to +10 whp and +13 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.mishimoto.com/fits/nissan/p/MMAI-350Z-03H/nissan-350z-performance-air-intake-03-06.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/nissan/p/MMAI-350Z-03H/nissan-350z-performance-air-intake-03-06.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2003-2006 350Z. Says no tune is needed."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-759-1.pdf",
+      "type": "reference",
+      "title": "California approval D-759-1",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2003-2006 350Z."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

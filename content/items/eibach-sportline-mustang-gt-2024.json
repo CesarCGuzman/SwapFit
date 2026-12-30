@@ -1,0 +1,55 @@
+{
+  "title": "Eibach Sportline lowering springs (Mustang GT, 2024-2026)",
+  "slug": "eibach-sportline-mustang-gt-2024",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the car about 1.8 in. Made to work with the factory shocks.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s650",
+      "years": [2024, 2026],
+      "trims": [
+        "gt",
+        "gt-premium"
+      ],
+      "note": "Not for cars with MagneRide."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "E20-35-064-01-22",
+  "price": {
+    "usd": 395.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/E20-35-064-01-22",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/E20-35-064-01-22",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2024-2026 Ford Mustang GT Coupe 5.0L RWD S650 | Excludes vehicles w/ MagneRide Damping System."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

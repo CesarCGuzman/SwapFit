@@ -1,0 +1,52 @@
+{
+  "title": "Flyin' Miata rear sway bar brackets (Miata 2016-2026, Fiat 124)",
+  "slug": "flyin-miata-rear-sway-bar-brackets-nd",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Stronger machined brackets for the rear bar.",
+  "fit_type": "direct",
+  "fit_notes": "Made for Flyin' Miata sway bars.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd"
+    },
+    {
+      "generation": "fiat-124-spider-2017"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Flyin' Miata",
+  "part_number": "13-36545",
+  "price": {
+    "usd": 93.98,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/billet-sway-bar-brackets-rear-nd",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/billet-sway-bar-brackets-rear-nd",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2026 Miata, the 2017-2026 RF and the 2017-2020 Fiat 124."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,70 @@
+{
+  "title": "Mishimoto high-mount intercooler (Bronco 2.3L and 2.7L, 2021-2023)",
+  "slug": "mishimoto-high-mount-intercooler-bronco",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A larger intercooler that sits higher, away from water and rocks.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2021, 2023],
+      "engines": [
+        "2-3-ecoboost",
+        "2-7-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-bronco-6",
+      "years": [2024, 2026],
+      "engines": [
+        "2-3-ecoboost",
+        "2-7-ecoboost"
+      ],
+      "note": "The fitment list stops at 2023. Ask Mishimoto first."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMINT-BR-21H",
+  "price": {
+    "usd": 1579.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/mishimoto-mmint-br-21h-bronco-high-mount-intercooler",
+  "power": [
+    {
+      "claim": "Up to +4.5 hp (2.3L) or +8 hp (2.7L)",
+      "basis": "manufacturer-claim",
+      "source_url": "https://www.steeda.com/mishimoto-mmint-br-21h-bronco-high-mount-intercooler"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/mishimoto-mmint-br-21h-bronco-high-mount-intercooler",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2021-2023 Bronco 2.3L and 2.7L."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

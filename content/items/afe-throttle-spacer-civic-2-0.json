@@ -1,0 +1,69 @@
+{
+  "title": "aFe throttle body spacer (Civic 2.0, 2016-2024)",
+  "slug": "afe-throttle-spacer-civic-2-0",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A spacer that aFe says swirls the air going into the engine.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "honda-civic-10",
+      "years": [2016, 2021],
+      "engines": [
+        "2-0"
+      ]
+    },
+    {
+      "generation": "honda-civic-11",
+      "years": [2022, 2024],
+      "engines": [
+        "2-0"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "honda-civic-11",
+      "years": [2025, 2026],
+      "engines": [
+        "2-0"
+      ],
+      "note": "The page stops at 2024."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-37007",
+  "price": {
+    "usd": 128.57,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-37007-silver-bullet-throttle-body-spacer",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-37007-silver-bullet-throttle-body-spacer",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2016-2024 Civic 2.0L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

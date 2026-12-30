@@ -1,0 +1,53 @@
+{
+  "title": "JMS BoostMAX (F-150 3.5L EcoBoost, 2015-2016)",
+  "slug": "jms-boostmax-f-150-3-5-2015",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "A plug-in box that changes the boost signal to add power.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-f-150-13",
+      "years": [2015, 2016],
+      "engines": [
+        "3-5-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "JMS",
+  "part_number": "BX600035V2",
+  "price": {
+    "usd": 329.75,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/jms-bx60035v2-f-150-35-liter-boostmax",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/jms-bx60035v2-f-150-35-liter-boostmax",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2015-2016 F-150 3.5L."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

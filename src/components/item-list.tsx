@@ -1,12 +1,13 @@
 import Link from "next/link";
 import type { FitResult } from "@/lib/fitment";
 import { FIT_TYPE_LABEL, categoryLabel, usd } from "@/lib/labels";
-import type { Item } from "@/lib/schema";
+import type { ListItem } from "@/lib/slim";
 import { ConfidenceMark, FitMark } from "./marks";
+import { keepTogether } from "@/components/title";
 
 const ORDER = { fits: 0, some: 1, "not-confirmed": 2, "does-not-fit": 3 };
 /** `fit` is for the visitor's car. Without a car, `cars` names what the part is for instead. */
-export type Listed = { i: Item; fit?: FitResult; cars?: string[] };
+export type Listed = { i: ListItem; fit?: FitResult; cars?: string[] };
 
 export const byFit = (a: Listed, b: Listed) =>
   (a.fit ? ORDER[a.fit.status] : 0) - (b.fit ? ORDER[b.fit.status] : 0) || a.i.title.localeCompare(b.i.title);
@@ -18,7 +19,7 @@ export function ItemList({ list }: { list: Listed[] }) {
         <li key={i.slug} className="grid gap-x-8 gap-y-3 py-5 md:grid-cols-[13rem_1fr_14rem]">
           {fit ? <FitMark status={fit.status} confidence={i.confidence} /> : <p>{i.universal ? "Any car" : cars?.map((c) => <span key={c} className="block">{c}</span>)}</p>}
           <div>
-            <h3><Link href={`/parts/${i.slug}/`} className="hover:underline">{i.title}</Link></h3>
+            <h3><Link href={`/parts/${i.slug}/`} className="hover:underline">{keepTogether(i.title)}</Link></h3>
             <p className="mt-1 text-soft">{categoryLabel(i.category)}{i.sample && " (sample data)"}</p>
             {i.section === "swaps" && <p className="mt-1">From: {i.donors.join(", ")}</p>}
             <p className="mt-2 max-w-prose">{i.summary}</p>

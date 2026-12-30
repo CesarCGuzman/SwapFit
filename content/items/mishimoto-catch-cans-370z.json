@@ -1,0 +1,50 @@
+{
+  "title": "Mishimoto oil catch cans (370Z, 2009-2020)",
+  "slug": "mishimoto-catch-cans-370z",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Two cans that catch oil vapor before it reaches the intake.",
+  "fit_type": "direct",
+  "fit_notes": "Empty the can regularly.",
+  "fits": [
+    {
+      "generation": "nissan-370z-z34",
+      "years": [2009, 2020]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMBCC-370Z-09PBE",
+  "price": {
+    "usd": 499.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/nissan/370z/p/MMBCC-370Z-09PBE/nissan-370z-2009-catch-can-system.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/nissan/370z/p/MMBCC-370Z-09PBE/nissan-370z-2009-catch-can-system.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2009-2020 Nissan 370Z."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

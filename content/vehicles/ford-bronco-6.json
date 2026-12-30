@@ -1,0 +1,374 @@
+{
+  "slug": "ford-bronco-6",
+  "make": "Ford",
+  "model": "Bronco",
+  "vpic_models": [
+    "Bronco"
+  ],
+  "aliases": [],
+  "name": "Sixth generation",
+  "code": "U725",
+  "platform": "ford-t6-bronco",
+  "years": [2021, 2026],
+  "market": "US",
+  "summary": "A four-wheel-drive off-road SUV with a removable roof. The smaller Bronco Sport is a different vehicle.",
+  "engines": [
+    {
+      "slug": "2-3-ecoboost",
+      "name": "2.3L EcoBoost I4"
+    },
+    {
+      "slug": "2-7-ecoboost",
+      "name": "2.7L EcoBoost twin-turbo V6"
+    },
+    {
+      "slug": "3-0-ecoboost",
+      "name": "3.0L EcoBoost twin-turbo V6"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "base",
+      "name": "Base",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2021, 2023]
+        },
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2021, 2022]
+        },
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2025, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "big-bend",
+      "name": "Big Bend",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2021, 2026]
+        },
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2021, 2023]
+        }
+      ]
+    },
+    {
+      "slug": "black-diamond",
+      "name": "Black Diamond",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2021, 2024]
+        },
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2021, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "outer-banks",
+      "name": "Outer Banks",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2021, 2026]
+        },
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2021, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "badlands",
+      "name": "Badlands",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2021, 2026]
+        },
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2021, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "wildtrak",
+      "name": "Wildtrak",
+      "offered": [
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2021, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "first-edition",
+      "name": "First Edition",
+      "offered": [
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2021, 2021]
+        }
+      ]
+    },
+    {
+      "slug": "everglades",
+      "name": "Everglades",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2022, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "heritage",
+      "name": "Heritage Edition",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2023, 2026]
+        },
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2023, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "heritage-limited",
+      "name": "Heritage Limited Edition",
+      "offered": [
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2023, 2024]
+        }
+      ]
+    },
+    {
+      "slug": "stroppe",
+      "name": "Stroppe Edition",
+      "offered": [
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2025, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "raptor",
+      "name": "Raptor",
+      "offered": [
+        {
+          "engine": "3-0-ecoboost",
+          "years": [2022, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "first-edition"
+      ],
+      "years": [2021, 2021],
+      "size": "LT315/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2021, 2023],
+      "size": "255/70R16",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "black-diamond"
+      ],
+      "years": [2021, 2024],
+      "size": "LT265/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "wildtrak"
+      ],
+      "years": [2021, 2024],
+      "size": "LT315/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "badlands"
+      ],
+      "years": [2021, 2026],
+      "size": "LT285/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "big-bend"
+      ],
+      "years": [2021, 2026],
+      "size": "255/75R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "outer-banks"
+      ],
+      "years": [2021, 2026],
+      "size": "255/70R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "everglades",
+        "heritage-limited"
+      ],
+      "years": [2023, 2024],
+      "size": "LT315/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "heritage"
+      ],
+      "years": [2023, 2026],
+      "size": "LT315/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "stroppe"
+      ],
+      "years": [2025, 2025],
+      "size": "LT315/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "base"
+      ],
+      "years": [2025, 2026],
+      "size": "255/70R16",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "stroppe"
+      ],
+      "years": [2026, 2026],
+      "size": "LT285/70R17",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "The site does not ask about two or four doors, the Sasquatch package or the type of factory shocks. Lift kits and exhausts can depend on them.",
+    "Ford lists 37x12.5R17 tires for the Raptor. We leave the size blank because our calculator only reads metric sizes.",
+    "Cars with the Sasquatch package came with LT315/70R17 tires instead of the size shown.",
+    "We confirmed engines by trim from Ford order guides for 2024-2026. For 2021-2023 we used the Ford spec sheets, which are less exact.",
+    "Load ratings of the factory tires are not confirmed.",
+    "The site does not ask whether your car is a manual or an automatic. Parts that differ say so in a note."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Bronco",
+      "type": "reference",
+      "title": "Wikipedia: Ford Bronco",
+      "checked": "2026-12-29",
+      "summary": "Covers every Bronco, including the one sold since 2021, its engines and trims."
+    },
+    {
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/order-guides/2024_Ford_Bronco_Order_Guide.pdf",
+      "type": "oem",
+      "title": "Ford: 2024 Bronco order guide",
+      "checked": "2026-12-29",
+      "summary": "Lists the engines and standard tires of each version."
+    },
+    {
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/order-guides/2025_Ford_Bronco_Order_Guide.pdf",
+      "type": "oem",
+      "title": "Ford: 2025 Bronco order guide",
+      "checked": "2026-12-29",
+      "summary": "Lists the engines and standard tires of each version."
+    },
+    {
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/order-guides/2026_Ford_Bronco_Order_Guide.pdf",
+      "type": "oem",
+      "title": "Ford: 2026 Bronco order guide",
+      "checked": "2026-12-29",
+      "summary": "Lists the engines and standard tires of each version."
+    },
+    {
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2021/specs/2021-Ford-Bronco-Technical-Specifications.pdf",
+      "type": "oem",
+      "title": "Ford: 2021 Bronco specifications",
+      "checked": "2026-12-29",
+      "summary": "Lists the versions and engines for the year."
+    },
+    {
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2022/specs/2022-Ford-Bronco-Technical-Specifications.pdf",
+      "type": "oem",
+      "title": "Ford: 2022 Bronco specifications",
+      "checked": "2026-12-29",
+      "summary": "Lists the versions and engines for the year."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2021-ford-bronco-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2021 Ford Bronco tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2022-ford-bronco-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2022 Ford Bronco tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2023-ford-bronco-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2023 Ford Bronco tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-ford-bronco-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Ford Bronco tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-ford-bronco-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Ford Bronco tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2026-ford-bronco-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2026 Ford Bronco tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

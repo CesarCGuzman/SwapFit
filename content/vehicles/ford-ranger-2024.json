@@ -1,0 +1,144 @@
+{
+  "slug": "ford-ranger-2024",
+  "make": "Ford",
+  "model": "Ranger",
+  "vpic_models": [
+    "Ranger"
+  ],
+  "aliases": [],
+  "name": "2024 and newer",
+  "code": "P703",
+  "platform": "ford-t6-p703",
+  "years": [2024, 2026],
+  "market": "US",
+  "summary": "The current midsize pickup, with the first Raptor version sold in the US.",
+  "engines": [
+    {
+      "slug": "2-3-ecoboost",
+      "name": "2.3L EcoBoost I4"
+    },
+    {
+      "slug": "2-7-ecoboost",
+      "name": "2.7L EcoBoost V6"
+    },
+    {
+      "slug": "3-0-ecoboost",
+      "name": "3.0L EcoBoost V6 (Raptor)"
+    }
+  ],
+  "trims": [
+    {
+      "slug": "xl",
+      "name": "XL",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "xlt",
+      "name": "XLT",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2024, 2026]
+        },
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "lariat",
+      "name": "Lariat",
+      "offered": [
+        {
+          "engine": "2-3-ecoboost",
+          "years": [2024, 2026]
+        },
+        {
+          "engine": "2-7-ecoboost",
+          "years": [2024, 2026]
+        }
+      ]
+    },
+    {
+      "slug": "raptor",
+      "name": "Raptor",
+      "offered": [
+        {
+          "engine": "3-0-ecoboost",
+          "years": [2024, 2026]
+        }
+      ]
+    }
+  ],
+  "factory_tires": [
+    {
+      "trims": [
+        "raptor"
+      ],
+      "years": [2024, 2024],
+      "size": "285/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "lariat"
+      ],
+      "years": [2024, 2025],
+      "size": "255/65R18",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "xl",
+        "xlt"
+      ],
+      "years": [2024, 2025],
+      "size": "255/70R17",
+      "load_index": null
+    },
+    {
+      "trims": [
+        "raptor"
+      ],
+      "years": [2025, 2025],
+      "size": "LT285/70R17",
+      "load_index": null
+    }
+  ],
+  "gaps": [
+    "The site does not ask about two- or four-wheel drive. Parts that differ say so in a note.",
+    "Load ratings of some factory tires are not confirmed.",
+    "Tire sizes for 2026 are not confirmed."
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Ranger_(T6)",
+      "type": "reference",
+      "title": "Wikipedia: Ford Ranger (T6)",
+      "checked": "2026-12-29",
+      "summary": "Covers the Ranger sold in the US from 2019 to 2023 and since 2024, with engines and versions."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2024-ford-ranger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2024 Ford Ranger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    },
+    {
+      "url": "https://www.iseecars.com/car/2025-ford-ranger-tire-size",
+      "type": "reference",
+      "title": "iSeeCars: 2025 Ford Ranger tire sizes",
+      "checked": "2026-12-29",
+      "summary": "Lists the US trims for the year and the factory tire size of each."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

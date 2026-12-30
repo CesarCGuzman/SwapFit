@@ -1,0 +1,49 @@
+{
+  "title": "Flyin' Miata Stage 1 fan and shroud (Miata, 2006-2015)",
+  "slug": "flyin-miata-airflow-kit-stage-1-nc",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "A stronger fan and a stiffer shroud for the radiator.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nc"
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Flyin' Miata",
+  "part_number": "09-56205",
+  "price": {
+    "usd": 439,
+    "checked": "2026-12-29",
+    "seller": "Flyin' Miata"
+  },
+  "product_url": "https://flyinmiata.com/products/stage-1-fm-airflow-kit-nc",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/stage-1-fm-airflow-kit-nc",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2006-2015 Miata. Says it works with the factory and Flyin' Miata radiators."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's page names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

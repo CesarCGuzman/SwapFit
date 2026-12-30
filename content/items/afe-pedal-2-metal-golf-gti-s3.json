@@ -1,0 +1,88 @@
+{
+  "title": "aFe Pedal 2 Metal throttle module (GTI, Golf R and S3)",
+  "slug": "afe-pedal-2-metal-golf-gti-s3",
+  "section": "mods",
+  "category": "electronics",
+  "summary": "Changes how fast the throttle reacts to your foot. It does not add power.",
+  "fit_type": "direct",
+  "fit_notes": "You change modes with a phone app. Start with a mild mode, because the car reacts faster than you are used to.",
+  "fits": [
+    {
+      "generation": "volkswagen-gti-mk7",
+      "years": [
+        2015,
+        2021
+      ]
+    },
+    {
+      "generation": "volkswagen-gti-mk8",
+      "years": [
+        2022,
+        2025
+      ]
+    },
+    {
+      "generation": "volkswagen-golf-r-mk7",
+      "years": [
+        2015,
+        2019
+      ]
+    },
+    {
+      "generation": "volkswagen-golf-r-mk8",
+      "years": [
+        2022,
+        2025
+      ]
+    },
+    {
+      "generation": "audi-s3-8v",
+      "years": [
+        2015,
+        2020
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [],
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it has no California approval.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "77-20008",
+  "price": {
+    "usd": 281.4,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-77-20008-pedal-2-metal-throttle-enhancer",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-77-20008-pedal-2-metal-throttle-enhancer",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Gives the part number and price, and says it plugs into the factory connectors."
+    },
+    {
+      "url": "https://blog.afepower.com/pedal-2-metal-throttle-enhancer-for-various-audi-vw-porsche-cars-suvs-04-25/",
+      "type": "manufacturer",
+      "title": "aFe Power: Pedal 2 Metal application list",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2006-2025 GTI, the 2015-2019 and 2022-2025 Golf R and the 2014-2020 S3."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker's list names the car, years and engine.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "hyundai-veloster-js",
+  "name": "Hyundai Veloster (2019-2022)",
+  "summary": "The second Veloster. We cover the Veloster N. Regular versions have other engines and brakes.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyundai_Veloster",
+      "type": "reference",
+      "title": "Wikipedia: Hyundai Veloster",
+      "checked": "2026-12-29",
+      "summary": "Covers the second generation, the Veloster N, its engine and gearboxes."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

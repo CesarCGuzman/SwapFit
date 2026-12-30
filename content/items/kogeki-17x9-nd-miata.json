@@ -1,0 +1,98 @@
+{
+  "title": "Kogeki 17 x 9 wheels (Miata 2016-2026, Fiat 124)",
+  "slug": "kogeki-17x9-nd-miata",
+  "section": "wheels-tires",
+  "category": "wheels",
+  "summary": "A wide, light wheel made for this car. It clears the factory Brembo brakes.",
+  "fit_type": "direct",
+  "fit_notes": "Each wheel is rated for 1,213 lb (550 kg). Factory lug nuts work, but many 21 mm impact sockets are too wide.",
+  "fits": [
+    {
+      "generation": "mazda-mx-5-miata-nd",
+      "years": [2016, 2026]
+    },
+    {
+      "generation": "mazda-mx-5-miata-na",
+      "years": [1990, 1997],
+      "note": "Needs a 10 mm spacer and springs 2.5 inches wide or smaller."
+    },
+    {
+      "generation": "mazda-mx-5-miata-nb",
+      "years": [1999, 2005],
+      "note": "Needs a 10 mm spacer and springs 2.5 inches wide or smaller."
+    },
+    {
+      "generation": "fiat-124-spider-2017",
+      "years": [2017, 2020]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": [
+    {
+      "name": "17-inch tires",
+      "why": "Tires are not included. They must meet the load rating on the sticker in the driver's door."
+    }
+  ],
+  "recommended_parts": [
+    {
+      "name": "Flyin' Miata extended rear brake lines",
+      "item": "flyin-miata-rear-brake-lines-long-nc-nd",
+      "why": "Lets you move the rear line away from the wider wheel on 2016-2026 cars."
+    }
+  ],
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "front": {
+    "wheel": {
+      "diameter_in": 17,
+      "width_in": 9,
+      "offset_mm": 45,
+      "bolt_pattern": null,
+      "center_bore_mm": 67.1
+    },
+    "tire": {
+      "size": "225/45R17",
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "rear": {
+    "wheel": {
+      "diameter_in": 17,
+      "width_in": 9,
+      "offset_mm": 45,
+      "bolt_pattern": null,
+      "center_bore_mm": 67.1
+    },
+    "tire": {
+      "size": "225/45R17",
+      "load_index": null,
+      "speed_rating": null
+    }
+  },
+  "suspension_height": "1990-2005 cars need springs 2.5 inches wide or smaller.",
+  "rubbing": "225/45R17 and 235/40R17 fit under most unmodified fenders. 245/40R17 needs some fender rolling. With 235 or wider tires, the front tire can touch the control arm at full lock.",
+  "spacers": "None needed on 2016-2026 cars. Older cars need a 10 mm spacer.",
+  "brake_clearance": "Clears all factory brakes and Flyin' Miata's own kits.",
+  "sources": [
+    {
+      "url": "https://flyinmiata.com/products/kogeki-17x9-flow-formed-wheels-for-nd",
+      "type": "manufacturer",
+      "title": "Flyin' Miata: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2016-2026 Miata and Fiat 124, RF and Fiat 124, and older cars with spacers. Gives the size, offset, load rating, and tire and clearance advice."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The company that has these wheels made for it lists these years.",
+  "last_reviewed": "2026-12-29"
+}

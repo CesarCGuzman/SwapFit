@@ -1,0 +1,60 @@
+{
+  "title": "Mishimoto racing thermostat with housing (M3 2015-2018, M4 2015-2019)",
+  "slug": "mishimoto-thermostat-m3-m4-f8x",
+  "section": "mods",
+  "category": "cooling",
+  "summary": "Opens earlier than the factory thermostat to keep the engine cooler.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "bmw-m3-f80",
+      "years": [2015, 2018]
+    },
+    {
+      "generation": "bmw-m4-f82",
+      "years": [2015, 2019]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "bmw-m4-f82",
+      "years": [2020, 2020],
+      "note": "The page address stops at 2019."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "medium",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMTS-F80-15",
+  "price": {
+    "usd": 139.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/fits/bmw/p/MMTS-F80-15/bmw-m3-m4-racing-thermostat-2015-2019.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/fits/bmw/p/MMTS-F80-15/bmw-m3-m4-racing-thermostat-2015-2019.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Its web address names the 2015-2019 M3 and M4."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

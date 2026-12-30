@@ -1,0 +1,83 @@
+{
+  "title": "Ford Performance rear sway bar (Maverick, 2022-2025)",
+  "slug": "ford-performance-rear-sway-bar-maverick",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "A slightly stiffer rear bar, sold with bushings and hardware.",
+  "fit_type": "direct",
+  "fit_notes": "Ask whether it fits both front-wheel and all-wheel drive.",
+  "fits": [
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2025],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ],
+      "engines": [
+        "2-0-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-maverick",
+      "years": [2022, 2025],
+      "trims": [
+        "xl",
+        "xlt",
+        "lariat"
+      ],
+      "engines": [
+        "2-5-hybrid"
+      ],
+      "note": "The page does not mention the hybrid."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Steeda Competition rear sway bar",
+      "item": "steeda-rear-sway-bar-maverick-awd",
+      "why": "Both replace the rear sway bar, so choose one."
+    },
+    {
+      "name": "Belltech rear sway bar",
+      "item": "belltech-rear-sway-bar-maverick-awd",
+      "why": "Both replace the rear sway bar, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Ford Performance",
+  "part_number": "M-5490-MS",
+  "price": {
+    "usd": 90.0,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ford-performance-m-5490-ms-maverick-sway-bar-and-bushing-kit",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ford-performance-m-5490-ms-maverick-sway-bar-and-bushing-kit",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2022-2025 Maverick. It does not say which wheels must be driven."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store page so far. We have not read a page from the maker.",
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "gm-zeta-camaro",
+  "name": "Chevrolet Camaro, fifth generation",
+  "summary": "The 2010-2015 Camaro, before the lighter car that came for 2016.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(fifth_generation)",
+      "type": "reference",
+      "title": "Wikipedia: Chevrolet Camaro, fifth generation",
+      "checked": "2026-12-29",
+      "summary": "Covers the 2010-2015 Camaro, its engines by version and year."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Mishimoto ignition coils, set of 4 (Focus ST and Mustang EcoBoost)",
+  "slug": "mishimoto-coils-focus-st-mustang-ecoboost",
+  "section": "mods",
+  "category": "electronics",
+  "summary": "New ignition coils made to match the factory parts.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-focus-st",
+      "years": [2013, 2018]
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2023],
+      "engines": [
+        "2-3-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": "easy",
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Mishimoto",
+  "part_number": "MMIG-FOST-1204",
+  "price": {
+    "usd": 238.95,
+    "checked": "2026-12-29",
+    "seller": "Mishimoto"
+  },
+  "product_url": "https://www.mishimoto.com/ignition-coils-4-fits-ford-focus-st-12-18-ford-mustang-ecoboost-2015-2023.html",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.mishimoto.com/ignition-coils-4-fits-ford-focus-st-12-18-ford-mustang-ecoboost-2015-2023.html",
+      "type": "manufacturer",
+      "title": "Mishimoto: product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2012-2018 Focus ST and the 2015-2023 Mustang 2.3L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker names the car and years.",
+  "last_reviewed": "2026-12-29"
+}

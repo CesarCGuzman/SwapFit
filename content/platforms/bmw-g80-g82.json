@@ -1,0 +1,15 @@
+{
+  "slug": "bmw-g80-g82",
+  "name": "BMW M3 and M4 (G80, G82, G83)",
+  "summary": "The M3 sedan and M4 coupe and convertible since 2021. Rear-wheel-drive and xDrive cars use different springs and front sway bars.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M4",
+      "type": "reference",
+      "title": "Wikipedia: BMW M4",
+      "checked": "2026-12-29",
+      "summary": "Covers the G82 coupe and G83 convertible, the S58 engine and the special versions."
+    }
+  ],
+  "last_reviewed": "2026-12-29"
+}

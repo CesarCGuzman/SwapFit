@@ -1,0 +1,107 @@
+{
+  "title": "Eibach Sport-Plus springs and sway bars (Mustang GT, 2015-2023)",
+  "slug": "eibach-sport-plus-springs-and-sway-bars-mustang-gt",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the car about 1.3 to 1.6 in, depending on the version. Includes front and rear sway bars.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2015, 2017],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "gt-50-years"
+      ],
+      "note": "Not for cars with MagneRide."
+    },
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2018, 2023],
+      "trims": [
+        "gt",
+        "gt-premium",
+        "gt-50-years"
+      ],
+      "note": "Not for cars with MagneRide."
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "ford-mustang-s550",
+      "years": [2019, 2023],
+      "trims": [
+        "bullitt",
+        "mach-1"
+      ],
+      "note": "Eibach does not name the Bullitt or Mach 1."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach front and rear sway bar kit (Mustang 2015-2026, Shelby GT350 2015-2020)",
+      "item": "eibach-front-and-rear-sway-bar-kit-mustang-shelby-gt350",
+      "why": "Both replace the same parts, so choose one."
+    },
+    {
+      "name": "Eibach front sway bar (Mustang 2015-2026, Shelby GT350 2015-2020)",
+      "item": "eibach-front-sway-bar-mustang-shelby-gt350",
+      "why": "Both include a front bar, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Kit lowering springs (Mustang GT, 2015-2026)",
+      "item": "eibach-pro-kit-mustang-gt",
+      "why": "Both replace the factory springs, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Kit lowering springs (Mustang GT with MagneRide, 2018-2023)",
+      "item": "eibach-pro-kit-mustang-gt-with-magneride",
+      "why": "Both replace the factory springs, so choose one."
+    },
+    {
+      "name": "Eibach rear sway bar (Mustang 2015-2026, Shelby GT350 2015-2020)",
+      "item": "eibach-rear-sway-bar-mustang-shelby-gt350",
+      "why": "Both include a rear bar, so choose one."
+    },
+    {
+      "name": "Eibach Sportline lowering springs (Mustang GT, 2015-2023)",
+      "item": "eibach-sportline-mustang-gt",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "4.14535.880",
+  "price": {
+    "usd": 963.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/4.14535.880",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/4.14535.880",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2015-2017 Ford Mustang GT Convertible S550; 2015-2017 Ford Mustang GT Coupe S550; 2018-2023 Ford Mustang GT Convertible S550; 2018-2023 Ford Mustang GT Coupe S550."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

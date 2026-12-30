@@ -1,0 +1,65 @@
+{
+  "title": "Eibach Pro-Spacer wheel spacers, 30 mm pair, 5x112 (Golf GTI, Golf R)",
+  "slug": "eibach-pro-spacer-30mm-7-30-012-gti-7",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Two spacers that move a pair of wheels 30 mm outward each.",
+  "fit_type": "direct",
+  "fit_notes": "Made for a 5x112 bolt pattern and a 57 mm hub. Ask Eibach which wheel bolts come in the kit. Wheels that already sit further out than the factory ones may rub.",
+  "fits": [
+    {
+      "generation": "volkswagen-gti-mk7",
+      "years": [2015, 2021],
+      "note": "Eibach lists the four-door."
+    },
+    {
+      "generation": "volkswagen-golf-r-mk7",
+      "years": [2015, 2019]
+    },
+    {
+      "generation": "volkswagen-gti-mk8",
+      "years": [2022, 2025]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "volkswagen-gti-mk8",
+      "years": [2026, 2026],
+      "note": "Eibach stops at 2025."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "S90-7-30-012",
+  "price": {
+    "usd": 235.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/S90-7-30-012",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/S90-7-30-012",
+      "type": "manufacturer",
+      "title": "Eibach: Pro-Spacer product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the part for these cars. Gives the bolt pattern, hub size and price."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The manufacturer lists the part number for every car shown.",
+  "last_reviewed": "2026-12-29"
+}

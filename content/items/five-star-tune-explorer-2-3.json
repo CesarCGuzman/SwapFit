@@ -1,0 +1,64 @@
+{
+  "title": "5 Star custom tunes with device (Explorer 2.3L, 2020-2024)",
+  "slug": "five-star-tune-explorer-2-3",
+  "section": "mods",
+  "category": "tuning",
+  "summary": "Remote tunes sold with a tuning device. The right device depends on the year.",
+  "fit_type": "direct",
+  "fit_notes": "For a 2024 car, choose the BDX device.",
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2024],
+      "engines": [
+        "2-3-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Whipple performance tune",
+      "item": "whipple-tune-explorer-aviator",
+      "why": "A car can run only one tune at a time."
+    },
+    {
+      "name": "aFe Scorcher Blue module",
+      "item": "afe-scorcher-blue-explorer-st-2020-2024",
+      "why": "aFe advises against using its module with a tune."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "The store says it is not approved for California or for states that need a California approval number.",
+    "street_legal": "The store sells it for off-road use only."
+  },
+  "safety_critical": false,
+  "brand": "5 Star Tuning",
+  "part_number": "5ST-EXPL-2-3-DEVICE-AND-TUNES",
+  "price": {
+    "usd": 799.95,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/5-star-tuning-5st-expl-2-3-device-and-tunes-explorer-2-3l-ecoboost-tuning-device-with-5-star-custom-tunes",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/5-star-tuning-5st-expl-2-3-device-and-tunes-explorer-2-3l-ecoboost-tuning-device-with-5-star-custom-tunes",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Names the 2020-2024 Explorer 2.3L only. 2024 cars need the BDX device. Cannot be sold in California."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

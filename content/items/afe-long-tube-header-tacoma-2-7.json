@@ -1,0 +1,62 @@
+{
+  "title": "aFe Twisted Steel long tube header (Tacoma 2.7L, 2016-2022)",
+  "slug": "afe-long-tube-header-tacoma-2-7",
+  "section": "mods",
+  "category": "exhaust",
+  "summary": "A header that replaces the factory exhaust manifold.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "toyota-tacoma-3",
+      "years": [2016, 2022],
+      "engines": [
+        "2-7-i4"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [
+    {
+      "generation": "toyota-tacoma-3",
+      "years": [2023, 2023],
+      "engines": [
+        "2-7-i4"
+      ],
+      "note": "The page stops at 2022."
+    }
+  ],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "aFe says it is not approved for California.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "48-36018",
+  "price": {
+    "usd": 654.55,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-48-36018-twisted-steel-304-stainless-steel-headers",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-48-36018-twisted-steel-304-stainless-steel-headers",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2005-2022 Tacoma 2.7L."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

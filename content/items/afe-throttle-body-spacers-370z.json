@@ -1,0 +1,67 @@
+{
+  "title": "aFe Silver Bullet throttle body spacers (370Z 2009-2020, G37 2008-2013)",
+  "slug": "afe-throttle-body-spacers-370z",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "Spacers that change the airflow just before the engine.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "nissan-370z-z34",
+      "years": [2009, 2020]
+    },
+    {
+      "generation": "infiniti-g37-v36",
+      "years": [2008, 2013]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": null,
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": "California approval D-550-40 lists this part for the 2009-2019 370Z and 2008-2013 G37. Check with aFe for 2020.",
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "aFe Power",
+  "part_number": "46-36007",
+  "price": {
+    "usd": 228.47,
+    "checked": "2026-12-29",
+    "seller": "aFe Power"
+  },
+  "product_url": "https://afepower.com/afe-power-46-36007-silver-bullet-throttle-body-spacer",
+  "power": [
+    {
+      "claim": "Up to +6 hp and +7 lb-ft",
+      "basis": "manufacturer-claim",
+      "source_url": "https://afepower.com/afe-power-46-36007-silver-bullet-throttle-body-spacer"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://afepower.com/afe-power-46-36007-silver-bullet-throttle-body-spacer",
+      "type": "manufacturer",
+      "title": "aFe Power: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2009-2020 370Z and 2008-2013 G37 with the 3.7L V6."
+    },
+    {
+      "url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-550-40.pdf",
+      "type": "reference",
+      "title": "California approval D-550-40",
+      "checked": "2026-12-29",
+      "summary": "Lists this part for the 2009-2019 Nissan 370Z."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car and years.",
+  "last_reviewed": "2026-12-29"
+}

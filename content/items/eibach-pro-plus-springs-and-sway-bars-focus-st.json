@@ -1,0 +1,76 @@
+{
+  "title": "Eibach Pro-Plus springs and sway bars (Focus ST, 2013)",
+  "slug": "eibach-pro-plus-springs-and-sway-bars-focus-st",
+  "section": "mods",
+  "category": "suspension",
+  "summary": "Lowers the front about 1.0 in and the rear about 1.2 in. Includes front and rear sway bars.",
+  "fit_type": "direct",
+  "fit_notes": "Get the wheel alignment checked after fitting.",
+  "fits": [
+    {
+      "generation": "ford-focus-st",
+      "years": [2013, 2013]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "Eibach front and rear sway bar kit (Focus ST, 2013-2018)",
+      "item": "eibach-front-and-rear-sway-bar-kit-focus-st",
+      "why": "Both replace the same parts, so choose one."
+    },
+    {
+      "name": "Eibach front sway bar (Focus ST, 2013-2018)",
+      "item": "eibach-front-sway-bar-focus-st",
+      "why": "Both include a front bar, so choose one."
+    },
+    {
+      "name": "Eibach Pro-Kit lowering springs (Focus ST, 2013)",
+      "item": "eibach-pro-kit-focus-st",
+      "why": "Both replace the factory springs, so choose one."
+    },
+    {
+      "name": "Eibach rear sway bar (Focus ST, 2013-2018)",
+      "item": "eibach-rear-sway-bar-focus-st",
+      "why": "Both include a rear bar, so choose one."
+    },
+    {
+      "name": "Eibach Sportline lowering springs (Focus ST, 2013)",
+      "item": "eibach-sportline-focus-st",
+      "why": "Both replace the factory springs, so choose one."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": true,
+  "brand": "Eibach",
+  "part_number": "35140.880",
+  "price": {
+    "usd": 963.0,
+    "checked": "2026-12-29",
+    "seller": "Eibach"
+  },
+  "product_url": "https://eibach.com/product/35140.880",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://eibach.com/product/35140.880",
+      "type": "manufacturer",
+      "title": "Eibach: product page",
+      "checked": "2026-12-29",
+      "summary": "Lists 2013-2013 Ford Focus ST."
+    }
+  ],
+  "confidence": "verified",
+  "confidence_reason": "The maker lists the car, years and versions.",
+  "last_reviewed": "2026-12-29"
+}

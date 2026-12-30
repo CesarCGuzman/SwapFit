@@ -1,0 +1,63 @@
+{
+  "title": "Ford Performance air filter (Explorer 3.0L, 2020-2026)",
+  "slug": "ford-performance-air-filter-explorer-3-0",
+  "section": "mods",
+  "category": "intake-intercooler",
+  "summary": "A washable filter for the factory air box.",
+  "fit_type": "direct",
+  "fit_notes": null,
+  "fits": [
+    {
+      "generation": "ford-explorer-u625",
+      "years": [2020, 2026],
+      "trims": [
+        "st",
+        "platinum"
+      ],
+      "engines": [
+        "3-0-ecoboost"
+      ]
+    }
+  ],
+  "does_not_fit": [],
+  "unconfirmed": [],
+  "required_parts": null,
+  "recommended_parts": null,
+  "conflicts": [
+    {
+      "name": "K&N cold air intake",
+      "item": "kn-intake-explorer-3-0",
+      "why": "That intake comes with its own filter."
+    }
+  ],
+  "difficulty": null,
+  "tools": null,
+  "known_problems": null,
+  "concerns": {
+    "warranty": null,
+    "emissions": null,
+    "street_legal": null
+  },
+  "safety_critical": false,
+  "brand": "Ford Performance",
+  "part_number": "M-9601-EXPLR",
+  "price": {
+    "usd": 72,
+    "checked": "2026-12-29",
+    "seller": "Steeda"
+  },
+  "product_url": "https://www.steeda.com/ford-racing-m-9601-explr-explorer-3-0l-ecoboost-engine-air-filter",
+  "power": [],
+  "sources": [
+    {
+      "url": "https://www.steeda.com/ford-racing-m-9601-explr-explorer-3-0l-ecoboost-engine-air-filter",
+      "type": "retailer",
+      "title": "Steeda product page",
+      "checked": "2026-12-29",
+      "summary": "Lists the 2020-2026 ST and Platinum with the 3.0L engine."
+    }
+  ],
+  "confidence": "unverified",
+  "confidence_reason": "Only a store says it fits. We have not found a page from the maker for it.",
+  "last_reviewed": "2026-12-29"
+}

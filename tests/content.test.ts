@@ -1,4 +1,4 @@
-import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
@@ -123,9 +123,11 @@ describe("sample data", () => {
   it("fails validation if it sits with real items", () => {
     const dir = mkdtempSync(path.join(tmpdir(), "content-"));
     try {
-      cpSync("content", dir, { recursive: true });
-      const f = path.join(dir, "items", `${intake.slug}.json`);
-      writeFileSync(f, JSON.stringify({ ...JSON.parse(readFileSync(f, "utf8")), sample: true }));
+      // Only this item and the cars it needs: copying every item is slow on Windows.
+      for (const folder of ["platforms", "vehicles"]) cpSync(path.join("content", folder), path.join(dir, folder), { recursive: true });
+      mkdirSync(path.join(dir, "items"));
+      const name = path.join("items", `${intake.slug}.json`);
+      writeFileSync(path.join(dir, name), JSON.stringify({ ...JSON.parse(readFileSync(path.join("content", name), "utf8")), sample: true }));
       expect(loadContent(dir).problems.map((p) => p.message).join()).toContain("sample data");
     } finally { rmSync(dir, { recursive: true, force: true }); }
   });
